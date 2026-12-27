@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.624
+Lesson four. This is the most useful spreadsheet in finance.
+
+00:00:04.624 --> 00:00:09.155
+When a company’s in trouble, it’s the first thing anyone asks for.
+
+00:00:09.435 --> 00:00:14.677
+Thirteen weeks is one quarter. It’s far enough to act, and close enough to be
+
+00:00:14.677 --> 00:00:15.148
+right.
+
+00:00:15.895 --> 00:00:20.321
+It starts with a list. Every invoice that customers haven’t paid.
+
+00:00:20.321 --> 00:00:22.400
+The amount, and when it’s due.
+
+00:00:22.719 --> 00:00:25.646
+But the due date’s a polite suggestion.
+
+00:00:25.646 --> 00:00:30.623
+So there’s another column. How late does this customer usually pay?
+
+00:00:30.623 --> 00:00:35.233
+North Coast is always on time. Bramble Stores is 45 days late.
+
+00:00:35.233 --> 00:00:36.112
+Every time.
+
+00:00:36.451 --> 00:00:40.430
+Add the two, and you’ve got the day you’ll really see the money.
+
+00:00:40.430 --> 00:00:43.063
+That one column makes the forecast honest.
+
+00:00:43.400 --> 00:00:47.571
+And the same for the bills. Who we pay, how much, and when.
+
+00:00:47.571 --> 00:00:50.630
+Stock, payroll, rent, the loan and the tax.
+
+00:00:50.630 --> 00:00:52.159
+All with a real date.
+
+00:00:52.908 --> 00:00:55.759
+Now the forecast. Each column’s a week.
+
+00:00:55.759 --> 00:01:01.177
+For the invoices, I add up everything we expect from this Monday, up to the
+
+00:01:01.177 --> 00:01:03.957
+next one. It’s SUMIFS, with two dates.
+
+00:01:04.355 --> 00:01:09.385
+Copy it across all thirteen weeks. You can see the money landing in different
+
+00:01:09.385 --> 00:01:09.836
+weeks.
+
+00:01:10.132 --> 00:01:14.102
+For the bills, it’s the same idea, with one more condition.
+
+00:01:14.102 --> 00:01:17.014
+The type has to match the name on the left.
+
+00:01:17.014 --> 00:01:19.993
+And there’s a minus, because it’s going out.
+
+00:01:20.417 --> 00:01:26.070
+So one formula fills all six rows, stock, payroll, rent, software, loan and
+
+00:01:26.070 --> 00:01:31.278
+tax. Online sales and marketing are simple, so I typed those by week.
+
+00:01:31.596 --> 00:01:36.781
+And there it is. The lowest cash is 51 thousand, in the week of the 6th of
+
+00:01:36.781 --> 00:01:40.030
+March. And the bank wants to see at least 200.
+
+00:01:40.030 --> 00:01:43.349
+We’ve got two bad weeks, and it’s only January.
+
+00:01:44.089 --> 00:01:47.591
+Look at it as a picture. Cash looks fine in January.
+
+00:01:47.591 --> 00:01:52.811
+Half a million, some weeks. If you only checked the bank balance, you’d relax.
+
+00:01:53.116 --> 00:01:56.848
+And then in March, it falls right through the bank’s limit.
+
+00:01:56.848 --> 00:02:00.455
+Payroll, the spring stock and the rent all land together.
+
+00:02:00.455 --> 00:02:04.063
+But you know in January. You’ve got two months to fix it.
+
+00:02:04.825 --> 00:02:08.025
+So who do you call? Bramble Stores.
+
+00:02:08.025 --> 00:02:13.269
+They owe us 141 thousand, and they’re always 45 days late.
+
+00:02:13.269 --> 00:02:19.225
+What if they paid after ten? The lowest point goes from 51 to 192.
+
+00:02:19.604 --> 00:02:24.271
+That’s one phone call. But we’re still eight thousand short of the limit.
+
+00:02:24.633 --> 00:02:27.264
+So the second call. The pack supplier.
+
+00:02:27.264 --> 00:02:30.570
+There’s a big order to pay on the 10th of March.
+
+00:02:30.570 --> 00:02:35.023
+Could we pay it one week later? We ask now, in January, politely.
+
+00:02:35.343 --> 00:02:40.462
+And the lowest week’s now 258. We’re above the limit the whole way.
+
+00:02:40.462 --> 00:02:44.905
+No loan, no panic. Just two calls, made eight weeks early.
+
+00:02:44.905 --> 00:02:47.465
+That’s what this forecast is for.
+
+00:02:48.203 --> 00:02:51.566
+Quick recap. Use the date people really pay.
+
+00:02:51.849 --> 00:02:54.789
+Look for the lowest week, not where you end up.
+
+00:02:55.125 --> 00:02:59.960
+And update it every Monday. After a few weeks, it takes twenty minutes.
+
+00:03:00.319 --> 00:03:04.100
+Now you build it. In the last lesson, we look further out.
+
+00:03:04.100 --> 00:03:08.652
+How long can a young company live, and what have we promised the bank?

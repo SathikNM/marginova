@@ -15,6 +15,13 @@ const browser = await chromium.launch({ executablePath: process.env.CHROME });
 const font = f => readFileSync(at(`../assets/fonts/${f}.woff2`)).toString('base64');
 const css = ['outfit', 'figtree'].map(f => `@font-face{font-family:${f[0].toUpperCase() + f.slice(1)};src:url(data:font/woff2;base64,${font(f)});font-weight:100 900}`).join('') + readFileSync(at('slides.css'), 'utf8') + (process.env.COURSE ? readFileSync(at('slides-light.css'), 'utf8') : '');
 const shots = key => { const d = JSON.parse(readFileSync(`${out}/screens/${key}.json`)); return { points: d.points, frames: d.frames.map(f => ({ ...f, src: 'data:image/jpeg;base64,' + readFileSync(`${out}/screens/${f.img}`).toString('base64') })) }; };
+// Long recordings are bigger than one message to the browser may be, so the pictures go over in parts.
+const put = async (pg, s, sc) => {
+  if (!sc?.frames) return pg.evaluate(a => show(...a), [s.html, s.cls, sc]);
+  await pg.evaluate(() => { window.pics = []; });
+  for (let i = 0; i < sc.frames.length; i += 60) await pg.evaluate(c => { window.pics.push(...c); }, sc.frames.slice(i, i + 60).map(f => f.src));
+  return pg.evaluate(([h, c, d]) => { d.frames.forEach((f, i) => { f.src = window.pics[i]; }); return show(h, c, d); }, [s.html, s.cls, { ...sc, frames: sc.frames.map(({ src, ...f }) => f) }]);
+};
 const vt = s => new Date(s * 1000).toISOString().slice(11, 23);
 const captions = (l, T) => 'WEBVTT\n\n' + l.slides.flatMap((s, i) => s.beats.flatMap((b, j) => {
   const [t0, d] = T.times[i][j], lines = [''];
@@ -70,7 +77,7 @@ for (const l of lessons.filter(l => !ids.length || ids.includes(String(l.id)))) 
   const shot = async (dur, q = 88) => { const f = `${dir}/${String(n++).padStart(5, '0')}.jpg`; await pg.screenshot({ path: f, type: 'jpeg', quality: q }); items.push([f, dur]); };
   for (let x = 0; x < flat.length; x++) {
     const [i, j, t0, d] = flat[x], s = l.slides[i], start = x ? Math.round(t0 * FPS) : 0, stop = Math.round((x + 1 < flat.length ? flat[x + 1][2] : T.total) * FPS), len = (stop - start) / FPS;
-    if (i !== cur) { cur = i; sc = s.live ? { live: s.live } : s.calc ? shots(`${l.id}-${i + 1}`) : null; const bad = await pg.evaluate(a => show(...a), [s.html, s.cls, sc]); if (bad.length) console.log(`lesson ${l.id} slide ${i + 1}:`, bad.join(', ')); }
+    if (i !== cur) { cur = i; sc = s.live ? { live: s.live } : s.calc ? shots(`${l.id}-${i + 1}`) : null; const bad = await put(pg, s, sc); if (bad.length) console.log(`lesson ${l.id} slide ${i + 1}:`, bad.join(', ')); }
     const ds = [...s.html.matchAll(/data-(b|on|off|type)="([\d.\-]+)"/g)].map(m => [m[1], ...m[2].split('-').map(Number)]);
     const busy = new Set([0]); const add = (a, b, st = 1) => { for (let q = Math.floor(a * FPS); q <= b * FPS && q < stop - start; q += st) if (q >= 0) busy.add(q); };
     if (j === 0) add(0, .3);
