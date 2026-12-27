@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.676
+Lesson three. Your boss leans over and says, “Which team is spending the most?
+
+00:00:05.676 --> 00:00:07.970
+And which product makes us money?”
+
+00:00:08.252 --> 00:00:13.105
+You don’t need formulas for that. You need a PivotTable, and about a minute.
+
+00:00:13.857 --> 00:00:18.314
+A PivotTable takes a long list and adds it up any way you like.
+
+00:00:18.314 --> 00:00:22.145
+You fill four boxes. Rows is what you want a line for.
+
+00:00:22.462 --> 00:00:25.469
+Columns is what you want side by side.
+
+00:00:25.804 --> 00:00:28.261
+Values is what it adds up.
+
+00:00:28.568 --> 00:00:31.665
+And filters pick the part you want to look at.
+
+00:00:31.665 --> 00:00:34.564
+That’s all there is to it. Now let’s do it.
+
+00:00:35.317 --> 00:00:42.088
+This is the ledger. Every row has a month, an account, a cost centre, a product
+
+00:00:42.088 --> 00:00:45.982
+and an amount. January to November, 176 rows.
+
+00:00:46.367 --> 00:00:50.421
+In Excel, you click in the list, then Insert, PivotTable.
+
+00:00:50.421 --> 00:00:54.406
+I put cost centre in the rows, and amount in the values.
+
+00:00:54.406 --> 00:00:56.783
+And there’s a line for each team.
+
+00:00:57.074 --> 00:00:59.894
+But plus and minus are mixed together.
+
+00:00:59.894 --> 00:01:05.100
+So I put type in the columns, and now income and cost sit side by side.
+
+00:01:05.519 --> 00:01:09.496
+The Warehouse spends the most by far, about 9.2 million.
+
+00:01:09.496 --> 00:01:12.846
+That’s because it buys all the tents and packs.
+
+00:01:12.846 --> 00:01:17.591
+So before anyone blames the Warehouse, let’s look at it by product.
+
+00:01:18.401 --> 00:01:22.403
+I take cost centre out of the rows, and put product in.
+
+00:01:22.403 --> 00:01:25.762
+Same data, new question. It takes two seconds.
+
+00:01:26.020 --> 00:01:30.050
+And I filter it to November, so we’re only looking at one month.
+
+00:01:30.360 --> 00:01:37.725
+Now this is interesting. Tents sold 820,000, and left us 201.
+
+00:01:37.725 --> 00:01:44.021
+Packs sold only half of that, 410,000, and left 178.
+
+00:01:44.245 --> 00:01:48.050
+As a share of sales, tents keep about 25 percent.
+
+00:01:48.050 --> 00:01:53.911
+And packs keep 43. So the small product earns nearly as much as the big one.
+
+00:01:54.797 --> 00:01:57.053
+So here’s the answer you take back.
+
+00:01:57.053 --> 00:02:00.186
+The Warehouse spends the most, and that’s normal.
+
+00:02:00.549 --> 00:02:04.684
+Packs are half the size of tents, and they earn almost as much.
+
+00:02:05.007 --> 00:02:07.960
+And now there’s a real question on the table.
+
+00:02:07.960 --> 00:02:10.721
+Where should the next marketing dollar go?
+
+00:02:10.989 --> 00:02:13.328
+Just be honest about what’s missing.
+
+00:02:13.328 --> 00:02:17.628
+Payroll and rent are shared, so they’re not in the product numbers.
+
+00:02:18.406 --> 00:02:23.220
+Two things catch people out. A PivotTable doesn’t update by itself.
+
+00:02:23.220 --> 00:02:28.460
+Add new rows, and it still shows the old numbers until you click Refresh.
+
+00:02:28.787 --> 00:02:31.678
+And it only sees the rows you gave it.
+
+00:02:31.678 --> 00:02:36.276
+In Excel, turn the ledger into a Table first, with Control T.
+
+00:02:36.276 --> 00:02:39.020
+Then new rows come in automatically.
+
+00:02:39.863 --> 00:02:44.930
+Let’s recap. Four boxes. Rows, columns, values and filters.
+
+00:02:45.219 --> 00:02:48.104
+Look at what’s left, not only at what’s sold.
+
+00:02:48.488 --> 00:02:51.278
+And refresh before you send anything.
+
+00:02:51.628 --> 00:02:54.537
+PivotTables are perfect for quick questions.
+
+00:02:54.537 --> 00:02:58.868
+For the report itself, you want something that never moves around.
+
+00:02:58.868 --> 00:03:00.161
+That’s lesson four.

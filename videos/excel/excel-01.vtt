@@ -1,0 +1,163 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.274
+Welcome to Excel for FP&A. By the end of this course, you’ll have a report that
+
+00:00:06.274 --> 00:00:09.233
+updates itself when you change one cell.
+
+00:00:09.508 --> 00:00:12.238
+Excel has about five hundred functions.
+
+00:00:12.238 --> 00:00:16.128
+For monthly reporting, four of them do most of the work.
+
+00:00:16.128 --> 00:00:17.425
+Let’s learn those.
+
+00:00:18.172 --> 00:00:21.504
+Think of them as jobs. XLOOKUP finds one thing.
+
+00:00:21.504 --> 00:00:24.768
+You give it a code, and it gives you the name.
+
+00:00:25.084 --> 00:00:28.235
+INDEX and MATCH do the same job in older files.
+
+00:00:28.235 --> 00:00:32.569
+You’ll meet them everywhere, so you need to be able to read them.
+
+00:00:32.915 --> 00:00:35.856
+SUMIFS adds up only the rows you want.
+
+00:00:35.856 --> 00:00:38.647
+That’s the one you’ll use every day.
+
+00:00:38.971 --> 00:00:42.772
+And FILTER gives you the rows themselves, as a list.
+
+00:00:43.519 --> 00:00:46.726
+This is Pellwick Outdoor’s list of accounts.
+
+00:00:46.726 --> 00:00:50.291
+Every code has a name, and a place in the report.
+
+00:00:50.689 --> 00:00:53.594
+On the Lookups sheet, we’ve only got codes.
+
+00:00:53.594 --> 00:00:58.876
+So I write XLOOKUP. Look for this code, in the column of codes, and give me the
+
+00:00:58.876 --> 00:01:03.168
+matching name. The last part is what to say if it can’t find it.
+
+00:01:03.168 --> 00:01:06.800
+And the dollar signs stop the list moving when I copy.
+
+00:01:07.095 --> 00:01:10.424
+Now I copy it down, and the names come in.
+
+00:01:10.838 --> 00:01:16.998
+Look at the last one. 6999 isn’t in the list, and the formula tells me so.
+
+00:01:16.998 --> 00:01:23.241
+A clear message is much better than an error, and miles better than a wrong
+
+00:01:23.241 --> 00:01:23.734
+name.
+
+00:01:24.531 --> 00:01:28.470
+Here’s the older way. MATCH finds which row the code is on.
+
+00:01:28.470 --> 00:01:31.818
+INDEX goes to that row and brings back the answer.
+
+00:01:31.818 --> 00:01:34.576
+The zero at the end means an exact match.
+
+00:01:34.576 --> 00:01:38.712
+Leave it out, and you can get a wrong answer that looks right.
+
+00:01:38.976 --> 00:01:42.670
+Same result, and it works in any version of Excel.
+
+00:01:42.970 --> 00:01:45.778
+Now SUMIFS. First, the column to add up.
+
+00:01:45.778 --> 00:01:48.449
+Then, where to look and what to match.
+
+00:01:48.449 --> 00:01:52.558
+Here I want this account, and I want the month of November.
+
+00:01:52.831 --> 00:01:58.594
+Copy it down. Tent sales, 820,000. Payroll, 248,000 of cost.
+
+00:01:58.594 --> 00:02:03.507
+In this ledger, income is plus and costs are minus.
+
+00:02:03.507 --> 00:02:07.381
+That’ll save you a lot of trouble later.
+
+00:02:07.754 --> 00:02:11.687
+And be careful with this zero. SUMIFS never complains.
+
+00:02:11.687 --> 00:02:15.763
+If the code doesn’t exist, it just says nothing’s there.
+
+00:02:16.608 --> 00:02:21.535
+And the last one is FILTER. I want every ledger row where the cost centre is
+
+00:02:21.535 --> 00:02:24.670
+the one in this cell, and the month is November.
+
+00:02:24.670 --> 00:02:27.869
+The little star between the brackets means “and”.
+
+00:02:28.193 --> 00:02:32.380
+I typed one formula, and Excel filled in all of these rows.
+
+00:02:32.380 --> 00:02:36.218
+That’s called a dynamic array. You don’t copy it down.
+
+00:02:36.218 --> 00:02:38.242
+It takes the space it needs.
+
+00:02:38.505 --> 00:02:42.977
+So when somebody asks what the Warehouse spent, you type Warehouse.
+
+00:02:42.977 --> 00:02:46.595
+And there it is. That answer used to take ten minutes.
+
+00:02:47.372 --> 00:02:52.098
+Three mistakes to watch for. The first is forgetting the dollar signs.
+
+00:02:52.098 --> 00:02:55.692
+It works in the top row, and goes wrong further down.
+
+00:02:56.023 --> 00:02:59.015
+The second is ranges that don’t match.
+
+00:02:59.015 --> 00:03:04.155
+Every range in the formula has to start and stop on the same rows.
+
+00:03:04.505 --> 00:03:09.801
+And the third drives people mad. A code stored as text isn’t the same as a
+
+00:03:09.801 --> 00:03:13.190
+number. We fix exactly that in the next lesson.
+
+00:03:13.979 --> 00:03:19.457
+Quick recap. XLOOKUP finds, SUMIFS adds up, and FILTER makes a list.
+
+00:03:19.825 --> 00:03:23.250
+Always say what should happen when nothing’s found.
+
+00:03:23.608 --> 00:03:26.793
+And don’t trust a zero until you’ve checked it.
+
+00:03:27.204 --> 00:03:32.241
+Your turn with the file. In lesson two, we take on the ugliest thing in
+
+00:03:32.241 --> 00:03:34.690
+finance. The trial balance export.

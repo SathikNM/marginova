@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.118
+Last lesson. The report works, and it checks itself.
+
+00:00:04.118 --> 00:00:06.440
+Now let’s make people look at it.
+
+00:00:06.719 --> 00:00:11.337
+And then we’ll load December, and see if this thing really updates itself.
+
+00:00:12.091 --> 00:00:15.596
+Don’t start with the chart. Start with the question.
+
+00:00:15.596 --> 00:00:17.713
+If it’s about time, use a line.
+
+00:00:18.033 --> 00:00:22.015
+If it’s about which one is bigger, use bars, and sort them.
+
+00:00:22.015 --> 00:00:26.794
+If it’s about what moved you from budget to actual, that’s a waterfall.
+
+00:00:27.139 --> 00:00:31.137
+And if there’s only one number, you don’t need a chart at all.
+
+00:00:31.137 --> 00:00:32.597
+Just write the number.
+
+00:00:33.420 --> 00:00:38.228
+Here’s tent sales and cost, by month, straight from the ledger.
+
+00:00:38.228 --> 00:00:41.459
+The margin is sales plus cost, over sales.
+
+00:00:41.459 --> 00:00:44.389
+Plus, because costs are already minus.
+
+00:00:44.389 --> 00:00:49.573
+And if there’s no data yet, it shows N/A, so the chart leaves a gap.
+
+00:00:49.834 --> 00:00:54.397
+Can you see the pattern? 36 percent in January, 30 in November.
+
+00:00:54.397 --> 00:00:59.031
+It’s been sliding all year. In November, everyone was surprised.
+
+00:00:59.031 --> 00:01:00.885
+They shouldn’t have been.
+
+00:01:01.283 --> 00:01:06.162
+So let’s chart it. This is what you get if you just click Insert Chart.
+
+00:01:06.162 --> 00:01:09.212
+It’s not wrong. But it doesn’t say anything.
+
+00:01:09.212 --> 00:01:11.041
+What am I supposed to see?
+
+00:01:11.819 --> 00:01:15.767
+Three changes. First, it’s about time, so make it a line.
+
+00:01:15.767 --> 00:01:18.490
+Take away the gridlines and the legend.
+
+00:01:18.490 --> 00:01:21.826
+There’s only one line, so nobody needs a legend.
+
+00:01:22.248 --> 00:01:25.132
+Second, label the two points that matter.
+
+00:01:25.132 --> 00:01:26.848
+The first, and the last.
+
+00:01:27.171 --> 00:01:30.030
+And third, the title. Not “tent margin”.
+
+00:01:30.030 --> 00:01:35.331
+That’s a label. Say what happened. It fell from 36 percent to 30 this year.
+
+00:01:35.331 --> 00:01:38.400
+Now nobody has to work it out. One warning.
+
+00:01:38.400 --> 00:01:43.841
+This axis doesn’t start at zero, which is fine for a line, and never fine for
+
+00:01:43.841 --> 00:01:44.259
+bars.
+
+00:01:45.000 --> 00:01:47.571
+Now, the real test. December’s closed.
+
+00:01:47.571 --> 00:01:50.077
+Here are the new rows, already clean.
+
+00:01:50.077 --> 00:01:53.836
+I copy them, and paste them at the bottom of the ledger.
+
+00:01:54.143 --> 00:01:57.736
+I go to the report, and change one cell.
+
+00:01:57.736 --> 00:01:59.313
+31st of December.
+
+00:01:59.567 --> 00:02:04.285
+And there it is. EBITDA of 58, against a budget of 127.
+
+00:02:04.285 --> 00:02:09.340
+That’s a whole month’s report, from one paste and one cell.
+
+00:02:09.340 --> 00:02:13.047
+And the check at the top still says All OK.
+
+00:02:13.429 --> 00:02:18.778
+And the trend picked it up too. December’s tent margin is 31 percent.
+
+00:02:18.778 --> 00:02:22.981
+A tiny bit better, but one month isn’t a recovery yet.
+
+00:02:23.822 --> 00:02:29.159
+Here’s your final project. Load December yourself, change the month, and make
+
+00:02:29.159 --> 00:02:34.017
+sure it still says All OK. Then write your own headline for the chart.
+
+00:02:34.336 --> 00:02:37.050
+If you get an interview, bring this file.
+
+00:02:37.050 --> 00:02:41.962
+Change one cell in front of them. Anybody who’s built a report by hand will
+
+00:02:41.962 --> 00:02:44.418
+know exactly what they’re looking at.
+
+00:02:45.166 --> 00:02:50.220
+And that’s it. You can clean an ugly export, and prove nothing got lost.
+
+00:02:50.508 --> 00:02:54.238
+You can build a report once, and update it every month.
+
+00:02:54.569 --> 00:02:56.563
+And your charts say something.
+
+00:02:56.924 --> 00:03:01.872
+Thanks for watching. Next, we leave the past behind, and build Pellwick’s
+
+00:03:01.872 --> 00:03:03.543
+budget for a whole year.

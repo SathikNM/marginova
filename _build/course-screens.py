@@ -89,6 +89,7 @@ class Scene:
         for i in range(o.StartColumn, o.EndColumn + 1): sh.Columns.getByIndex(i).Width = 3400
         s.go(d['at']); time.sleep(.5); s.points.append([b, *s.spot(d['at'])]); s.shot(b, .6)
     def a_chart(s, b, d):  # draws a chart. d: ranges, box [x, y, w, h] in mm, title, plain (as it comes) or cleaned, kind line | column, lo, hi, step, marks (points with a label)
+        from com.sun.star.drawing.FillStyle import NONE as NOFILL
         sh = s.ct.ActiveSheet; ch = sh.Charts
         for n in ch.ElementNames: ch.removeByName(n)
         R = uno.createUnoStruct('com.sun.star.awt.Rectangle'); R.X, R.Y, R.Width, R.Height = [v * 100 for v in d['box']]
@@ -99,17 +100,20 @@ class Scene:
         for ax in (g.XAxis, g.YAxis): ax.CharHeight = 11
         if d.get('plain'): c.HasLegend = True
         else:
-            c.HasLegend = False; g.HasYAxisGrid = False
+            c.HasLegend = False; g.HasYAxisGrid = False; g.Wall.FillStyle = NOFILL
             if 'lo' in d: g.YAxis.Min, g.YAxis.Max, g.YAxis.StepMain = d['lo'], d['hi'], d['step']
-            for i in range(len(d.get('colors', [0x2158D9]))):
-                p = g.getDataRowProperties(i); col = d.get('colors', [0x2158D9])[i]; p.Color = col
-                if d.get('kind') == 'line': p.LineColor = col; p.LineWidth = 120; p.SymbolType = -3
-                for m in d.get('marks', []): q = g.getDataPointProperties(m, i); q.DataCaption = 1; q.CharHeight = 14; q.CharWeight = 150
+            t = c.getFirstDiagram().CoordinateSystems[0].ChartTypes[0]
+            for q, col in zip(t.DataSeries, d.get('colors', [0x2158D9, 0xF0AE1B, 0x8FA0CC])):
+                q.Color = col
+                if d.get('kind') == 'line': q.LineWidth = 120
+                for m in d.get('marks', []): z = q.getDataPointByIndex(m); l = z.Label; l.ShowNumber = True; z.Label = l; z.CharHeight = 15; z.CharWeight = 150
         c.unlockControllers(); time.sleep(.7); s.shot(b, .4)
 Scene.first = True
 try:
     for d in json.load(open(f'{out}/screens.json')):
         if not only or d['key'] in only: Scene(d); print(d['key'], flush=True)
+except Exception:
+    import traceback; traceback.print_exc(); sys.stderr.flush(); procs[-1].kill()
 finally:
     try: desk.terminate()
     except Exception: pass

@@ -31,7 +31,7 @@ for (const l of lessons.filter(l => !ids.length || ids.includes(String(l.id)))) 
       const box = s.querySelector('.body'); if (box && (box.scrollHeight > box.clientHeight + 2 || box.scrollWidth > box.clientWidth + 2)) bad.push(`body overflow ${box.scrollHeight - box.clientHeight}`);
       s.querySelectorAll('.col').forEach(c => { if (c.scrollHeight > c.clientHeight + 2) bad.push('column overflow'); });
       window.scene = scene || {}; document.querySelector('#ptr').style.opacity = 0;
-      if (scene?.frames) { const h = s.querySelector('.shots'); h.innerHTML = scene.frames.map(f => `<img src="${f.src}">`).join(''); await Promise.all([...h.children].map(i => i.decode())); }
+      if (scene?.frames) { const h = s.querySelector('.shots'); scene.imgs = scene.frames.map(f => Object.assign(new Image(), { src: f.src, decoding: 'sync' })); h.replaceChildren(scene.imgs[0]); await scene.imgs[0].decode(); }
       if (scene?.live) { const q = x => s.querySelector(x), L = scene.live, text = q('.box pre'), full = text.textContent; q('.mine pre').textContent = full;
         for (const a of L.acts) if (a[1] === 'mark') { const i = text.innerHTML.indexOf(a[2]); if (i < 0) bad.push('no such prompt text: ' + a[2]); else text.innerHTML = text.innerHTML.replace(a[2], `<mark data-on="${a[0]}-${a[3] ?? Math.floor(a[0])}">${a[2]}</mark>`); }
         if (q('.box').offsetHeight > 850) bad.push('prompt too tall'); L.H = q('.view').clientHeight; const ans = q('.ans'), parts = [...ans.querySelectorAll('h4,p,li,tr')], top = e => e.getBoundingClientRect().top - q('.flow').getBoundingClientRect().top;
@@ -45,7 +45,7 @@ for (const l of lessons.filter(l => !ids.length || ids.includes(String(l.id)))) 
     const point = (x, y, o, hit) => { const e = document.querySelector('#ptr'); e.style.opacity = o; e.style.transform = `translate(${x}px,${y}px)`; e.querySelector('circle').style.opacity = hit; };
     const path = (stops, since) => { let P = null; for (const [b, x, y] of stops) { const t = since(b); if (t < 0) break; const q = Math.min(1, t / .55), z = q * q * (3 - 2 * q), f = P || [x + 160, y + 120]; P = [f[0] + (x - f[0]) * z, f[1] + (y - f[1]) * z, t]; } if (P) point(P[0], P[1], 1, P[2] > .5 && P[2] < .8 ? .6 : 0); else point(0, 0, 0, 0); };
     window.drawScene = since => { const s = document.querySelector('#s'), q = x => s.querySelector(x);
-      if (scene.frames) { let n = 0; scene.frames.forEach((f, i) => { if (since(f.b) >= f.s) n = i; }); [...q('.shots').children].forEach((e, i) => { e.style.visibility = i === n ? 'visible' : 'hidden'; }); path(scene.points.map(p => [p[0], p[1] + 74, p[2] + 96]), since); }
+      if (scene.frames) { let n = 0; scene.frames.forEach((f, i) => { if (since(f.b) >= f.s) n = i; }); if (q('.shots').firstChild !== scene.imgs[n]) q('.shots').replaceChildren(scene.imgs[n]); path(scene.points.map(p => [p[0], p[1] + 74, p[2] + 96]), since); }
       if (scene.live) { const L = scene.live, a = n => { const x = L.acts.find(y => y[1] === n); return x ? since(x[0]) : L.done ? 99 : -1; }, on = (e, v) => { e.style.display = v ? '' : 'none'; }, sent = a('send') >= .6, st = L.acts.find(x => x[1] === 'stream');
         on(q('.box .chip'), !sent && a('attach') >= .6); on(q('.box pre'), !sent && a('paste') >= .6); on(q('.box em'), sent || a('paste') < .6); on(q('.mine'), sent);
         const share = st ? L.share(st) : 1, n = Math.ceil(L.words.length * share);
