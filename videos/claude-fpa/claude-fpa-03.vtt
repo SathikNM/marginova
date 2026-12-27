@@ -1,196 +1,223 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:05.538
+00:00:00.500 --> 00:00:06.095
 Lesson three, and this is my favourite one, because somebody’s explanation is
 
-00:00:05.538 --> 00:00:06.894
+00:00:06.095 --> 00:00:07.601
 about to fall apart.
 
-00:00:07.238 --> 00:00:12.098
+00:00:07.877 --> 00:00:13.115
 Lumora’s subscription revenue missed budget by 8,410 dollars.
 
-00:00:12.098 --> 00:00:15.312
+00:00:13.115 --> 00:00:16.579
 The head of sales says it’s discounting.
 
-00:00:15.312 --> 00:00:16.566
+00:00:16.579 --> 00:00:17.931
 Let’s find out.
 
-00:00:17.422 --> 00:00:21.811
-Here’s the Plans sheet. Bottom right, there’s our miss.
+00:00:18.662 --> 00:00:21.866
+Here’s the Plans sheet in the file.
 
-00:00:21.811 --> 00:00:22.987
-8,410 dollars.
+00:00:21.866 --> 00:00:26.051
+Bottom right, there’s our miss. 8,410 dollars.
 
-00:00:23.332 --> 00:00:28.263
+00:00:26.348 --> 00:00:32.012
 But look at the customers. Lumora had 844, and the budget was 772.
 
-00:00:28.263 --> 00:00:32.532
+00:00:32.012 --> 00:00:36.915
 So they have more customers than planned, and less money.
 
-00:00:32.532 --> 00:00:34.151
+00:00:36.915 --> 00:00:38.775
 How does that happen?
 
-00:00:34.455 --> 00:00:38.686
+00:00:39.102 --> 00:00:43.754
 Well, Starter is way ahead. 90 more customers than planned.
 
-00:00:38.686 --> 00:00:41.930
+00:00:43.754 --> 00:00:47.321
 But Starter customers pay 85 dollars a month.
 
-00:00:42.287 --> 00:00:48.414
+00:00:47.642 --> 00:00:54.451
 And Enterprise is four short. Four doesn’t sound like much, until you see that
 
-00:00:48.414 --> 00:00:50.043
+00:00:54.451 --> 00:00:56.262
 each one pays 2,700.
 
-00:00:50.858 --> 00:00:54.331
+00:00:56.994 --> 00:01:00.809
 A revenue variance is really three questions in one.
 
-00:00:54.331 --> 00:00:57.345
+00:01:00.809 --> 00:01:04.120
 Volume. Did we have more customers, or fewer?
 
-00:00:57.770 --> 00:01:02.332
+00:01:04.516 --> 00:01:09.630
 Mix. Were they the customers we planned for, or did we fill up with small ones?
 
-00:01:02.714 --> 00:01:05.390
+00:01:09.927 --> 00:01:12.709
 And price. Did they pay what we expected?
 
-00:01:05.390 --> 00:01:10.298
+00:01:12.709 --> 00:01:17.810
 If you only ever say “revenue was down on volume and price”, you’ll miss the
 
-00:01:10.298 --> 00:01:13.994
+00:01:17.810 --> 00:01:21.652
 middle one. And quite often, the middle one is the story.
 
-00:01:14.872 --> 00:01:18.501
-So here’s the prompt. Notice that we define each effect.
+00:01:22.575 --> 00:01:26.448
+So here’s the request. Notice that we define each effect.
 
-00:01:18.501 --> 00:01:23.467
+00:01:26.448 --> 00:01:31.658
 There’s more than one way to split mix from volume, and you want the way your
 
-00:01:23.467 --> 00:01:25.441
+00:01:31.658 --> 00:01:33.728
 team uses, every single month.
 
-00:01:25.876 --> 00:01:28.317
+00:01:34.054 --> 00:01:36.797
 We ask for proof that the three add up.
 
-00:01:28.317 --> 00:01:33.140
+00:01:36.797 --> 00:01:42.214
 And then we ask Claude to test the head of sales’ note against the result, and
 
-00:01:33.140 --> 00:01:35.765
+00:01:42.214 --> 00:01:45.163
 to finish with four sentences for the CFO.
 
-00:01:36.562 --> 00:01:42.956
+00:01:45.424 --> 00:01:48.173
+I send it, and the answer comes first.
+
+00:01:48.173 --> 00:01:51.274
+This is a mix problem, not a price problem.
+
+00:01:51.274 --> 00:01:54.164
+Then it shows the working, plan by plan.
+
+00:01:54.466 --> 00:01:59.841
+And here’s the proof I asked for. Volume, mix and price, added up for every
+
+00:01:59.841 --> 00:02:04.226
+plan. And the last column is the variance on the Plans sheet.
+
+00:02:04.226 --> 00:02:05.075
+They match.
+
+00:02:05.828 --> 00:02:13.330
 And here’s the result as a bridge. We start at the budget, 277,200.
 
-00:01:43.302 --> 00:01:46.233
+00:02:13.687 --> 00:02:16.919
 Extra customers added nearly 26,000.
 
-00:01:46.233 --> 00:01:48.928
+00:02:16.919 --> 00:02:19.889
 On its own, that’s a great month.
 
-00:01:49.252 --> 00:01:54.909
+00:02:20.227 --> 00:02:26.312
 Then mix takes away 34,000. Too many small customers, not enough big ones.
 
-00:01:55.175 --> 00:01:59.453
+00:02:26.618 --> 00:02:31.593
 And price? 230 dollars. You can hardly see it on the chart.
 
-00:01:59.841 --> 00:02:06.314
+00:02:31.842 --> 00:02:39.959
 That gets us to 268,790, which is exactly what’s on the P&L.
 
-00:02:07.057 --> 00:02:12.235
+00:02:40.667 --> 00:02:46.231
 Let’s open up the mix. Starter was meant to be 54 percent of customers.
 
-00:02:12.235 --> 00:02:13.169
+00:02:46.231 --> 00:02:47.236
 It’s now 60.
 
-00:02:13.575 --> 00:02:17.007
+00:02:47.557 --> 00:02:51.159
 Enterprise slipped from 5.4 percent to 4.5.
 
-00:02:17.007 --> 00:02:22.781
+00:02:51.159 --> 00:02:57.217
 Less than one point. And that alone cost more than 20,000 dollars, in one
 
-00:02:22.781 --> 00:02:26.292
+00:02:57.217 --> 00:03:00.901
 month. That’s why mix deserves its own line.
 
-00:02:27.104 --> 00:02:31.476
-Now, the note from sales. Two claims in there, and Claude tested both.
+00:03:01.737 --> 00:03:05.534
+Now, further down the same answer, the note from sales.
 
-00:02:31.894 --> 00:02:35.773
+00:03:05.534 --> 00:03:08.585
+Two claims in there, and Claude tested both.
+
+00:03:08.892 --> 00:03:13.145
 Record month for new customers? True, if you count heads.
 
-00:02:35.773 --> 00:02:40.990
+00:03:13.145 --> 00:03:18.866
 58 is the most all year. But they brought in less money than the 41 customers
 
-00:02:40.990 --> 00:02:42.394
+00:03:18.866 --> 00:03:20.406
 who joined in March.
 
-00:02:42.804 --> 00:02:48.259
+00:03:20.779 --> 00:03:26.543
 Down to discounting? No. Lower prices on the two smaller plans cost about
 
-00:02:48.259 --> 00:02:52.977
+00:03:26.543 --> 00:03:31.529
 4,000, and higher enterprise prices gave almost all of it back.
 
-00:02:53.299 --> 00:02:57.537
+00:03:31.875 --> 00:03:36.340
 And then it does something I like. It tells you what it can’t prove.
 
-00:02:57.537 --> 00:03:00.853
+00:03:36.340 --> 00:03:39.834
 Maybe discounts pulled people towards the small plan.
 
-00:03:00.853 --> 00:03:03.249
+00:03:39.834 --> 00:03:42.358
 The file can’t say. So you go and ask.
 
-00:03:04.165 --> 00:03:06.467
+00:03:42.772 --> 00:03:46.249
+And at the bottom, the four sentences for the CFO.
+
+00:03:46.249 --> 00:03:48.295
+Let’s look at those properly.
+
+00:03:49.084 --> 00:03:51.660
 Here’s the commentary, word for word.
 
-00:03:06.467 --> 00:03:09.132
+00:03:51.660 --> 00:03:54.643
 It opens with the result, and the surprise.
 
-00:03:09.419 --> 00:03:11.115
+00:03:54.917 --> 00:03:57.220
 Then the cause, with numbers.
 
-00:03:11.420 --> 00:03:16.051
+00:03:57.601 --> 00:04:02.776
 Then what it isn’t. That sentence is polite, and it closes the discounting
 
-00:03:16.051 --> 00:03:16.668
+00:04:02.776 --> 00:04:03.467
 argument.
 
-00:03:17.014 --> 00:03:20.379
+00:04:03.806 --> 00:04:07.460
 And it ends with the question somebody has to answer.
 
-00:03:20.379 --> 00:03:23.184
+00:04:07.460 --> 00:04:10.506
 Result, cause, what it’s not, next question.
 
-00:03:23.184 --> 00:03:25.739
+00:04:10.506 --> 00:04:13.281
 You can use that shape for any variance.
 
-00:03:26.530 --> 00:03:30.202
+00:04:14.147 --> 00:04:17.676
 Before you send it, check one number yourself.
 
-00:03:30.202 --> 00:03:36.141
-Take the volume effect. Budget revenue divided by budget customers gives an
+00:04:17.676 --> 00:04:23.458
+Take the volume effect. That’s the extra customers, times the average budget
 
-00:03:36.141 --> 00:03:39.423
-average price of 359 dollars and 7 cents.
+00:04:23.458 --> 00:04:27.588
+price, which is already here. 359 dollars and 7 cents.
 
-00:03:39.740 --> 00:03:45.462
-844 minus 772 is 72 extra customers.
+00:04:27.936 --> 00:04:35.560
+So, 844 customers, minus the 772 we planned, times that price.
 
-00:03:45.730 --> 00:03:48.793
-Multiply the two, and you get 25,853.
+00:04:35.816 --> 00:04:39.854
+25,853. The same as Claude, to the dollar.
 
-00:03:48.793 --> 00:03:54.517
-It matches. That took under a minute, and now you can stand behind it.
+00:04:39.854 --> 00:04:45.394
+That took under a minute, and now you can stand behind it.
 
-00:03:55.375 --> 00:03:58.804
+00:04:46.219 --> 00:04:50.455
 To recap. Define your effects, so the method never drifts.
 
-00:03:59.177 --> 00:04:01.222
+00:04:50.786 --> 00:04:53.605
 Test every note against the numbers.
 
-00:04:01.497 --> 00:04:03.856
+00:04:54.019 --> 00:04:57.185
 And keep the commentary to four sentences.
 
-00:04:04.262 --> 00:04:08.435
+00:04:57.551 --> 00:05:02.157
 Your turn. Run the prompt and rebuild one of the effects by hand.
 
-00:04:08.435 --> 00:04:11.533
+00:05:02.157 --> 00:05:05.577
 Next, we stop looking back and build a forecast.

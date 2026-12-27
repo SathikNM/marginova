@@ -3,6 +3,7 @@
 //   data-on="2-3" is highlighted during groups 2 to 3
 //   data-type="1" is typed out during group 1
 //   data-off="3"  disappears when group 3 starts
+import { readFileSync } from 'node:fs';
 const at = b => b == null || b === 0 ? '' : ` data-b="${b}"`;
 const num = v => /^[+\-−(]?[$]?[\d.,]+[)%x]?( ?(months|pts|points|m))?$/.test(String(v).replace(/<[^>]+>/g, '').trim()) || /^[+\-−]\$?[\d,]+/.test(String(v).replace(/<[^>]+>/g, ''));
 export const S = (html, beats, cls = '') => ({ html, beats, cls });
@@ -38,4 +39,28 @@ export const plot = (labels, series, o) => {
   const floor = o.floor ? `<g${at(o.floor.b)}><line x1="${L}" x2="${W - (o.right || 190)}" y1="${y(o.floor.v)}" y2="${y(o.floor.v)}" stroke="#B3261E" stroke-width="5" stroke-dasharray="18 12"/><text x="${o.floor.x || L + 10}" y="${y(o.floor.v) + (o.floor.dy || -16)}" class="nm" style="fill:#B3261E">${o.floor.t}</text></g>` : '';
   return `<svg class="chart" viewBox="0 0 ${W} ${H}">${grid}${body}${floor}${labels.map((l, i) => `<text x="${x(i)}" y="645" class="tick" text-anchor="middle">${l}</text>`).join('')}</svg>`;
 };
+// The answers Claude really gave, one file per prompt, in answers/
+const inline = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>').replace(/(^|[ (>])-(?=\$?\d)/g, '$1−');
+const markdown = src => {
+  const out = [], close = d => { while (lists.length > d) out.push(`</${lists.pop()}>`); }, lists = []; let table = 0, right = [];
+  const rows = src.split('\n');
+  for (const [i, raw] of rows.entries()) {
+    const l = raw.trimEnd(), row = l.startsWith('|'), item = l.match(/^(\s*)(-|\d+\.) (.*)/);
+    if (!row && table) { out.push('</tbody></table>'); table = 0; }
+    if (row) { close(0); const c = l.slice(1, -1).split('|').map(x => x.trim()); if (/^[-: |]+$/.test(l) && /-/.test(l)) continue; const tag = table ? 'td' : 'th'; if (!table) out.push('<table><tbody>'); if (!table) right = rows[i + 1].slice(1, -1).split('|').map(x => /-:$/.test(x)); table = 1;
+      out.push(`<tr>${c.map((x, j) => `<${tag}${right[j] ? ' class="n"' : ''}>${inline(x)}</${tag}>`).join('')}</tr>`); }
+    else if (item) { const d = item[1].length ? 2 : 1; close(d); if (lists.length < d) { const t = item[2] === '-' ? 'ul' : 'ol'; lists.push(t); out.push(`<${t}${t === 'ol' ? ` start="${parseInt(item[2])}"` : ''}>`); } out.push(`<li>${inline(item[3])}</li>`); }
+    else if (!l.trim()) continue;
+    else if (/^\s+/.test(l) && lists.length) out.push(`<p class="in">${inline(l.trim())}</p>`);
+    else { close(0); const h = l.match(/^(#+) (.*)/); out.push(h ? `<h4>${inline(h[2])}</h4>` : l === '---' ? '<hr>' : l.startsWith('>') ? (l.length > 2 ? `<blockquote><p>${inline(l.slice(2))}</p></blockquote>` : '') : `<p>${inline(l)}</p>`); }
+  }
+  close(0); if (table) out.push('</tbody></table>'); return out.join('');
+};
+const win = (name, note, body) => `<div class="win"><p class="top"><i></i><i></i><i></i><b>${name}</b><span>${note}</span></p>${body}</div>`;
+// A replay of one Claude run: the prompt that was sent and the full answer that came back.
+// acts: [beat, 'attach' | 'paste' | 'send'], [beat, 'mark', words in the prompt], [from, 'stream', to], [beat, 'see', words in the answer]
+export const live = (key, text, file, acts, beats, o = {}) => ({ ...S(win('Claude', 'Replay of a real Claude answer', `<div class="app"><div class="side"><b>Projects</b><p class="here">Lumora Software</p><b>Instructions</b><p>Set for this client</p><b>Files</b><p>${file}</p></div><div class="talk"><div class="view"><div class="flow"><div class="mine"><i class="chip">${file}</i><pre></pre></div><p class="work">Reading ${file}<u>.</u><u>.</u><u>.</u></p><div class="ans">${markdown(readFileSync(new URL(`answers/${key}.md`, import.meta.url), 'utf8'))}</div></div></div><div class="box"><i class="chip">${file}</i><pre>${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</pre><em>Message Claude</em><div><span class="plus">+</span><span class="send">↑</span></div></div></div></div>`), beats, 'scr'), live: { acts, done: !!o.done } });
+// A screen recording of the spreadsheet, made by course-screens.py. start: [sheet, cell, zoom]
+// acts: [beat, 'tab', sheet], [beat, 'go' | 'range', cells], [beat, 'type', text], [beat, 'fill', cells]
+export const calc = (file, start, acts, beats) => ({ ...S(win(file, 'Screen recording', '<div class="shots"></div>'), beats, 'scr'), calc: { file, start, acts } });
 export const recap = (h, items, task, beats) => page(h, cols(list(items, 0, { cls: 'tickd' }), card('Your turn', `<p>${task}</p>`, items.length, 'gold'), '1.25fr 1fr'), beats);

@@ -1,157 +1,199 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:04.287
+00:00:00.500 --> 00:00:04.428
 Lesson seven. Cash. You can explain a bad profit figure.
 
-00:00:04.287 --> 00:00:06.612
+00:00:04.428 --> 00:00:06.840
 You can’t explain missing payroll.
 
-00:00:06.906 --> 00:00:11.398
+00:00:07.195 --> 00:00:12.418
 Thirteen weeks is one quarter. It’s far enough ahead to act, and close enough
 
-00:00:11.398 --> 00:00:12.319
+00:00:12.418 --> 00:00:13.489
 to be accurate.
 
-00:00:13.259 --> 00:00:17.187
+00:00:14.286 --> 00:00:18.598
 The most common mistake in a cash forecast is using due dates.
 
-00:00:17.187 --> 00:00:21.302
+00:00:18.598 --> 00:00:23.115
 Customers don’t pay on due dates. They pay when they usually pay.
 
-00:00:21.705 --> 00:00:27.290
+00:00:23.115 --> 00:00:25.511
+And the file tells us, right here.
+
+00:00:25.870 --> 00:00:31.877
 Take Corvane Logistics. The invoice is due on the 15th of December, but they’re
 
-00:00:27.290 --> 00:00:28.895
+00:00:31.877 --> 00:00:33.604
 normally 21 days late.
 
-00:00:29.279 --> 00:00:32.884
-So the money arrives in week six, not week three.
+00:00:33.931 --> 00:00:39.168
+So I add the two together, and the money arrives on the fifth of January.
 
-00:00:32.884 --> 00:00:38.292
-If you’d put 58,500 in week three, December would look comfortable, and it
+00:00:39.168 --> 00:00:44.619
+That’s week six, not week three. If you’d put 58,500 in week three, December
 
-00:00:38.292 --> 00:00:38.797
-isn’t.
+00:00:44.619 --> 00:00:47.308
+would look comfortable, and it isn’t.
 
-00:00:39.629 --> 00:00:43.718
-So the prompt spells that out. Due date, plus the usual days late.
+00:00:48.227 --> 00:00:52.692
+So the request spells that out. Due date, plus the usual days late.
 
-00:00:43.718 --> 00:00:48.418
+00:00:52.692 --> 00:00:57.749
 Then it asks for a comparison with the bank minimum, because that’s the line
 
-00:00:48.418 --> 00:00:49.273
+00:00:57.749 --> 00:00:58.668
 that matters.
 
-00:00:49.537 --> 00:00:51.886
+00:00:59.042 --> 00:01:01.492
 And then it asks for a stress test.
 
-00:00:51.886 --> 00:00:56.325
+00:01:01.492 --> 00:01:06.121
 What if every open invoice comes in two weeks later than we expect?
 
-00:00:56.325 --> 00:00:59.458
+00:01:06.121 --> 00:01:09.389
 That isn’t a disaster scenario. That’s January.
 
-00:01:00.249 --> 00:01:04.289
+00:01:09.767 --> 00:01:12.755
+Send. And there’s the answer, at the top.
+
+00:01:12.755 --> 00:01:16.954
+Cash stays above the minimum in both cases, but only just.
+
+00:01:17.382 --> 00:01:22.234
+And below it, all thirteen weeks. Opening, receipts, payments, closing.
+
+00:01:22.234 --> 00:01:25.267
+Expected on one side, stressed on the other.
+
+00:01:25.267 --> 00:01:28.165
+And here’s the lowest week. Week thirteen.
+
+00:01:28.955 --> 00:01:31.685
+Let’s rebuild week thirteen from the file.
+
+00:01:31.685 --> 00:01:34.479
+It’s a payroll week, so that’s the big one.
+
+00:01:34.857 --> 00:01:42.495
+We open with 440,700. Add the card receipts, take off payroll, and take off the
+
+00:01:42.495 --> 00:01:44.214
+weekly suppliers.
+
+00:01:44.522 --> 00:01:47.812
+260,100. The same as Claude’s table.
+
+00:01:47.812 --> 00:01:52.347
+If one week ties, you can start trusting the rest.
+
+00:01:52.347 --> 00:01:55.993
+Then pick another one, and try that too.
+
+00:01:56.729 --> 00:02:01.142
 Here’s the expected case. Closing cash at the end of each week.
 
-00:01:04.289 --> 00:01:08.203
+00:02:01.142 --> 00:02:05.417
 You can see payroll landing in weeks four, nine and thirteen.
 
-00:01:08.585 --> 00:01:13.698
+00:02:05.807 --> 00:02:11.420
 And here’s the 250,000 line. In week thirteen, cash is 260,100.
 
-00:01:13.698 --> 00:01:18.812
+00:02:11.420 --> 00:02:17.033
 So after a whole quarter, the headroom is about 10,000 dollars.
 
-00:01:18.812 --> 00:01:21.768
+00:02:17.033 --> 00:02:20.278
 The smallest open invoice is 27,000.
 
-00:01:21.768 --> 00:01:26.562
+00:02:20.278 --> 00:02:25.540
 One customer who doesn’t pay, and you’re through the floor.
 
-00:01:27.373 --> 00:01:33.577
+00:02:26.303 --> 00:02:33.042
 Now the stress. When everyone pays two weeks later, the low point moves to week
 
-00:01:33.577 --> 00:01:36.524
+00:02:33.042 --> 00:02:36.243
 nine, at the end of January. 255,800.
 
-00:01:36.524 --> 00:01:39.936
+00:02:36.243 --> 00:02:39.950
 That’s still above the line, but only just.
 
-00:01:40.356 --> 00:01:42.693
+00:02:40.344 --> 00:02:42.976
 So the danger comes four weeks earlier.
 
-00:01:42.693 --> 00:01:46.083
+00:02:42.976 --> 00:02:46.794
 Your warning time gets shorter, exactly when you need it.
 
-00:01:46.898 --> 00:01:49.847
-We asked for the first action, and we got one.
+00:02:47.618 --> 00:02:52.385
+Back in Claude’s answer. We asked for the first action, and we got one.
 
-00:01:49.847 --> 00:01:52.734
+00:02:52.385 --> 00:02:55.431
 Hold the marketing spend planned for January.
 
-00:01:52.734 --> 00:01:55.935
+00:02:55.431 --> 00:02:58.808
 It’s in your control, and chasing customers isn’t.
 
-00:01:56.234 --> 00:01:59.757
+00:02:59.221 --> 00:03:02.951
 Then it told us what our own stress test missed.
 
-00:01:59.757 --> 00:02:05.366
+00:03:02.951 --> 00:03:08.889
 We only delayed the open invoices. If one round of enterprise payments slips,
 
-00:02:05.366 --> 00:02:09.248
+00:03:08.889 --> 00:03:13.001
 cash drops to 172,000. That’s well below the minimum.
 
-00:02:09.532 --> 00:02:13.759
-It noticed that payroll doesn’t include the engineer who starts in January.
+00:03:13.400 --> 00:03:18.409
+It noticed that payroll doesn’t seem to include the engineer who starts in
 
-00:02:14.186 --> 00:02:16.669
+00:03:18.409 --> 00:03:19.010
+January.
+
+00:03:19.339 --> 00:03:21.997
 And it noticed timing inside the week.
 
-00:02:16.669 --> 00:02:21.699
+00:03:21.997 --> 00:03:27.382
 If salaries go out on Monday and card payments come in on Friday, you’re below
 
-00:02:21.699 --> 00:02:25.456
+00:03:27.382 --> 00:03:31.404
 the minimum in between. So find out how the bank tests it.
 
-00:02:25.456 --> 00:02:26.984
+00:03:31.404 --> 00:03:33.040
 Daily, or at month end?
 
-00:02:27.817 --> 00:02:30.803
+00:03:33.949 --> 00:03:37.233
 A cash forecast is only useful if it’s fresh.
 
-00:02:30.803 --> 00:02:33.790
+00:03:37.233 --> 00:03:40.518
 Every Monday, put in the actual bank balance.
 
-00:02:34.190 --> 00:02:38.640
+00:03:40.794 --> 00:03:45.791
 Ask Claude to compare it with last week’s forecast, and tell you which receipts
 
-00:02:38.640 --> 00:02:39.140
+00:03:45.791 --> 00:03:46.353
 slipped.
 
-00:02:39.524 --> 00:02:42.329
+00:03:46.653 --> 00:03:50.163
 Then roll it forward. Drop a week, add a week.
 
-00:02:42.731 --> 00:02:46.873
+00:03:50.496 --> 00:03:55.062
 And send one line to the founder. The lowest week, the headroom, and what
 
-00:02:46.873 --> 00:02:49.223
+00:03:55.062 --> 00:03:57.654
 you’re doing about it. They’ll read that.
 
-00:02:49.223 --> 00:02:51.126
+00:03:57.654 --> 00:03:59.752
 They won’t read thirteen columns.
 
-00:02:51.966 --> 00:02:54.389
+00:04:00.543 --> 00:04:03.829
 So, use the date customers really pay.
 
-00:02:54.789 --> 00:02:56.888
+00:04:04.140 --> 00:04:06.674
 Watch your headroom, not your balance.
 
-00:02:57.300 --> 00:02:59.978
+00:04:07.032 --> 00:04:10.196
 And after the stress test, ask what it left out.
 
-00:03:00.315 --> 00:03:04.032
+00:04:10.576 --> 00:04:14.708
 Your turn. Delay that enterprise receipt and see what breaks.
 
-00:03:04.032 --> 00:03:07.450
+00:04:14.708 --> 00:04:18.507
 Then we’ll turn all of this into one page for the board.

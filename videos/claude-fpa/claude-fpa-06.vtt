@@ -1,151 +1,178 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:04.825
+00:00:00.500 --> 00:00:04.968
 Lesson six. ARR, net retention, CAC, LTV, runway.
 
-00:00:04.825 --> 00:00:08.199
+00:00:04.968 --> 00:00:08.454
 The alphabet soup that investors love.
 
-00:00:08.474 --> 00:00:13.219
+00:00:08.767 --> 00:00:14.092
 Calculating them is easy. The hard part is that two honest people can get two
 
-00:00:13.219 --> 00:00:15.531
+00:00:14.092 --> 00:00:16.686
 different answers from the same file.
 
-00:00:16.369 --> 00:00:19.346
+00:00:17.606 --> 00:00:20.817
 So look at what we ask for. Not only the result.
 
-00:00:19.346 --> 00:00:24.086
+00:00:20.817 --> 00:00:25.929
 The formula with our numbers in it, and the one way each number could mislead
 
-00:00:24.086 --> 00:00:24.754
+00:00:25.929 --> 00:00:26.650
 the board.
 
-00:00:25.061 --> 00:00:28.873
+00:00:27.025 --> 00:00:31.250
 And then, which definition choices change an answer the most.
 
-00:00:28.873 --> 00:00:32.378
+00:00:31.250 --> 00:00:35.135
 We want to find those arguments before an investor does.
 
-00:00:33.201 --> 00:00:35.769
-Here’s the first half of the table Claude built.
+00:00:35.513 --> 00:00:38.255
+I send it, and it opens with the point.
 
-00:00:36.138 --> 00:00:39.130
+00:00:38.255 --> 00:00:41.547
+Growth isn’t covering the losses underneath it.
+
+00:00:41.547 --> 00:00:44.358
+Then every metric gets a row of its own.
+
+00:00:44.789 --> 00:00:48.002
 Annual recurring revenue is 3.26 million.
 
-00:00:39.130 --> 00:00:44.616
+00:00:48.002 --> 00:00:53.894
 It sounds solid. But it assumes nobody leaves, and here, people are leaving.
 
-00:00:44.989 --> 00:00:50.362
+00:00:54.190 --> 00:00:59.801
 Net retention is 77 percent. So without new customers, Lumora would have shrunk
 
-00:00:50.362 --> 00:00:55.266
+00:00:59.801 --> 00:01:04.922
 by almost a quarter. And Claude labels it an estimate, because this file
 
-00:00:55.266 --> 00:00:57.751
+00:01:04.922 --> 00:01:07.517
 doesn’t follow individual customers.
 
-00:00:57.751 --> 00:01:01.043
+00:01:07.517 --> 00:01:10.955
 For a true figure, you need revenue by customer.
 
-00:01:01.408 --> 00:01:04.559
+00:01:11.324 --> 00:01:14.710
 And gross margin. 65 percent overall.
 
-00:01:04.559 --> 00:01:08.209
+00:01:14.710 --> 00:01:18.630
 But that’s two businesses blended together.
 
-00:01:08.209 --> 00:01:12.273
+00:01:18.630 --> 00:01:22.997
 Subscriptions make 70.8, and services make 14.8.
 
-00:01:13.002 --> 00:01:16.024
+00:01:23.800 --> 00:01:27.357
 Now the pair everyone argues about.
 
-00:01:16.024 --> 00:01:21.060
+00:01:27.357 --> 00:01:33.287
 It cost 1,959 dollars to win each new customer in November.
 
-00:01:21.437 --> 00:01:24.615
+00:01:33.530 --> 00:01:37.176
 A new customer pays about 171 a month.
 
-00:01:24.615 --> 00:01:31.053
+00:01:37.176 --> 00:01:44.562
 Take the margin, divide by churn, and you get a lifetime value of about 3,000.
 
-00:01:31.436 --> 00:01:36.397
+00:01:44.927 --> 00:01:50.417
 So LTV is 1.6 times the cost. Many investors like to see around three.
 
-00:01:36.397 --> 00:01:41.289
+00:01:50.417 --> 00:01:55.831
 This isn’t a healthy number, and the board should hear that from you.
 
-00:01:42.099 --> 00:01:48.252
+00:01:56.604 --> 00:02:03.166
 But watch this. If you use the average customer instead of a new one, lifetime
 
-00:01:48.252 --> 00:01:52.535
+00:02:03.166 --> 00:02:07.735
 value nearly doubles. The ratio jumps from 1.6 to 2.9.
 
-00:01:52.893 --> 00:01:55.439
+00:02:08.127 --> 00:02:10.818
 And suddenly it looks fine. Nobody lied.
 
-00:01:55.439 --> 00:01:57.861
+00:02:10.818 --> 00:02:13.378
 They just picked a different customer.
 
-00:01:57.861 --> 00:02:02.766
+00:02:13.378 --> 00:02:18.563
 New customers are what the money bought, so for Lumora the lower number is the
 
-00:02:02.766 --> 00:02:03.512
+00:02:18.563 --> 00:02:19.350
 honest one.
 
-00:02:03.782 --> 00:02:08.496
+00:02:19.686 --> 00:02:24.845
 Same with runway. 6.4 months until the bank account’s empty.
 
-00:02:08.496 --> 00:02:11.742
+00:02:24.845 --> 00:02:28.398
 But the bank wants 250,000 kept in there.
 
-00:02:11.742 --> 00:02:14.833
+00:02:28.398 --> 00:02:31.781
 To that line, it’s only two and a half.
 
-00:02:15.105 --> 00:02:19.658
+00:02:32.177 --> 00:02:37.282
 Burn and churn move too, depending on what you leave out and which period you
 
-00:02:19.658 --> 00:02:19.950
+00:02:37.282 --> 00:02:37.609
 use.
 
-00:02:20.703 --> 00:02:23.897
+00:02:38.516 --> 00:02:44.606
+Let’s do the runway one in the file, because it’s the one people ask about.
+
+00:02:44.606 --> 00:02:46.690
+Here’s the cash, 412,000.
+
+00:02:47.005 --> 00:02:51.151
+I divide it by November’s loss. 6.4 months.
+
+00:02:51.536 --> 00:02:57.929
+Now the same sum, but I take off the 250,000 the bank wants us to keep.
+
+00:02:58.188 --> 00:03:02.296
+Two and a half. Same file, same month, two cells apart.
+
+00:03:02.296 --> 00:03:07.652
+If you only show the first one, somebody’s going to be very surprised in
+
+00:03:07.652 --> 00:03:08.386
+February.
+
+00:03:09.159 --> 00:03:12.609
 So do this once. Write one line for each metric.
 
-00:02:23.897 --> 00:02:26.505
+00:03:12.609 --> 00:03:15.426
 The formula, the sheet, and the period.
 
-00:02:26.787 --> 00:02:29.931
+00:03:15.764 --> 00:03:19.294
 Then put those lines in your project instructions.
 
-00:02:29.931 --> 00:02:34.741
+00:03:19.294 --> 00:03:24.693
 Now Claude uses the same rule every month, and so does whoever covers for you
 
-00:02:34.741 --> 00:02:35.481
+00:03:24.693 --> 00:03:25.524
 on holiday.
 
-00:02:35.806 --> 00:02:38.699
+00:03:25.823 --> 00:03:29.509
 Where the difference really matters, show both numbers.
 
-00:02:39.125 --> 00:02:44.022
+00:03:29.839 --> 00:03:35.179
 And if you ever change a definition, tell the reader, and restate the history.
 
-00:02:44.022 --> 00:02:48.113
+00:03:35.179 --> 00:03:39.640
 A trend with a quiet change in the middle is worse than no trend.
 
-00:02:48.881 --> 00:02:51.695
+00:03:40.486 --> 00:03:43.670
 To recap. Ask how each number could mislead.
 
-00:02:52.016 --> 00:02:53.926
+00:03:44.045 --> 00:03:46.535
 Know which choice moves the answer.
 
-00:02:54.214 --> 00:02:55.976
+00:03:46.897 --> 00:03:49.581
 And write your definitions down.
 
-00:02:56.422 --> 00:03:00.700
+00:03:49.829 --> 00:03:54.155
 Your turn is short. One line for each metric, for a real client.
 
-00:03:00.700 --> 00:03:04.319
+00:03:54.155 --> 00:03:57.816
 Then we’ll look at the number that decides everything.
 
-00:03:04.319 --> 00:03:04.714
+00:03:57.816 --> 00:03:58.215
 Cash.

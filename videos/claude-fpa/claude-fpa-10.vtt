@@ -1,178 +1,211 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:03.715
+00:00:00.500 --> 00:00:03.960
 Last lesson. Everything so far makes you faster.
 
-00:00:03.715 --> 00:00:05.356
+00:00:03.960 --> 00:00:05.725
 This one keeps you safe.
 
-00:00:05.773 --> 00:00:10.140
+00:00:05.985 --> 00:00:11.021
 Because a wrong number in a well-written paragraph is much harder to spot than
 
-00:00:10.140 --> 00:00:11.854
+00:00:11.021 --> 00:00:12.997
 a wrong number in a messy one.
 
-00:00:12.695 --> 00:00:16.217
+00:00:13.890 --> 00:00:17.722
 Have a read of this. It’s a draft commentary for the CFO.
 
-00:00:16.217 --> 00:00:19.618
+00:00:17.722 --> 00:00:21.423
 Pause the video if you like, and see what you’d change.
 
-00:00:20.022 --> 00:00:23.831
+00:00:21.820 --> 00:00:25.963
 It reads well. It’s confident. Most of the numbers are right.
 
-00:00:24.209 --> 00:00:28.621
+00:00:26.290 --> 00:00:31.521
 And it’s got four problems in it. We put them there on purpose, but each one is
 
-00:00:28.621 --> 00:00:31.489
+00:00:31.521 --> 00:00:34.921
 the sort of thing that slips through on a busy day.
 
-00:00:31.894 --> 00:00:36.014
+00:00:35.290 --> 00:00:40.035
 Here they are. If you’ve watched the other lessons, you probably caught the
 
-00:00:36.014 --> 00:00:38.021
+00:00:40.035 --> 00:00:42.346
 discounting. Did you catch all four?
 
-00:00:38.863 --> 00:00:41.870
+00:00:43.098 --> 00:00:46.502
 Here’s how we check it. The key line is this one.
 
-00:00:41.870 --> 00:00:45.058
+00:00:46.502 --> 00:00:50.111
 Treat each sentence as wrong until you can prove it.
 
-00:00:45.461 --> 00:00:49.462
+00:00:50.392 --> 00:00:54.651
 If you ask “is this okay?”, you’ll tend to hear “yes, looks good”.
 
-00:00:49.462 --> 00:00:54.120
+00:00:54.651 --> 00:00:59.610
 If you ask for proof, claim by claim, with the sheet and the cell, you get an
 
-00:00:54.120 --> 00:00:58.539
+00:00:59.610 --> 00:01:04.315
 audit. And do it in a new chat, so Claude isn’t marking its own homework.
 
-00:00:59.439 --> 00:01:01.808
+00:01:04.581 --> 00:01:08.194
+I send it. The draft isn’t ready to send, it says.
+
+00:01:08.194 --> 00:01:12.162
+And then it goes through fifteen claims, one at a time.
+
+00:01:12.439 --> 00:01:15.302
 It caught all four. Discounting, false.
 
-00:01:01.808 --> 00:01:03.585
+00:01:15.302 --> 00:01:17.450
 We know that one well by now.
 
-00:01:03.917 --> 00:01:09.561
+00:01:17.765 --> 00:01:23.794
 A drop of 5.7 percent should be 5.7 percentage points.
 
-00:01:09.561 --> 00:01:17.156
+00:01:23.794 --> 00:01:31.906
 Small slip, but a CFO will notice. And the trade show covers 9,500 out of
 
-00:01:17.156 --> 00:01:17.977
+00:01:31.906 --> 00:01:32.783
 14,400.
 
-00:01:18.366 --> 00:01:20.684
+00:01:33.151 --> 00:01:35.584
 Runway isn’t eight months. It’s 6.4.
 
-00:01:20.684 --> 00:01:23.756
+00:01:35.584 --> 00:01:38.807
 And only two and a half before the bank minimum.
 
-00:01:23.756 --> 00:01:26.513
+00:01:38.807 --> 00:01:41.700
 That’s the one that could’ve hurt somebody.
 
-00:01:26.801 --> 00:01:30.413
+00:01:41.982 --> 00:01:45.708
 And then it found a fifth, one we didn’t plant.
 
-00:01:30.413 --> 00:01:34.026
+00:01:45.708 --> 00:01:49.434
 The draft says margin “fell” from 70.7 percent.
 
-00:01:34.026 --> 00:01:37.413
+00:01:49.434 --> 00:01:52.927
 But 70.7 is the budget. It’s not last month.
 
-00:01:37.413 --> 00:01:41.628
+00:01:52.927 --> 00:01:57.274
 So nothing fell. We just missed. That’s a proper catch.
 
-00:01:42.383 --> 00:01:45.989
+00:01:58.066 --> 00:02:03.031
+But a cell reference is only useful if you open the cell.
+
+00:02:03.031 --> 00:02:07.997
+So let’s look. Claude says the 70.7 is in C23 on the P&L.
+
+00:02:07.997 --> 00:02:09.024
+Here it is.
+
+00:02:09.281 --> 00:02:12.270
+And at the top of that column, it says Budget.
+
+00:02:12.270 --> 00:02:15.578
+So Claude’s right. That was never an earlier month.
+
+00:02:16.013 --> 00:02:21.676
+The trade show. Notes sheet, C6. The invoice was 9,500.
+
+00:02:21.676 --> 00:02:22.182
+Yes.
+
+00:02:22.488 --> 00:02:28.628
+And the runway. Cash sheet, 412,000, divided by the monthly loss.
+
+00:02:28.874 --> 00:02:34.052
+6.4 months. Not eight. Three claims checked, in less than a minute.
+
+00:02:34.828 --> 00:02:38.810
 But Claude checking the draft doesn’t replace you checking it.
 
-00:01:45.989 --> 00:01:48.107
+00:02:38.810 --> 00:02:41.149
 Trace the headline numbers yourself.
 
-00:01:48.107 --> 00:01:49.481
+00:02:41.149 --> 00:02:42.667
 Open the cell and look.
 
-00:01:49.889 --> 00:01:54.214
+00:02:42.953 --> 00:02:48.069
 Recalculate one thing by hand. Pick the one that would hurt most if it were
 
-00:01:54.214 --> 00:01:54.612
+00:02:48.069 --> 00:02:48.540
 wrong.
 
-00:01:55.025 --> 00:01:58.334
+00:02:48.964 --> 00:02:52.736
 Challenge the word because. Numbers are easy to check.
 
-00:01:58.334 --> 00:02:00.440
+00:02:52.736 --> 00:02:55.137
 Causes are where nonsense gets in.
 
-00:02:00.818 --> 00:02:05.616
+00:02:55.416 --> 00:03:00.679
 And ask what isn’t there. The most dangerous error on that page was the bank
 
-00:02:05.616 --> 00:02:07.237
+00:03:00.679 --> 00:03:02.456
 minimum nobody mentioned.
 
-00:02:08.084 --> 00:02:10.699
+00:03:03.193 --> 00:03:05.868
 Some things you don’t hand over at all.
 
-00:02:10.699 --> 00:02:13.185
+00:03:05.868 --> 00:03:08.409
 Approving payments. Posting journals.
 
-00:02:13.185 --> 00:02:15.931
+00:03:08.409 --> 00:03:11.219
 Final figures for a bank or a tax office.
 
-00:02:15.931 --> 00:02:19.463
+00:03:11.219 --> 00:03:14.830
 Choosing the accounting treatment. And anybody’s pay.
 
-00:02:19.721 --> 00:02:22.974
+00:03:15.260 --> 00:03:18.607
 For everything else, use this list before you sign.
 
-00:02:22.974 --> 00:02:25.477
+00:03:18.607 --> 00:03:21.183
 The file ties. Every number has a cell.
 
-00:02:25.477 --> 00:02:29.231
+00:03:21.183 --> 00:03:25.046
 Every cause has a source. You’ve recalculated one yourself.
 
-00:02:29.231 --> 00:02:32.234
+00:03:25.046 --> 00:03:28.136
 The gaps have owners. And a person approved it.
 
-00:02:32.234 --> 00:02:36.864
+00:03:28.136 --> 00:03:32.900
 Keep a copy of the prompt and the answer too, so you can show how you got
 
-00:02:36.864 --> 00:02:37.302
+00:03:32.900 --> 00:03:33.351
 there.
 
-00:02:38.170 --> 00:02:43.145
+00:03:34.227 --> 00:03:39.780
 So here’s your final project. Take the Lumora file, and go from the first look
 
-00:02:43.145 --> 00:02:46.168
+00:03:39.780 --> 00:03:43.155
 to the variances, to the forecast and the cash.
 
-00:02:46.594 --> 00:02:50.230
+00:03:43.471 --> 00:03:47.820
 Write the board page. Then run the claim check on your own words.
 
-00:02:50.652 --> 00:02:54.744
+00:03:48.213 --> 00:03:52.693
 And when you’re happy with it, do it again with a real month you’ve already
 
-00:02:54.744 --> 00:02:57.489
+00:03:52.693 --> 00:03:55.700
 closed. Compare it with what you sent at the time.
 
-00:02:57.489 --> 00:02:59.912
+00:03:55.700 --> 00:03:58.352
 That’s the moment you’ll see what’s changed.
 
-00:03:00.701 --> 00:03:05.405
+00:03:59.250 --> 00:04:04.257
 And that’s the course. You started with a raw file and a confusing loss.
 
-00:03:05.405 --> 00:03:10.497
+00:04:04.257 --> 00:04:09.677
 You finished with a cause, a forecast, a cash plan, and a page you can defend.
 
-00:03:10.806 --> 00:03:13.611
+00:04:09.969 --> 00:04:12.808
 The point was never to let Claude do your job.
 
-00:03:13.611 --> 00:03:18.387
+00:04:12.808 --> 00:04:17.642
 It’s to spend less of your week building the numbers, and more of it explaining
 
-00:03:18.387 --> 00:03:20.596
+00:04:17.642 --> 00:04:19.877
 what they mean. Thanks for watching.
 
-00:03:20.596 --> 00:03:22.805
+00:04:19.877 --> 00:04:22.113
 Now go and try it on something real.

@@ -1,169 +1,205 @@
 WEBVTT
 
-00:00:00.500 --> 00:00:03.601
+00:00:00.500 --> 00:00:03.985
 Lesson five. You’ve inherited a forecast model.
 
-00:00:03.601 --> 00:00:06.057
+00:00:03.985 --> 00:00:06.745
 It’s due with the CFO this afternoon.
 
-00:00:06.057 --> 00:00:07.155
+00:00:06.745 --> 00:00:07.979
 Do you trust it?
 
-00:00:07.483 --> 00:00:10.515
+00:00:08.310 --> 00:00:11.627
 I wouldn’t, because we hid six mistakes in this one.
 
-00:00:10.515 --> 00:00:12.404
+00:00:11.627 --> 00:00:13.693
 Let’s see how many Claude finds.
 
-00:00:13.273 --> 00:00:18.157
+00:00:14.619 --> 00:00:19.947
 Here’s the model. At the bottom there’s a row of checks, and they all say OK.
 
-00:00:18.157 --> 00:00:18.658
+00:00:19.947 --> 00:00:20.494
 Lovely.
 
-00:00:18.928 --> 00:00:22.031
+00:00:20.865 --> 00:00:24.258
 But it also says Lumora runs out of cash in March.
 
-00:00:22.031 --> 00:00:25.013
+00:00:24.258 --> 00:00:27.518
 If that’s true, the founders need to know today.
 
-00:00:25.013 --> 00:00:28.907
+00:00:27.518 --> 00:00:31.776
 If it’s wrong, you really don’t want to be the one who sent it.
 
-00:00:29.680 --> 00:00:32.283
-A vague prompt gets you a vague audit.
+00:00:32.651 --> 00:00:35.345
+A vague request gets you a vague audit.
 
-00:00:32.283 --> 00:00:37.489
+00:00:35.345 --> 00:00:40.598
 So we say, read the formulas, not only the values, and then we list the usual
 
-00:00:37.489 --> 00:00:40.759
+00:00:40.598 --> 00:00:43.898
 suspects. Typed numbers. Totals that miss a row.
 
-00:00:40.759 --> 00:00:44.297
+00:00:43.898 --> 00:00:47.468
 Signs that flip. Annual figures in a monthly column.
 
-00:00:44.297 --> 00:00:47.100
+00:00:47.468 --> 00:00:50.297
 And my favourite, checks that can’t fail.
 
-00:00:47.364 --> 00:00:52.185
+00:00:50.728 --> 00:00:55.673
 We also ask for the effect of each error, so we know what to fix first.
 
-00:00:52.185 --> 00:00:56.873
+00:00:55.673 --> 00:01:00.481
 And we say, do not change my file. You want a report, not a surprise.
 
-00:00:57.637 --> 00:01:00.206
-And it found all six. Let’s go through them.
+00:01:00.785 --> 00:01:04.950
+Off it goes. And the first line is, don’t send it yet.
 
-00:01:00.534 --> 00:01:06.356
+00:01:04.950 --> 00:01:07.525
+It found all six, ranked by size.
+
+00:01:07.890 --> 00:01:14.428
 The big one. A new engineer costs 132,000 a year, and somebody charged the
 
-00:01:06.356 --> 00:01:12.023
+00:01:14.428 --> 00:01:20.793
 whole salary every month. That’s 1.3 million of cost that doesn’t exist.
 
-00:01:12.424 --> 00:01:15.782
+00:01:21.109 --> 00:01:24.696
 From June, payment fees point at the hosting rate.
 
-00:01:15.782 --> 00:01:19.601
+00:01:24.696 --> 00:01:28.777
 13 percent instead of three. The formula works perfectly.
 
-00:01:19.601 --> 00:01:22.037
-It’s just looking at the wrong cell.
+00:01:28.777 --> 00:01:31.450
+It’s just looking at the wrong place.
 
-00:01:22.318 --> 00:01:26.640
+00:01:31.722 --> 00:01:36.552
 The operating cost total stops one row early, so rent is missing.
 
-00:01:26.640 --> 00:01:29.521
+00:01:36.552 --> 00:01:39.772
 You’ve probably seen that one in real life.
 
-00:01:29.838 --> 00:01:33.556
+00:01:40.157 --> 00:01:44.185
 In May, lost customers are added instead of taken away.
 
-00:01:33.556 --> 00:01:37.076
+00:01:44.185 --> 00:01:47.997
 And in March, someone typed a number over a formula.
 
-00:01:37.353 --> 00:01:40.374
+00:01:48.290 --> 00:01:51.658
 And those comforting checks? They’re not checks.
 
-00:01:40.374 --> 00:01:42.964
+00:01:51.658 --> 00:01:54.545
 Somebody typed the word OK, twelve times.
 
-00:01:43.901 --> 00:01:49.047
+00:01:55.452 --> 00:01:58.842
+Let’s open the model and look at the big one.
+
+00:01:58.842 --> 00:02:02.896
+Engineering payroll, January. Look at the formula bar.
+
+00:02:02.896 --> 00:02:04.738
+It adds all of cell B20.
+
+00:02:05.065 --> 00:02:09.136
+And on the Drivers sheet, B20 is 132,000.
+
+00:02:09.136 --> 00:02:12.917
+The label says annual. So there it is.
+
+00:02:13.300 --> 00:02:16.205
+I’m working on a copy, so I can fix it.
+
+00:02:16.205 --> 00:02:20.054
+The same formula, but I divide the salary by twelve.
+
+00:02:20.458 --> 00:02:26.552
+Then I copy it across to the end of the year.
+
+00:02:26.552 --> 00:02:29.731
+211,500 becomes 90,500.
+
+00:02:29.994 --> 00:02:36.073
+And look at closing cash in March. It was minus 65,000.
+
+00:02:36.073 --> 00:02:39.438
+Now it’s 297,000. One formula.
+
+00:02:40.307 --> 00:02:46.025
 So what does it do to the answer? The model said Lumora would lose 1.7 million
 
-00:01:49.047 --> 00:01:50.025
+00:02:46.025 --> 00:02:47.111
 over the year.
 
-00:01:50.366 --> 00:01:54.330
+00:02:47.386 --> 00:02:52.298
 Fix all six, and the loss is 351,000.
 
-00:01:54.565 --> 00:01:57.497
+00:02:52.531 --> 00:02:55.751
 And the company doesn’t run out of cash in March.
 
-00:01:57.497 --> 00:02:00.019
+00:02:55.751 --> 00:02:58.520
 It gets through the year with 60,000 left.
 
-00:02:00.019 --> 00:02:03.596
+00:02:58.520 --> 00:03:02.449
 That’s still tight, but it’s a completely different meeting.
 
-00:02:04.391 --> 00:02:09.369
+00:03:03.281 --> 00:03:08.602
 Now, this part is clever. The natural repair for that check is to compare the
 
-00:02:09.369 --> 00:02:14.156
+00:03:08.602 --> 00:03:13.720
 cash movement with EBITDA. But cash is calculated from EBITDA, so you’d be
 
-00:02:14.156 --> 00:02:18.624
+00:03:13.720 --> 00:03:18.496
 comparing a number with itself. It’d pass even with the rent missing.
 
-00:02:18.909 --> 00:02:23.574
+00:03:18.795 --> 00:03:24.029
 Claude pointed that out, and built a check that adds up the individual lines
 
-00:02:23.574 --> 00:02:25.998
+00:03:24.029 --> 00:03:26.748
 instead. That one fails when it should.
 
-00:02:25.998 --> 00:02:29.391
+00:03:26.748 --> 00:03:30.554
 A good check is independent of the thing it’s checking.
 
-00:02:30.321 --> 00:02:33.250
+00:03:31.371 --> 00:03:34.666
 And it didn’t pretend to know everything.
 
-00:02:33.250 --> 00:02:37.924
+00:03:34.666 --> 00:03:39.922
 It asked whether 132,000 is definitely one engineer’s annual cost.
 
-00:02:37.924 --> 00:02:42.946
+00:03:39.922 --> 00:03:45.571
 If it’s a team’s monthly cost, the biggest error isn’t an error at all.
 
-00:02:43.224 --> 00:02:46.987
+00:03:45.915 --> 00:03:50.028
 It asked whether that typed number in March was deliberate.
 
-00:02:46.987 --> 00:02:49.809
+00:03:50.028 --> 00:03:53.113
 Sometimes it is. A signed deal, for example.
 
-00:02:50.072 --> 00:02:55.193
+00:03:53.489 --> 00:03:58.952
 So don’t accept fixes blindly. Take the log, talk to whoever built the model,
 
-00:02:55.193 --> 00:02:57.557
+00:03:58.952 --> 00:04:01.473
 and then make the changes yourself.
 
-00:02:57.557 --> 00:03:02.547
+00:04:01.473 --> 00:04:06.797
 If you’re on a paid plan, you can also run an audit like this inside Excel,
 
-00:03:02.547 --> 00:03:05.633
+00:04:06.797 --> 00:04:10.089
 with the Claude add-in, on a copy of the file.
 
-00:03:06.563 --> 00:03:09.923
+00:04:10.943 --> 00:04:14.892
 Right, let’s recap. Read the formulas, not the values.
 
-00:03:10.307 --> 00:03:11.919
+00:04:15.151 --> 00:04:17.427
 Rank the errors by effect.
 
-00:03:12.246 --> 00:03:15.033
+00:04:17.803 --> 00:04:21.406
 And be suspicious of a check that’s never failed.
 
-00:03:15.437 --> 00:03:19.547
+00:04:21.798 --> 00:04:26.293
 The broken model is on the lesson page, with the corrected version.
 
-00:03:19.547 --> 00:03:22.510
+00:04:26.293 --> 00:04:29.533
 Give yourself ten minutes before you ask Claude.
 
-00:03:22.510 --> 00:03:25.593
+00:04:29.533 --> 00:04:32.905
 In the next lesson, metrics that can fool a board.

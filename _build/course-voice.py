@@ -1,11 +1,11 @@
 # Records the narration. Needs: pip install kokoro-onnx soundfile numpy, and the two Kokoro model files
 # from github.com/thewh1teagle/kokoro-onnx/releases (model-files-v1.0).
-# Run: python course-voice.py script.json OUTDIR MODELDIR [lesson numbers]     VOICE=af_heart by default
+# Run: python course-voice.py script.json OUTDIR MODELDIR [lesson numbers]     VOICE=bm_george by default
 import sys, json, re, os, random
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 src, out, mdl = sys.argv[1:4]; only = [int(x) for x in sys.argv[4:]]
-VOICE = os.environ.get('VOICE', 'af_heart'); LANG = 'en-gb' if VOICE[0] == 'b' else 'en-us'
+VOICE = os.environ.get('VOICE', 'bm_george'); LANG = 'en-gb' if VOICE[0] == 'b' else 'en-us'
 SAY = [(r'FP&A', 'F P and A'), (r'P&L', 'P and L'), (r'\bEBITDA\b', 'ee-bit-dah'), (r'\bCFO\b', 'C F O'), (r'\bCTO\b', 'C T O'), (r'\bARR\b', 'A R R'), (r'\bNRR\b', 'N R R'), (r'\bCAC\b', 'C A C'), (r'\bLTV\b', 'L T V'), (r'\bKPIs\b', 'K P eyes'), (r'\bAI\b', 'A I'), (r'\bSaaS\b', 'sass'), (r'[“”]', '"'), (r'’', "'")]
 def say(t):
     for a, b in SAY: t = re.sub(a, b, t)
