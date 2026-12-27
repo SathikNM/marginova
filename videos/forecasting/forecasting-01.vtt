@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.393
+Welcome to Rolling Forecasts and Scenarios.
+
+00:00:04.393 --> 00:00:09.790
+It’s June, 2027. Pellwick’s budget was approved in December.
+
+00:00:10.049 --> 00:00:13.124
+And it’s already wrong. That’s not a failure.
+
+00:00:13.124 --> 00:00:17.671
+Every budget’s wrong by June. The question is what you use instead.
+
+00:00:18.419 --> 00:00:22.023
+Three words that people mix up. The budget is a promise.
+
+00:00:22.023 --> 00:00:26.261
+You leave it alone, because you need something to measure against.
+
+00:00:26.584 --> 00:00:30.357
+A forecast is what you really think will happen.
+
+00:00:30.357 --> 00:00:32.206
+Usually until December.
+
+00:00:32.540 --> 00:00:36.278
+And a rolling forecast always looks twelve months ahead.
+
+00:00:36.278 --> 00:00:39.753
+When one month closes, you add a new one at the end.
+
+00:00:40.575 --> 00:00:43.220
+Why does it matter? Think about October.
+
+00:00:43.220 --> 00:00:47.609
+If your forecast stops in December, you can see three months ahead.
+
+00:00:47.609 --> 00:00:51.352
+It’s like driving at night, and turning your lights down.
+
+00:00:51.623 --> 00:00:54.714
+With a rolling forecast, you always see twelve.
+
+00:00:54.714 --> 00:00:58.964
+For Pellwick, that means you can see January and February coming.
+
+00:00:58.964 --> 00:01:01.926
+And those are the two months that lose money.
+
+00:01:02.828 --> 00:01:07.452
+Let’s build it. All the drivers are on one sheet, in three versions.
+
+00:01:07.452 --> 00:01:10.603
+The Live column picks the version we’re using.
+
+00:01:10.603 --> 00:01:13.351
+We’ll come back to that in lesson three.
+
+00:01:13.351 --> 00:01:14.692
+For now, it’s Base.
+
+00:01:14.986 --> 00:01:19.157
+And here’s the forecast. The first five months are actuals.
+
+00:01:19.157 --> 00:01:22.286
+After that, it runs all the way to next May.
+
+00:01:22.286 --> 00:01:24.441
+This row knows which is which.
+
+00:01:24.862 --> 00:01:27.521
+So here’s the formula for tent units.
+
+00:01:27.521 --> 00:01:30.672
+If the month’s actual, take the real number.
+
+00:01:30.672 --> 00:01:34.032
+If it isn’t, take the budget, times the driver.
+
+00:01:34.032 --> 00:01:37.952
+The base says we’ll sell 95 percent of what we planned.
+
+00:01:38.274 --> 00:01:42.755
+Copy it across. You can see June. 2,292 tents.
+
+00:01:42.755 --> 00:01:46.570
+And every other row works the same way.
+
+00:01:46.803 --> 00:01:50.084
+So here’s our new view of the year.
+
+00:01:50.084 --> 00:01:55.645
+EBITDA of 797 thousand. The budget said one million and ten.
+
+00:01:56.412 --> 00:02:01.792
+When a month closes, you type the new actuals, and move this date on by one.
+
+00:02:01.792 --> 00:02:04.728
+Watch what happens if I go back to April.
+
+00:02:04.728 --> 00:02:06.614
+May turns into a forecast.
+
+00:02:06.887 --> 00:02:12.083
+And back again. May’s an actual. So the update takes minutes, and you can spend
+
+00:02:12.083 --> 00:02:14.616
+your time thinking instead of copying.
+
+00:02:15.018 --> 00:02:19.423
+Now look at the last column. The next twelve months.
+
+00:02:19.423 --> 00:02:25.989
+706 thousand, not 797. Because it includes next January and February, and they
+
+00:02:25.989 --> 00:02:32.556
+lose 164 thousand together. A forecast that stops in December would never have
+
+00:02:32.556 --> 00:02:33.803
+told you that.
+
+00:02:34.636 --> 00:02:38.450
+To recap. The budget’s a promise, so leave it alone.
+
+00:02:38.766 --> 00:02:41.734
+The forecast is what you honestly think.
+
+00:02:41.993 --> 00:02:44.771
+And always look twelve months ahead.
+
+00:02:45.054 --> 00:02:49.688
+Your turn. Then we’ll find out which of these drivers are worth your time.

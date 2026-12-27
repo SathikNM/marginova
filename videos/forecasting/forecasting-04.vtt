@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.191
+Lesson four. Scenarios tell a story.
+
+00:00:03.191 --> 00:00:07.047
+But sometimes somebody asks a much smaller question.
+
+00:00:07.323 --> 00:00:11.893
+“What if we drop the price by ten dollars, but sell five percent more?”
+
+00:00:11.893 --> 00:00:15.321
+You don’t want to run that by hand twenty-five times.
+
+00:00:16.072 --> 00:00:20.088
+So we build a table. Down the side, the change in price.
+
+00:00:20.088 --> 00:00:22.977
+Minus twenty dollars, up to plus twenty.
+
+00:00:22.977 --> 00:00:25.795
+And along the top, the change in units.
+
+00:00:26.110 --> 00:00:31.529
+Up here are the numbers we need. Our profit now, the units still to come, the
+
+00:00:31.529 --> 00:00:32.919
+price and the cost.
+
+00:00:33.262 --> 00:00:36.437
+Then one formula. Start from today’s EBITDA.
+
+00:00:36.437 --> 00:00:40.388
+Add the new profit on tents, and take away the old one.
+
+00:00:40.388 --> 00:00:45.822
+The dollar signs matter here. The price is locked to column A, and the units
+
+00:00:45.822 --> 00:00:47.374
+are locked to row 11.
+
+00:00:47.702 --> 00:00:52.803
+Copy it across, and down. That’s twenty-five answers, from one formula.
+
+00:00:53.070 --> 00:00:58.539
+And check the middle. No change in price, no change in units.
+
+00:00:58.539 --> 00:01:01.627
+797. That’s our base, so it works.
+
+00:01:02.504 --> 00:01:08.783
+So let’s answer the question. Ten dollars cheaper, and five percent more tents.
+
+00:01:08.783 --> 00:01:11.766
+746. That’s worse than doing nothing.
+
+00:01:11.766 --> 00:01:14.435
+Now you can say no, and show why.
+
+00:01:14.717 --> 00:01:20.316
+Pink means we’re under 750 thousand, and that’s what the bank expects from us.
+
+00:01:20.316 --> 00:01:25.561
+The whole top row’s pink. If we cut the price by twenty dollars, even ten
+
+00:01:25.561 --> 00:01:27.971
+percent more units can’t save it.
+
+00:01:28.391 --> 00:01:33.193
+But this one’s the scary one. Same price, five percent fewer tents.
+
+00:01:33.193 --> 00:01:34.535
+And it’s pink too.
+
+00:01:34.856 --> 00:01:40.664
+So how close are we, exactly? Take the profit we can afford to lose, and divide
+
+00:01:40.664 --> 00:01:43.786
+it by what we earn on a tent. 2.6 percent.
+
+00:01:43.786 --> 00:01:48.578
+If we sell 2.6 percent fewer tents than we think, the bank calls.
+
+00:01:49.316 --> 00:01:52.415
+When you show this to people, start in the middle.
+
+00:01:52.415 --> 00:01:54.238
+It has to match the forecast.
+
+00:01:54.550 --> 00:01:59.173
+Then show them the edge. Where does it go wrong, and how far away is it?
+
+00:01:59.451 --> 00:02:02.642
+And say it in real things. 350 tents.
+
+00:02:02.642 --> 00:02:07.008
+That’s about one busy week. People understand that.
+
+00:02:07.392 --> 00:02:12.491
+And tell them what’s not in there. If you sell more, delivery and marketing go
+
+00:02:12.491 --> 00:02:15.202
+up a bit too. So it’s close, not perfect.
+
+00:02:16.054 --> 00:02:21.416
+To recap. One formula fills the whole table, if the dollar signs are right.
+
+00:02:21.733 --> 00:02:23.680
+Mark the line that hurts.
+
+00:02:23.938 --> 00:02:27.139
+And turn it into something people can picture.
+
+00:02:27.428 --> 00:02:29.853
+Give it a go. There’s one lesson left.
+
+00:02:29.853 --> 00:02:33.896
+And it’s about being honest. How good are our forecasts, really?
