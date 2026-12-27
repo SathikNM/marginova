@@ -26,6 +26,7 @@ The free agents (`agents.html`, `agent.html`) also run in the browser, on formul
 - `assets/js/chat-know.js`: finance questions and answers for the chat. Copy a line to teach it a new one
 - `_build/resources.mjs`: checklists and glossary terms
 - `_build/videos.mjs`: the video list. To add your own recording, put the `.mp4` and a `.jpg` cover in `videos/`, or paste a YouTube link into `youtube`. `_build/render-videos.mjs` made the three animated ones
+- `_build/course-claude.mjs`: the Claude for FP&A course: slides, narration, tasks and questions. `_build/course-prompts.mjs` holds its prompts. The files are in `downloads/claude-fpa` (made by `_build/course-files.py`) and are open to everyone, without the email step
 - `downloads/`: the report files. To add one, put it here and add an entry to `reports` in `_build/content.mjs`
 - `_build/workbooks.py` and `_build/board-pack.html`: the sources of the Excel files and the board pack
 - `_build/build.mjs`: all other pages, the header, the footer and the sample report figures
@@ -33,6 +34,14 @@ The free agents (`agents.html`, `agent.html`) also run in the browser, on formul
 - `assets/css/site.css`: colours, type and layout
 
 After changing a file in `_build`, run `node _build/build.mjs` (needs Node.js 18 or later). It rewrites the HTML pages, so make lasting text changes in `_build`, not in the HTML files.
+
+## Record the course again
+The lessons are in `videos/claude-fpa`. After changing words or slides in `_build/course-claude.mjs`:
+1. `node _build/render-course.mjs script OUT` writes the narration script.
+2. `python _build/course-voice.py OUT/script.json OUT MODELDIR 3` records lesson 3. The voice is Kokoro (Apache 2.0 licence). Set `VOICE=bf_emma` or `VOICE=am_michael` for another one.
+3. `CHROME=/path/to/chrome node _build/render-course.mjs video OUT 3` films it. Copy the `.mp4`, `.vtt` and `.jpg` to `videos/claude-fpa`, update `_build/course-times.json` if the length changed, then run the build.
+
+To use your own voice, record one sound file for each sentence group and write the same timing file as `course-voice.py`.
 
 ## Figures and fonts
 All company figures on the site are illustrative. Outfit and Figtree are used under the SIL Open Font License, included in `assets/fonts`.

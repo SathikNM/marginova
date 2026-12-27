@@ -373,3 +373,12 @@ dt{font:600 1.25rem/1.25 var(--head)}dd .sum{font:600 1.02rem/1.4 var(--head);co
 #chat-form{display:flex;gap:10px;align-items:flex-end;padding:12px 14px;border-top:1px solid var(--line);background:#fff}#chat-form textarea{flex:1;margin:0;min-height:50px;height:50px;padding:12px 14px;resize:none;line-height:1.45;font-size:1rem}#chat-form .btn{padding:12px 20px}
 @media(max-width:759px){.chat{inset:0;width:auto;height:100dvh;border-radius:0}.chatting{overflow:hidden}}
 @media print{.chat,.chatbtn{display:none!important}}
+
+/* courses */
+.lessons{list-style:none;border-top:2px solid var(--blue)}.lessons a{display:grid;grid-template-columns:44px 1fr auto;gap:0 16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}.lessons b{font:600 1.05rem/1 var(--head);width:40px;height:40px;display:grid;place-items:center;border-radius:10px;background:var(--pale);color:var(--blue)}.lessons strong{font:600 1.2rem/1.25 var(--head);display:block}.lessons .more-line{color:var(--soft);display:block;margin-top:3px}.lessons i{font-style:normal;color:var(--soft);font-variant-numeric:tabular-nums}.lessons a:hover strong{text-decoration:underline}
+.lessons .done b{background:var(--blue);color:#fff;font-size:0}.lessons .done b::before{content:"";width:18px;height:14px;background:var(--gold);clip-path:polygon(0 45%,22% 45%,38% 68%,82% 0,100% 14%,40% 100%)}
+.study{display:grid;gap:28px 40px}@media(min-width:1020px){.study{grid-template-columns:1fr 370px}}.study .lessons a{padding:9px 10px;grid-template-columns:34px 1fr auto;gap:0 12px}.study .lessons b{width:32px;height:32px;font-size:.95rem;border-radius:8px}.study .lessons strong{font-size:1rem;font-weight:500}.study .lessons i{font-size:.9rem}.study .lessons [aria-current]{background:var(--pale)}.study .lessons [aria-current] strong{font-weight:600}.study .lessons .done b{font-size:0}
+video.lesson{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);background:var(--night);display:block}
+.lessonband{padding-block:clamp(24px,3vw,44px) clamp(48px,6vw,80px)}.ltitle{font-size:clamp(2rem,4vw,3.2rem)}
+.promptbox{border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,2.6vw,30px)}.promptbox+.promptbox{margin-top:22px}.promptbox pre{margin:14px 0 20px;font:400 1rem/1.6 Figtree,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;max-width:90ch}
+.goldband .btn.line{color:var(--ink)}

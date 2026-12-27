@@ -1,0 +1,163 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.682
+Lesson nine. By now you’ve got a good set of prompts.
+
+00:00:03.682 --> 00:00:08.161
+But if you paste seven prompts every month, you’ve just made yourself a new
+
+00:00:08.161 --> 00:00:09.104
+manual process.
+
+00:00:09.397 --> 00:00:12.553
+So let’s turn the routine into something you can reuse.
+
+00:00:13.328 --> 00:00:15.867
+These are the steps we’ve done so far.
+
+00:00:15.867 --> 00:00:18.536
+Check the file. Calculate the variances.
+
+00:00:18.536 --> 00:00:20.815
+Split the revenue. Test the notes.
+
+00:00:21.215 --> 00:00:24.206
+Then commentary, KPIs, and the board page.
+
+00:00:24.206 --> 00:00:29.494
+Same order, every month. That’s exactly the kind of work you can write down
+
+00:00:29.494 --> 00:00:29.911
+once.
+
+00:00:30.808 --> 00:00:33.677
+And you don’t have to write them from scratch.
+
+00:00:33.677 --> 00:00:38.318
+Describe what you do, and ask Claude to turn it into standing instructions.
+
+00:00:38.318 --> 00:00:40.638
+Notice what we insist on. The inputs.
+
+00:00:40.638 --> 00:00:44.424
+The materiality rule. The places where it must stop and wait.
+
+00:00:44.424 --> 00:00:46.073
+And what it must never do.
+
+00:00:46.450 --> 00:00:51.199
+That stop part matters. You don’t want one long run where a mistake in step one
+
+00:00:51.199 --> 00:00:52.802
+ends up on the board page.
+
+00:00:53.653 --> 00:00:58.159
+Claude came back with four stops. The first is right after the tie-out.
+
+00:00:58.159 --> 00:01:00.913
+If the file’s broken, nothing else happens.
+
+00:01:01.174 --> 00:01:03.445
+The second is after it tests the notes.
+
+00:01:03.445 --> 00:01:07.874
+It gives you a list of questions for the budget owners, and it waits for your
+
+00:01:07.874 --> 00:01:08.385
+answers.
+
+00:01:08.766 --> 00:01:12.941
+Then again after the commentary, and once more before the board page.
+
+00:01:13.370 --> 00:01:16.608
+And there’s the never list. Never invent a cause.
+
+00:01:16.608 --> 00:01:19.847
+Never force a tie. Never send anything to anyone.
+
+00:01:19.847 --> 00:01:23.409
+Keep that list. It’s worth more than the clever parts.
+
+00:01:24.319 --> 00:01:29.592
+Now, this is a lovely example of why you read the answer to the end.
+
+00:01:29.592 --> 00:01:35.554
+Our materiality rule was 5,000, or five percent of the budget line, whichever
+
+00:01:35.554 --> 00:01:39.452
+is larger. On subscription revenue, that’s 13,860.
+
+00:01:39.734 --> 00:01:42.417
+And the miss was 8,410.
+
+00:01:42.679 --> 00:01:46.475
+So our own rule would’ve skipped the most important story of the month.
+
+00:01:46.849 --> 00:01:50.710
+Claude spotted that, and made the split run every month anyway.
+
+00:01:50.710 --> 00:01:55.296
+A threshold on the total can hide big movements that cancel out underneath.
+
+00:01:55.296 --> 00:01:58.856
+So check your rule against a month you already understand.
+
+00:01:59.679 --> 00:02:01.997
+Where do you keep these instructions?
+
+00:02:01.997 --> 00:02:06.817
+The simplest place is the project. It works on every plan, and it’s right when
+
+00:02:06.817 --> 00:02:08.953
+the routine belongs to one client.
+
+00:02:09.376 --> 00:02:12.647
+If several clients share the routine, make it a skill.
+
+00:02:12.647 --> 00:02:17.167
+That’s a saved set of instructions that Claude picks up when the task fits.
+
+00:02:17.511 --> 00:02:20.252
+And on paid plans, you can schedule a task.
+
+00:02:20.252 --> 00:02:24.926
+That’s handy for a reminder, or a first check that the files have arrived.
+
+00:02:24.926 --> 00:02:28.789
+But keep a person in front of anything that goes to a client.
+
+00:02:29.708 --> 00:02:33.939
+Before you use it live, test it. Take a month you’ve already reported, so you
+
+00:02:33.939 --> 00:02:34.916
+know the answers.
+
+00:02:35.347 --> 00:02:37.316
+Run the routine from start to finish.
+
+00:02:37.680 --> 00:02:41.914
+Then compare. Wherever Claude’s version differs from yours, there’s probably
+
+00:02:41.914 --> 00:02:44.553
+something you know that isn’t written down yet.
+
+00:02:44.823 --> 00:02:47.367
+So fix the instruction, not just the answer.
+
+00:02:47.367 --> 00:02:51.495
+Do that for two or three months, and you’ll have something really solid.
+
+00:02:52.275 --> 00:02:54.055
+So, write the routine once.
+
+00:02:54.456 --> 00:02:55.726
+Build in the stops.
+
+00:02:56.068 --> 00:02:57.796
+And test it on a month you know.
+
+00:02:58.165 --> 00:03:01.678
+Your turn. Do this one with your real steps, not Lumora’s.
+
+00:03:01.678 --> 00:03:05.192
+One lesson left, and it’s the one that protects your name.

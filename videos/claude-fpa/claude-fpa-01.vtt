@@ -1,0 +1,199 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.406
+Welcome. This is Claude for FP&A, and in this first lesson we’re going to get
+
+00:00:05.406 --> 00:00:06.727
+you set up properly.
+
+00:00:07.012 --> 00:00:12.305
+Here’s what usually happens. Somebody uploads a P&L, types “analyse this”, gets
+
+00:00:12.305 --> 00:00:16.142
+a page of confident text, and never really uses it again.
+
+00:00:16.142 --> 00:00:18.392
+We’re going to do it differently.
+
+00:00:19.140 --> 00:00:22.421
+You’ll work with one company the whole way through.
+
+00:00:22.421 --> 00:00:27.471
+It’s called Lumora Software. It’s made up, so nobody’s data is at risk, but the
+
+00:00:27.471 --> 00:00:30.248
+problems are the ones you see in real life.
+
+00:00:30.571 --> 00:00:34.891
+In November, revenue came in at 299,790 dollars.
+
+00:00:34.891 --> 00:00:38.506
+That’s only half a percent under budget.
+
+00:00:38.506 --> 00:00:40.622
+Looks fine, doesn’t it?
+
+00:00:40.945 --> 00:00:45.741
+But the loss was 64,770, against a budgeted loss of 30,500.
+
+00:00:45.741 --> 00:00:51.976
+More than double. By the end of this course you’ll know why it happened, what
+
+00:00:51.976 --> 00:00:56.612
+comes next, and how to explain it to a board on one page.
+
+00:00:57.420 --> 00:00:59.528
+So what is Claude actually good at?
+
+00:00:59.528 --> 00:01:03.745
+It can read a whole workbook, and it can build formulas and check them.
+
+00:01:04.022 --> 00:01:08.549
+It’s also very good at holding a story up against the numbers and telling you
+
+00:01:08.549 --> 00:01:12.205
+where the two don’t match. And it writes a decent first draft.
+
+00:01:12.617 --> 00:01:16.295
+What it can’t do is know something that isn’t in front of it.
+
+00:01:16.295 --> 00:01:20.982
+It doesn’t know what the sales director told you over coffee, or which version
+
+00:01:20.982 --> 00:01:23.355
+of net retention your investors expect.
+
+00:01:23.656 --> 00:01:27.577
+And it can be wrong. So the judgement, and the sign-off, stay with you.
+
+00:01:27.577 --> 00:01:29.810
+We’ll come back to that in every lesson.
+
+00:01:30.745 --> 00:01:33.530
+Now, privacy. Please don’t skip this bit.
+
+00:01:33.856 --> 00:01:38.711
+First, read your client agreement. Some clients allow AI tools, some don’t, and
+
+00:01:38.711 --> 00:01:40.107
+some want to be asked.
+
+00:01:40.375 --> 00:01:42.699
+Second, look at your privacy settings.
+
+00:01:42.699 --> 00:01:47.348
+On a personal Claude plan there’s a model improvement setting, and it decides
+
+00:01:47.348 --> 00:01:50.030
+whether your chats can be used for training.
+
+00:01:50.030 --> 00:01:54.381
+On a company account, ask the person who manages it what your terms say.
+
+00:01:54.695 --> 00:01:57.947
+And third, remove anything the task doesn’t need.
+
+00:01:57.947 --> 00:02:02.891
+Variance analysis works perfectly well without people’s names and salaries.
+
+00:02:03.650 --> 00:02:06.755
+In Claude, open Projects and create a new one.
+
+00:02:06.755 --> 00:02:10.720
+Keep one project for each client, so nothing gets mixed up.
+
+00:02:11.121 --> 00:02:16.014
+Then set the project instructions. This is where you write down what you’d tell
+
+00:02:16.014 --> 00:02:18.339
+a new analyst on their first morning.
+
+00:02:18.339 --> 00:02:20.786
+Who the client is. What the signs mean.
+
+00:02:20.786 --> 00:02:24.946
+Who reads the reports. And my favourite line: say “not in the file”
+
+00:02:24.946 --> 00:02:29.534
+when you do not know. It gives Claude permission to admit a gap instead of
+
+00:02:29.534 --> 00:02:30.268
+filling it.
+
+00:02:30.631 --> 00:02:33.021
+Then add the files you use every month.
+
+00:02:33.021 --> 00:02:37.143
+From now on, every chat in that project starts with this background.
+
+00:02:37.958 --> 00:02:41.073
+Here’s the first thing to ask. Don’t analyse yet.
+
+00:02:41.073 --> 00:02:45.808
+Just tell me what you see, check that it ties, and tell me what to clear up
+
+00:02:45.808 --> 00:02:48.924
+first. It’s exactly what you’d ask a new analyst.
+
+00:02:49.193 --> 00:02:51.984
+And this is what Claude really answered.
+
+00:02:51.984 --> 00:02:56.545
+The totals add up. Revenue on the P&L agrees with the Plans sheet.
+
+00:02:56.545 --> 00:03:00.017
+The payroll in the cash sheet agrees with the P&L.
+
+00:03:00.306 --> 00:03:05.391
+It even noticed that closing recurring revenue is a bit higher than revenue for
+
+00:03:05.391 --> 00:03:09.968
+the month, and explained why. One is a month-end figure, the other’s an
+
+00:03:09.968 --> 00:03:10.540
+average.
+
+00:03:11.362 --> 00:03:15.130
+Then came this list, and honestly, this is the valuable part.
+
+00:03:15.495 --> 00:03:22.102
+Two budget owners gave an explanation that doesn’t cover the whole overspend.
+
+00:03:22.102 --> 00:03:26.338
+Marketing is 4,900 short. Hosting is 3,600 short.
+
+00:03:26.628 --> 00:03:30.958
+The head of sales says the miss is down to discounting.
+
+00:03:30.958 --> 00:03:35.365
+The numbers say price explains 230 dollars out of 8,410.
+
+00:03:35.365 --> 00:03:38.381
+We’ll take that apart in lesson three.
+
+00:03:38.750 --> 00:03:44.080
+And look at number four. The cash sheet expects 88,000 from enterprise
+
+00:03:44.080 --> 00:03:47.534
+customers, but the Plans sheet shows 102,600.
+
+00:03:47.534 --> 00:03:52.415
+That’s a question you want on day one, not in the board meeting.
+
+00:03:53.255 --> 00:03:56.377
+Let’s wrap up. Privacy comes first, every time.
+
+00:03:56.789 --> 00:04:00.182
+Give each client their own project, with clear instructions.
+
+00:04:00.499 --> 00:04:03.077
+And always ask what ties before you ask why.
+
+00:04:03.362 --> 00:04:07.629
+Now it’s your turn. The file and the prompts are on the lesson page.
+
+00:04:07.629 --> 00:04:11.526
+Your answer won’t match mine word for word, and that’s normal.
+
+00:04:11.526 --> 00:04:15.113
+Check that it finds the same gaps. See you in lesson two.

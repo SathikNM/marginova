@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.394
+Lesson four. We know what happened in November.
+
+00:00:03.394 --> 00:00:04.842
+Now, what happens next?
+
+00:00:05.238 --> 00:00:08.858
+We’ll get Claude to build a proper forecast in Excel.
+
+00:00:08.858 --> 00:00:11.809
+Live formulas, three scenarios, one switch.
+
+00:00:12.640 --> 00:00:14.987
+Quick reminder of why we use drivers.
+
+00:00:14.987 --> 00:00:19.805
+You can take last year and add eight percent, and it’ll take you two minutes.
+
+00:00:19.805 --> 00:00:22.461
+But when it goes wrong, you can’t say why.
+
+00:00:22.840 --> 00:00:25.311
+With drivers, you forecast the causes.
+
+00:00:25.311 --> 00:00:30.127
+Customers in, customers out, the price they pay, and the costs that follow.
+
+00:00:30.127 --> 00:00:34.880
+When the forecast misses, you know exactly which assumption to talk about.
+
+00:00:35.732 --> 00:00:40.014
+This prompt is longer, because we’re setting the rules of the model.
+
+00:00:40.014 --> 00:00:44.234
+One sheet holds every assumption. No typed numbers in the forecast.
+
+00:00:44.234 --> 00:00:49.199
+Three scenarios, one switch. And the scenarios may only change three things, so
+
+00:00:49.199 --> 00:00:51.930
+we can explain the difference between them.
+
+00:00:52.244 --> 00:00:54.744
+The most important line is near the end.
+
+00:00:54.744 --> 00:00:59.624
+Before you build, list the assumptions you had to make because the file doesn’t
+
+00:00:59.624 --> 00:01:02.308
+give them. That’s where forecasts go wrong.
+
+00:01:02.308 --> 00:01:05.601
+Not in the formulas. In the guesses nobody mentioned.
+
+00:01:05.968 --> 00:01:11.055
+One practical point. To make Excel files, Claude needs file creation switched
+
+00:01:11.055 --> 00:01:14.447
+on. You’ll find it in settings, under capabilities.
+
+00:01:15.274 --> 00:01:18.299
+And here they are. Claude listed ten assumptions.
+
+00:01:18.299 --> 00:01:20.962
+These are five of them, each with a reason.
+
+00:01:21.391 --> 00:01:25.819
+53 new customers a month, because that’s the average of the last three.
+
+00:01:25.819 --> 00:01:26.619
+Fair enough.
+
+00:01:26.998 --> 00:01:30.739
+Then the mix of new customers. Only one percent Enterprise.
+
+00:01:30.739 --> 00:01:33.483
+Remember that one, we’re coming back to it.
+
+00:01:33.868 --> 00:01:39.245
+And look at the engineer. It used 4,500 a month, and then said, that looks low
+
+00:01:39.245 --> 00:01:42.035
+for an engineer. It’s right to doubt it.
+
+00:01:42.035 --> 00:01:45.507
+You’d get the real salary before anyone sees this.
+
+00:01:46.437 --> 00:01:52.571
+Here’s the result. The red line is the 250,000 minimum Lumora agreed with its
+
+00:01:52.571 --> 00:01:53.043
+bank.
+
+00:01:53.337 --> 00:01:56.228
+In the base case, cash falls below it in April.
+
+00:01:56.608 --> 00:02:00.009
+In the downside, March. And even in the upside, June.
+
+00:02:00.009 --> 00:02:04.732
+So this isn’t a question of if. It’s a question of when, and that’s a very
+
+00:02:04.732 --> 00:02:07.188
+different conversation with a founder.
+
+00:02:08.018 --> 00:02:13.097
+Now back to that one percent. Claude tested its own guess, and told us it’s the
+
+00:02:13.097 --> 00:02:17.923
+one that matters most. If new customers looked like today’s customers, cash
+
+00:02:17.923 --> 00:02:20.082
+would never go below the minimum.
+
+00:02:20.359 --> 00:02:22.842
+And then it asked the right question.
+
+00:02:22.842 --> 00:02:27.548
+How many of the customers you’ve won since September are on Enterprise?
+
+00:02:27.548 --> 00:02:31.731
+At one percent, the date is April. At three percent, it’s June.
+
+00:02:31.731 --> 00:02:36.241
+One quick question to the sales team moves the answer by two months.
+
+00:02:37.130 --> 00:02:41.642
+We told Claude to treat EBITDA and cash as equal for now.
+
+00:02:41.642 --> 00:02:45.300
+It did, and then it warned us what that hides.
+
+00:02:45.300 --> 00:02:49.890
+There’s 74,500 of payments coming that never touch EBITDA.
+
+00:02:50.177 --> 00:02:54.717
+Put those in alone, and all three scenarios reach the minimum in February.
+
+00:02:55.134 --> 00:02:59.229
+But customers also owe Lumora 261,000, and that helps.
+
+00:02:59.229 --> 00:03:04.367
+So you need both sides, and that’s what we’ll build in lesson seven.
+
+00:03:04.694 --> 00:03:08.318
+Before you use a model like this, spend five minutes on it.
+
+00:03:08.318 --> 00:03:11.581
+Flip the switch. Follow one line all the way through.
+
+00:03:11.581 --> 00:03:13.937
+Compare the first month with November.
+
+00:03:13.937 --> 00:03:17.199
+And look for typed numbers where a formula should be.
+
+00:03:18.116 --> 00:03:20.268
+So. Set the rules before the build.
+
+00:03:20.684 --> 00:03:22.368
+Make Claude list its guesses.
+
+00:03:22.707 --> 00:03:24.782
+And find the one that moves the answer.
+
+00:03:25.210 --> 00:03:28.091
+Claude’s actual file is on the lesson page.
+
+00:03:28.091 --> 00:03:31.954
+Open it, change the customer mix, and watch the date move.
+
+00:03:31.954 --> 00:03:36.145
+Next time, we go looking for mistakes in somebody else’s model.
