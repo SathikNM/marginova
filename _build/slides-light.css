@@ -1,0 +1,9 @@
+/* light look for the FP&A courses, loaded after slides.css */
+#s.blue{background:#E9EFFD;color:#0E1B3D}#s.blue .sub{color:#46527A}.kick{color:#2158D9}#s.blue .cover path[fill="#fff"]{fill:#2158D9}#s.blue .cover path[fill="#A9C2FA"]{fill:#6E97F2}#s.scr{background:#E9EFFD}
+.card.night,.tile.night{background:#C9D9FD;color:#0E1B3D}.tile.night b{color:#1A47B3}.tile.night span{color:#46527A}.tile b,.sums .res,.who,.xl .bar b,.xl .tab{color:#2158D9}
+.you{background:#E9EFFD;color:#0E1B3D}.you .who{color:#2158D9}.you .who i{color:#0E1B3D;background:#C9D9FD}
+.xl .hd td{background:#C9D9FD;color:#0E1B3D}thead th,.ans th{border-color:#2158D9}.tickd li{border-color:#2158D9}
+.top{background:#C9D9FD;color:#0E1B3D}.top i{background:#fff}.top span{background:#fff;color:#1A47B3}.win{box-shadow:0 0 0 2px #C9D9FD,0 18px 50px #2158D91f}
+.chart rect[fill="#12398F"]{fill:#2158D9}.chart path[stroke="#12398F"],.chart circle[stroke="#12398F"]{stroke:#2158D9}
+.chip,.box .send{background:#2158D9}
+.flow4{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}.flow4>div{background:#E9EFFD;border-top:12px solid #2158D9;border-radius:6px 6px 18px 18px;padding:38px 32px;min-height:460px}.flow4 b{display:block;font-size:52px;line-height:1.15;font-weight:600}.flow4 span{display:block;font-size:40px;line-height:1.38;margin-top:20px;color:#46527A}

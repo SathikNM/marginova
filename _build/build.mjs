@@ -7,6 +7,7 @@ import { checklists, glossary } from './resources.mjs';
 import { agents, readiness, prompts, projects } from './ai.mjs';
 import { course, lessons } from './course-claude.mjs';
 import { starters, paths, cases } from './learn.mjs';
+import { recorded } from './recorded/index.mjs';
 
 const root = new URL('../', import.meta.url);
 const win = {}; new Function('window', readFileSync(new URL('assets/js/config.js', root), 'utf8'))(win);
@@ -18,7 +19,7 @@ const f = (n, d = 0) => (n < 0 ? '−' : '') + Math.abs(n).toLocaleString('en-US
 const sg = (n, d = 0) => (n > 0 ? '+' : '') + f(n, d);
 
 const nav = [['agents.html', 'AI agents'], ['reports.html', 'Reports']];
-const learning = [['courses.html', 'All courses'], ['course-claude-fpa.html', 'Claude for FP&amp;A'], ['paths.html', 'Learning paths'], ['projects.html', 'Practice projects'], ['challenge.html', 'Company challenge'], ['training.html', 'Team training']];
+const learning = [['courses.html', 'All courses'], ['course-claude-fpa.html', 'Claude for FP&amp;A'], ['courses.html#recorded', 'FP&amp;A series'], ['paths.html', 'Learning paths'], ['projects.html', 'Practice projects'], ['challenge.html', 'Company challenge'], ['training.html', 'Team training']];
 const library = [['insights.html', 'Articles'], ['videos.html', 'Videos'], ['checklists.html', 'Checklists'], ['agents.html', 'AI agents'], ['ai-prompts.html', 'AI prompts'], ['ai-check.html', 'AI readiness check'], ['checkup.html', 'Profit check-up'], ['tools.html', 'Calculators'], ['challenge.html', 'Company challenge'], ['glossary.html', 'Glossary']];
 const inLibrary = ['resources.html', 'insights.html', 'tools.html'];
 const cta = (h, p, sample = true) => `<section class="band on-blue close"><div class="in"><div><h2>${h}</h2><p class="lead" style="margin-top:16px">${p}</p></div><div class="btns"><a class="btn" href="contact.html">Talk to us</a>${sample ? '<a class="btn line" href="reports.html">See sample reports</a>' : ''}</div></div></section>`;
@@ -152,13 +153,21 @@ const ccard = c => `<a class="ccard" href="${sfile(c)}" data-cat="${c.cat}" data
 const caseCard = k => `<a class="ccard" href="projects.html#${k.id}"><figure>${visuals[k.vis]()}</figure><div>${chips([k.cat, 'Practice project'])}<h3>${k.name}</h3><p>${k.brief}</p><b>Open project</b></div></a>`;
 const feature = `<div class="feature"><figure>${visuals.agent()}</figure><div>${chips(['AI in finance', 'Recorded course', 'Free'])}<h3>${cname}</h3><p>Follow one made-up company from a confusing loss to a page its board can act on. You see the work done on screen, with real answers from Claude.</p><ul class="facts"><li><b>${lessons.length}</b> lessons</li><li><b>${total}</b> minutes</li><li><b>${course.files.length}</b> working files</li></ul><div class="btns"><a class="btn" href="${course.id}.html">See the course</a><a class="btn line" href="${lfile(lessons[0])}">Start lesson 1</a></div></div></div>`;
 
+// recorded FP&A courses (recorded/index.mjs)
+const rtimes = JSON.parse(readFileSync(new URL('recorded/times.json', import.meta.url), 'utf8'));
+const rfile = (c, l) => `${c.id}-${l.id}.html`, rmedia = (c, l) => `videos/${c.id}/${c.id}-${String(l.id).padStart(2, '0')}`, rmins = c => Math.round(c.lessons.reduce((a, l) => a + rtimes[c.id][l.id], 0) / 60);
+const rdown = (c, f) => { const u = `downloads/${c.id}/${f}`; if (!existsSync(new URL(u, root))) throw new Error('Missing course file: ' + u); return u; };
+const rplayer = (c, l) => `<video class="lesson" controls preload="none" playsinline width="1920" height="1080" poster="${rmedia(c, l)}.jpg" aria-label="Lesson ${l.id}: ${l.name}" data-lesson="${l.id}"><source src="${rmedia(c, l)}.mp4" type="video/mp4"><track kind="captions" src="${rmedia(c, l)}.vtt" srclang="en" label="English"></video>`;
+const rlist = (c, now) => `<ol class="lessons" data-course="${c.id}">${c.lessons.map(l => `<li data-l="${l.id}"><a href="${rfile(c, l)}"${l.id === now ? ' aria-current="page"' : ''}><b>${l.id}</b><span><strong>${l.name}</strong>${now ? '' : `<span class="more-line">${l.line}</span>`}</span><i>${clock(rtimes[c.id][l.id])}</i></a></li>`).join('')}</ol>`;
+const rcard = c => `<a class="ccard" href="${c.id}.html"><figure>${visuals[c.vis]()}</figure><div>${chips([c.cat, c.level])}<h3>${esc(c.name)}</h3><p>${c.line}</p><small>Free, ${c.lessons.length} recorded lessons, ${rmins(c)} minutes</small><b>Open course</b></div></a>`;
+
 /* ---------- home ---------- */
 page('index.html', 'Marginova | Finance courses you learn by doing', 'Learn finance with free courses, Excel files, practice projects and AI agents. Marginova also prepares reports, budgets and financial models for companies.', `
 <section class="on-blue"><div class="band hero"><div class="in">
 <div class="say"><h1>Light up your margins.</h1><p class="lead">Learn finance by doing the work, with courses, Excel files and AI agents. Or have us prepare the reports, budgets and models for your company.</p>
 <div class="btns"><a class="btn" href="courses.html">Explore courses</a><a class="btn line" href="services.html">Services for companies</a></div></div>
 <div>${heroBridge()}</div></div></div>
-<div class="asks"><ul class="in counts">${[[starters.length + 1, 'free finance courses'], [live.list.length, 'free AI agents'], [cases.length, 'practice projects'], [terms, 'finance terms explained']].map(x => `<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ul></div></section>
+<div class="asks"><ul class="in counts">${[[starters.length + 1 + recorded.length, 'free finance courses'], [live.list.length, 'free AI agents'], [cases.length, 'practice projects'], [terms, 'finance terms explained']].map(x => `<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ul></div></section>
 <section class="band"><div class="in"><div class="headrow"><h2>Start with our recorded course</h2><p class="lead">Use Claude for real finance work, and learn to check what it gives you.</p></div>${feature}</div></section>
 <section class="band pale"><div class="in"><div class="headrow"><h2>Starter courses</h2><p class="lead">Short courses on one skill each. Read or watch, open a file, compare with an agent, then prove it.</p></div><div class="cgrid">${['monthly-report', 'pricing-margin', 'variance-analysis', 'cash-forecasting', 'financial-modelling', 'checking-ai'].map(id => ccard(starters.find(c => c.id === id))).join('')}</div><div class="btns mid"><a class="btn line" href="courses.html">See all ${starters.length + 1} courses</a></div></div></section>
 <section class="band"><div class="in"><div class="headrow"><h2>Not sure where to begin?</h2><p class="lead">Choose the role you have, or the one you want. Each path puts six steps in order.</p></div><div class="roles">${paths.map(p => `<a href="paths.html#${p.id}"><h3>${p.name}</h3><p>${p.line}</p><b>See the path</b></a>`).join('')}</div></div></section>
@@ -270,11 +279,33 @@ lessons.forEach((l, i) => {
 });
 writeFileSync(new URL('downloads/claude-fpa/claude-fpa-prompts.txt', root), `Claude for FP&A: every prompt from the course\nMarginova\n\n${lessons.map(l => `LESSON ${l.id}: ${l.name.toUpperCase()}\n\n${l.prompts.map(([n, t]) => `--- ${n} ---\n${t}`).join('\n\n')}`).join('\n\n\n')}\n`);
 
+/* ---------- recorded FP&A courses ---------- */
+recorded.forEach((c, n) => {
+  const name = esc(c.name), after = recorded[n + 1], files = c.files.map(([a, f, d]) => `<li><h3><a href="${rdown(c, f)}" download>${a}</a></h3><p>${d}.</p></li>`).join('');
+  page(`${c.id}.html`, `${name} course | Marginova`, esc(c.line), `
+<section class="band on-blue"><div class="in split vid"><div>${rplayer(c, c.lessons[0])}</div><div><p class="links crumbs"><a href="courses.html">Courses</a></p>${chips([c.cat, c.level, 'Free'])}<h1>${name}</h1><p class="lead" style="margin-top:18px">${c.line}</p><div class="btns"><a class="btn" data-resume href="${rfile(c, c.lessons[0])}">Start lesson 1</a><a class="btn line" href="#files">Get the files</a></div></div></div></section>
+<section class="band"><div class="in"><div class="headrow"><h2>${c.lessons.length} lessons, ${rmins(c)} minutes</h2><p class="lead">${c.story}</p></div>${rlist(c)}<p class="lead" data-progress role="status" style="margin-top:22px"></p></div></section>
+<section class="band pale"><div class="in split even top-al"><div><h2>What you finish with</h2><p class="lead" style="margin-top:18px">${c.fit}</p></div>${ticks(c.finish)}</div></section>
+<section class="band" id="files"><div class="in split even top-al"><div><h2>Course files</h2><p class="lead" style="margin-top:18px">Download them once and work along with the videos.</p></div><ul class="rows">${files}</ul></div></section>
+<section class="band pale"><div class="in split even top-al"><div><h2>Final project</h2><p class="lead" style="margin-top:18px">${c.project}</p></div>${faq([['Do I need Excel?', c.excel || 'Excel works, and so does LibreOffice, which is free. We recorded the lessons in LibreOffice, so its menus look a little different. The formulas are the same.'], ['Who is speaking?', 'The narration is a computer-generated voice reading our script. Every lesson has captions and a full transcript.'], ['Is the company real?', c.real || 'No. We made it up, so you can practise without anyone’s private data.']])}</div></section>
+${after ? `<section class="band"><div class="in"><div class="headrow"><h2>Take this one next</h2></div><div class="cgrid">${rcard(after)}</div></div></section>` : ''}
+${cta('Would you like this done for your company?', 'Send us the question your own report does not answer.')}`, 'courses.html', ['course.js']);
+  c.lessons.forEach((l, i) => {
+    const next = c.lessons[i + 1], prev = c.lessons[i - 1];
+    page(rfile(c, l), `Lesson ${l.id}: ${esc(l.name)} | ${name}`, esc(l.line), `
+<section class="band lessonband"><div class="in"><p class="links" style="margin:0 0 6px"><a href="courses.html">Courses</a><a href="${c.id}.html">${name}</a></p><h1 class="ltitle">${esc(l.name)}</h1><p class="lead" style="margin:12px 0 26px">${l.line}</p>
+<div class="study"><div>${rplayer(c, l)}<div class="btns" style="margin-top:18px"><button class="btn line" type="button" data-done="${l.id}" aria-pressed="false">Mark as done</button>${next ? `<a class="btn" href="${rfile(c, next)}">Next: lesson ${next.id}</a>` : `<a class="btn" href="${c.id}.html">Back to the course</a>`}${prev ? `<a class="btn line" href="${rfile(c, prev)}">Previous</a>` : ''}</div></div><nav aria-label="Lessons">${rlist(c, l.id)}</nav></div></div></section>
+<section class="band pale"><div class="in split even top-al"><div><h2>Try it yourself</h2><p class="lead" style="margin:18px 0 22px">${l.task}</p><ul class="ticks">${c.files.map(f => `<li><a href="${rdown(c, f[1])}" download>${f[0]}</a></li>`).join('')}</ul></div><div>${exercise({ name: 'Check yourself', skill: 'One question from this lesson.', q: l.q.q, answer: l.q.answer, why: l.q.why }, l.id)}</div></div></section>
+<section class="band"><div class="in"><div class="faq"><details><summary>Read the transcript</summary>${l.slides.map(s => `<p>${s.beats.map(esc).join(' ')}</p>`).join('')}</details></div></div></section>`, 'courses.html', ['course.js']);
+  });
+});
+
 /* ---------- courses ---------- */
 const cats = [...new Set(starters.map(c => c.cat))];
 page('courses.html', 'Finance courses | Marginova', 'Free finance courses: Claude for FP&amp;A, reading a monthly report, pricing, variance analysis, cash forecasting, budgeting, financial modelling and checking AI.', `
 <section class="band on-blue"><div class="in split even"><div><h1>Learn finance with a report in front of you</h1><p class="lead" style="margin-top:22px">Our courses use the same kind of reports that companies use. You read one, take it apart, and then build your own.</p><div class="btns"><a class="btn" href="#practice">Browse the courses</a><a class="btn line" href="paths.html">Find your path</a></div></div><figure>${lesson()}</figure></div></section>
-<section class="band" id="claude-for-fpa"><div class="in"><div class="headrow"><h2>Recorded course</h2></div>${feature}</div></section>
+<section class="band" id="claude-for-fpa"><div class="in"><div class="headrow"><h2>Recorded courses</h2><p class="lead">Watch the work done on screen, then do it yourself in the same file.</p></div>${feature}</div></section>
+${recorded.length ? `<section class="band pale" id="recorded"><div class="in"><div class="headrow"><h2>The FP&amp;A series</h2><p class="lead">Take them in order. Each course ends with a file you can show an employer.</p></div><div class="cgrid">${recorded.map(rcard).join('')}</div></div></section>` : ''}
 ${classes.length ? `<section class="band pale"><div class="in"><h2 style="margin-bottom:28px">Live courses</h2><ul class="rows">${classes.map(c => `<li><h3>${c.name}</h3><p>${[c.when, c.where, c.price].filter(Boolean).join(', ')}<br>${c.text}</p></li>`).join('')}</ul></div></section>` : ''}
 <section class="band pale" id="practice"><div class="in"><div class="headrow"><h2>Starter courses</h2><p class="lead">One skill each. Your browser remembers the steps you finish.</p></div><div class="ideas libchips pick" role="group" aria-label="Filter by topic"><button type="button" data-pick="" aria-pressed="true">All topics</button>${cats.map(c => `<button type="button" data-pick="${c}" aria-pressed="false">${c}</button>`).join('')}</div><p class="sr" role="status" id="pick-say"></p><div class="cgrid">${starters.map(ccard).join('')}</div></div></section>
 <section class="band"><div class="in"><div class="headrow"><h2>Then practise on a whole problem</h2><p class="lead">Each project gives you a brief and a file, and shows our answer when you are ready to compare.</p></div><div class="cgrid">${cases.slice(0, 3).map(caseCard).join('')}</div><div class="btns mid"><a class="btn line" href="projects.html">See all ${cases.length} projects</a></div></div></section>
@@ -493,6 +524,7 @@ const ask = [
   ['Training', 'Do you train company teams?', 'Yes. We build a session around the report your team already uses. You see the scope and the fee in writing first.', 'training.html'],
   ['Course', 'Claude for FP&A', course.line, `${course.id}.html`],
   ...lessons.map(l => ['Lesson', l.name, l.line, lfile(l)]),
+  ...recorded.flatMap(c => [['Course', c.name, c.line, `${c.id}.html`], ...c.lessons.map(l => ['Lesson', l.name, l.line, rfile(c, l)])]),
   ['Tool', 'Calculate a price, cash runway, break-even or profit bridge', 'Four calculators that run in your browser.', 'tools.html']
 ];
 writeFileSync(new URL('assets/js/ask-index.js', root), `window.MNV_INDEX=${JSON.stringify(ask)};\n`);

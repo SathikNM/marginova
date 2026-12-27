@@ -1,14 +1,17 @@
 # Records the spreadsheet work shown in the lessons, by driving LibreOffice Calc on a virtual screen.
-# Needs: libreoffice with python3-uno and libreoffice-gtk3, xvfb, openbox, xdotool, ffmpeg
+# Needs: libreoffice with python3-uno and libreoffice-gtk3, xvfb, openbox, xdotool, and the Python packages python-xlib and pillow
 # Run: python3 course-screens.py OUTDIR FILEDIR [scene keys]     after render-course.mjs script OUTDIR
 import sys, os, json, time, shutil, subprocess, uno
+from PIL import Image
+from Xlib import X as X11
+from Xlib.display import Display
 from com.sun.star.beans import PropertyValue
 out, files, only = sys.argv[1], sys.argv[2], sys.argv[3:]
 W, H, TOP, LEFT, N = 1800, 884, 86, 37, os.environ.get('SCREEN', '7'); PORT = 2000 + int(N)
 os.environ.update(DISPLAY=f':{N}', SAL_USE_VCLPLUGIN='gtk3', GTK_THEME='Adwaita')
 quiet = dict(stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 work = f'{out}/screens'; box = f'/tmp/lumora{N}'; os.makedirs(work, exist_ok=True); shutil.rmtree(box, ignore_errors=True); os.makedirs(box)
-run = lambda *a: subprocess.run(a, check=False, **quiet)
+run = lambda *a: subprocess.run(['timeout', '8', *a], check=False, **quiet)
 procs = [subprocess.Popen(['Xvfb', f':{N}', '-screen', '0', '1920x1000x24'], **quiet)]; time.sleep(1)
 open(f'{box}/openbox.xml', 'w').write('<openbox_config xmlns="http://openbox.org/3.4/rc"><applications><application class="*"><decor>no</decor></application></applications></openbox_config>')
 procs.append(subprocess.Popen(['openbox', '--config-file', f'{box}/openbox.xml'], **quiet))
@@ -33,14 +36,18 @@ class Scene:
         sheet, cell, s.zoom = d['start']
         for x in s.doc.Sheets.ElementNames: s.ct.setActiveSheet(s.doc.Sheets.getByName(x)); s.ct.setPropertyValue('ZoomType', 3); s.ct.setPropertyValue('ZoomValue', s.zoom)
         s.ct.setActiveSheet(s.doc.Sheets.getByName(sheet)); s.go(cell); run('xdotool', 'mousemove', '1900', '990'); time.sleep(.3)
-        run('xdotool', 'search', '--name', d['file'], 'windowactivate', '--sync'); time.sleep(1.2); s.shot(0, 0)
-        for b, op, arg in d['acts']: getattr(s, 'a_' + op)(b, arg)
+        run('xdotool', 'search', '--name', d['file'], 'windowactivate'); time.sleep(1.2); s.mute = True
+        for b, op, arg in [a for a in d['acts'] if a[0] < 0]: getattr(s, 'a_' + op)(b, arg)  # done before the scene starts, not shown
+        s.points = []; s.mute = False; s.shot(0, 0)
+        for b, op, arg in [a for a in d['acts'] if a[0] >= 0]: getattr(s, 'a_' + op)(b, arg)
         json.dump({'frames': s.frames, 'points': s.points}, open(f'{work}/{s.key}.json', 'w')); s.doc.close(True); time.sleep(.4)
     def do(s, c, *p): disp.executeDispatch(s.ct.Frame, '.uno:' + c, '', 0, p)
     def go(s, r): s.do('GoToCell', prop('ToPoint', r)); time.sleep(.15)
     def shot(s, b, sec):
+        if s.mute: return
         s.n += 1; img = f'{s.key}-{s.n:03}.jpg'
-        run('ffmpeg', '-y', '-loglevel', 'error', '-f', 'x11grab', '-draw_mouse', '0', '-video_size', f'{W}x{H}', '-i', f':{N}', '-frames:v', '1', '-q:v', '2', f'{work}/{img}'); s.frames.append(dict(b=b, s=round(sec, 3), img=img))
+        s.eye = s.eye if hasattr(s, 'eye') else Display(f':{N}'); r = s.eye.screen().root.get_image(0, 0, W, H, X11.ZPixmap, 0xffffffff)
+        Image.frombytes('RGB', (W, H), r.data, 'raw', 'BGRX').save(f'{work}/{img}', quality=90); s.frames.append(dict(b=b, s=round(sec, 3), img=img))
     def spot(s, r):
         sh = s.ct.ActiveSheet; c = sh.getCellRangeByName(r.split(':')[-1]); k = s.zoom / 100 * 96 / 2540; a = c.RangeAddress; x, y = c.Position.X, c.Position.Y
         pane = s.ct.getByIndex(s.ct.Count - 1); fx, fy = (s.ct.SplitColumn, s.ct.SplitRow) if s.ct.hasFrozenPanes() else (0, 0); at = lambda col, row: sh.getCellByPosition(col, row).Position
@@ -55,9 +62,50 @@ class Scene:
         s.points.append([b, round(x + 8 + len(name) * 3.6), 850]); s.shot(b, .6)
     def a_type(s, b, text):
         t = .1
-        for ch in text: run('xdotool', 'type', '--delay', '0', ch); time.sleep(.07); s.shot(b, t); t += .085
+        parts, step = (list(text), .085) if text[0] == '=' or len(text) < 30 else ([w + ' ' for w in text.split(' ')], .15)
+        if len(text) > 48 and text[0] == '=': step = .055  # sentences go in word by word
+        for ch in parts: run('xdotool', 'type', '--delay', '0', ch); time.sleep(.07); s.shot(b, t); t += step
         run('xdotool', 'key', 'Return'); time.sleep(.45); s.shot(b, t + .45)
-    def a_fill(s, b, r): s.go(r); time.sleep(.2); s.shot(b, .5); s.do('FillRight'); time.sleep(.4); s.shot(b, 1.2)
+    def a_fill(s, b, r, how='FillRight'): s.go(r); time.sleep(.2); s.points.append([b, *s.spot(r)]); s.shot(b, .6); s.do(how); time.sleep(.4); s.shot(b, 1.3)
+    def a_down(s, b, r): s.a_fill(b, r, 'FillDown')
+    def a_copy(s, b, arg):  # 'C7>C11:C13' or 'December!A5:G20>Ledger!A181'
+        a, z = arg.split('>')
+        for r, how in ((a, 'Copy'), (z, 'Paste')):
+            if '!' in r: t, r = r.split('!'); s.a_tab(b, t)
+            s.go(r); time.sleep(.25); s.points.append([b, *s.spot(r)]); s.shot(b, .7 if how == 'Copy' else 1.8); s.do(how); time.sleep(.5); s.shot(b, 1.2 if how == 'Copy' else 2.4); b += .2 if '!' in arg and how == 'Copy' else 0
+    def a_pivot(s, b, d):  # one step of building a pivot table. d: src 'Ledger!A4:G180', at 'A4', rows, cols, data, month (serial date) to keep one month
+        from com.sun.star.sheet.DataPilotFieldOrientation import ROW, COLUMN, DATA
+        from com.sun.star.sheet.GeneralFunction import SUM
+        t, r = d['src'].split('!'); sh = s.ct.ActiveSheet; tabs = sh.DataPilotTables
+        for n in tabs.ElementNames: tabs.removeByName(n)
+        q = tabs.createDataPilotDescriptor(); q.setSourceRange(s.doc.Sheets.getByName(t).getCellRangeByName(r).RangeAddress); q.ShowFilterButton = False; f = q.DataPilotFields
+        for k, o in (('rows', ROW), ('cols', COLUMN)):
+            for n in d.get(k, []): f.getByName(n).Orientation = o
+        f.getByName(d['data']).Orientation = DATA; f.getByName(d['data']).Function = SUM
+        if 'month' in d: x = q.FilterDescriptor; c = uno.createUnoStruct('com.sun.star.sheet.TableFilterField'); c.Field = 0; c.IsNumeric = True; c.NumericValue = d['month']; c.Operator = uno.Enum('com.sun.star.sheet.FilterOperator', 'EQUAL'); x.setFilterFields((c,))
+        tabs.insertNewByName('Pivot', sh.getCellRangeByName(d['at']).CellAddress, q); o = tabs.getByName('Pivot').OutputRange
+        g = sh.getCellRangeByPosition(o.StartColumn, o.StartRow, o.EndColumn, o.EndRow); keys = s.doc.NumberFormats; loc = uno.createUnoStruct('com.sun.star.lang.Locale'); k = keys.queryKey('#,##0;(#,##0);-', loc, False)
+        sh.getCellRangeByPosition(o.StartColumn + 1, o.StartRow + 2, o.EndColumn, o.EndRow).NumberFormat = k if k >= 0 else keys.addNew('#,##0;(#,##0);-', loc)
+        for i in range(o.StartColumn, o.EndColumn + 1): sh.Columns.getByIndex(i).Width = 3400
+        s.go(d['at']); time.sleep(.5); s.points.append([b, *s.spot(d['at'])]); s.shot(b, .6)
+    def a_chart(s, b, d):  # draws a chart. d: ranges, box [x, y, w, h] in mm, title, plain (as it comes) or cleaned, kind line | column, lo, hi, step, marks (points with a label)
+        sh = s.ct.ActiveSheet; ch = sh.Charts
+        for n in ch.ElementNames: ch.removeByName(n)
+        R = uno.createUnoStruct('com.sun.star.awt.Rectangle'); R.X, R.Y, R.Width, R.Height = [v * 100 for v in d['box']]
+        ch.addNewByName('c', R, tuple(sh.getCellRangeByName(r).RangeAddress for r in d['ranges']), True, True); c = ch.getByName('c').EmbeddedObject; c.lockControllers()
+        if d.get('kind') == 'line': c.Diagram = c.createInstance('com.sun.star.chart.LineDiagram')
+        c.HasMainTitle = bool(d.get('title')); g = c.Diagram
+        if d.get('title'): c.Title.String = d['title']; c.Title.CharHeight = 15; c.Title.CharWeight = 150
+        for ax in (g.XAxis, g.YAxis): ax.CharHeight = 11
+        if d.get('plain'): c.HasLegend = True
+        else:
+            c.HasLegend = False; g.HasYAxisGrid = False
+            if 'lo' in d: g.YAxis.Min, g.YAxis.Max, g.YAxis.StepMain = d['lo'], d['hi'], d['step']
+            for i in range(len(d.get('colors', [0x2158D9]))):
+                p = g.getDataRowProperties(i); col = d.get('colors', [0x2158D9])[i]; p.Color = col
+                if d.get('kind') == 'line': p.LineColor = col; p.LineWidth = 120; p.SymbolType = -3
+                for m in d.get('marks', []): q = g.getDataPointProperties(m, i); q.DataCaption = 1; q.CharHeight = 14; q.CharWeight = 150
+        c.unlockControllers(); time.sleep(.7); s.shot(b, .4)
 Scene.first = True
 try:
     for d in json.load(open(f'{out}/screens.json')):

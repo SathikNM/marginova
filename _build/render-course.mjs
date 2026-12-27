@@ -1,4 +1,4 @@
-// Turns course-claude.mjs and the recorded narration into the lesson videos and captions.
+// Turns course-claude.mjs, or COURSE=name for recorded/name.mjs, and the recorded narration into the lesson videos and captions.
 // Steps: node render-course.mjs script OUT   then course-voice.py and course-screens.py   then node render-course.mjs stills|video OUT [lesson numbers]
 // To use your own voice, record one wav per sentence group and write the same timing file as course-voice.py does.
 // Needs ffmpeg and playwright-core. CHROME=/path/to/chrome
@@ -6,14 +6,14 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
-import { lessons, course } from './course-claude.mjs';
+const { lessons, course } = await import(process.env.COURSE ? `./recorded/${process.env.COURSE}.mjs` : './course-claude.mjs'), key = process.env.COURSE || 'claude-fpa';
 const [mode, dest, ...ids] = process.argv.slice(2), out = resolve(dest), FPS = 25, at = f => fileURLToPath(new URL(f, import.meta.url));
 if (mode === 'script') { writeFileSync(`${out}/script.json`, JSON.stringify(lessons.map(l => ({ id: l.id, slides: l.slides.map(s => s.beats) }))));
   writeFileSync(`${out}/screens.json`, JSON.stringify(lessons.flatMap(l => l.slides.flatMap((s, i) => s.calc ? [{ key: `${l.id}-${i + 1}`, ...s.calc }] : [])))); process.exit(); }
 const { chromium } = await import(process.env.PLAYWRIGHT || 'playwright-core');
 const browser = await chromium.launch({ executablePath: process.env.CHROME });
 const font = f => readFileSync(at(`../assets/fonts/${f}.woff2`)).toString('base64');
-const css = ['outfit', 'figtree'].map(f => `@font-face{font-family:${f[0].toUpperCase() + f.slice(1)};src:url(data:font/woff2;base64,${font(f)});font-weight:100 900}`).join('') + readFileSync(at('slides.css'), 'utf8');
+const css = ['outfit', 'figtree'].map(f => `@font-face{font-family:${f[0].toUpperCase() + f.slice(1)};src:url(data:font/woff2;base64,${font(f)});font-weight:100 900}`).join('') + readFileSync(at('slides.css'), 'utf8') + (process.env.COURSE ? readFileSync(at('slides-light.css'), 'utf8') : '');
 const shots = key => { const d = JSON.parse(readFileSync(`${out}/screens/${key}.json`)); return { points: d.points, frames: d.frames.map(f => ({ ...f, src: 'data:image/jpeg;base64,' + readFileSync(`${out}/screens/${f.img}`).toString('base64') })) }; };
 const vt = s => new Date(s * 1000).toISOString().slice(11, 23);
 const captions = (l, T) => 'WEBVTT\n\n' + l.slides.flatMap((s, i) => s.beats.flatMap((b, j) => {
@@ -85,8 +85,8 @@ for (const l of lessons.filter(l => !ids.length || ids.includes(String(l.id)))) 
   }
   if (mode === 'video') {
     writeFileSync(`${dir}/list.txt`, items.map(([f, d]) => `file '${f}'\nduration ${d}`).join('\n') + `\nfile '${items[items.length - 1][0]}'\n`);
-    const name = `claude-fpa-${String(l.id).padStart(2, '0')}`;
-    const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', `${dir}/list.txt`, '-i', `${out}/${l.id}.wav`, '-vf', `fps=${FPS},scale=in_range=pc:out_range=tv,format=yuv420p`, '-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'animation', '-crf', '23', '-g', '250', '-af', 'highpass=f=65,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=160,loudnorm=I=-16:TP=-1.5:LRA=9', '-ar', '48000', '-ac', '1', '-c:a', 'aac', '-b:a', '112k', '-t', String(T.total), '-movflags', '+faststart', `${out}/${name}.mp4`], { stdio: 'inherit' });
+    const name = `${key}-${String(l.id).padStart(2, '0')}`;
+    const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', `${dir}/list.txt`, '-i', `${out}/${l.id}.wav`, '-vf', `fps=${FPS},scale=in_range=pc:out_range=tv,format=yuv420p`, '-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'animation', '-crf', process.env.COURSE ? '26' : '23', '-g', '250', '-af', 'highpass=f=65,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=160,loudnorm=I=-16:TP=-1.5:LRA=9', '-ar', '48000', '-ac', '1', '-c:a', 'aac', '-b:a', '112k', '-t', String(T.total), '-movflags', '+faststart', `${out}/${name}.mp4`], { stdio: 'inherit' });
     if (r.status) throw new Error('ffmpeg failed on lesson ' + l.id);
     writeFileSync(`${out}/${name}.vtt`, captions(l, T));
     await pg.evaluate(async ([h, c]) => { await show(h, c); draw(9, 99, 1, 0); document.querySelector('#s').style.opacity = 1; }, [l.slides[0].html, l.slides[0].cls]); await pg.screenshot({ path: `${out}/${name}.jpg`, type: 'jpeg', quality: 84 });

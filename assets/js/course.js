@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var all = function (s) { return [].slice.call(document.querySelectorAll(s)); };
-  var KEY = "mnv-course-claude-fpa", done = [];
+  var list = document.querySelector(".lessons[data-course]"), id = list ? list.getAttribute("data-course") : "course-claude-fpa", KEY = "mnv-" + (id.indexOf("course-") ? "course-" + id : id), done = [];
   try { done = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) {}
   var show = function () {
     all(".lessons li").forEach(function (li) {

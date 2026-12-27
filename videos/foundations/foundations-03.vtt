@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.488
+Lesson three. The numbers in lessons one and two didn’t appear by magic.
+
+00:00:05.488 --> 00:00:10.818
+Somebody closed the books, somebody chased explanations, and somebody checked
+
+00:00:10.818 --> 00:00:11.092
+it.
+
+00:00:11.371 --> 00:00:16.180
+If that’s going to happen every month without panic, you need a timetable.
+
+00:00:16.931 --> 00:00:19.642
+Every month has the same four moves.
+
+00:00:19.642 --> 00:00:22.281
+First, accounting closes the books.
+
+00:00:22.594 --> 00:00:25.758
+Then you compare the result with the plan.
+
+00:00:26.096 --> 00:00:31.206
+Then you find out why. The people who spent the money explain it, and you check
+
+00:00:31.206 --> 00:00:33.824
+whether the explanation fits the number.
+
+00:00:34.159 --> 00:00:38.090
+And then you look ahead. What does this change about next month?
+
+00:00:38.090 --> 00:00:41.477
+That last part’s the one people skip when they’re late.
+
+00:00:42.235 --> 00:00:47.657
+Here’s Pellwick’s timetable. The month ends on the 30th of November, and each
+
+00:00:47.657 --> 00:00:50.925
+step has a working day next to it. Not a date.
+
+00:00:50.925 --> 00:00:51.968
+A working day.
+
+00:00:52.368 --> 00:00:55.294
+So let’s get Excel to turn those into dates.
+
+00:00:55.294 --> 00:01:00.106
+The function’s called WORKDAY. I give it the month end, and the number of
+
+00:01:00.106 --> 00:01:04.789
+working days. The dollar signs keep the month end fixed when I copy it.
+
+00:01:05.084 --> 00:01:08.304
+Then I copy it down, and every step has a date.
+
+00:01:08.304 --> 00:01:10.719
+It jumps over the weekends for you.
+
+00:01:11.143 --> 00:01:13.693
+The ledger closes on Friday the 4th.
+
+00:01:13.693 --> 00:01:17.415
+Budget owners explain their lines on Tuesday the 8th.
+
+00:01:17.415 --> 00:01:21.343
+They’ve got one working day, because they saw it coming.
+
+00:01:21.667 --> 00:01:25.015
+And the board pack goes out on Monday the 14th.
+
+00:01:25.015 --> 00:01:27.316
+Two weeks after the month ended.
+
+00:01:28.056 --> 00:01:30.887
+And this is why you build it with a formula.
+
+00:01:30.887 --> 00:01:34.347
+Next month comes round, and you don’t retype anything.
+
+00:01:34.347 --> 00:01:35.920
+You go to the month end.
+
+00:01:36.230 --> 00:01:39.655
+And you change it. 31st of December.
+
+00:01:39.904 --> 00:01:42.690
+The whole timetable moves into January.
+
+00:01:42.690 --> 00:01:47.984
+One thing to watch. It doesn’t know your public holidays, so New Year’s Day
+
+00:01:47.984 --> 00:01:53.138
+counts as a working day here. WORKDAY takes a list of holidays as a third
+
+00:01:53.138 --> 00:01:54.392
+input. Add yours.
+
+00:01:55.286 --> 00:01:59.345
+Now zoom out to the year. Each month you explain and update.
+
+00:01:59.345 --> 00:02:04.670
+Each quarter you go back to the big assumptions, and ask if they’re still true.
+
+00:02:05.029 --> 00:02:10.210
+Then comes budget season. For a company with a December year end, it often
+
+00:02:10.210 --> 00:02:15.322
+looks like this. Targets in September, department budgets in October, and
+
+00:02:15.322 --> 00:02:16.842
+approval in November.
+
+00:02:17.160 --> 00:02:21.789
+And here’s the link people miss. If you’ve explained your variances properly
+
+00:02:21.789 --> 00:02:25.578
+all year, you already know what next year’s budget should say.
+
+00:02:26.331 --> 00:02:31.150
+To recap. Plan in working days, and let the formula find the date.
+
+00:02:31.436 --> 00:02:33.611
+Give every step one owner.
+
+00:02:33.928 --> 00:02:36.669
+And protect the time for looking ahead.
+
+00:02:37.026 --> 00:02:41.735
+Try it with next month end. Then in lesson four, we find out which of
+
+00:02:41.735 --> 00:02:44.494
+Pellwick’s costs you can really control.

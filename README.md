@@ -49,3 +49,17 @@ To use your own voice, record one sound file for each sentence group and write t
 
 ## Figures and fonts
 All company figures on the site are illustrative. Outfit and Figtree are used under the SIL Open Font License, included in `assets/fonts`.
+
+## Recorded FP&A courses
+
+Each course has three source files in `_build/recorded/`: `KEY.mjs` (what every lesson shows and says), `KEY.py` (builds the practice workbooks) and an entry in `index.mjs`. `times.json` holds the lesson lengths in seconds. The videos are in `videos/KEY/` and the workbooks in `downloads/KEY/`.
+
+To record a course, run these with `COURSE=KEY` set and a work folder `OUT`:
+
+1. `python3 _build/recorded/KEY.py downloads/KEY` builds the workbooks.
+2. `node _build/render-course.mjs script OUT` writes the script and the list of screen scenes.
+3. `python _build/course-voice.py OUT/script.json OUT MODELS` records the voice.
+4. `python3 _build/course-screens.py OUT downloads/KEY` records the spreadsheet work in LibreOffice.
+5. `node _build/render-course.mjs video OUT` makes the videos, captions and posters.
+
+Copy the videos to `videos/KEY/`, add the course to `index.mjs`, then run `node _build/build.mjs`.
