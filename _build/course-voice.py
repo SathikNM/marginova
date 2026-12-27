@@ -6,7 +6,7 @@ import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 src, out, mdl = sys.argv[1:4]; only = [int(x) for x in sys.argv[4:]]
 VOICE = os.environ.get('VOICE', 'bm_george'); LANG = 'en-gb' if VOICE[0] == 'b' else 'en-us'
-SAY = [(r'FP&A', 'F P and A'), (r'P&L', 'P and L'), (r'\bEBITDA\b', 'ee-bit-dah'), (r'\bCFO\b', 'C F O'), (r'\bCTO\b', 'C T O'), (r'\bARR\b', 'A R R'), (r'\bNRR\b', 'N R R'), (r'\bCAC\b', 'C A C'), (r'\bLTV\b', 'L T V'), (r'\bKPIs\b', 'K P eyes'), (r'\bAI\b', 'A I'), (r'\bSaaS\b', 'sass'), (r'\bXLOOKUP\b', 'X lookup'), (r'\bVLOOKUP\b', 'V lookup'), (r'\bSUMIFS\b', 'sum ifs'), (r'\bIFERROR\b', 'if error'), (r'\b(TRIM|LEFT|MID|VALUE|FILTER|INDEX|MATCH|UNIQUE|SORT|SUM|ROUND|MAX|MIN|REFRESH)\b', lambda m: m[0].lower()), (r'[“”]', '"'), (r'’', "'")]
+SAY = [(r'FP&A', 'F P and A'), (r'P&L', 'P and L'), (r'\bEBITDA\b', 'ee-bit-dah'), (r'\bCFO\b', 'C F O'), (r'\bCTO\b', 'C T O'), (r'\bARR\b', 'A R R'), (r'\bNRR\b', 'N R R'), (r'\bMRR\b', 'M R R'), (r'\bGRR\b', 'G R R'), (r'\bDSO\b', 'D S O'), (r'\bDIO\b', 'D I O'), (r'\bDPO\b', 'D P O'), (r'\bCAC\b', 'C A C'), (r'\bLTV\b', 'L T V'), (r'\bKPIs\b', 'K P eyes'), (r'\bAI\b', 'A I'), (r'\bSaaS\b', 'sass'), (r'\bXLOOKUP\b', 'X lookup'), (r'\bVLOOKUP\b', 'V lookup'), (r'\bSUMIFS\b', 'sum ifs'), (r'\bIFERROR\b', 'if error'), (r'\b(TRIM|LEFT|MID|VALUE|FILTER|INDEX|MATCH|UNIQUE|SORT|SUM|ROUND|MAX|MIN|REFRESH)\b', lambda m: m[0].lower()), (r'[“”]', '"'), (r'’', "'")]
 def say(t):
     for a, b in SAY: t = re.sub(a, b, t)
     return t

@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.711
+Lesson four. Delivery was 8,000 over budget.
+
+00:00:03.711 --> 00:00:07.993
+Before you go and talk to the warehouse, stop for a second.
+
+00:00:08.269 --> 00:00:11.269
+They shipped more orders than anyone planned.
+
+00:00:11.269 --> 00:00:15.640
+Of course it cost more. So how much of it is really their problem?
+
+00:00:16.389 --> 00:00:20.324
+The budget was written in December.
+
+00:00:20.324 --> 00:00:23.823
+It assumed 3,885 orders in May.
+
+00:00:24.099 --> 00:00:29.739
+We got 4,050. So we ask, what would the budget have been, if we’d known that?
+
+00:00:29.739 --> 00:00:33.210
+Same prices, same rules, only the real volumes.
+
+00:00:33.210 --> 00:00:38.778
+That’s called a flexed budget, and it’s a much fairer thing to compare with.
+
+00:00:39.608 --> 00:00:44.395
+Let’s build it. Here’s the budget, and here’s where the flexed one goes.
+
+00:00:44.728 --> 00:00:48.912
+Revenue. The units we really sold, at the budget price.
+
+00:00:48.912 --> 00:00:52.722
+SUMPRODUCT multiplies each pair, and adds them up.
+
+00:00:52.984 --> 00:00:57.439
+Product cost, the same way. Real units, at the budget cost.
+
+00:00:57.834 --> 00:01:01.861
+Delivery. The fixed part, plus 12 dollars for each real order.
+
+00:01:01.861 --> 00:01:04.866
+There’s that rule from the first course again.
+
+00:01:05.163 --> 00:01:07.652
+And the rest doesn’t move with volume.
+
+00:01:07.652 --> 00:01:11.482
+Payroll, marketing, rent and software stay where they were.
+
+00:01:11.482 --> 00:01:13.397
+So those are just the budget.
+
+00:01:14.323 --> 00:01:19.675
+Now look at delivery. Two thousand of the overspend is because of the extra
+
+00:01:19.675 --> 00:01:22.492
+orders. That’s good news. We sold more.
+
+00:01:22.813 --> 00:01:27.501
+And 6,100 is because of us. That’s the courier’s fuel charge.
+
+00:01:27.501 --> 00:01:31.357
+So don’t shout at the warehouse. Call the courier.
+
+00:01:31.611 --> 00:01:38.092
+And here’s the bigger surprise. With the volumes we had, we should have made
+
+00:01:38.092 --> 00:01:42.553
+161 thousand. We made 136. So the real gap isn’t 18.
+
+00:01:42.553 --> 00:01:47.519
+It’s 25. The extra orders were hiding part of the problem.
+
+00:01:47.808 --> 00:01:50.570
+Most of it is here, in price and cost.
+
+00:01:50.570 --> 00:01:54.961
+32 thousand. The marketing and payroll savings covered it up.
+
+00:01:54.961 --> 00:01:58.786
+And you know from lesson three that those don’t last.
+
+00:01:59.539 --> 00:02:02.979
+So now you can give each part to the right person.
+
+00:02:02.979 --> 00:02:05.677
+The discount goes to the head of sales.
+
+00:02:06.077 --> 00:02:11.344
+The tent price goes to buying. The courier goes to the warehouse lead, and the
+
+00:02:11.344 --> 00:02:12.744
+software goes to IT.
+
+00:02:13.103 --> 00:02:17.128
+And the good news doesn’t need anyone, because it won’t stay.
+
+00:02:17.128 --> 00:02:21.282
+One table, and nobody gets blamed for something they didn’t do.
+
+00:02:22.092 --> 00:02:26.937
+Let’s recap. Flex the lines that move with volume, and leave the others.
+
+00:02:27.202 --> 00:02:30.749
+Give price and cost to somebody who can act.
+
+00:02:31.028 --> 00:02:34.441
+And remember, good volume can hide a bad month.
+
+00:02:34.767 --> 00:02:41.383
+Do the exercise with 4,500 orders. Then come back for the last lesson, where we
+
+00:02:41.383 --> 00:02:43.285
+finally write it down.

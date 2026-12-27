@@ -89,19 +89,20 @@ class Scene:
         sh.getCellRangeByPosition(o.StartColumn + 1, o.StartRow + 2, o.EndColumn, o.EndRow).NumberFormat = k if k >= 0 else keys.addNew('#,##0;(#,##0);-', loc)
         for i in range(o.StartColumn, o.EndColumn + 1): sh.Columns.getByIndex(i).Width = 3400
         s.go(d['at']); time.sleep(.5); s.points.append([b, *s.spot(d['at'])]); s.shot(b, .6)
-    def a_chart(s, b, d):  # draws a chart. d: ranges, box [x, y, w, h] in mm, title, plain (as it comes) or cleaned, kind line | column, lo, hi, step, marks (points with a label)
+    def a_chart(s, b, d):  # draws a chart. d: ranges, box [x, y, w, h] in mm, title, plain (as it comes) or cleaned, kind line | column, lo, hi, step, marks (points with a label), rows (one line per row), legend
         from com.sun.star.drawing.FillStyle import NONE as NOFILL
         sh = s.ct.ActiveSheet; ch = sh.Charts
         for n in ch.ElementNames: ch.removeByName(n)
         R = uno.createUnoStruct('com.sun.star.awt.Rectangle'); R.X, R.Y, R.Width, R.Height = [v * 100 for v in d['box']]
         ch.addNewByName('c', R, tuple(sh.getCellRangeByName(r).RangeAddress for r in d['ranges']), True, True); c = ch.getByName('c').EmbeddedObject; c.lockControllers()
         if d.get('kind') == 'line': c.Diagram = c.createInstance('com.sun.star.chart.LineDiagram')
+        if d.get('rows'): from com.sun.star.chart.ChartDataRowSource import ROWS; c.Diagram.DataRowSource = ROWS
         c.HasMainTitle = bool(d.get('title')); g = c.Diagram
         if d.get('title'): c.Title.String = d['title']; c.Title.CharHeight = 15; c.Title.CharWeight = 150
         for ax in (g.XAxis, g.YAxis): ax.CharHeight = 11
         if d.get('plain'): c.HasLegend = True
         else:
-            c.HasLegend = False; g.HasYAxisGrid = False; g.Wall.FillStyle = NOFILL
+            c.HasLegend = bool(d.get('legend')); g.HasYAxisGrid = False; g.Wall.FillStyle = NOFILL
             if 'lo' in d: g.YAxis.Min, g.YAxis.Max, g.YAxis.StepMain = d['lo'], d['hi'], d['step']
             t = c.getFirstDiagram().CoordinateSystems[0].ChartTypes[0]
             for q, col in zip(t.DataSeries, d.get('colors', [0x2158D9, 0xF0AE1B, 0x8FA0CC])):
