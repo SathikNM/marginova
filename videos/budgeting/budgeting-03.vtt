@@ -1,0 +1,136 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.450
+Lesson three. People. At Pellwick, payroll’s more than all of the other
+
+00:00:05.450 --> 00:00:07.513
+operating costs put together.
+
+00:00:07.792 --> 00:00:10.588
+It’s also the easiest cost to predict.
+
+00:00:10.588 --> 00:00:14.245
+If you do it person by person, and month by month.
+
+00:00:14.989 --> 00:00:18.981
+Say you’re hiring a marketing analyst for 60,000 dollars.
+
+00:00:18.981 --> 00:00:21.114
+That’s not what they cost you.
+
+00:00:21.432 --> 00:00:24.499
+You also pay employer taxes and benefits.
+
+00:00:24.499 --> 00:00:30.196
+Here, that’s 12 percent. And they’ll get the pay rise in April, like everyone
+
+00:00:30.196 --> 00:00:30.635
+else.
+
+00:00:30.974 --> 00:00:35.537
+But they only start in February, so you pay for eleven months.
+
+00:00:35.537 --> 00:00:40.536
+It comes to about 63 thousand. Your formula has to know all of that.
+
+00:00:41.351 --> 00:00:46.904
+Here’s the list. One row for each role, with how many people, the salary, and
+
+00:00:46.904 --> 00:00:51.034
+when they start. These are the 55 people we’ve got today.
+
+00:00:51.299 --> 00:00:55.082
+And these are the new ones the departments asked for.
+
+00:00:55.082 --> 00:00:59.216
+Five people, on four rows. And each one has a start month.
+
+00:00:59.614 --> 00:01:02.210
+Now one formula for the whole grid.
+
+00:01:02.210 --> 00:01:07.907
+If they’ve started by this month, take the number of people, times the salary,
+
+00:01:07.907 --> 00:01:10.719
+divided by 12. Add taxes and benefits.
+
+00:01:10.719 --> 00:01:14.036
+And if it’s April or later, add the pay rise.
+
+00:01:14.036 --> 00:01:16.633
+If they haven’t started, it’s zero.
+
+00:01:16.921 --> 00:01:22.390
+Copy it across, and then down. That’s sixteen roles and twelve months, from one
+
+00:01:22.390 --> 00:01:23.005
+formula.
+
+00:01:23.428 --> 00:01:26.011
+You can see the pay rise arrive in April.
+
+00:01:26.011 --> 00:01:30.562
+That’s the kind of thing that surprises people in the middle of the year.
+
+00:01:30.562 --> 00:01:32.222
+It shouldn’t surprise you.
+
+00:01:33.040 --> 00:01:38.958
+So the whole company costs 3.26 million, up from 2.9 this year.
+
+00:01:39.195 --> 00:01:44.962
+Look at the marketing analyst. Nothing in January, then five point six thousand
+
+00:01:44.962 --> 00:01:47.558
+a month, and a bit more from April.
+
+00:01:47.558 --> 00:01:49.433
+63 thousand for the year.
+
+00:01:49.733 --> 00:01:52.720
+What if they start in May? 46 thousand.
+
+00:01:52.720 --> 00:01:55.931
+So waiting three months saves 17 thousand.
+
+00:01:55.931 --> 00:01:59.441
+That’s not nothing, but it’s not magic either.
+
+00:01:59.708 --> 00:02:03.559
+I’ll put it back for now. That’s a decision for the review.
+
+00:02:03.559 --> 00:02:08.630
+And the bottom row counts heads, so HR can check that you’ve both got the same
+
+00:02:08.630 --> 00:02:12.482
+number. Ask them. You’d be amazed how often it’s different.
+
+00:02:13.382 --> 00:02:17.211
+Before anyone gets a new hire, ask three questions.
+
+00:02:17.211 --> 00:02:19.788
+What number will this person move?
+
+00:02:20.139 --> 00:02:24.987
+When do you really need them? If the job isn’t advertised yet, they won’t be
+
+00:02:24.987 --> 00:02:26.120
+here in February.
+
+00:02:26.445 --> 00:02:31.237
+And what happens if we wait? You can tell them what it saves, to the dollar.
+
+00:02:31.988 --> 00:02:37.151
+Let’s recap. One row for each role, and every role has a start month.
+
+00:02:37.435 --> 00:02:39.600
+The salary isn’t the cost.
+
+00:02:39.917 --> 00:02:44.381
+And check the headcount with HR before you argue about dollars.
+
+00:02:44.737 --> 00:02:48.427
+Your turn with the grid. Then we’ll do everything else.
+
+00:02:48.427 --> 00:02:52.052
+Marketing, delivery, rent, and the big things you buy.

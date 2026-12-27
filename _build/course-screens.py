@@ -67,6 +67,7 @@ class Scene:
         for ch in parts: run('xdotool', 'type', '--delay', '0', ch); time.sleep(.07); s.shot(b, t); t += step
         run('xdotool', 'key', 'Return'); time.sleep(.45); s.shot(b, t + .45)
     def a_fill(s, b, r, how='FillRight'): s.go(r); time.sleep(.2); s.points.append([b, *s.spot(r)]); s.shot(b, .6); s.do(how); time.sleep(.4); s.shot(b, 1.3)
+    def a_clear(s, b, r): s.go(r); s.do('ClearContents'); time.sleep(.3); s.shot(b, .6)
     def a_down(s, b, r): s.a_fill(b, r, 'FillDown')
     def a_copy(s, b, arg):  # 'C7>C11:C13' or 'December!A5:G20>Ledger!A181'
         a, z = arg.split('>')

@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.613
+Lesson two. A lot of budgets say, sales plus ten percent.
+
+00:00:04.613 --> 00:00:09.010
+And in February, when you’re behind, nobody can tell you why.
+
+00:00:09.287 --> 00:00:13.692
+So we’re going to build it from things people can actually see.
+
+00:00:13.692 --> 00:00:15.000
+Units, and prices.
+
+00:00:15.747 --> 00:00:20.557
+Three things move revenue. Volume. How many tents go out the door.
+
+00:00:20.872 --> 00:00:25.221
+Price. What we charge, and just as important, when it changes.
+
+00:00:25.563 --> 00:00:30.811
+And mix. If you sell more of the product that earns more, profit goes up, even
+
+00:00:30.811 --> 00:00:32.273
+when revenue doesn’t.
+
+00:00:32.606 --> 00:00:35.944
+And every one of these needs a name next to it.
+
+00:00:35.944 --> 00:00:39.421
+If nobody owns the number, nobody will defend it.
+
+00:00:40.169 --> 00:00:43.953
+All the assumptions live on one sheet, called Drivers.
+
+00:00:43.953 --> 00:00:49.045
+Tents will grow by 3 percent. The price goes up by 4 percent, from March.
+
+00:00:49.045 --> 00:00:51.315
+And the head of sales owns that.
+
+00:00:51.716 --> 00:00:56.712
+On the revenue sheet, I start with what we sold each month last year.
+
+00:00:56.712 --> 00:01:01.138
+Then I grow it. Last year’s units, times one plus the growth.
+
+00:01:01.138 --> 00:01:03.922
+The dollar signs lock onto the driver.
+
+00:01:04.211 --> 00:01:09.315
+Copy it across the year. And because I started from real months, the season’s
+
+00:01:09.315 --> 00:01:12.588
+already in there. June’s more than twice January.
+
+00:01:12.588 --> 00:01:17.300
+If you’d divided the year by twelve, every single month would be wrong.
+
+00:01:18.225 --> 00:01:22.323
+Now price. I take last year’s price, and I add the rise.
+
+00:01:22.323 --> 00:01:26.566
+But only if this month is on or after the month it starts.
+
+00:01:26.566 --> 00:01:28.363
+That’s what the IF does.
+
+00:01:28.683 --> 00:01:33.115
+So it’s 410 in February, and 426 from March.
+
+00:01:33.115 --> 00:01:37.941
+Then revenue is units times price, in thousands.
+
+00:01:38.171 --> 00:01:43.210
+And the product cost is units, times what each tent costs us.
+
+00:01:43.210 --> 00:01:46.461
+283 dollars, from the supplier’s quote.
+
+00:01:46.752 --> 00:01:50.336
+The packs and the repairs work the same way.
+
+00:01:50.336 --> 00:01:56.549
+So the total’s 15.7 million of revenue, and we keep 41 percent of it as gross
+
+00:01:56.549 --> 00:01:57.186
+profit.
+
+00:01:57.931 --> 00:02:02.403
+Now you can ask it questions. Sales says, March is too soon.
+
+00:02:02.403 --> 00:02:05.776
+Can we wait until June? So I change one cell.
+
+00:02:06.170 --> 00:02:09.955
+Revenue drops from 15.67 to 15.58 million.
+
+00:02:09.955 --> 00:02:14.445
+So waiting three months costs 92 thousand dollars.
+
+00:02:14.445 --> 00:02:19.463
+And it’s all profit, because the tents cost us the same.
+
+00:02:19.800 --> 00:02:24.327
+That’s a proper conversation. It isn’t “I think it’s too soon”.
+
+00:02:24.327 --> 00:02:27.793
+It’s “is it worth 92 thousand?” They kept March.
+
+00:02:28.597 --> 00:02:31.733
+And here’s how you explain it to somebody.
+
+00:02:31.733 --> 00:02:34.650
+We sold 8.7 million of tents last year.
+
+00:02:34.909 --> 00:02:40.229
+Selling 3 percent more tents adds about 260 thousand.
+
+00:02:40.488 --> 00:02:46.572
+The higher price adds about 320. So more than half of the growth is the price.
+
+00:02:46.572 --> 00:02:50.500
+If customers don’t accept it, that’s what we lose.
+
+00:02:50.820 --> 00:02:56.561
+And that gets us to 9.3 million. Two assumptions, and you can say both out
+
+00:02:56.561 --> 00:02:57.020
+loud.
+
+00:02:57.862 --> 00:03:01.034
+So. Build revenue from units and price.
+
+00:03:01.328 --> 00:03:04.705
+Start from real months, so the season’s built in.
+
+00:03:05.084 --> 00:03:08.038
+And put a date on every price change.
+
+00:03:08.384 --> 00:03:11.388
+Try the 6 percent price rise yourself.
+
+00:03:11.388 --> 00:03:15.086
+Next, the biggest cost in almost every company.
+
+00:03:15.086 --> 00:03:15.703
+People.

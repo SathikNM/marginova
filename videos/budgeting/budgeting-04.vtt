@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.460
+Lesson four. Everything else. And the first question’s always the same.
+
+00:00:05.460 --> 00:00:07.320
+What makes this cost move?
+
+00:00:07.599 --> 00:00:10.774
+Get that right, and the formula writes itself.
+
+00:00:11.522 --> 00:00:17.254
+Marketing follows revenue. Pellwick spends about 5 percent of sales, so it goes
+
+00:00:17.254 --> 00:00:19.618
+up in summer and down in winter.
+
+00:00:19.932 --> 00:00:25.334
+Delivery follows orders. If you did our first course, you’ll know this one.
+
+00:00:25.334 --> 00:00:28.747
+20,000 a month, plus 12 dollars for each order.
+
+00:00:29.088 --> 00:00:33.300
+Rent follows a contract. So go and read the contract.
+
+00:00:33.300 --> 00:00:35.329
+This one goes up in July.
+
+00:00:35.649 --> 00:00:39.680
+And software follows the list we made in lesson one.
+
+00:00:40.422 --> 00:00:45.610
+So let’s write them. Marketing is this month’s revenue, times the driver.
+
+00:00:46.009 --> 00:00:50.463
+Delivery is the fixed part, plus 12 dollars for every order.
+
+00:00:50.750 --> 00:00:54.859
+Rent looks at the month. From July, it takes the new rent.
+
+00:00:54.859 --> 00:00:58.203
+And software’s just the year divided by twelve.
+
+00:00:58.625 --> 00:01:01.955
+Copy all four across, and there’s your year.
+
+00:01:01.955 --> 00:01:07.357
+2.2 million. And if the head of sales changes the volumes, marketing and
+
+00:01:07.357 --> 00:01:09.652
+delivery change by themselves.
+
+00:01:10.457 --> 00:01:14.126
+Now the big things you buy. That’s called capex.
+
+00:01:14.126 --> 00:01:18.843
+In April, Pellwick buys a packing machine for 180,000 dollars.
+
+00:01:18.843 --> 00:01:21.764
+And the cash leaves the bank in April.
+
+00:01:21.764 --> 00:01:22.587
+All of it.
+
+00:01:22.842 --> 00:01:26.304
+But the machine’s going to work for five years.
+
+00:01:26.304 --> 00:01:29.549
+So the P&L spreads the cost over five years.
+
+00:01:29.549 --> 00:01:32.723
+3,000 dollars a month. That’s depreciation.
+
+00:01:32.723 --> 00:01:35.825
+Same machine, two very different pictures.
+
+00:01:35.825 --> 00:01:37.556
+Your budget needs both.
+
+00:01:38.342 --> 00:01:41.076
+Here are the three things we’re buying.
+
+00:01:41.076 --> 00:01:46.477
+A website, the machine and a van. Each one’s got a cost, a month, and how many
+
+00:01:46.477 --> 00:01:47.708
+years it’ll last.
+
+00:01:47.981 --> 00:01:51.499
+The formula asks two things. Have we bought it yet?
+
+00:01:51.499 --> 00:01:56.912
+And is it still inside its life? If both are true, take the cost, and divide it
+
+00:01:56.912 --> 00:02:01.377
+by the number of months. EDATE just finds the last month for you.
+
+00:02:01.777 --> 00:02:06.833
+Copy it across and down. There’s the machine, starting in April at three
+
+00:02:06.833 --> 00:02:08.080
+thousand a month.
+
+00:02:08.436 --> 00:02:12.611
+So depreciation for the year’s 242 thousand.
+
+00:02:12.611 --> 00:02:19.756
+But the cash we pay is 330. If you only show the P&L, somebody’s going to be
+
+00:02:19.756 --> 00:02:21.612
+surprised in April.
+
+00:02:22.394 --> 00:02:27.048
+To recap. Find out what drives the cost before you write the formula.
+
+00:02:27.314 --> 00:02:28.982
+Read the contracts.
+
+00:02:29.256 --> 00:02:35.047
+And remember that big purchases hit the cash straight away, and the P&L slowly.
+
+00:02:35.372 --> 00:02:40.275
+Add the forklift for practice. Then come back, because all the pieces are
+
+00:02:40.275 --> 00:02:43.522
+ready, and now we have to get people to say yes.
