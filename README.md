@@ -1,0 +1,38 @@
+# Marginova website
+
+A plain HTML site. It needs no server and no installation. Open `index.html` to see it.
+
+## Before you publish
+1. Open `assets/js/config.js` and add your email, phone, WhatsApp, location and LinkedIn. Every page updates. Until an email address is set, the contact form tells visitors it is not connected.
+2. Create a form at a form service such as Formspree and paste its address into `formEndpoint`. It receives the emails visitors leave before they download a report, and contact messages too. **On the published site, report downloads stay closed until this is set.** When you open the site from your own computer, they work without it so you can preview them. Name the service in the privacy page.
+   The email step is a polite request, not a lock. On a plain website, anyone who is sent the direct address of a file can open it.
+3. Once you have a domain, set `siteUrl` and run `node _build/build.mjs`. This adds the sitemap and the search and sharing tags.
+
+The profit check-up (`checkup.html`) and the company challenge (`challenge.html`) run in the visitor's browser and send nothing. The "Ask Marginova" button searches the site's own text in the browser. It is not connected to an AI service and costs nothing to run.
+
+The free agents (`agents.html`, `agent.html`) also run in the browser, on formulas and rules. They send nothing, need no account and cost nothing. The page says so. A live AI service can be added later, but it needs a paid account and a small server to keep its key private.
+
+## Publish with GitHub Pages
+1. Create a repository on GitHub and push this folder to the `main` branch.
+2. In the repository, open Settings, then Pages.
+3. Under "Build and deployment", choose "Deploy from a branch", then `main` and `/ (root)`.
+
+## Change the content
+- `_build/content.mjs`: services, articles, the report library, practice questions and class dates
+- `_build/ai.mjs`: the AI agents, readiness questions, prompts and short projects
+- `assets/js/agents.js`: the free agents that visitors use on `agent.html`. Copy an `add(...)` block to add one, then run the build so it joins the list and the search
+- `assets/js/agent-run.js`: the page that runs them, with the chat window
+- `assets/js/chat.js`: works out the chat answers from the result, the visitor's figures and the site's pages
+- `assets/js/chat-know.js`: finance questions and answers for the chat. Copy a line to teach it a new one
+- `_build/resources.mjs`: checklists and glossary terms
+- `_build/videos.mjs`: the video list. To add your own recording, put the `.mp4` and a `.jpg` cover in `videos/`, or paste a YouTube link into `youtube`. `_build/render-videos.mjs` made the three animated ones
+- `downloads/`: the report files. To add one, put it here and add an entry to `reports` in `_build/content.mjs`
+- `_build/workbooks.py` and `_build/board-pack.html`: the sources of the Excel files and the board pack
+- `_build/build.mjs`: all other pages, the header, the footer and the sample report figures
+- `_build/visuals.mjs`: the small illustrations and the home page bridge
+- `assets/css/site.css`: colours, type and layout
+
+After changing a file in `_build`, run `node _build/build.mjs` (needs Node.js 18 or later). It rewrites the HTML pages, so make lasting text changes in `_build`, not in the HTML files.
+
+## Figures and fonts
+All company figures on the site are illustrative. Outfit and Figtree are used under the SIL Open Font License, included in `assets/fonts`.

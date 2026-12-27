@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profit check-up | Marginova</title>
+<meta name="description" content="Enter 14 figures from your last two years and get a short report on what moved profit, where cash is stuck and what each problem is worth.">
+<meta name="theme-color" content="#12398F">
+<link rel="icon" href="assets/img/symbol-small-sizes.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/app-icon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="logo" href="index.html"><img src="assets/img/logo-slogan.svg" alt="Marginova. Light up your margins. Home" width="251" height="62"></a>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+<nav class="nav" id="nav" aria-label="Main">
+<details class="drop"><summary>Services</summary><div><a href="services.html">All services</a><a href="short-projects.html">Short projects</a><a href="service-management-reporting.html">Management reporting</a><a href="service-budgeting-forecasting.html">Budgeting and forecasting</a><a href="service-financial-modelling.html">Financial modelling</a><a href="service-cash-flow-planning.html">Cash flow planning</a><a href="service-variance-analysis.html">Variance and KPI analysis</a><a href="service-board-investor-reporting.html">Board and investor reporting</a><a href="service-ai-finance.html">AI agents for finance</a><a href="service-pricing-profitability.html">Pricing and profitability</a><a href="service-strategic-planning.html">Strategy and growth planning</a></div></details>
+<a href="how-we-work.html">How we work</a>
+<a href="agents.html">AI agents</a>
+<a href="reports.html">Reports</a>
+<a href="classes.html">Classes</a>
+<details class="drop"><summary aria-current="true">Resources</summary><div><a href="resources.html">All resources</a><a href="insights.html">Articles</a><a href="videos.html">Videos</a><a href="checklists.html">Checklists</a><a href="agents.html">AI agents</a><a href="ai-prompts.html">AI prompts</a><a href="ai-check.html">AI readiness check</a><a href="checkup.html">Profit check-up</a><a href="tools.html">Calculators</a><a href="challenge.html">Company challenge</a><a href="glossary.html">Glossary</a></div></details>
+<a href="about.html">About</a>
+<a class="btn" href="contact.html">Talk to us</a>
+</nav></div></header>
+<main id="main">
+
+<section class="band on-blue noprint"><div class="in"><h1>Profit check-up</h1><p class="lead" style="margin-top:20px">Enter two years of figures and read your report straight away. We compare you with your own last year, not with an average company. Your numbers stay in your browser.</p></div></section>
+<section class="band pale"><div class="in check">
+<form id="t-check" class="paper noprint"><h2>Your figures</h2><p id="k-note" style="margin:8px 0 18px">These are example figures. Type over them with yours, in any currency.</p><table><thead><tr><th scope="col">Full year</th><th scope="col">This year</th><th scope="col">Last year</th></tr></thead><tbody><tr><th scope="row">Revenue</th><td><input id="k-rev1" type="number" inputmode="decimal" step="any" min="0" value="5450" aria-label="Revenue, this year"></td><td><input id="k-rev0" type="number" inputmode="decimal" step="any" min="0" value="5000" aria-label="Revenue, last year"></td></tr><tr><th scope="row">Cost of sales</th><td><input id="k-cos1" type="number" inputmode="decimal" step="any" min="0" value="3434" aria-label="Cost of sales, this year"></td><td><input id="k-cos0" type="number" inputmode="decimal" step="any" min="0" value="3000" aria-label="Cost of sales, last year"></td></tr><tr><th scope="row">Overheads</th><td><input id="k-oh1" type="number" inputmode="decimal" step="any" min="0" value="1640" aria-label="Overheads, this year"></td><td><input id="k-oh0" type="number" inputmode="decimal" step="any" min="0" value="1450" aria-label="Overheads, last year"></td></tr><tr><th scope="row">Unpaid by customers</th><td><input id="k-ar1" type="number" inputmode="decimal" step="any" min="0" value="780" aria-label="Unpaid by customers, this year"></td><td><input id="k-ar0" type="number" inputmode="decimal" step="any" min="0" value="600" aria-label="Unpaid by customers, last year"></td></tr><tr><th scope="row">Stock</th><td><input id="k-inv1" type="number" inputmode="decimal" step="any" min="0" value="470" aria-label="Stock, this year"></td><td><input id="k-inv0" type="number" inputmode="decimal" step="any" min="0" value="400" aria-label="Stock, last year"></td></tr><tr><th scope="row">Owed to suppliers</th><td><input id="k-ap1" type="number" inputmode="decimal" step="any" min="0" value="360" aria-label="Owed to suppliers, this year"></td><td><input id="k-ap0" type="number" inputmode="decimal" step="any" min="0" value="370" aria-label="Owed to suppliers, last year"></td></tr><tr><th scope="row">Cash in the bank</th><td><input id="k-cash1" type="number" inputmode="decimal" step="any" min="0" value="310" aria-label="Cash in the bank, this year"></td><td><input id="k-cash0" type="number" inputmode="decimal" step="any" min="0" value="420" aria-label="Cash in the bank, last year"></td></tr></tbody></table><p class="tag" style="margin-top:14px">Overheads are all running costs outside cost of sales, before interest and tax. Leave stock at 0 if you hold none.</p><div class="btns" style="margin-top:16px"><button class="btn line" type="button" id="k-clear">Clear the example</button></div></form>
+<article class="paper" id="k-report"><p id="k-wait" class="lead" hidden>Fill in revenue, cost of sales and overheads for both years, and your report appears here.</p><div id="k-body">
+<p id="k-kind">Your profit check-up</p><h2 id="k-head" aria-live="polite" style="margin:8px 0 0"></h2><div class="kpis" id="k-kpis"></div>
+<h3>What moved operating profit</h3><div class="chart" id="k-chart"></div>
+<div id="k-found"><h3 style="margin-top:34px">Where to look first</h3><p id="k-intro" style="margin:6px 0 14px"></p><ol class="found" id="k-list"></ol></div>
+<div id="k-goodbox"><h3 style="margin-top:34px">What went well</h3><ul class="ticks" id="k-good" style="margin-top:14px"></ul></div>
+<div class="lever"><h3>One lever to test</h3><p id="k-lever"></p></div>
+<div class="btns noprint"><a class="btn" href="contact.html?about=variance-analysis">Talk it through with us</a><button class="btn line" type="button" id="k-print">Print or save as PDF</button></div><p class="tag" style="margin-top:18px">This is arithmetic on the figures you entered, not audit, tax or investment advice. Days use year-end balances.</p></div></article></div></section>
+<section class="band on-blue close"><div class="in"><div><h2>Want this every month?</h2><p class="lead" style="margin-top:16px">We build the same view from your accounting system, with the reasons behind each number.</p></div><div class="btns"><a class="btn gold" href="contact.html">Talk to us</a><a class="btn line" href="reports.html">See sample reports</a></div></div></section>
+</main>
+<footer><div class="in">
+<div><img src="assets/img/logo-slogan-on-blue.svg" alt="Marginova. Light up your margins." width="300" height="93"><p style="color:#DCE6FF;max-width:34ch">Finance support for companies, sample reports to work from, and classes for students.</p></div>
+<nav aria-label="Services"><h3>Services</h3><a href="service-management-reporting.html">Management reporting</a><a href="service-budgeting-forecasting.html">Budgeting and forecasting</a><a href="service-financial-modelling.html">Financial modelling</a><a href="service-cash-flow-planning.html">Cash flow planning</a><a href="service-variance-analysis.html">Variance and KPI analysis</a><a href="service-board-investor-reporting.html">Board and investor reporting</a><a href="service-ai-finance.html">AI agents for finance</a><a href="service-pricing-profitability.html">Pricing and profitability</a><a href="service-strategic-planning.html">Strategy and growth planning</a><a href="short-projects.html">Short projects</a></nav>
+<nav aria-label="Resources"><h3>Resources</h3><a href="insights.html">Articles</a><a href="videos.html">Videos</a><a href="checklists.html">Checklists</a><a href="agents.html">AI agents</a><a href="ai-prompts.html">AI prompts</a><a href="ai-check.html">AI readiness check</a><a href="checkup.html">Profit check-up</a><a href="tools.html">Calculators</a><a href="challenge.html">Company challenge</a><a href="glossary.html">Glossary</a></nav>
+<nav aria-label="Company"><h3>Marginova</h3><a href="how-we-work.html">How we work</a><a href="agents.html">AI agents</a><a href="reports.html">Reports</a><a href="classes.html">Classes</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
+<div><h3>Contact</h3><a href="contact.html">Send a message</a><a data-c="email" hidden></a><a data-c="phone" hidden></a><a data-c="whatsapp" hidden></a><a data-c="linkedin" hidden></a><span data-c="location" hidden style="display:block;padding:7px 0"></span></div>
+<div class="base"><span>© 2026 Marginova</span><span>Sample figures on this site are illustrative.</span></div>
+</div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

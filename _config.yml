@@ -1,0 +1,2 @@
+# GitHub Pages: keep the notes and page source out of the published site
+exclude: [README.md, _build]

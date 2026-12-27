@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run a company for a year | Marginova</title>
+<meta name="description" content="A finance challenge for students: set price, stock, sales team and credit terms for four quarters, and see profit and cash.">
+<meta name="theme-color" content="#12398F">
+<link rel="icon" href="assets/img/symbol-small-sizes.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/app-icon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="logo" href="index.html"><img src="assets/img/logo-slogan.svg" alt="Marginova. Light up your margins. Home" width="251" height="62"></a>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+<nav class="nav" id="nav" aria-label="Main">
+<details class="drop"><summary>Services</summary><div><a href="services.html">All services</a><a href="short-projects.html">Short projects</a><a href="service-management-reporting.html">Management reporting</a><a href="service-budgeting-forecasting.html">Budgeting and forecasting</a><a href="service-financial-modelling.html">Financial modelling</a><a href="service-cash-flow-planning.html">Cash flow planning</a><a href="service-variance-analysis.html">Variance and KPI analysis</a><a href="service-board-investor-reporting.html">Board and investor reporting</a><a href="service-ai-finance.html">AI agents for finance</a><a href="service-pricing-profitability.html">Pricing and profitability</a><a href="service-strategic-planning.html">Strategy and growth planning</a></div></details>
+<a href="how-we-work.html">How we work</a>
+<a href="agents.html">AI agents</a>
+<a href="reports.html">Reports</a>
+<a href="classes.html">Classes</a>
+<details class="drop"><summary aria-current="true">Resources</summary><div><a href="resources.html">All resources</a><a href="insights.html">Articles</a><a href="videos.html">Videos</a><a href="checklists.html">Checklists</a><a href="agents.html">AI agents</a><a href="ai-prompts.html">AI prompts</a><a href="ai-check.html">AI readiness check</a><a href="checkup.html">Profit check-up</a><a href="tools.html">Calculators</a><a href="challenge.html">Company challenge</a><a href="glossary.html">Glossary</a></div></details>
+<a href="about.html">About</a>
+<a class="btn" href="contact.html">Talk to us</a>
+</nav></div></header>
+<main id="main">
+
+<section class="band on-blue noprint"><div class="in"><h1>Run a company for a year</h1><p class="lead" style="margin-top:20px">You have four quarters, 20,000 in the bank and one product. Finish with more profit than our cautious plan, and never let cash fall below zero.</p></div></section>
+<section class="band pale"><div class="in"><div class="paper game" id="game">
+<ol class="turns noprint" id="y-turns" aria-label="Progress"><li><span>Quarter </span>1</li><li><span>Quarter </span>2</li><li><span>Quarter </span>3</li><li><span>Quarter </span>4</li></ol>
+<div class="gamegrid" id="y-play"><form id="y-form"><h2 id="y-title" tabindex="-1"></h2><p id="y-news" class="news"></p><dl class="stock" id="y-now"></dl>
+<div class="fields two"><label for="y-price">Selling price<input id="y-price" type="number" inputmode="decimal" step="any" value="100" min="70" max="160"></label><label for="y-buy">Units to buy<input id="y-buy" type="number" inputmode="decimal" step="any" value="900" min="0" max="4000"></label></div>
+<fieldset><legend>Salespeople, 5,000 each per quarter</legend><div class="opts"><label><input type="radio" name="y-team" value="1"><span>1</span></label><label><input type="radio" name="y-team" value="2" checked><span>2</span></label><label><input type="radio" name="y-team" value="3"><span>3</span></label><label><input type="radio" name="y-team" value="4"><span>4</span></label></div></fieldset><fieldset><legend>Days customers get to pay</legend><div class="opts"><label><input type="radio" name="y-terms" value="30"><span>30 days</span></label><label><input type="radio" name="y-terms" value="45" checked><span>45 days</span></label><label><input type="radio" name="y-terms" value="60"><span>60 days</span></label></div></fieldset>
+<p id="y-check" class="tag" role="status"></p><button class="btn" type="submit" id="y-go">Run the quarter</button></form>
+<aside><h3>What you know</h3><ul class="ticks"><li>At a price of 100, with 2 salespeople and 45 days to pay, customers buy about 1,000 units in a normal quarter.</li><li>Customers notice price. Raise it by 1% and you lose about 2.5% of the units.</li><li>More salespeople bring more orders, but each one adds less than the one before.</li><li>Longer terms win some orders and delay all of your cash.</li><li>You pay for stock in the quarter you buy it. Rent and office costs are 18,000 a quarter.</li></ul></aside></div>
+<div id="y-result" hidden><h2 id="y-head" tabindex="-1"></h2><div class="kpis" id="y-kpis"></div><div class="split even top-al"><div><h3>Profit this quarter</h3><table id="y-pl"></table></div><div><h3>Cash this quarter</h3><div class="chart" id="y-cash"></div></div></div><div id="y-lessons"><h3 style="margin-top:26px">What your finance director would say</h3><ul class="ticks" id="y-say" style="margin-top:14px"></ul></div><div class="btns"><button class="btn" type="button" id="y-next"></button></div></div>
+<div id="y-end" hidden><p>Your year in charge</p><h2 id="y-verdict" tabindex="-1" style="margin-top:8px"></h2><div class="kpis" id="y-total"></div><h3>Profit is not the same as cash</h3><p>This bridge starts with the cash you were given and ends with the cash you have now.</p><div class="chart" id="y-bridge"></div><h3 style="margin-top:26px">Quarter by quarter</h3><div class="scroll"><table id="y-table"></table></div><div class="lever"><h3>Explain it in two sentences</h3><p>Say what earned or lost the most money, and what you would change. That is the skill finance teams hire for.</p></div><div class="btns noprint"><button class="btn" type="button" id="y-again">Play again</button><button class="btn line" type="button" id="y-print">Print my result</button><a class="btn line" href="classes.html">See the classes</a></div></div>
+</div><p class="tag" style="margin-top:18px">A made-up company with simplified rules: no tax, and the bank charges 5% a quarter on any overdraft.</p></div></section>
+<section class="band on-blue close"><div class="in"><div><h2>Teaching a class?</h2><p class="lead" style="margin-top:16px">Ask us about running the challenge with your group.</p></div><div class="btns"><a class="btn gold" href="contact.html">Talk to us</a></div></div></section>
+</main>
+<footer><div class="in">
+<div><img src="assets/img/logo-slogan-on-blue.svg" alt="Marginova. Light up your margins." width="300" height="93"><p style="color:#DCE6FF;max-width:34ch">Finance support for companies, sample reports to work from, and classes for students.</p></div>
+<nav aria-label="Services"><h3>Services</h3><a href="service-management-reporting.html">Management reporting</a><a href="service-budgeting-forecasting.html">Budgeting and forecasting</a><a href="service-financial-modelling.html">Financial modelling</a><a href="service-cash-flow-planning.html">Cash flow planning</a><a href="service-variance-analysis.html">Variance and KPI analysis</a><a href="service-board-investor-reporting.html">Board and investor reporting</a><a href="service-ai-finance.html">AI agents for finance</a><a href="service-pricing-profitability.html">Pricing and profitability</a><a href="service-strategic-planning.html">Strategy and growth planning</a><a href="short-projects.html">Short projects</a></nav>
+<nav aria-label="Resources"><h3>Resources</h3><a href="insights.html">Articles</a><a href="videos.html">Videos</a><a href="checklists.html">Checklists</a><a href="agents.html">AI agents</a><a href="ai-prompts.html">AI prompts</a><a href="ai-check.html">AI readiness check</a><a href="checkup.html">Profit check-up</a><a href="tools.html">Calculators</a><a href="challenge.html">Company challenge</a><a href="glossary.html">Glossary</a></nav>
+<nav aria-label="Company"><h3>Marginova</h3><a href="how-we-work.html">How we work</a><a href="agents.html">AI agents</a><a href="reports.html">Reports</a><a href="classes.html">Classes</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
+<div><h3>Contact</h3><a href="contact.html">Send a message</a><a data-c="email" hidden></a><a data-c="phone" hidden></a><a data-c="whatsapp" hidden></a><a data-c="linkedin" hidden></a><span data-c="location" hidden style="display:block;padding:7px 0"></span></div>
+<div class="base"><span>© 2026 Marginova</span><span>Sample figures on this site are illustrative.</span></div>
+</div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
