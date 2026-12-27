@@ -18,7 +18,7 @@ The free agents (`agents.html`, `agent.html`) also run in the browser, on formul
 3. Under "Build and deployment", choose "Deploy from a branch", then `main` and `/ (root)`.
 
 ## Change the content
-- `_build/content.mjs`: services, articles, the report library, practice questions and class dates
+- `_build/content.mjs`: services, articles, the report library, practice questions and course dates
 - `_build/ai.mjs`: the AI agents, readiness questions, prompts and short projects
 - `assets/js/agents.js`: the free agents that visitors use on `agent.html`. Copy an `add(...)` block to add one, then run the build so it joins the list and the search
 - `assets/js/agent-run.js`: the page that runs them, with the chat window

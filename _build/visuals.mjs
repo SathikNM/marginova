@@ -51,7 +51,7 @@ export const heroBridge = () => {
     bar('d', 'service-budgeting-forecasting.html', 'Finishing profit 580. See budgeting and forecasting', 'M456 18H570V540H456Z', '#fff', n(513, 70, '580', B) + n(513, 496, 'Finishing', B, 21) + n(513, 520, 'profit', B, 21)) + '</svg>';
 };
 
-// Classes page: a report page marked up the way a teacher would.
+// Courses page: a report page marked up the way a teacher would.
 export const lesson = () => {
   const row = (y, n, a, v, b) => `${ln(40, y - 27, 372, y - 27, b ? B : L, b ? 2 : 1)}${t(40, y, n, { z: 18, w: b ? 600 : 400 })}${t(262, y, a, { z: 18, a: 'end', w: b ? 600 : 400 })}${t(372, y, v, { z: 18, a: 'end', w: b ? 600 : 400 })}`;
   const pin = (x, y, n) => `<circle cx="${x}" cy="${y}" r="17" fill="${G}"/>${t(x, y + 6, n, { a: 'middle', z: 18, w: 600 })}`;

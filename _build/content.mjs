@@ -213,7 +213,7 @@ export const reports = [
     inside: ['Every heading states its conclusion', 'Numbers agree from page to page', 'Decisions listed on the summary page'], files: [['PDF', 'marginova-board-pack.pdf']] }
 ];
 
-// Practice topics on the Classes page. "answer" is a number; "why" appears after the student checks.
+// Practice topics on the Courses page. "answer" is a number; "why" appears after the student checks.
 export const topics = [
   { name: 'Reading a monthly report', skill: 'Find the headline in a set of accounts and explain it in two sentences.', q: 'Revenue is 900, cost of sales is 540 and overheads are 270. What is the gross margin, in %?', answer: 40, why: 'Gross profit is 900 − 540 = 360, and 360 ÷ 900 = 40%. Overheads come later, so they do not affect gross margin.', post: 'board-pack', report: 'management-report' },
   { name: 'Pricing and margin', skill: 'Set a price from a target margin and judge what a discount costs.', q: 'An item costs 60 and you want a 40% margin. What price do you charge?', answer: 100, why: 'Divide the cost by one minus the margin: 60 ÷ 0.60 = 100. Adding 40% to cost gives 84, which is only a 28.6% margin.', post: 'markup-vs-margin', tool: 'tools.html#price' },
@@ -225,6 +225,6 @@ export const topics = [
   { name: 'Strategy and payback', skill: 'Compare choices by cash needed, payback and the point where you would stop.', q: 'A project costs 150 and brings in 100 of extra cash a year. How many months does it take to pay back?', answer: 18, why: '150 ÷ 100 = 1.5 years, and 1.5 × 12 = 18 months. Payback ignores what happens afterwards, so use it beside a longer forecast.', post: 'strategy-one-page', report: 'three-statement-model' }
 ];
 
-// Scheduled classes. Leave empty until dates are fixed. Example entry:
+// Scheduled courses. Leave empty until dates are fixed. Example entry:
 // { name: 'Budgeting in Excel', when: '10 February 2027, 18:00', where: 'Online', price: '100', text: 'Four evening sessions.' }
 export const classes = [];
