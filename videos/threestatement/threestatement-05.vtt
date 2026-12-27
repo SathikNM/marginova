@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.262
+Last lesson. Your model balances, and it looks great.
+
+00:00:04.262 --> 00:00:05.446
+But is it right?
+
+00:00:05.724 --> 00:00:10.652
+Here’s something people forget. A model can balance perfectly, and still be
+
+00:00:10.652 --> 00:00:13.245
+wrong. So you need more than one check.
+
+00:00:13.995 --> 00:00:17.423
+Pellwick’s model has six. The first two you know.
+
+00:00:17.423 --> 00:00:22.428
+The balance sheet balances, and closing cash is the same in both places.
+
+00:00:22.746 --> 00:00:25.970
+Then two that ask if the answer makes sense.
+
+00:00:25.970 --> 00:00:30.987
+Cash never goes under our limit, and equipment never goes below zero.
+
+00:00:30.987 --> 00:00:35.931
+And one that checks retained profit moves by exactly the net profit.
+
+00:00:36.271 --> 00:00:41.270
+And the last one’s my favourite. It checks that revenue is a formula.
+
+00:00:41.270 --> 00:00:44.055
+If somebody types over it, we’ll know.
+
+00:00:44.055 --> 00:00:46.340
+All OK. So now, let’s break it.
+
+00:00:47.156 --> 00:00:51.620
+Mistake number one. I turn payables the wrong way round.
+
+00:00:51.620 --> 00:00:54.832
+Old minus new, instead of new minus old.
+
+00:00:54.832 --> 00:00:56.399
+It’s so easy to do.
+
+00:00:56.658 --> 00:00:59.546
+The balance sheet’s out by minus 219.9.
+
+00:00:59.546 --> 00:01:05.178
+And this is a great trick. When you’ve got a difference, don’t start clicking
+
+00:01:05.178 --> 00:01:07.489
+everywhere. Look at the number.
+
+00:01:07.886 --> 00:01:13.477
+Divide it by two. 110. A wrong sign always counts twice.
+
+00:01:13.477 --> 00:01:17.205
+So now I’m looking for a line of 110.
+
+00:01:17.466 --> 00:01:21.397
+And there it is. Payables. I turn it round, and we’re done.
+
+00:01:21.397 --> 00:01:22.708
+It took one minute.
+
+00:01:23.633 --> 00:01:28.263
+So let the difference talk to you. If it’s twice a number you know, it’s a
+
+00:01:28.263 --> 00:01:31.968
+sign. If it’s exactly a number you know, you forgot a line.
+
+00:01:32.299 --> 00:01:36.089
+If it divides by nine, somebody swapped two digits.
+
+00:01:36.089 --> 00:01:41.338
+54 instead of 45. That’s an old accountant’s trick, and it still works.
+
+00:01:41.594 --> 00:01:46.659
+And if it grows every year, a link’s missing somewhere, and each year adds to
+
+00:01:46.659 --> 00:01:46.918
+it.
+
+00:01:47.712 --> 00:01:52.389
+Mistake number two is worse, because it’s invisible.
+
+00:01:52.389 --> 00:01:56.626
+Somebody types 15,540 over the revenue formula.
+
+00:01:56.626 --> 00:01:58.744
+The number looks right.
+
+00:01:58.997 --> 00:02:01.524
+And the balance sheet still balances.
+
+00:02:01.524 --> 00:02:06.580
+Nobody would notice. Until next month, when you change the growth rate, and
+
+00:02:06.580 --> 00:02:08.043
+revenue doesn’t move.
+
+00:02:08.443 --> 00:02:13.246
+But the last check catches it. There’s a typed number where a formula should
+
+00:02:13.246 --> 00:02:13.496
+be.
+
+00:02:13.859 --> 00:02:18.990
+In Excel, you can also press Control and the key next to the 1, and it shows
+
+00:02:18.990 --> 00:02:24.122
+you all the formulas. A typed number in the middle of a row jumps right out.
+
+00:02:24.930 --> 00:02:28.299
+And before you send a model to anybody, do this.
+
+00:02:28.299 --> 00:02:31.805
+Set growth to zero, and see if revenue stays flat.
+
+00:02:32.069 --> 00:02:36.294
+Double something. Does everything move, and does it still balance?
+
+00:02:36.588 --> 00:02:41.598
+And pick one year, and explain it out loud, from the assumption to the cash.
+
+00:02:41.598 --> 00:02:44.657
+If you get stuck, that’s where the problem is.
+
+00:02:45.477 --> 00:02:49.103
+And that’s it. You can build a model in the right order.
+
+00:02:49.466 --> 00:02:53.385
+You can link three statements, so one change moves them all.
+
+00:02:53.695 --> 00:02:57.422
+And you can find a mistake just by looking at its size.
+
+00:02:57.802 --> 00:03:00.644
+For your final project, add a dividend.
+
+00:03:00.644 --> 00:03:06.187
+It touches the cash flow and retained profit, so it’ll test everything you’ve
+
+00:03:06.187 --> 00:03:11.446
+learned. Next, we go deep on the line that decides if a company survives.
+
+00:03:11.446 --> 00:03:11.873
+Cash.

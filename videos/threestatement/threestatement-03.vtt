@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.979
+Lesson three. The statements are linked.
+
+00:00:02.979 --> 00:00:06.427
+But where do the numbers on the balance sheet come from?
+
+00:00:06.714 --> 00:00:11.939
+From schedules. A schedule’s just a small table that explains one line.
+
+00:00:12.681 --> 00:00:15.084
+And most of them have the same shape.
+
+00:00:15.084 --> 00:00:17.362
+You start with the opening balance.
+
+00:00:17.362 --> 00:00:18.564
+Add what comes in.
+
+00:00:18.887 --> 00:00:22.608
+Take off what goes out. And that’s your closing balance.
+
+00:00:22.954 --> 00:00:25.569
+Next year opens where this year closed.
+
+00:00:25.569 --> 00:00:30.147
+Once you’ve seen that pattern, you can build a schedule for anything.
+
+00:00:30.969 --> 00:00:34.241
+Working capital first. Receivables.
+
+00:00:34.241 --> 00:00:41.241
+Take the revenue, times the number of days customers need to pay, divided by
+
+00:00:41.241 --> 00:00:41.695
+365.
+
+00:00:41.941 --> 00:00:46.842
+Stock and payables, the same idea. But on product cost, because that’s what
+
+00:00:46.842 --> 00:00:47.938
+they’re made of.
+
+00:00:48.343 --> 00:00:52.258
+Then equipment. We open with 500, and buy 330.
+
+00:00:52.258 --> 00:00:58.423
+Depreciation is 30 percent of what we had, plus 15 percent of what’s new.
+
+00:00:58.423 --> 00:01:02.922
+Half a year, because we didn’t buy it all in January.
+
+00:01:03.200 --> 00:01:07.520
+Copy it across. And closing equipment’s 630 and a half.
+
+00:01:07.520 --> 00:01:13.461
+That number goes to the balance sheet, and the depreciation goes to the P&L.
+
+00:01:13.461 --> 00:01:15.776
+One schedule, two statements.
+
+00:01:16.688 --> 00:01:23.811
+The loan’s the easy one. We open with 380, and pay back 120 a year.
+
+00:01:24.098 --> 00:01:27.225
+Then the overdraft. This is the clever part.
+
+00:01:27.225 --> 00:01:30.700
+We never want less than 250 thousand in the bank.
+
+00:01:30.700 --> 00:01:34.384
+So if cash would drop below that, the model borrows.
+
+00:01:34.384 --> 00:01:36.955
+And if there’s enough, it pays back.
+
+00:01:37.215 --> 00:01:42.645
+So the formula says, take the old overdraft, plus the cash we want, minus the
+
+00:01:42.645 --> 00:01:46.962
+cash we’ve got. And MAX with zero means it can’t be negative.
+
+00:01:46.962 --> 00:01:49.886
+Because a negative overdraft’s just cash.
+
+00:01:50.189 --> 00:01:55.089
+Interest is what we owed on the first of January, times the rate.
+
+00:01:55.089 --> 00:01:58.876
+I’ll explain why I use January in the next lesson.
+
+00:01:59.143 --> 00:02:04.688
+And tax. Only if there’s a profit. And 40 percent of it isn’t paid until next
+
+00:02:04.688 --> 00:02:07.604
+spring, so it sits on the balance sheet.
+
+00:02:08.496 --> 00:02:14.034
+So let’s test it. What if customers pay after 30 days, instead of 18?
+
+00:02:14.034 --> 00:02:16.091
+One number, on one sheet.
+
+00:02:16.437 --> 00:02:19.793
+Receivables jump to almost 1.3 million.
+
+00:02:19.793 --> 00:02:23.484
+And the model’s gone to the bank by itself.
+
+00:02:23.484 --> 00:02:28.099
+An overdraft of 406 thousand. Same sales, same profit.
+
+00:02:28.099 --> 00:02:30.783
+We just got paid 12 days later.
+
+00:02:31.087 --> 00:02:35.136
+And it still balances. That’s when you know the links are right.
+
+00:02:35.136 --> 00:02:38.002
+You changed something big, and nothing broke.
+
+00:02:38.002 --> 00:02:39.498
+I’ll put it back to 18.
+
+00:02:40.248 --> 00:02:43.346
+To recap. Opening, in, out, closing.
+
+00:02:43.620 --> 00:02:46.532
+Let the model tell you when you need the bank.
+
+00:02:46.867 --> 00:02:49.358
+And test it with a big change.
+
+00:02:49.703 --> 00:02:52.896
+Work through yours until the difference is zero.
+
+00:02:52.896 --> 00:02:56.546
+Then we’ll look at the one thing that scares everybody.
+
+00:02:56.546 --> 00:02:57.915
+Circular references.
