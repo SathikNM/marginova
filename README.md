@@ -29,6 +29,9 @@ The free agents (`agents.html`, `agent.html`) also run in the browser, on formul
 - `_build/course-claude.mjs`: the Claude for FP&A course: slides, narration, tasks and questions. `_build/course-prompts.mjs` holds its prompts and `_build/answers` the answers Claude gave. `live(...)` replays a prompt and its answer, and `calc(...)` lists what to do in the spreadsheet recording. The files are in `downloads/claude-fpa` (made by `_build/course-files.py`) and are open to everyone, without the email step
 - `downloads/`: the report files. To add one, put it here and add an entry to `reports` in `_build/content.mjs`
 - `_build/workbooks.py` and `_build/board-pack.html`: the sources of the Excel files and the board pack
+- `_build/learn.mjs`: the starter courses, learning paths and practice projects
+- `_build/covers.mjs`: draws the light cover pictures for the recorded lessons
+- `assets/js/learn.js`: remembers finished steps and filters the course cards
 - `_build/build.mjs`: all other pages, the header, the footer and the sample report figures
 - `_build/visuals.mjs`: the small illustrations and the home page bridge
 - `assets/css/site.css`: colours, type and layout
