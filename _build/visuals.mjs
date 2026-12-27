@@ -1,5 +1,5 @@
 // Small illustrated "sheets" used on service tiles, service pages and article covers.
-const B = '#12398F', S = '#4F7DE0', I = '#A9C2FA', G = '#F0AE1B', L = '#D5DEF4', K = '#0E1B3D', M = '#46527A';
+const B = '#2158D9', S = '#7FA3F5', I = '#A9C2FA', G = '#F0AE1B', L = '#D5DEF4', K = '#0E1B3D', M = '#46527A';
 const t = (x, y, s, o = {}) => `<text x="${x}" y="${y}" font-family="Outfit,sans-serif" font-size="${o.z || 15}" font-weight="${o.w || 500}" fill="${o.f || K}" text-anchor="${o.a || 'start'}">${s}</text>`;
 const r = (x, y, w, h, f) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
 const ln = (x1, y1, x2, y2, c = L, w = 1) => `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${c}" stroke-width="${w}"/>`;
@@ -45,10 +45,10 @@ export const heroBridge = () => {
   const bar = (k, href, label, d, f, inner) => `<a data-k="${k}" href="${href}" aria-label="${label}"><path d="${d}" fill="${f}"/>${inner}</a>`;
   const n = (x, y, s, f, z = 34) => `<text x="${x}" y="${y}" fill="${f}" font-size="${z}" text-anchor="middle">${s}</text>`;
   return `<svg class="bridge" viewBox="20 6 560 536" role="group" aria-label="Profit bridge in the shape of the Marginova logo. Illustrative figures: starting profit 480, costs minus 173, margin gained plus 273, finishing profit 580.">` +
-    bar('a', 'service-management-reporting.html', 'Starting profit 480. See management reporting', 'M30 108H144V540H30Z', '#fff', n(87, 160, '480', B) + n(87, 496, 'Starting', B, 21) + n(87, 520, 'profit', B, 21)) +
-    bar('b', 'service-variance-analysis.html', 'Costs minus 173. See variance and KPI analysis', 'M162 108L291 264V438L162 282Z', I, n(227, 284, '−173', B) + n(200, 400, 'Costs', '#fff', 21)) +
-    bar('c', 'service-financial-modelling.html', 'Margin gained plus 273. See financial modelling', 'M309 264L438 18V246L309 438Z', G, n(374, 244, '+273', K) + n(400, 372, 'Margin', '#fff', 21) + n(400, 396, 'gained', '#fff', 21)) +
-    bar('d', 'service-budgeting-forecasting.html', 'Finishing profit 580. See budgeting and forecasting', 'M456 18H570V540H456Z', '#fff', n(513, 70, '580', B) + n(513, 496, 'Finishing', B, 21) + n(513, 520, 'profit', B, 21)) + '</svg>';
+    bar('a', 'service-management-reporting.html', 'Starting profit 480. See management reporting', 'M30 108H144V540H30Z', B, n(87, 160, '480', '#fff') + n(87, 496, 'Starting', '#fff', 21) + n(87, 520, 'profit', '#fff', 21)) +
+    bar('b', 'service-variance-analysis.html', 'Costs minus 173. See variance and KPI analysis', 'M162 108L291 264V438L162 282Z', I, n(227, 284, '−173', K) + n(200, 400, 'Costs', K, 21)) +
+    bar('c', 'service-financial-modelling.html', 'Margin gained plus 273. See financial modelling', 'M309 264L438 18V246L309 438Z', G, n(374, 244, '+273', K) + n(400, 372, 'Margin', K, 21) + n(400, 396, 'gained', K, 21)) +
+    bar('d', 'service-budgeting-forecasting.html', 'Finishing profit 580. See budgeting and forecasting', 'M456 18H570V540H456Z', B, n(513, 70, '580', '#fff') + n(513, 496, 'Finishing', '#fff', 21) + n(513, 520, 'profit', '#fff', 21)) + '</svg>';
 };
 
 // Courses page: a report page marked up the way a teacher would.

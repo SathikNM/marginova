@@ -110,7 +110,7 @@
       rows.forEach(function (r, i) {
         var x = slot * i + (slot - bw) / 2, y1 = y(Math.max(r.a, r.b)), y2 = y(Math.min(r.a, r.b));
         if (r.total) y1 = y(Math.max(r.v, 0)), y2 = y(Math.min(r.v, 0));
-        var fill = r.total ? "#12398F" : r.v < 0 ? "#4F7DE0" : "#F0AE1B";
+        var fill = r.total ? "#2158D9" : r.v < 0 ? "#7FA3F5" : "#F0AE1B";
         svg.appendChild(node("rect", { x: x, y: y1, width: bw, height: Math.max(2, y2 - y1), fill: fill }));
         if (i < rows.length - 1) svg.appendChild(node("line", { x1: x + bw, x2: x + slot, y1: y(r.b), y2: y(r.b), stroke: "#8FA0CC" }));
         svg.appendChild(node("text", { x: x + bw / 2, y: y1 - 9, "text-anchor": "middle", "font-size": w < 460 ? 14 : 17, "font-weight": 600 }, r.total ? fmt(r.v) : signed(r.v)));
@@ -205,7 +205,7 @@
     put("r-say", end === null
       ? "Cash stays above zero for the whole 24 months, with a low point of " + fmt(Math.min.apply(0, data)) + "."
       : "Cash falls below zero in month " + end + ". The largest shortfall within 24 months is " + fmt(-need) + ", which is the least you need to raise, collect or save.");
-    lines($("#r-chart"), { unit: "Month ", labels: data.slice(0, stop + 1).map(function (_, i) { return String(i); }), series: [{ name: "Cash", color: "#12398F", data: data.slice(0, stop + 1), marks: [0, stop] }] }, "Cash balance by month, from " + fmt(data[0]) + " today to " + fmt(data[stop]) + " in month " + stop);
+    lines($("#r-chart"), { unit: "Month ", labels: data.slice(0, stop + 1).map(function (_, i) { return String(i); }), series: [{ name: "Cash", color: "#2158D9", data: data.slice(0, stop + 1), marks: [0, stop] }] }, "Cash balance by month, from " + fmt(data[0]) + " today to " + fmt(data[stop]) + " in month " + stop);
   });
 
   live("#t-even", function () {
@@ -290,10 +290,10 @@
     var D = JSON.parse(rep.textContent);
     waterfall($("#s-bridge"), D.bridge);
     lines($("#s-rev"), { unit: "Month ", min: D.revMin, labels: D.months, series: [
-      { name: "Budget", color: "#4F7DE0", w: 2, data: D.budget },
-      { name: "Actual", color: "#12398F", data: D.actual, marks: [8] },
+      { name: "Budget", color: "#7FA3F5", w: 2, data: D.budget },
+      { name: "Actual", color: "#2158D9", data: D.actual, marks: [8] },
       { name: "Forecast", color: "#F0AE1B", data: D.forecast, marks: [11] }] }, D.revAria);
-    lines($("#s-cash"), { unit: "Week ", min: 0, labels: D.weeks, ref: { v: D.floor, name: "Agreed minimum" }, series: [{ name: "Cash", color: "#12398F", data: D.cash, marks: [D.lowAt] }] }, D.cashAria);
+    lines($("#s-cash"), { unit: "Week ", min: 0, labels: D.weeks, ref: { v: D.floor, name: "Agreed minimum" }, series: [{ name: "Cash", color: "#2158D9", data: D.cash, marks: [D.lowAt] }] }, D.cashAria);
     $$(".seg button").forEach(function (b) {
       b.addEventListener("click", function () {
         $$(".seg button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });

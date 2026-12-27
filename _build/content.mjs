@@ -77,7 +77,7 @@ export const services = [
 const T = (cap, head, rows, sums = []) => `<div class="scroll"><table><caption>${cap}</caption><thead><tr>${head.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map((q, i) => `<tr${sums.includes(i) ? ' class="sum"' : ''}><th scope="row">${q[0]}</th>${q.slice(1).map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
 export const posts = [
-  { id: 'sales-up-profit-flat', vis: 'variance', cat: 'Variance analysis', bg: 'var(--gold)', svc: 'variance-analysis',
+  { id: 'sales-up-profit-flat', vis: 'variance', cat: 'Variance analysis', bg: 'var(--cream)', svc: 'variance-analysis',
     title: 'Sales beat budget. Why did profit stay flat?', line: 'Split one month into volume, discounts and supplier costs, and the answer appears.',
     body: `<p>A trading company sells 1,240 against a budget of 1,180. The sales team celebrates. Then the profit line arrives, and gross profit is exactly where the budget said it would be.</p>
 <p>Nothing is wrong with the accounts. One thing went right and two went wrong, and the totals hid all three.</p>
@@ -91,7 +91,7 @@ ${T('Gross profit, budget to actual. Illustrative figures.', ['Effect', 'Gross p
 <h2>What it means for next month</h2>
 <p>Gross margin fell from 40.0% to 38.1%. If volume returns to budget while the discounts and supplier prices stay, the company loses the 28 and keeps the 28 of damage.</p>
 <p class="note">Try your own numbers in the <a href="tools.html#bridge">profit bridge calculator</a>, or see this month laid out in full in the <a href="sample-report.html">sample report</a>.</p>` },
-  { id: 'markup-vs-margin', vis: 'price', cat: 'Pricing', bg: 'var(--sky)', svc: 'variance-analysis',
+  { id: 'markup-vs-margin', vis: 'price', cat: 'Pricing', bg: 'var(--pale)', svc: 'variance-analysis',
     title: 'Markup is not margin, and mixing them up is expensive', line: 'The same 25% gives two different prices. On 10,000 units the gap is 66,667.',
     body: `<p>An owner wants a 25% margin. The product costs 80, so the team adds 25% and sells at 100. Everyone believes the target is met. The real margin is 20%.</p>
 <h2>One divides by cost, the other by price</h2>
@@ -104,7 +104,7 @@ ${T('Markup needed to reach a target margin', ['Target margin', 'Markup on cost'
 <h2>Three habits that prevent it</h2>
 <ul><li>Write “margin on price” or “markup on cost” in full on every price list.</li><li>Put the formula in the quoting sheet, so nobody does it from memory.</li><li>Show the extra volume needed beside every discount request.</li></ul>
 <p class="note">The <a href="tools.html#price">price calculator</a> does all three sums at once.</p>` },
-  { id: '13-week-cash', vis: 'cash', cat: 'Cash flow', bg: 'var(--ice)', svc: 'cash-flow-planning',
+  { id: '13-week-cash', vis: 'cash', cat: 'Cash flow', bg: 'var(--pale)', svc: 'cash-flow-planning',
     title: 'How to build a 13-week cash forecast people keep using', line: 'Work from invoices and payment dates, not from the profit and loss account.',
     body: `<p>Most cash forecasts are abandoned within a month, usually because they were built from the budget. A budget says when you earn money. A cash forecast has to say when it reaches the bank.</p>
 <h2>1. Begin with the bank balance</h2>
@@ -120,7 +120,7 @@ ${T('A tight fortnight, simplified. Illustrative figures.', ['', 'Week 8', 'Week
 <p>On the same day each week, replace the forecast with the actual figure and write one line on every large miss. After six weeks you will know which customers and which cost lines you always get wrong. That is the point at which people start to trust it.</p>
 <h2>When the low point is too low</h2>
 <p>You have more choices eight weeks out than you do on payroll day: collect earlier, agree supplier dates, delay a purchase, or speak to the bank while the forecast still looks calm.</p>` },
-  { id: 'driver-budget', vis: 'forecast', cat: 'Budgeting', bg: 'var(--blue)', svc: 'budgeting-forecasting',
+  { id: 'driver-budget', vis: 'forecast', cat: 'Budgeting', bg: 'var(--pale)', svc: 'budgeting-forecasting',
     title: 'Build a driver-based budget in five steps', line: 'Replace “last year plus 8%” with the handful of things that really move the result.',
     body: `<p>“Last year plus 8%” is quick, and it teaches you nothing. When the year goes off course, nobody can say which part of the 8% was wrong. A driver-based budget can.</p>
 <h2>1. Find the few drivers that matter</h2>
@@ -135,7 +135,7 @@ ${T('A tight fortnight, simplified. Illustrative figures.', ['', 'Week 8', 'Week
 <p>Next to each driver, write its value, where it came from and who owns it. When a variance appears in month three, you know who to ask and what they expected.</p>
 <h2>Then keep it moving</h2>
 <p>Leave the budget fixed as the target. Beside it, run a forecast that swaps in actual results each month and updates the drivers. The budget tells you what you promised, and the forecast tells you where you will land.</p>` },
-  { id: 'board-pack', vis: 'board', cat: 'Board reporting', bg: 'var(--gold)', svc: 'board-investor-reporting',
+  { id: 'board-pack', vis: 'board', cat: 'Board reporting', bg: 'var(--cream)', svc: 'board-investor-reporting',
     title: 'What belongs in a board pack, and what to cut', line: 'Seven sections, one page of summary, and a test for every page after that.',
     body: `<p>A long pack feels thorough. In practice, directors read the first pages closely and skim the rest, so a risk on page 34 has been disclosed and still missed.</p>
 <h2>The seven sections that earn their place</h2>
@@ -147,7 +147,7 @@ ${T('A tight fortnight, simplified. Illustrative figures.', ['', 'Week 8', 'Week
 <h2>Check the numbers against each other</h2>
 <p>Trust goes quickly when cash on page 2 differs from cash on page 9. Before you send the pack, check that profit, cash and headcount match everywhere they appear, and that the forecast begins from the actual figures you are reporting.</p>
 <p class="note">See how the first pages can look in the <a href="sample-report.html">sample report</a>.</p>` },
-  { id: 'model-checks', vis: 'checks', cat: 'Financial modelling', bg: 'var(--ice)', svc: 'financial-modelling',
+  { id: 'model-checks', vis: 'checks', cat: 'Financial modelling', bg: 'var(--pale)', svc: 'financial-modelling',
     title: 'Seven checks before you trust a financial model', line: 'Most serious model errors show up in under an hour if you know where to look.',
     body: `<p>You have been handed a model, and a real decision depends on it. You do not need to read every formula. Run these seven checks first.</p>
 <h2>1. Does the balance sheet balance?</h2>
@@ -165,7 +165,7 @@ ${T('A tight fortnight, simplified. Illustrative figures.', ['', 'Week 8', 'Week
 <h2>7. Does the low case still fund itself?</h2>
 <p>Run lower sales, slower collections and a delayed launch together. If cash goes negative, the model has told you how much funding you need. That may be its most useful answer.</p>
 <p class="note">Two failed checks are usually enough to stop and repair the model before anyone uses its results.</p>` },
-  { id: 'ai-first-draft', vis: 'agent', cat: 'AI in finance', bg: 'var(--blue)', svc: 'ai-finance',
+  { id: 'ai-first-draft', vis: 'agent', cat: 'AI in finance', bg: 'var(--pale)', svc: 'ai-finance',
     title: 'Let AI write the first draft, never the last number', line: 'What to hand over first, what to keep, and four rules that catch most mistakes.',
     body: `<p>Finance leaders use AI and do not fully trust it. Both are reasonable. In <a href="https://www.itpro.com/business/business-strategy/finance-teams-are-wasting-a-quarter-of-their-week-checking-ai-slop">a 2026 Datarails survey of 270 CFOs</a>, teams spent about 26% of their week checking AI output, and only 5% would send an AI report to the board without a human review.</p>
 <p>The lesson is to choose work where checking is quick. If checking takes as long as doing, you have saved nothing.</p>
@@ -178,7 +178,7 @@ ${T('A tight fortnight, simplified. Illustrative figures.', ['', 'Week 8', 'Week
 <h2>A small example</h2>
 <p>An AI draft says: “Sales beat budget by 60, a strong month for profit.” The first half is right. Gross profit was 472 against a budget of 472, so the second half is wrong. A rule that every claim needs a source would have stopped it.</p>
 <p class="note">Watch that exact mistake get caught in the <a href="ai.html#demo">agent demonstration</a>, or copy a <a href="ai-prompts.html">prompt</a> that asks for sources.</p>` },
-  { id: 'strategy-one-page', vis: 'plan', cat: 'Strategy', bg: 'var(--ice)', svc: 'strategic-planning',
+  { id: 'strategy-one-page', vis: 'plan', cat: 'Strategy', bg: 'var(--pale)', svc: 'strategic-planning',
     title: 'Put your strategy on one page, with numbers', line: 'Compare each choice by cost, payback and the point where you would stop.',
     body: `<p>Ask five managers what the strategy is and you may hear five answers. Ask what it costs and you may hear none. One page can fix both.</p>
 <h2>1. Write the goal as a number and a date</h2>

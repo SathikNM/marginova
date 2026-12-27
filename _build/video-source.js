@@ -1,6 +1,6 @@
 // Draws one frame of a Marginova video on a 1920 x 1080 canvas. Used by render-videos.mjs.
 (function () {
-  var W = 1920, H = 1080, BLUE = '#12398F', NIGHT = '#0C2868', SKY = '#4F7DE0', ICE = '#A9C2FA', PALE = '#E9EFFD', GOLD = '#F0AE1B', INK = '#0E1B3D', SOFT = '#46527A';
+  var W = 1920, H = 1080, BLUE = '#2158D9', NIGHT = '#1A47B3', SKY = '#7FA3F5', ICE = '#A9C2FA', PALE = '#E9EFFD', GOLD = '#F0AE1B', INK = '#0E1B3D', SOFT = '#46527A';
   var c, FLOOR = 790;
   var cl = function (x) { return Math.max(0, Math.min(1, x)); };
   var ez = function (x) { x = cl(x); return 1 - Math.pow(1 - x, 3); };
@@ -11,7 +11,7 @@
   var line = function (x1, y1, x2, y2, col, w, a, dash) { c.globalAlpha = a == null ? 1 : a; c.strokeStyle = col; c.lineWidth = w || 3; c.setLineDash(dash || []); c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); c.setLineDash([]); c.globalAlpha = 1; };
   // the logo: starting bar, costs down, margin up, finishing bar
   var logo = function (x, y, s, p) {
-    [[[30, 108, 144, 108, 144, 540, 30, 540], '#fff'], [[162, 108, 291, 264, 291, 438, 162, 282], ICE], [[309, 264, 438, 18, 438, 246, 309, 438], GOLD], [[456, 18, 570, 18, 570, 540, 456, 540], '#fff']].forEach(function (q, i) {
+    [[[30, 108, 144, 108, 144, 540, 30, 540], '#12398F'], [[162, 108, 291, 264, 291, 438, 162, 282], '#5B86EA'], [[309, 264, 438, 18, 438, 246, 309, 438], GOLD], [[456, 18, 570, 18, 570, 540, 456, 540], '#12398F']].forEach(function (q, i) {
       var k = ez((p - i * 0.16) / 0.5); c.globalAlpha = k; c.fillStyle = q[1]; c.beginPath();
       for (var j = 0; j < q[0].length; j += 2) c.lineTo(x + q[0][j] * s, y + (q[0][j + 1] + (1 - k) * 90) * s);
       c.fill(); c.globalAlpha = 1;
@@ -19,10 +19,10 @@
   };
   var wrap = function (s, z, w, max) { c.font = w + ' ' + z + 'px Outfit'; var out = ['']; s.split(' ').forEach(function (t) { var l = (out[out.length - 1] + ' ' + t).trim(); if (c.measureText(l).width > max && out[out.length - 1]) out.push(t); else out[out.length - 1] = l; }); return out; };
   var card = function (v, t, last) {
-    rect(0, 0, W, H, BLUE);
-    if (last) { logo(660, 150, 1, t / 1.4 + 0.2); text('marginova', 960, 850, 120, { f: '#fff', a: ez((t - 0.5) / 0.6) }); text('Light up your margins.', 960, 930, 52, { f: GOLD, w: 500, a: ez((t - 0.8) / 0.6) }); return; }
+    rect(0, 0, W, H, PALE);
+    if (last) { logo(660, 150, 1, t / 1.4 + 0.2); text('marginova', 960, 850, 120, { f: '#12398F', a: ez((t - 0.5) / 0.6) }); text('Light up your margins.', 960, 930, 52, { f: SOFT, w: 500, a: ez((t - 0.8) / 0.6) }); return; }
     logo(1240, 250, 1, t / 1.4);
-    var L = wrap(v.title, 124, 600, 960); L.forEach(function (s, i) { text(s, 150, 560 - (L.length - 1) * 66 + i * 132, 124, { al: 'left', f: '#fff', a: ez((t - 0.15) / 0.6) }); });
+    var L = wrap(v.title, 124, 600, 960); L.forEach(function (s, i) { text(s, 150, 560 - (L.length - 1) * 66 + i * 132, 124, { al: 'left', f: INK, a: ez((t - 0.15) / 0.6) }); });
   };
   var base = function (h, sub) { rect(0, 0, W, H, '#fff'); text(h, 120, 118, 46, { al: 'left' }); if (sub) text(sub, 120, 168, 32, { al: 'left', w: 400, f: SOFT }); };
 
@@ -103,7 +103,7 @@
     var last = n === v.scenes.length - 1;
     if (!n || last) { card(v, t, last); return; }
     scene[v.id](n, t);
-    rect(0, 890, W, 190, NIGHT); logo(1740, 926, 0.21, 9);
-    var z = 52, L = wrap(v.scenes[n][1], z, 500, 1500); L.forEach(function (s, i) { text(s, 120, (L.length > 1 ? 972 : 1003) + i * 64, z, { al: 'left', f: '#fff', w: 500, a: ez(t / 0.35) }); });
+    rect(0, 890, W, 190, PALE); logo(1740, 926, 0.21, 9);
+    var z = 52, L = wrap(v.scenes[n][1], z, 500, 1500); L.forEach(function (s, i) { text(s, 120, (L.length > 1 ? 972 : 1003) + i * 64, z, { al: 'left', f: INK, w: 500, a: ez(t / 0.35) }); });
   };
 })();
