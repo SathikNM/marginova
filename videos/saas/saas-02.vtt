@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.225
+Lesson two. I think this is the most important number in software.
+
+00:00:05.503 --> 00:00:09.415
+Imagine the whole sales team goes on holiday for a year.
+
+00:00:09.415 --> 00:00:13.534
+No new customers at all. Would the company grow, or shrink?
+
+00:00:14.280 --> 00:00:17.501
+Gross retention looks only at the bad news.
+
+00:00:17.501 --> 00:00:22.554
+Who left, and who pays less. So the best you can get is 100 percent.
+
+00:00:22.554 --> 00:00:25.483
+It tells you how full the bucket stays.
+
+00:00:25.796 --> 00:00:28.901
+Net retention adds the customers who grew.
+
+00:00:28.901 --> 00:00:33.378
+If that’s over 100, your old customers alone make you bigger.
+
+00:00:33.378 --> 00:00:38.217
+And new customers are never in it. That’s the most common mistake.
+
+00:00:38.217 --> 00:00:43.056
+If you put them in here, you’d get 140 percent, and it’d be wrong.
+
+00:00:43.886 --> 00:00:49.819
+So let’s do Lumora. Gross retention is what we started with, plus shrank, plus
+
+00:00:49.819 --> 00:00:53.649
+lost. They’re already minus. Divided by the start.
+
+00:00:53.649 --> 00:00:54.551
+89 percent.
+
+00:00:54.874 --> 00:00:58.517
+And for net retention, I add the ones who grew.
+
+00:00:58.517 --> 00:01:03.451
+103. So with no sales team at all, we’d still grow by 3 percent.
+
+00:01:03.451 --> 00:01:07.170
+That’s not bad. A lot of people would stop here.
+
+00:01:07.913 --> 00:01:12.469
+But let’s split it. The same SUMIFS, with one more condition.
+
+00:01:12.469 --> 00:01:15.702
+The size of the customer. Large, and small.
+
+00:01:16.098 --> 00:01:19.413
+And copy the two retention formulas across.
+
+00:01:19.698 --> 00:01:25.649
+Look at the large ones. We keep 95 percent, and with growth, it’s 113.
+
+00:01:25.649 --> 00:01:28.247
+That’s a really good business.
+
+00:01:28.655 --> 00:01:34.710
+And the small ones? 74, and 78. We lose a quarter of that money every single
+
+00:01:34.710 --> 00:01:40.923
+year. So 103 was never real. It’s an average of a great business and a leaking
+
+00:01:40.923 --> 00:01:41.316
+one.
+
+00:01:42.117 --> 00:01:45.894
+When you find something like this, don’t stop at the number.
+
+00:01:45.894 --> 00:01:49.361
+Call somebody. Did they stop using it before they left?
+
+00:01:49.361 --> 00:01:52.333
+Did they close, or did they go to a competitor?
+
+00:01:52.600 --> 00:01:55.096
+Did they come in with a big discount?
+
+00:01:55.096 --> 00:01:58.972
+And who spoke to them last? Sometimes the answer’s nobody.
+
+00:01:58.972 --> 00:02:03.374
+Four customers left. You can find out about all four before lunch.
+
+00:02:04.167 --> 00:02:08.519
+To recap. Gross retention shows how full the bucket stays.
+
+00:02:08.787 --> 00:02:12.602
+Net retention adds growth, but never new customers.
+
+00:02:12.997 --> 00:02:16.706
+And always split it, because an average can hide a leak.
+
+00:02:17.065 --> 00:02:22.475
+Give it a try. Next, what does it cost to win those customers, and do they ever
+
+00:02:22.475 --> 00:02:23.354
+pay it back?

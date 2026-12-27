@@ -7,4 +7,5 @@ import * as variance from './variance.mjs';
 import * as forecasting from './forecasting.mjs';
 import * as threestatement from './threestatement.mjs';
 import * as cash from './cash.mjs';
-export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash].map(m => ({ ...m.course, lessons: m.lessons }));
+import * as saas from './saas.mjs';
+export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas].map(m => ({ ...m.course, lessons: m.lessons }));

@@ -62,4 +62,8 @@ To record a course, run these with `COURSE=KEY` set and a work folder `OUT`:
 4. `python3 _build/course-screens.py OUT downloads/KEY` records the spreadsheet work in LibreOffice.
 5. `node _build/render-course.mjs video OUT` makes the videos, captions and posters.
 
+The Board Reporting course also has `board-pack.py`, which builds the PowerPoint file. Its lesson pictures are in `_build/recorded/board/`.
+
+`powerbi.py` builds the practice files for a Power BI course that is not on the site yet. It also prints the numbers that the dashboard must show.
+
 Copy the videos to `videos/KEY/`, add the course to `index.mjs`, then run `node _build/build.mjs`.

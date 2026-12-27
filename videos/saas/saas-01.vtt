@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.915
+Welcome. In this course we leave the tents behind.
+
+00:00:03.915 --> 00:00:06.795
+We’re at a software company called Lumora.
+
+00:00:06.795 --> 00:00:09.339
+It sells booking software to clinics.
+
+00:00:09.620 --> 00:00:13.015
+Investors look at software companies in their own way.
+
+00:00:13.015 --> 00:00:16.040
+There are about ten numbers they always ask for.
+
+00:00:16.040 --> 00:00:20.176
+We’re going to build every one of them, from the customer list up.
+
+00:00:20.930 --> 00:00:26.728
+ARR is annual recurring revenue. Take today’s customers, and today’s prices.
+
+00:00:26.728 --> 00:00:31.924
+If nobody joins and nobody leaves, what would they pay us in a year?
+
+00:00:31.924 --> 00:00:34.635
+MRR’s the same thing for one month.
+
+00:00:34.946 --> 00:00:39.580
+It isn’t revenue. Revenue tells you about the last twelve months.
+
+00:00:39.580 --> 00:00:44.987
+It isn’t cash, or invoices. And it isn’t everything the sales team’s excited
+
+00:00:44.987 --> 00:00:45.479
+about.
+
+00:00:46.310 --> 00:00:50.861
+And here’s the problem. The sales report says 5.98 million.
+
+00:00:50.861 --> 00:00:52.909
+Let’s see what’s in there.
+
+00:00:53.233 --> 00:00:56.060
+Live subscriptions. Yes, that’s ARR.
+
+00:00:56.060 --> 00:00:59.575
+Set-up and training fees? They pay that once.
+
+00:00:59.575 --> 00:01:00.110
+So no.
+
+00:01:00.370 --> 00:01:03.883
+Three-month trials. They haven’t promised to stay.
+
+00:01:03.883 --> 00:01:07.810
+No. And these customers signed, but they start in March.
+
+00:01:07.810 --> 00:01:11.393
+That’s great news, and I’d show it on its own line.
+
+00:01:11.393 --> 00:01:12.908
+But it isn’t ARR yet.
+
+00:01:13.309 --> 00:01:18.294
+So ARR is 5.6 million, not 5.98. That’s 380 thousand less.
+
+00:01:18.294 --> 00:01:21.506
+It’s much better if you say it first.
+
+00:01:21.506 --> 00:01:28.097
+If an investor finds it, they’ll check everything else you’ve ever told them.
+
+00:01:28.858 --> 00:01:32.190
+How did we get there? We had 4 million a year ago.
+
+00:01:32.190 --> 00:01:37.288
+Here’s every customer, with what they paid a year ago, and what they pay now.
+
+00:01:37.713 --> 00:01:39.274
+First, the change.
+
+00:01:39.584 --> 00:01:41.911
+Then I give every customer one word.
+
+00:01:41.911 --> 00:01:44.553
+If they paid nothing before, they’re new.
+
+00:01:44.553 --> 00:01:47.006
+If they pay nothing now, they’re lost.
+
+00:01:47.006 --> 00:01:50.276
+If they pay more, they grew. Less, and they shrank.
+
+00:01:50.541 --> 00:01:53.902
+One word for each customer. That’s the whole trick.
+
+00:01:53.902 --> 00:01:56.488
+From here, everything’s just adding up.
+
+00:01:57.282 --> 00:02:02.462
+So on the Bridge sheet, I add up the change for every customer marked New.
+
+00:02:02.462 --> 00:02:06.055
+It’s a SUMIFS, and it takes the word from column A.
+
+00:02:06.327 --> 00:02:11.393
+Copy it down. New customers, 1.48 million.
+
+00:02:11.393 --> 00:02:17.639
+Customers who grew, 560 thousand. Shrank, minus 134.
+
+00:02:17.639 --> 00:02:20.113
+And lost, minus 306.
+
+00:02:20.463 --> 00:02:23.262
+4 million, plus all of that, is 5.6.
+
+00:02:23.262 --> 00:02:29.089
+And it matches the customer list. Every dollar on this page has a customer’s
+
+00:02:29.089 --> 00:02:30.300
+name behind it.
+
+00:02:31.142 --> 00:02:36.728
+This is the chart investors want. We grew 40 percent, and most of it came from
+
+00:02:36.728 --> 00:02:37.788
+new customers.
+
+00:02:38.105 --> 00:02:42.003
+And we lost 440 thousand from the ones we already had.
+
+00:02:42.003 --> 00:02:44.908
+Is that a lot? You can’t tell from here.
+
+00:02:44.908 --> 00:02:46.609
+That’s the next lesson.
+
+00:02:47.351 --> 00:02:52.533
+So, a quick recap. ARR is live subscriptions, and nothing else.
+
+00:02:52.810 --> 00:02:55.368
+Give every customer one word.
+
+00:02:55.680 --> 00:02:58.535
+And show the bridge, not only the total.
+
+00:02:58.892 --> 00:03:04.169
+Build it yourself. Then we’ll find out how much of that ARR we get to keep.
