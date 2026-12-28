@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.472
+Lesson three. New people. This is where most payroll plans go wrong.
+
+00:00:05.747 --> 00:00:10.016
+Because in the plan, everybody starts on the first of January.
+
+00:00:10.016 --> 00:00:15.167
+And in real life, on the first of January, you’re still writing the job ad.
+
+00:00:15.915 --> 00:00:20.005
+Let’s count. You write the ad, and somebody has to approve it.
+
+00:00:20.005 --> 00:00:20.719
+Two weeks.
+
+00:00:21.041 --> 00:00:24.077
+Then you find people, and you talk to them.
+
+00:00:24.077 --> 00:00:24.906
+Five weeks.
+
+00:00:25.248 --> 00:00:27.963
+An offer, a contract. Two more.
+
+00:00:28.277 --> 00:00:31.514
+And then they still have to leave their old job.
+
+00:00:31.514 --> 00:00:35.280
+So that’s 13 weeks. Three months, if nothing goes wrong.
+
+00:00:35.280 --> 00:00:39.310
+Check your own last ten hires. You’ll probably be surprised.
+
+00:00:40.062 --> 00:00:45.288
+Halden has six open roles. Three of them are planned for the first of January.
+
+00:00:45.288 --> 00:00:48.861
+And last year, it took three months to hire somebody.
+
+00:00:49.264 --> 00:00:53.437
+So I use EDATE. It moves a date by a number of months.
+
+00:00:53.437 --> 00:00:55.182
+January becomes April.
+
+00:00:55.467 --> 00:00:58.167
+Then the cost for the rest of this year.
+
+00:00:58.167 --> 00:01:02.908
+A month of salary, times the months that are left, plus the 20 percent.
+
+00:01:02.908 --> 00:01:08.111
+First with the planned date. And for the realistic cost, I take off the months
+
+00:01:08.111 --> 00:01:11.140
+that we wait, but it can never go under zero.
+
+00:01:12.065 --> 00:01:15.879
+And the difference is money that we won’t spend.
+
+00:01:15.879 --> 00:01:19.615
+If everybody starts on time, it’s 301 thousand.
+
+00:01:19.929 --> 00:01:26.298
+In real life, it’s 199. So there’s 102 thousand dollars in the plan that nobody
+
+00:01:26.298 --> 00:01:32.508
+will ever spend. And in June, somebody finds it, and they say, “great, we can
+
+00:01:32.508 --> 00:01:33.543
+spend this”.
+
+00:01:33.792 --> 00:01:36.925
+And if it takes five months? Then it’s even less.
+
+00:01:36.925 --> 00:01:39.370
+So put the realistic date in the plan.
+
+00:01:39.370 --> 00:01:44.321
+And keep the number of months in one cell, because the sales team will want to
+
+00:01:44.321 --> 00:01:45.261
+talk about it.
+
+00:01:46.057 --> 00:01:49.780
+And here they are in the plan. Nothing until March.
+
+00:01:49.780 --> 00:01:53.361
+Then three people in April, and one more in July.
+
+00:01:53.632 --> 00:02:00.090
+The last row counts heads. 33 people now, 36 in April, and 37 in December.
+
+00:02:00.090 --> 00:02:03.449
+Always show people and money together.
+
+00:02:03.449 --> 00:02:08.788
+A number like 2.4 million doesn’t mean much to most managers.
+
+00:02:08.788 --> 00:02:10.166
+37 people does.
+
+00:02:10.545 --> 00:02:14.262
+So that’s the plan. But do we really need all of them?
+
+00:02:14.262 --> 00:02:15.411
+I’m not so sure.
+
+00:02:16.261 --> 00:02:20.442
+So, let’s recap. Nobody starts on the first of January.
+
+00:02:20.442 --> 00:02:22.532
+Use your real time to hire.
+
+00:02:22.845 --> 00:02:26.027
+Put the delay in one cell, so you can test it.
+
+00:02:26.291 --> 00:02:29.508
+And show people and money, side by side.
+
+00:02:29.787 --> 00:02:34.005
+Have a go. And then, we ask if we need these people at all.

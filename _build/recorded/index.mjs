@@ -12,4 +12,5 @@ import * as board from './board.mjs';
 import * as ratios from './ratios.mjs';
 import * as kpi from './kpi.mjs';
 import * as reporting from './reporting.mjs';
-export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting].map(m => ({ ...m.course, lessons: m.lessons }));
+import * as headcount from './headcount.mjs';
+export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount].map(m => ({ ...m.course, lessons: m.lessons }));

@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.968
+Lesson two. A payroll plan starts with a list.
+
+00:00:03.968 --> 00:00:06.034
+Not with last year’s total.
+
+00:00:06.308 --> 00:00:09.832
+Because a total can’t tell you who’s leaving in June.
+
+00:00:10.582 --> 00:00:13.516
+Four things for each person. A number.
+
+00:00:13.516 --> 00:00:18.783
+Please, no names. Salary files travel, and one wrong email is enough.
+
+00:00:18.783 --> 00:00:21.417
+So keep the list of names with HR.
+
+00:00:21.728 --> 00:00:24.681
+The team. And the salary. And then the dates.
+
+00:00:24.681 --> 00:00:27.571
+When did they start, and when do they leave?
+
+00:00:27.571 --> 00:00:29.819
+If there’s no end date, they stay.
+
+00:00:30.656 --> 00:00:34.509
+Here’s our list. 33 people. And look at number five.
+
+00:00:34.509 --> 00:00:37.636
+This technician leaves at the end of June.
+
+00:00:37.962 --> 00:00:41.045
+So here’s the formula. It asks two questions.
+
+00:00:41.045 --> 00:00:44.530
+Did this person start before the end of this month?
+
+00:00:44.530 --> 00:00:49.156
+And are they still here? So the end date’s empty, or it comes later.
+
+00:00:49.425 --> 00:00:52.974
+If both are true, we pay one twelfth of the salary.
+
+00:00:52.974 --> 00:00:56.387
+If not, zero. And the dollar signs are important.
+
+00:00:56.387 --> 00:01:00.893
+The column stays for the salary, and the row stays for the month.
+
+00:01:01.294 --> 00:01:04.280
+One formula, for 33 people and 12 months.
+
+00:01:04.280 --> 00:01:08.049
+And look at number five. From July, there’s nothing.
+
+00:01:08.049 --> 00:01:10.467
+We didn’t have to think about it.
+
+00:01:11.240 --> 00:01:17.003
+Now we bring it to the plan. Row one is everybody who’s here today.
+
+00:01:17.003 --> 00:01:18.867
+155 thousand a month.
+
+00:01:19.274 --> 00:01:22.653
+Then the raise. 3 percent, but only from April.
+
+00:01:22.653 --> 00:01:26.244
+So if the month is April or later, take 3 percent.
+
+00:01:26.244 --> 00:01:31.736
+Many plans put the raise in January, and then they’re wrong for three months.
+
+00:01:32.057 --> 00:01:35.543
+And taxes, pension and health, 20 percent on top.
+
+00:01:35.543 --> 00:01:38.332
+I’ve used one percentage for everybody.
+
+00:01:38.332 --> 00:01:41.957
+It’s not perfect, but it’s close enough for a plan.
+
+00:01:42.216 --> 00:01:47.013
+2.4 million for the year. There’s already a row for new people in here.
+
+00:01:47.013 --> 00:01:48.612
+That’s our next lesson.
+
+00:01:49.404 --> 00:01:52.275
+Let’s recap. One row for each person.
+
+00:01:52.275 --> 00:01:54.617
+With dates, and without names.
+
+00:01:54.883 --> 00:01:57.584
+One formula for the whole table.
+
+00:01:57.970 --> 00:02:02.345
+And a raise has a month. Put it in one cell, so you can move it.
+
+00:02:02.702 --> 00:02:06.136
+Go and try. Next, the people who aren’t here yet.
