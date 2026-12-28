@@ -1,0 +1,103 @@
+## 1
+#
+- வாங்க. பெரும்பாலான dashboards-ல 20 charts இருக்கும், யாரும் அதை பாக்க மாட்டாங்க.
+- இந்த course-ல, ஒரே ஒரு page build பண்ணப் போறோம். Owner அதை ஒவ்வொரு month-உம் open பண்ணுவாங்க, ஏன்னா அது அவங்க questions-க்கு பதில் சொல்லும்.
+#
+- இன்னைக்கு owner-க்கு கிடைக்கிறது இதுதான். நாலு coffee shops, 12 months, 48 rows. Revenue, budget, gross profit, staff, customers. எல்லாமே சரிதான், ஆனா எதுக்கும் use இல்ல.
+- இதுக்கு பதில் சொல்ல try பண்ணுங்க. எந்த shop-ல problem இருக்கு? உங்களால பாக்க முடியாது. Scroll பண்ணி, calculate பண்ணணும்.
+#
+- அதனால அவங்ககிட்டயே கேட்டோம். ஒவ்வொரு month-உம், உங்களுக்கு என்ன தெரியணும்? First, plan-ல இருக்கோமா? Second, அதுல போதுமான அளவு சம்பாதிக்கிறோமா?
+- மூணாவது, எந்த shop-க்கு நான் தேவை? அவ்வளவுதான். மூணு questions. Page-ல இருக்கிற எல்லாமே, அதுல ஒண்ணுக்கு பதில் சொல்லணும். இல்லைன்னா, அது page-ல இருக்கக் கூடாது.
+#
+- நாம build பண்ணப் போறது இதுதான். மேல அஞ்சு numbers. அப்புறம் என்ன நடக்குதுன்னு சொல்ற ஒரு sentence. ரெண்டு charts.
+- இங்க மேல, month-ஐயும் shop-ஐயும் choose பண்ணலாம். மத்த எல்லாமே தானாவே மாறும். ஒவ்வொரு part-ஐயும் சேர்ந்தே பண்ணலாம்.
+#
+- ஒரு recap. படிக்கப் போற person-கிட்டயே கேளுங்க.
+- மூணு questions, ஒரே page.
+- First paper-ல வரைஞ்சு பாருங்க. Paper-ஐ தூக்கி போடுறது easy.
+- இப்போ நீங்க பண்ணுங்க. Next, யாரும் பாக்காத part-ஐ build பண்ணலாம்.
+## 2
+#
+- இது lesson two. ஒரு car-ல ஒரு அழகான dashboard இருக்கும், நீங்க பாக்காத ஒரு engine-உம் இருக்கும்.
+- நாமளும் அதையேதான் பண்றோம். எல்லா formulas-உம் ஒரே sheet-க்கு போகும். Page, results-ஐ மட்டும்தான் காட்டும்.
+#
+- அப்போ மூணு sheets இருக்கு. Data-ல, புது numbers-ஐ paste பண்ணுவீங்க, வேற எதையும் மாத்த மாட்டீங்க.
+- Calc-ல, எல்லா formulas-உம் இருக்கும்.
+- Dashboard, results-ஐ மட்டும் காட்டும். ஏதாவது தப்பா இருந்தா, எங்க பாக்கணும்னு உங்களுக்கு தெரியும்.
+#
+- படிக்கிறவங்க என்ன choose பண்ணாங்களோ, அதுல start பண்றோம். Month ஒரு word, Dec மாதிரி. MATCH, அதை ஒரு number-ஆ மாத்தும். 12.
+- ஒரு சின்ன trick இதோ. All shops-னு choose பண்ணா, ஒரு star-ஐ use பண்றோம். SUMIFS-க்கு, star-னா எதுவா வேணும்னாலும் இருக்கலாம். அப்போ ஒரே formula, ஒரு shop-க்கும், எல்லா shops-க்கும் வேலை செய்யும்.
+- இப்போ revenue. Month இதுவா, இல்ல இதுக்கு முன்னாடி இருந்து, shop-உம் match ஆனா, அதை add பண்ணு. அப்போ இது இந்த year இதுவரைக்கும். 5,244 thousand dollars.
+- அடுத்ததும் அதேதான், வேற column-ஓட. Gross profit, staff, customers. முழு engine-உம் அவ்வளவுதான்.
+#
+- அப்புறம் அதே months-க்கு budget. Difference, 12 thousand கீழ. Percent-ல, அது minus 0.2-தான். அப்போ company நல்லா இருக்கு.
+- Gross margin-னா, gross profit-ஐ revenue-ஆல divide பண்ணது. கிட்டத்தட்ட 61 percent. Staff cost 29.
+- இன்னும் ஒரு table, shops-க்கு. அதே SUMIFS, ஆனா இந்த column-ல இருக்கிற shop பேரோட. Budget-க்கு அதை right side-க்கு copy பண்ணுங்க, அப்புறம் percent, எல்லாத்தையும் கீழ copy பண்ணுங்க.
+- இதை பாருங்க. Station, budget-ஐ விட 6.6 percent கீழ. Total, நல்லா இருக்கோம்னு சொல்லுச்சு. Shops வேற ஒண்ணை சொல்லுது. இந்த table இங்க இருக்கிறது அதனாலதான்.
+#
+- ஒரு recap. மூணு sheets, மூணு வேலைகள்.
+- Star-னா எல்லாம். அப்போ ஒரே formula போதும், ரெண்டு வேண்டாம்.
+- Total-க்கு கீழயும் பாருங்க. நல்ல shops, ஒரு கெட்ட shop-ஐ மறைச்சிடும்.
+- போய் fill பண்ணுங்க. அப்புறம், எல்லாரும் பாக்குற part-ஐ build பண்ணலாம்.
+## 3
+#
+- இது lesson three. இப்போ page. மேல இருக்கிற row-தான் ரொம்ப முக்கியம்.
+- ஏன்னா பாதி பேர், வேற எதையும் பாக்கவே மாட்டாங்க.
+#
+- முதல் tile, revenue. அது Calc sheet-க்கு வெறும் ஒரு link. பக்கத்துல, budget-ல இருந்து difference. இங்க calculation எதுவும் இல்ல, links மட்டும்தான்.
+- அப்புறம் gross margin, staff cost. ரெண்டாவது question-க்கு அது பதில் சொல்லும். அதுல போதுமான அளவு சம்பாதிக்கிறோமா?
+- கடைசியா இருக்கிறதுதான் என்னோட favourite. ஒவ்வொரு customer-க்கும் revenue. 6.92 dollars. ஒரு coffee, ஒரு cookie. Shop-ல இருக்கிறவங்களுக்கு இது புரியும், இதை பத்தி அவங்களால ஏதாவது செய்ய முடியும்.
+#
+- இப்போ colors. First owner-ஓட பேசி, limits-ஐ முடிவு பண்றேன். Budget against, minus one percent-க்கு கீழ போனா red. Margin, 60-க்கு கீழ போனா red. Staff, 30-க்கு மேல போனா red.
+- ரெண்டுக்கும் நடுவுல, color எதுவும் இல்ல. அது முக்கியம். எல்லாத்துக்கும் ஒரு color இருந்தா, red-ஐ யாரும் பாக்க மாட்டாங்க. Excel-ல, அதுக்கு பேரு conditional formatting, ஒவ்வொரு color-க்கும் ஒரு rule.
+#
+- Test பண்ணலாம். Station-ஐ choose பண்றேன். அதோ அந்த red number. Budget-ஐ விட 6.6 percent கீழ.
+- Staff cost-உம் red, 30 percent-க்கு மேல. ஆனா margin நல்லா இருக்கு. அப்போ coffee problem இல்ல, prices-உம் problem இல்ல. Customers கம்மி, ஆனா counter-க்கு பின்னாடி அதே அளவு people. அதை மூணே seconds-ல பாத்துடுறீங்க.
+#
+- சரி, ஒரு quick recap. Tiles, result-ஐ மட்டும்தான் காட்டும்.
+- Red-னா, ஏதாவது பண்ணுங்க. Color இல்லாம இருந்தாலும் OK.
+- Limits-ஐ first பேசி முடிவு பண்ணுங்க.
+- இப்போ நீங்க, நாலு shops-ஓடயும் பண்ணுங்க. அதுக்கு அப்புறம், charts பண்ணலாம்.
+## 4
+#
+- இது lesson four. பெரும்பாலான dashboards தப்பா போறது charts-லதான். 3D, எட்டு colors, 11 pieces இருக்கிற ஒரு pie.
+- நமக்கு ரெண்டு போதும். அதுவும் simple.
+#
+- ஒரு easy rule இருக்கு. Time-ஓட ஏதாவது மாறினா, ஒரு line. ஒண்ணோட ஒண்ணு compare பண்ணா, bars.
+- ஒரே ஒரு number-னா, chart தேவை இல்ல. அந்த number-ஐ பெருசா எழுதுங்க. இந்த மூணு போதும், பல years ஓட்டிடலாம்.
+#
+- First, line-க்கு numbers. Choose பண்ண shop-க்கு, month வாரியா revenue. Right side-ல, budget.
+- இன்னும் ஒரு column. இந்த month ஏற்கனவே முடிஞ்சிருந்தா, revenue-ஐ காட்டு. இல்லைன்னா, NA. அதாவது not available. Chart அதை வரையாது. அப்போ June-ல, line June-லயே நின்னுடும், zero-க்கு விழாது.
+#
+- முதல் chart ஒரு line. Budget light-ஆ இருக்கு, ஏன்னா அது compare பண்ண மட்டும்தான். உண்மையிலயே நடந்தது, dark blue. Axis zero-ல start ஆகுது, அதனால மோசமா காட்டுறோம்னு யாரும் சொல்ல முடியாது.
+- ரெண்டாவது, shops-ஐ அவங்க budget-ஓட compare பண்ணி காட்டும், percent-ல. இப்போ தூரத்துல இருந்தே தெரியுது. Station.
+- மறுபடியும் Station-ஐ choose பண்ணுங்க. அது எப்போ ஆரம்பிச்சுதுன்னு line காட்டுது. August-ல, இன்னும் budget பக்கத்துலயே இருக்கு. September-ல இருந்து, ரொம்ப கீழ. நாலு months-ல, அது 62 thousand dollars.
+#
+- ஒரு recap. Time-னா line, compare-னா bars.
+- Zero-ல start பண்ணுங்க, ஒரே ஒரு strong color use பண்ணுங்க.
+- இன்னும் வராத months-க்கு, NA use பண்ணுங்க.
+- இப்போ நீங்க பண்ணுங்க. இன்னும் ஒரு lesson இருக்கு, page பேச ஆரம்பிக்கும்.
+## 5
+#
+- இது last lesson. Page பாக்க நல்லா இருக்கு. ஆனா message-ஐ இன்னும் படிக்கிறவங்கதான் தேடணும்.
+- அதனால Excel-ஐயே அதை எழுத வைக்கலாம்.
+#
+- இந்த formula நீளமா இருக்கு, ஆனா simple. Words-ஐ quotes-ல போடுங்க, நடுவுல numbers, and sign-ஐ வச்சு ஒட்டுங்க. Below-ஆ above-ஆன்னு, IF choose பண்ணும். ரொம்ப weak-ஆன shop பேரை, INDEX-உம் MATCH-உம் கண்டுபிடிக்கும்.
+- Revenue is 0.2 percent below budget. Station is the weakest shop, at minus 6.6 percent. அதுதான் message. இப்போ month-ஐ June-க்கு மாத்துறேன்.
+- Sentence-உம் மாறிடுது. June-ல, இன்னும் budget-க்கு மேல இருந்தோம். திரும்ப December-க்கு. இனிமே headline-ஐ update பண்ண மறக்கவே மாட்டீங்க.
+#
+- Share பண்றதுக்கு முன்னாடி, மூணு checks. Revenue, data-ல இருக்கிறதோட match ஆகுதா? நாலு shops-உம் சேர்ந்து total வருதா? 48 rows இருக்கா, நாலு shops-க்கு 12 months?
+- Numbers ஒண்ணா இருந்தா, OK-னு சொல்லும். December, all shops-ஐ வச்சு, புது data போடும்போதெல்லாம் இதை பண்ணுவேன். ஒரு minute-தான் ஆகும்.
+#
+- இப்போ அதை safe ஆக்குங்க. பின்னாடி இருக்கிற ரெண்டு sheets-ஐயும் hide பண்ணுங்க. அப்புறம் month-க்கும் shop-க்கும் இருக்கிற ரெண்டு cells-ஐ unlock பண்ணி, மீதியை protect பண்ணுங்க. அப்போ எல்லாரும் use பண்ணலாம், ஆனா உடைக்க முடியாது.
+- ஒரே page-ல print ஆகுற மாதிரி set பண்ணுங்க. ஏன்னா யாராவது அதை print பண்ணுவாங்க. எப்பவும் யாராவது பண்ணுவாங்க.
+#
+- எனக்கு தெரிஞ்ச best test இதுதான். யாருக்காவது இந்த page-ஐ பத்து seconds காட்டுங்க. அப்புறம் மூடிட்டு, என்ன ஞாபகம் இருக்குன்னு கேளுங்க. Station-ல ஏதோ தப்புன்னு சொன்னா, அது வேலை செய்யுது. Colors நல்லா இருக்குன்னு சொன்னா, இன்னும் வேலை இருக்கு.
+#
+- உங்க final project. உங்க சொந்த topic-ஐ எடுங்க. உங்க company, உங்க club, இல்ல உங்க சொந்த பணம். ஒரே page, அஞ்சு numbers, ரெண்டு charts, ஒரு drop-down.
+- அப்புறம் ரெண்டு பேரோட, அந்த பத்து seconds test-ஐ பண்ணுங்க. Interview இருந்தா, laptop-ல கொண்டு போய், அவங்களையே click பண்ண விடுங்க. Click பண்ண எல்லாருக்கும் பிடிக்கும்.
+#
+- Excel dashboards அவ்வளவுதான். First questions-ஐ கேளுங்க.
+- Engine-ஐ மறைச்சு வைங்க.
+- Page பேசட்டும், ஒரு headline-ஓடயும், ஒரு red number-ஓடயும்.
+- பாத்ததுக்கு thank you. Next course-ல பாக்கலாம்.

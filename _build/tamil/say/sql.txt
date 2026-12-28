@@ -1,0 +1,155 @@
+Welcome to Marginova. வாங்க. உங்களுக்கு ஒரு number வேணும். அது system-ல இருக்கு, நீங்க IT-கிட்ட ஒரு export கேக்கிறீங்க. Thursday வருது. அதுல ஒரு column missing.
+
+SQL இருந்தா, நீங்களே database-கிட்ட கேக்கலாம். எல்லாரும் நினைக்கிறதை விட, அது ரொம்ப easy.
+
+Excel-ல, எல்லா rows-ஐயும் பாத்து, அதுலயே வேலை செய்யுவீங்க. Database-ல, நீங்க ஒரு question கேப்பீங்க, பதில் மட்டும்தான் கிடைக்கும். ரெண்டாயிரம் rows இருந்தாலும், two hundred million இருந்தாலும், ஒண்ணுதான். நீங்க எதையும் உடைக்க முடியாது, ஏன்னா படிக்க மட்டும்தான் செய்யுறீங்க.
+
+இது DB Browser, இது free. நாலு tables. Budget, customers, orders, products. ஒரு table, ஒரு sheet மாதிரி. Columns இருக்கும், rows இருக்கும். உள்ள பாக்கலாம்.
+
+Orders இதோ. ஒரு ID, date, அப்புறம் ஒரு customer ID, பேரு இல்ல. Product, எத்தனை, amount dollars-ல.
+
+பேரு எல்லாம் இங்க இருக்கு. Customer one hundred one, பேரோடயும் region-ஓடயும். Lesson three-ல, ரெண்டையும் சேர்க்கலாம்.
+
+இப்போ Execute SQL-க்கு போறோம். உங்க முதல் query இதுதான். Select, star, from orders. Star-னா, எல்லா columns-உம். அப்புறம் இந்த சின்ன arrow-ஐ press பண்ணுங்க.
+
+அதோ இருக்கு, மொத்தம் two thousand four hundred. ஆனா எனக்கு எல்லா columns-உம் வேண்டாம். அதனால அதோட பேரை எழுதுறேன். ID, day, amount.
+
+பெரிய orders மட்டும். Where amount ஆயிரம், இல்ல அதுக்கு மேல. சத்தமா படிச்சுப் பாருங்க, கிட்டத்தட்ட English மாதிரியே இருக்கு. அதை run பண்றோம்.
+
+ரொம்ப பெரியது first. அது order by. Desc-னா descending. அப்போ one thousand eight hundred dollars. அது ஒரே ஒரு query, கத்துக்க நாலே words.
+
+ஒரு recap. Select, எந்த columns.
+
+From, எந்த table.
+
+Where, எந்த rows.
+
+Order by, எந்த order-ல.
+
+இப்போ நீங்க பண்ணுங்க. Next, database-ஐயே add பண்ண வைக்கலாம்.
+
+Welcome to Marginova. இது lesson two. Orders list நல்லாதான் இருக்கு. ஆனா meeting-ல யாரும், order number five thousand seven seventy six-ஐ பத்தி கேக்க மாட்டாங்க.
+
+May-ல எவ்வளவுன்னுதான் கேப்பாங்க.
+
+Pivot tables தெரிஞ்சா, இந்த lesson உங்களுக்கு தெரியும். Rows-ல நீங்க போடுறதுதான், group by. Values-னா, sum, count, இல்ல average.
+
+List-ல ஒரு filter-னா, அது where. Totals-ல ஒரு filter-னா, அதுக்கு தனி word. Having.
+
+ஒரே ஒரு number-ல start பண்றோம். Amount-ஓட sum, அதுக்கு revenue-னு பேரு வைக்கிறோம். Count star, rows-ஐ மட்டும் count பண்ணும்.
+
+five sixty nine thousand eight seventy nine dollars, two thousand four hundred orders-ல இருந்து. அதை எழுதி வைங்க. எல்லாத்தையும் அதோட check பண்ணுவோம். இப்போ month வாரியா. Date-ல முதல் ஏழு letters, year-உம் month-உம். அதனால அதை மட்டும் எடுத்து, அதை வச்சு group பண்றோம்.
+
+Run பண்ணுங்க. January, கிட்டத்தட்ட thirty nine thousand. கீழ scroll பண்ணா, முழு year-உம் தெரியும்.
+
+அதேதான், customer வாரியா. ரொம்ப பெரியது first. பாருங்க, number ஆறுக்கு அப்புறம் ஒரு பெரிய gap இருக்கு.
+
+அதனால அவங்களை மட்டும் பாக்கலாம். Having revenue above thirty thousand. Where இல்ல, ஏன்னா இது ஒரு total. தனித்தனி orders எல்லாம் ரொம்ப சின்னது. ஆறு customers.
+
+Next report-ல, அதுக்கு ஒரு slide-ஏ போடலாம். ஆறு customers, two fifty five thousand dollars கொண்டு வர்றாங்க.
+
+அது மொத்த revenue-ல forty five percent. அதுல ஒருத்தர் போனாலும், எல்லாருக்கும் வலிக்கும். அதை அஞ்சு சின்ன lines-ல கண்டுபிடிச்சோம்.
+
+ஒரு recap. Group by, உங்க report-ஓட rows-ஐ உருவாக்கும்.
+
+Where, list-ஐ filter பண்ணும். Having, totals-ஐ filter பண்ணும்.
+
+Total-ஐ ஞாபகம் வச்சுக்கோங்க. அடுத்து வர்ற ஒவ்வொரு query-உம், அதோட match ஆகணும்.
+
+Product வாரியா try பண்ணுங்க. அப்புறம், பேரு எல்லாம் கொண்டு வரலாம்.
+
+Welcome to Marginova. இது lesson three. Orders ஒரு table-ல இருக்கு, regions இன்னொரு table-ல இருக்கு. Excel-ல, VLOOKUP use பண்ணுவீங்க.
+
+SQL-ல, அதுக்கு பேரு join. அதுல ஒரு trap இருக்கு, ஒரு தடவை அதை நீங்க பாக்கணும்.
+
+Customer one hundred one-ஓட ஒரு order இதோ. Database அந்த number-ஐ எடுத்து, customer table-ல தேடும். கிடைச்சிடுச்சு. North.
+
+Customer one sixty two? அதுக்கு partner இல்ல. அப்போ ஒரு normal join, அந்த order-ஐ விட்டுடும். உங்ககிட்ட சொல்லாது. அதை ஞாபகம் வச்சுக்கோங்க.
+
+அப்போ, region வாரியா revenue. Orders-ஐ எடுத்து, அதுக்கு o-னு பேரு வைக்கிறோம், type பண்ண easy. Customers-ஐ join பண்றோம், அது c. On-ங்கிறது, எது ஒண்ணா இருக்கணும்னு சொல்லும்.
+
+இப்போ அஞ்சு lines, ஆனா அதுல நாலு உங்களுக்கு தெரியும். நம்ம regions இதோ. North-தான் ரொம்ப பெருசு.
+
+ஆனா அதை add பண்ணா, five sixty four thousand five sixty four வருது. Lesson two-ல, five sixty nine thousand eight seventy nine. அப்போ ஏதோ missing. இந்த query அதை கண்டுபிடிக்கும். Left join, எல்லா orders-ஐயும் வச்சிருக்கும். அப்புறம் customer இல்லாததை தேடுறோம்.
+
+twenty three orders, five thousand three fifteen dollars. அது மூணு புது customers, யாரும் அவங்களை customer table-ல போடல. Sales-க்கு ஒரு email போதும். ஆனா lesson two-ல வந்த total இல்லைன்னா, இதை நாம பாத்திருக்கவே மாட்டோம்.
+
+இப்போ products. ஒவ்வொரு product-க்கும், unit cost இருக்கு. அப்போ quantity times cost-ஐ, amount-ஓட compare பண்ணுங்க. அதுதான் margin, அந்த formula Excel-ல இருந்தே உங்களுக்கு தெரியும்.
+
+முதல் row-ஐ பாருங்க. Dish tabs. twelve percent, அடுத்தது thirty five. ஒரு box-ஐ twenty three dollars-க்கு வாங்கி, twenty seven-க்கு விக்கிறோம், அதுவும் discount-க்கு முன்னாடி. அந்த price-ஐ ஏத்த யாரோ மறந்துட்டாங்க. அதுல fifty one thousand dollars revenue இருக்கு.
+
+சரி, ஒரு quick recap. எது match ஆகணும்னு, on சொல்லும்.
+
+Join, rows-ஐ தொலைச்சிடலாம். எதுன்னு left join காட்டும்.
+
+ஒவ்வொரு join-க்கு அப்புறமும், total-ஐ compare பண்ணுங்க.
+
+இப்போ நீங்க பண்ணுங்க. அதுக்கு அப்புறம், budget against actual.
+
+Welcome to Marginova. இது lesson four. Finance ஒவ்வொரு month-உம் கேக்கிற question இதுதான். நிறைய பேருக்கு தப்பான number வர்றதும் இங்கதான்.
+
+First, வேணும்னே தப்பா பண்ணிப் பாக்கலாம்.
+
+Budget-ஐயும், region வச்சு சும்மா join பண்றேன். பாக்க நல்லா இருக்கு, error எதுவும் இல்ல. North-க்கு two point three million dollars. Super. ஆனா அது முழுக்க தப்பு.
+
+என்ன நடந்துச்சு? Budget-ல, ஒவ்வொரு region-க்கும் twelve rows இருக்கு, ஒவ்வொரு month-க்கும் ஒண்ணு. அதனால ஒவ்வொரு order-க்கும் twelve partners கிடைச்சு, twelve தடவை count ஆயிடுச்சு. Error message எதுவும் இல்ல, வெறும் தப்பான number. எல்லாருக்கும் ஒரு தடவை இது நடக்கும்.
+
+அதனால rule இதுதான். First, actuals-ஓட ஒரு சின்ன table பண்ணுங்க. ஒவ்வொரு region-க்கும் ஒரு row.
+
+அப்புறம் budget-க்கும் அதேதான்.
+
+அதுக்கு அப்புறம், அந்த ரெண்டையும் join பண்ணுங்க. ஒரு row, ஒரு row-ஓட சேரும்.
+
+இப்போ difference சரியா இருக்கும். SQL-ல, அதை with-ங்கிற word வச்சு பண்ணுவோம்.
+
+With actual as, அப்புறம் brackets-ல ஒரு query. அதுதான் முதல் சின்ன table. இந்த query உங்களுக்கு தெரியும், அது lesson three-ல இருந்து வருது. ரெண்டாவது, plan.
+
+அப்புறம் அதை join பண்ணி, கழிக்கிறோம். Run பண்ணலாம். East, fourteen thousand six eleven dollars பின்னாடி இருக்கு. South கொஞ்சம் பின்னாடி, மத்த ரெண்டும் முன்னாடி.
+
+அது எப்போ நடந்துச்சு? அதே query, ஆனா East-க்கு மட்டும், month வாரியா. July, August ரெண்டும் சரி. அப்புறம் September-ல இருந்து, ஒவ்வொரு month-உம் பின்னாடி. நாலு thousand, மூணு, நாலு, அஞ்சு.
+
+அது நாலு months-ல fifteen thousand six eighteen dollars. Year-ஓட மொத்த gap-ஐ விட அதிகம். அப்போ East-க்கு அது கெட்ட year இல்ல. August வரைக்கும் நல்ல year, அப்புறம் ஏதோ உடைஞ்சிடுச்சு. அது முழுக்க வேற conversation.
+
+ஒரு recap. ரெண்டு நீளமான lists-ஐ, நேரா join பண்ணாதீங்க.
+
+First add பண்ணுங்க, அப்புறம் join பண்ணுங்க.
+
+எப்போ ஆரம்பிச்சுதுன்னு பாக்க, month வாரியா split பண்ணுங்க.
+
+South-ஐ போய் பாருங்க. Last lesson-ல, யார் வாங்குறதை நிறுத்தினாங்கன்னு கண்டுபிடிக்கலாம்.
+
+Welcome to Marginova. இது last lesson. இப்போ உங்களுக்கு SQL படிக்கத் தெரியும். அதனால எல்லாத்தையும் நீங்களே எழுத வேண்டியது இல்ல.
+
+AI இதுல ரொம்ப நல்லா இருக்கும். ஆனா உங்க tables எப்படி இருக்கும்னு சொன்னா மட்டும்தான்.
+
+Tables-ஓட பேரையும், columns-ஓட பேரையும் குடுக்கிறோம். Data-வை இல்ல, பேரு மட்டும். அப்புறம் question, normal words-ல. ஒரு row என்னவா இருக்கணும்னும் சொல்றோம். நிறைய பேர் மறக்கிற detail அதுதான்.
+
+Query இதோ. Case when, அது வெறும் ஒரு IF. August வரைக்கும் இருக்கிற orders ஒரு column-க்கு போகும், மீதி அடுத்த column-க்கு போகும்.
+
+ரெண்டாவது part எனக்கு பிடிச்சிருக்கு. அதை எப்படி check பண்றதுன்னு. எல்லாம் சேர்ந்து, East-க்கு உங்ககிட்ட இருக்கிற number-ஐயே குடுக்கணும். சரி, run பண்ணலாம்.
+
+முதல் தடவையே வேலை செய்யுது. East-ல இருக்கிற ஒவ்வொரு customer-க்கும் ஒரு row.
+
+மேல, Fjord School இருக்கு. Month-க்கு three thousand nine hundred dollars-ல இருந்து, two thousand one eleven-க்கு இறங்கிடுச்சு. அது நம்ம ஆறு பெரிய customers-ல ஒண்ணு. ஆனா மத்தவங்களை பாருங்க. கிட்டத்தட்ட எல்லாரும் இறங்கியிருக்காங்க. அப்போ அது ஒரு customer இல்ல. முழு region-உம்.
+
+இப்போ check. கடைசி part-ஐ மட்டும் மாத்துறேன். one twenty one thousand four eighty nine. Lesson four-ல வந்த அதே number. அதனால இதை நம்புறேன்.
+
+அப்போ நமக்கு தெரிஞ்சது இதுதான். East, September-ல உடைஞ்சுது, கிட்டத்தட்ட எல்லா customers-உம் கம்மியா வாங்குறாங்க. அதுக்கு நாலு queries ஆச்சு.
+
+ஆனா ஏன்னு database-க்கு தெரியாது. ஒரு delivery problem-ஆ இருக்கலாம், ஒரு புது competitor-ஆ இருக்கலாம். அதனால East-க்கு phone பண்ணி, September-ல என்ன மாறிச்சுன்னு கேளுங்க. இப்போ உங்ககிட்ட ரொம்ப நல்ல question இருக்கு.
+
+Work-ல இதை பண்ணும்போது, ரெண்டு rules. IT-கிட்ட read access கேளுங்க. அப்போ நீங்க பாக்கலாம், ஆனா எதையும் மாத்தவோ delete பண்ணவோ முடியாது. எல்லாரும் relax ஆயிடுவாங்க.
+
+பெரிய வேலையை database செய்யட்டும். அந்த சின்ன result-ஐ மட்டும் Excel-க்கு copy பண்ணி, அங்க உங்க chart-ஐ பண்ணுங்க. ரெண்டு million rows-ஐ export பண்ணிட்டு, அப்புறம் start பண்ணாதீங்க.
+
+உங்க final project-ல மூணு questions இருக்கு. எந்த product-க்கு price ஏத்தணும், எந்த customer ரொம்ப முக்கியம், East-ல என்ன நடந்துச்சு. ஒவ்வொண்ணுக்கும், ஒரு query-உம் ஒரு sentence-உம் எழுதுங்க.
+
+அதை எப்படி check பண்ணீங்கன்னும் காட்டுங்க. Interview-ல, query எழுத நிறைய பேருக்கு தெரியும். இது சரின்னு எனக்கு எப்படி தெரியும்னு சொல்ல, ரொம்ப கம்மி பேராலதான் முடியும்.
+
+SQL அவ்வளவுதான். நீங்களே database-கிட்ட கேக்கலாம்.
+
+Tables-ஐ join பண்ணலாம், rows-ஐ தொலைக்காம, ரெண்டு தடவை count பண்ணாம.
+
+நீளமானதை AI எழுதட்டும், result சரின்னு நீங்க prove பண்ணுங்க.
+
+பாத்ததுக்கு thank you. Next course-ல பாக்கலாம்.

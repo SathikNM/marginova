@@ -1,0 +1,213 @@
+Welcome to Marginova. இது Budgeting That Works course. அஞ்சு lessons-ல, ஒரு year-க்கான முழு budget-ஐ build பண்ணி, எல்லாரையும் ஒத்துக்க வைக்கப் போறீங்க.
+
+அந்த ரெண்டாவது part-தான், முதல் part-ஐ விட கஷ்டம்.
+
+Budget போட மூணு வழி இருக்கு. Top down-னா, CEO ஒரு target சொல்வாங்க, அங்க எப்படி போறதுன்னு company கண்டுபிடிக்கும். சீக்கிரம் முடியும். ஆனா யாருக்கும் நம்பிக்கை இல்லன்னா, யாரும் பொறுப்பு எடுத்துக்க மாட்டாங்க.
+
+Bottom up, அதுக்கு நேர் எதிர். ஒவ்வொரு department-உம் என்ன வேணும்னு சொல்லும். அது realistic. ஆனா ஆச்சரியமா, யாருக்கும் கம்மியா வேணும்னு சொல்லவே மாட்டாங்க.
+
+Zero based-னா, ஒவ்வொரு cost-உம் zero-ல start ஆகும். Last year எவ்வளவு செலவு பண்ணோம்னு கேக்க மாட்டீங்க. இது நமக்கு வேணுமான்னு கேப்பீங்க. வேலை செய்யும், ஆனா slow. அதனால சில lines-க்கு மட்டும் use பண்ணுங்க.
+
+முதல் ரெண்டையும் Pellwick-ல try பண்ணலாம், twenty twenty seven year-க்கு. CEO-க்கு ten percent growth வேணும், revenue-ல eight percent EBITDA-ஆ நிக்கணும்.
+
+அப்போ top down revenue, last year plus ten percent. EBITDA அதுல eight percent. one thousand two sixty six வருது. அதாவது கிட்டத்தட்ட one point three million dollars.
+
+Gross margin அப்படியே இருந்தா, operating costs-க்கு எவ்வளவு மிச்சம்னு தெரியும். கிட்டத்தட்ட five point two million.
+
+இப்போ departments. அவங்க அனுப்பினது இதுதான். Sales team, revenue fifteen million வரும்னு நினைக்குது. மத்த எல்லாருக்கும் அதிகமா பணம் வேணும். எல்லாத்தையும் add பண்ணா, EBITDA four eighteen.
+
+இப்போ gap-ஐ பாக்கலாம். முக்கியமான ஒவ்வொரு line-லயும், bottom up minus top down.
+
+Profit-ல eight forty eight thousand dollars gap. அது normal-தான். இது mistake இல்ல, யாரும் தப்பா நடக்கல. Budget வேலை உண்மையிலயே start ஆகுறது இங்கதான்.
+
+இதோ zero based, ஒரே ஒரு line-ல. Software. Departments three ninety two thousand கேட்டாங்க. எல்லா subscription-ஐயும் ஒரு list-ல போடுங்க, ஒவ்வொண்ணும் zero-ல start ஆகும்.
+
+Shop platform? அது இல்லாம விக்க முடியாது. Warehouse system, எல்லா orders-ஐயும் ஓட்டுது. புது planning tool? Next year பாக்கலாம்.
+
+Email, company-ஐ விட்டுப் போன twelve பேருக்கு இன்னும் பணம் கட்டுறோம். Support tool-ஐ twelve பேர்தான் use பண்றாங்க. ரெண்டாவது reporting tool, முதல் tool பண்ற அதே வேலையை பண்ணுது. Design suite-ஐ, year முழுக்க யாரும் open பண்ணவே இல்ல.
+
+two sixty eight. அவங்க கேட்டதை விட one twenty four thousand கம்மி, யாரும் use பண்ற எதையும் இழக்கல. அதனாலதான் இதை ஒவ்வொரு year-உம், சில lines-ல பண்ணணும்.
+
+ஒரு recap. Top down ஆசையை குடுக்கும், bottom up நிஜத்தை குடுக்கும்.
+
+ரெண்டுக்கும் நடுவுல இருக்கிற gap-தான் உண்மையான வேலை.
+
+Zero based, பணம் ஒளிஞ்சிருக்கிற சில lines-க்கு மட்டும்.
+
+நீங்களே try பண்ணிப் பாருங்க. Next, revenue-ஐ ஒவ்வொரு unit-ஆ build பண்ணலாம்.
+
+Welcome to Marginova. இது lesson two. நிறைய budgets-ல, sales plus ten percent-னு இருக்கும். February-ல பின்னாடி இருக்கும்போது, ஏன்னு யாராலயும் சொல்ல முடியாது.
+
+அதனால எல்லாராலயும் பாக்க முடியுற விஷயங்கள்ல இருந்து build பண்ணலாம். Units, அப்புறம் prices.
+
+Revenue-ஐ மூணு விஷயம் மாத்தும். Volume. எத்தனை tents வெளியே போகுது.
+
+Price. நாம எவ்வளவு கேக்குறோம், அதே அளவு முக்கியம், அது எப்போ மாறுது.
+
+அப்புறம் mix. அதிகமா சம்பாதிக்கிற product-ஐ அதிகமா வித்தா, revenue ஏறலைன்னாலும் profit ஏறும்.
+
+இது ஒவ்வொண்ணுக்கும் பக்கத்துல ஒரு name வேணும். Number-க்கு owner இல்லன்னா, அதை யாரும் காப்பாத்த மாட்டாங்க.
+
+எல்லா assumptions-உம் ஒரே sheet-ல இருக்கு, பேரு Drivers. Tents three percent வளரும். Price, March-ல இருந்து four percent ஏறும். அதுக்கு owner, sales head.
+
+Revenue sheet-ல, last year ஒவ்வொரு month-உம் எவ்வளவு வித்தோம்னு start பண்றேன். அப்புறம் அதை வளர்க்கிறேன். Last year units, times one plus growth. Dollar signs, driver cell-ஐ lock பண்ணும்.
+
+Year முழுக்க copy பண்ணுங்க. Real months-ல இருந்து start பண்ணதால, season ஏற்கனவே உள்ள இருக்கு. June, January-ஐ விட ரெண்டு மடங்குக்கும் மேல. Year-ஐ twelve-ஆல divide பண்ணியிருந்தா, எல்லா month-உம் தப்பா இருக்கும்.
+
+இப்போ price. Last year price-ஐ எடுத்து, rise-ஐ add பண்றேன். ஆனா அந்த rise start ஆகுற month-ல இருந்து மட்டும்தான். IF அதைத்தான் பண்ணுது.
+
+அப்போ February-ல four ten, March-ல இருந்து four twenty six. Revenue, units times price, thousands-ல.
+
+Product cost, units times ஒரு tent-க்கு நமக்கு ஆகுற cost. two eighty three dollars, supplier குடுத்த quote-ல இருந்து.
+
+Packs-உம் repairs-உம் அதே மாதிரிதான். மொத்தம் fifteen point seven million revenue, அதுல forty one percent gross profit-ஆ நிக்குது.
+
+இப்போ இதுகிட்ட questions கேக்கலாம். Sales team சொல்றாங்க, March ரொம்ப சீக்கிரம், June வரைக்கும் wait பண்ணலாமா? ஒரே ஒரு cell-ஐ மாத்துறேன்.
+
+Revenue fifteen point six seven-ல இருந்து fifteen point five eight million-க்கு இறங்குது. மூணு months wait பண்ணா, ninety two thousand dollars போகும். அது முழுக்க profit, ஏன்னா tents cost மாறவே இல்ல.
+
+இதுதான் சரியான பேச்சு. ரொம்ப சீக்கிரம்னு நினைக்கிறேன், அப்படின்னு இல்ல. ninety two thousand-க்கு இது worth-ஆ, அப்படின்னு. அவங்க March-ஐயே வச்சுக்கிட்டாங்க.
+
+இதை ஒருத்தருக்கு எப்படி explain பண்றதுன்னு பாருங்க. Last year eight point seven million-க்கு tents வித்தோம்.
+
+three percent அதிகமா வித்தா, two sixty thousand add ஆகும்.
+
+அதிகமான price, three twenty thousand add பண்ணும். அப்போ growth-ல பாதிக்கு மேல price-தான். Customers அதை ஒத்துக்கலைன்னா, நாம இழக்கிறது அதுதான்.
+
+அப்படித்தான் nine point three million-க்கு வரோம். ரெண்டே assumptions, ரெண்டையும் சத்தமா சொல்லலாம்.
+
+சரி. Revenue-ஐ, units-லயும் price-லயும் இருந்து build பண்ணுங்க.
+
+Real months-ல start பண்ணுங்க, season தானாவே உள்ள வந்துடும்.
+
+ஒவ்வொரு price change-க்கும் ஒரு date போடுங்க.
+
+six percent price rise-ஐ நீங்களே try பண்ணுங்க. Next, கிட்டத்தட்ட எல்லா company-லயும் பெரிய cost. People.
+
+Welcome to Marginova. இது lesson three. People. Pellwick-ல, மத்த operating costs எல்லாத்தையும் சேர்த்ததை விட, payroll அதிகம்.
+
+ஆனா predict பண்ண ரொம்ப easy-ஆன cost-உம் இதுதான். ஒவ்வொரு person-ஆ, ஒவ்வொரு month-ஆ பண்ணா.
+
+sixty thousand dollars-க்கு ஒரு marketing analyst-ஐ hire பண்றீங்கன்னு வைங்க. உங்களுக்கு ஆகுற cost அது இல்ல.
+
+Employer taxes-உம் benefits-உம் நீங்கதான் கட்டணும். இங்க அது twelve percent. April-ல, எல்லாரையும் மாதிரி அவங்களுக்கும் pay rise வரும்.
+
+ஆனா அவங்க February-லதான் start பண்றாங்க, அதனால eleven months-க்குதான் pay பண்ணுவீங்க. மொத்தம் கிட்டத்தட்ட sixty three thousand. இது எல்லாமே உங்க formula-க்கு தெரியணும்.
+
+இதுதான் list. ஒவ்வொரு role-க்கும் ஒரு row, எத்தனை பேர், salary, எப்போ start பண்றாங்க. இன்னைக்கு நம்மகிட்ட இருக்கிற fifty five பேர் இவங்கதான்.
+
+இது departments கேட்ட புது ஆட்கள். அஞ்சு பேர், நாலு rows-ல. ஒவ்வொருத்தருக்கும் ஒரு start month இருக்கு.
+
+இப்போ முழு grid-க்கும் ஒரே ஒரு formula. இந்த month-க்குள்ள start பண்ணியிருந்தா, எத்தனை பேர் times salary, divided by twelve. Taxes-ஐயும் benefits-ஐயும் add பண்ணு. April இல்லன்னா அதுக்கு அப்புறம்னா, pay rise-ஐ add பண்ணு. Start பண்ணலைன்னா, zero.
+
+பக்கத்துல copy பண்ணுங்க, அப்புறம் கீழ. sixteen roles, twelve months, ஒரே ஒரு formula.
+
+April-ல pay rise வர்றது தெரியுது பாருங்க. Year நடுவுல நிறைய பேருக்கு இது shock-ஆ இருக்கும். உங்களுக்கு இருக்கக் கூடாது.
+
+அப்போ முழு company-க்கும் three point two six million, இந்த year two point nine-ஆ இருந்துச்சு.
+
+Marketing analyst-ஐ பாருங்க. January-ல ஒண்ணும் இல்ல, அப்புறம் மாசம் five point six thousand, April-ல இருந்து கொஞ்சம் அதிகம். Year-க்கு sixty three thousand.
+
+அவங்க May-ல start பண்ணா? forty six thousand. மூணு months wait பண்ணா, seventeen thousand மிச்சம். அது ஒண்ணும் இல்லாதது இல்ல, ஆனா magic-உம் இல்ல.
+
+இப்போதைக்கு பழைய மாதிரியே வச்சுடுறேன். அது review-ல எடுக்க வேண்டிய decision. கடைசி row, எத்தனை பேர்னு count பண்ணுது, HR-கிட்ட அதே number இருக்கான்னு check பண்ணலாம். கேளுங்க. எத்தனை தடவை அது மாறி இருக்கும்னு பாத்தா, ஆச்சரியப்படுவீங்க.
+
+யாருக்கும் புது hire குடுக்கிறதுக்கு முன்னாடி, மூணு questions கேளுங்க. இந்த person எந்த number-ஐ மாத்துவாங்க?
+
+உண்மையிலயே எப்போ வேணும்? Job-ஐ இன்னும் advertise பண்ணலைன்னா, February-ல அவங்க இங்க இருக்க மாட்டாங்க.
+
+Wait பண்ணா என்ன ஆகும்? எவ்வளவு மிச்சம்னு, dollar கணக்குல நீங்க சொல்லலாம்.
+
+ஒரு recap. ஒவ்வொரு role-க்கும் ஒரு row, ஒவ்வொரு role-க்கும் ஒரு start month.
+
+Salary மட்டுமே cost இல்ல.
+
+Dollars பத்தி பேசுறதுக்கு முன்னாடி, headcount-ஐ HR-ஓட check பண்ணுங்க.
+
+இப்போ grid-ஐ நீங்க try பண்ணுங்க. அப்புறம் மத்த எல்லாத்தையும் பாக்கலாம். Marketing, delivery, rent, அப்புறம் நீங்க வாங்குற பெரிய பொருட்கள்.
+
+Welcome to Marginova. இது lesson four. மத்த எல்லாமே. முதல் question எப்பவும் ஒண்ணுதான். இந்த cost-ஐ எது மாத்துது?
+
+அதை சரியா கண்டுபிடிச்சா, formula தானாவே வந்துடும்.
+
+Marketing, revenue-ஐ follow பண்ணும். Pellwick, sales-ல five percent செலவு பண்ணுது, அதனால summer-ல ஏறும், winter-ல இறங்கும்.
+
+Delivery, orders-ஐ follow பண்ணும். நம்ம முதல் course பாத்திருந்தா, இது தெரியும். மாசம் twenty thousand, plus ஒவ்வொரு order-க்கும் twelve dollars.
+
+Rent, contract-ஐ follow பண்ணும். அதனால contract-ஐ எடுத்து படிங்க. இது July-ல ஏறுது.
+
+Software, lesson one-ல போட்ட list-ஐ follow பண்ணும்.
+
+இப்போ எழுதலாம். Marketing, இந்த month revenue times driver.
+
+Delivery, fixed part, plus ஒவ்வொரு order-க்கும் twelve dollars.
+
+Rent, month-ஐ பாக்கும். July-ல இருந்து புது rent-ஐ எடுக்கும். Software, year total divided by twelve.
+
+நாலையும் பக்கத்துல copy பண்ணுங்க, உங்க year ready. two point two million. Sales head volumes-ஐ மாத்தினா, marketing-உம் delivery-உம் தானாவே மாறும்.
+
+இப்போ நீங்க வாங்குற பெரிய பொருட்கள். அதுக்கு பேரு capex. April-ல, Pellwick one eighty thousand dollars-க்கு ஒரு packing machine வாங்குது. Cash, April-லயே bank-ஐ விட்டுப் போகும். முழுசா.
+
+ஆனா அந்த machine அஞ்சு years வேலை செய்யும். அதனால P&L, அந்த cost-ஐ அஞ்சு years-க்கு பிரிச்சுப் போடும். மாசம் three thousand dollars. அதுதான் depreciation. ஒரே machine, ரெண்டு வேற pictures. உங்க budget-ல ரெண்டுமே வேணும்.
+
+நாம வாங்குற மூணு பொருட்கள் இதுதான். ஒரு website, அந்த machine, ஒரு van. ஒவ்வொண்ணுக்கும் cost, month, எத்தனை years ஓடும்னு இருக்கு.
+
+Formula ரெண்டு விஷயம் கேக்கும். இதை வாங்கிட்டோமா? இன்னும் அதோட life-க்குள்ள இருக்கா? ரெண்டும் உண்மைன்னா, cost-ஐ எத்தனை months-ஓ அதால divide பண்ணு. EDATE, கடைசி month-ஐ கண்டுபிடிக்கும், அவ்வளவுதான்.
+
+பக்கத்துலயும் கீழயும் copy பண்ணுங்க. அதோ machine, April-ல மாசம் three thousand-ல start ஆகுது.
+
+Year-க்கு depreciation two forty two thousand. ஆனா நாம கட்டுற cash three thirty. P&L-ஐ மட்டும் காட்டினா, April-ல யாராவது shock ஆவாங்க.
+
+ஒரு recap. Formula எழுதுறதுக்கு முன்னாடி, cost-ஐ எது மாத்துதுன்னு கண்டுபிடிங்க.
+
+Contracts-ஐ படிங்க.
+
+பெரிய purchases, cash-ஐ உடனே அடிக்கும், P&L-ஐ மெதுவா அடிக்கும். அதை மறக்காதீங்க.
+
+Practice-க்கு forklift-ஐ add பண்ணுங்க. அப்புறம் திரும்ப வாங்க, எல்லா pieces-உம் ready, இப்போ எல்லாரையும் yes சொல்ல வைக்கணும்.
+
+Welcome to Marginova. இது last lesson. Model முடிஞ்சுது. ஒவ்வொரு line-க்கும் ஒரு formula, ஒவ்வொரு formula-க்கும் ஒரு driver இருக்கு.
+
+இப்போ, வேற வேற விஷயம் கேக்குற அஞ்சு பேரோட, ஒரு room-ல உக்காரப் போறீங்க.
+
+இதுதான் version one, முழு year-உம் ஒரே page-ல. Type பண்ண number ஒண்ணு கூட இல்ல. Revenue fifteen point seven million, EBITDA nine fifteen thousand.
+
+Months-ஐ பாருங்க. January-ல seventy nine thousand loss, February-ல sixty nine. அது கெட்ட news இல்ல, winter அப்படித்தான். June-ல one eighty nine profit. ஆனா இதை board-கிட்ட இப்பவே budget-ல சொல்லிடுங்க. February-ல சொன்னா, அது ஒரு excuse மாதிரி இருக்கும்.
+
+CEO-உம் CFO-உம், one million target-னு ஒத்துக்கிட்டாங்க. நமக்கு eighty five thousand குறையுது.
+
+சரி, meeting. Budget-ஐ ரெண்டு days முன்னாடியே அனுப்புங்க. எல்லாரும் பாத்துட்டு இருக்கும்போது, யாராலயும் சரியா படிக்க முடியாது.
+
+Totals பத்தி பேசாதீங்க, drivers பத்தி பேசுங்க. five percent cut பண்ண முடியுமான்னு கேட்டா, சண்டை வரும். three percent growth சரியான்னு கேட்டா, ஒரு பேச்சு start ஆகும்.
+
+Model-ஐ live-ஆ மாத்துங்க, ஒவ்வொரு idea-க்கும் எவ்வளவு worth-னு எல்லாரும் பாக்கட்டும்.
+
+ஒவ்வொரு change-ஐயும், யார் ஒத்துக்கிட்டாங்கன்னும் எழுதி வைங்க. June-ல அது தேவைப்படும்.
+
+பண்ணிப் பாக்கலாம். எங்க start பண்ணோம்னு எழுதி வைக்கிறேன். Marketing team சொல்றாங்க, four point seven percent போதும், ஏன்னா புது analyst வந்தா அதை நல்லா செலவு பண்ணலாம்.
+
+அது forty seven thousand worth. EBITDA இப்போ nine sixty two. உடனே log-ல எழுதுறேன்.
+
+IT team சொல்றாங்க, புது support person wait பண்ணலாம். அவங்க தேவைப்படுற project, September-லதான் start ஆகுது. அதனால start month-ஐ மாத்துறேன்.
+
+இன்னொரு thirty two thousand. இப்போ nine ninety three. ரொம்ப பக்கத்துல வந்துட்டோம்.
+
+Sales head சொல்றாங்க, உண்மையா சொல்லணும்னா, analyst job-ஐ இன்னும் advertise பண்ணவே இல்ல. May-தான் realistic.
+
+one thousand ten. அவ்வளவுதான். One million, ten thousand. மூணு சின்ன changes, உண்மையிலயே தேவைப்படுற எதையும் யாரும் cut பண்ணல.
+
+Gap close ஆயிடுச்சு, இன்னும் ten thousand மிச்சம். Checks எல்லாம் OK. என்ன மாறுச்சு, ஏன் மாறுச்சுன்னு ஒரு list-உம் உங்ககிட்ட இருக்கு.
+
+எங்க start பண்ணோம்னு பாருங்க. Departments குடுத்த version, four eighteen thousand.
+
+CEO கேட்டது, கிட்டத்தட்ட one point three million.
+
+கடைசியில one million-ல வந்து நிக்கிறோம், ஒவ்வொரு dollar-க்கும் ஒரு driver-உம் ஒரு owner-உம் இருக்கு. CEO-க்கு எல்லாமே கிடைக்கல. ஆனா இது உண்மையிலயே நடக்கக் கூடியது.
+
+அவ்வளவுதான், Budgeting That Works முடிஞ்சுது. Drivers-ல இருந்து ஒரு year-ஐ build பண்ண உங்களுக்கு தெரியும்.
+
+எல்லாரும் room-ல இருக்கும்போதே, அவங்க idea-க்கு எவ்வளவு worth-னு சொல்லலாம்.
+
+அதை prove பண்ண ஒரு log-உம் இருக்கு.
+
+Final project-க்கு, இன்னொரு forty thousand கண்டுபிடிங்க, அதை defend பண்ண ready-ஆ இருங்க. Next course-ல, year start ஆகும், நிஜம் plan மாதிரி நடக்காது. அதுதான் variance analysis.

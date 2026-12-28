@@ -1,0 +1,173 @@
+Welcome to Marginova. வாங்க. பெரும்பாலான companies revenue-ஐ இப்படித்தான் forecast பண்ணுவாங்க. Last year-ஐ எடுத்து, ten percent add பண்ணுவாங்க.
+
+ஏன் பத்து? கேக்க நல்லா இருக்கு, அதனால. நம்மால பதில் சொல்லக் கூடிய ஒண்ணை build பண்ணலாம்.
+
+மேல இருந்து பாத்தா, அது ஒரே ஒரு number. ஒரு minute-தான் ஆகும். ஆனா அங்க எப்படி போவோம்னு யாராவது கேட்டா, பதில் இருக்காது.
+
+கீழ இருந்து பாத்தா, ஒவ்வொரு product-க்கும் ரெண்டு questions கேக்கிறோம். எத்தனை விப்போம்? என்ன price-ல? அதுக்கு அதிக time ஆகும். ஆனா ஒவ்வொரு number-ஐயும் check பண்ணலாம், மாத்தலாம்.
+
+இது Ashgrove. அவங்க மூணு வகையான bikes விக்கிறாங்க. City bikes, e-bikes, kids bikes. Last year வித்தது இதுதான், prices-ஓடயும் costs-ஓடயும்.
+
+நம்ம assumptions இதுதான். City bikes, four percent கம்மி, ஆனா price-ஐ ஏத்துறோம். E-bikes, eighteen percent அதிகம், ஆனா owner price-ஐ five percent குறைக்க விரும்புறதால மட்டும்தான். Kids bikes, கொஞ்சம் அதிகம்.
+
+அப்போ புது units, புது prices. கீழ copy பண்ணுங்க.
+
+Units times price. nine point three million. அதுல பாதி e-bikes.
+
+Owner சொன்ன ten percent-ஓட, nine point seven million வரும். நமக்கு nine point three வருது. அப்போ four hundred thousand கம்மி, அஞ்சரை percent வளருது.
+
+ஆனா கொஞ்சம் பொறுங்க. Bikes-க்கு pay பண்ணதுக்கு அப்புறம் என்ன மீதின்னும் பாக்கலாம். Units, times price minus cost. அதுதான் margin. அது one point three percent வளருது.
+
+அப்போ revenue five point five ஏறுது, margin one point three-தான். நிறைய அதிகமா விக்கிறோம், ஆனா கிட்டத்தட்ட எதுவும் மீதி இல்ல. இங்க ஏதோ வித்தியாசமா இருக்கு. அதை கண்டுபிடிப்போம்.
+
+ஒரு recap. ஒவ்வொரு product-க்கும், units times price.
+
+ஒவ்வொரு number-க்கும் ஒரு reason இருக்கணும்.
+
+பக்கத்துல margin-ஐயும் எப்பவும் காட்டுங்க, ஏன்னா revenue மட்டும் உங்களை ஏமாத்திடும்.
+
+Try பண்ணுங்க. அப்புறம், year-ஐ twelve months-க்கு பிரிக்கலாம்.
+
+Welcome to Marginova. இது lesson two. Next year fourteen thousand bikes விப்போம்னு எதிர்பாக்கிறோம். ஆனா ஒவ்வொரு month-உம் ஆயிரம் இல்ல.
+
+January-ல யாரும் bike வாங்க மாட்டாங்க. சரி, கிட்டத்தட்ட யாரும்.
+
+அது ஏன் முக்கியம்? முதல்ல cash. Bikes-ஐ விக்கிறதுக்கு, பல months முன்னாடியே வாங்குறோம்.
+
+அப்புறம் people. May-ல நமக்கு இன்னும் அதிகம் பேர் வேணும்.
+
+அப்புறம் stock.
+
+இன்னும் ஒரு reason. Year-ஓட shape தெரிஞ்சா, slow-ஆன January உங்களை பயமுறுத்தாது.
+
+ஒவ்வொரு month-உம் வித்த bikes இதுதான், ரெண்டு years-க்கு. Spring அதிகம், winter கம்மி. இதுல surprise இல்ல.
+
+ஆனா twenty twenty five October-ஐ பாருங்க. one thousand three eighty one. அது வித்தியாசமான number. ஒரு year கழிச்சு, அது eight twenty-தான். அதனால sales team-கிட்ட கேட்டேன். ஒரு city, ஒரே தடவையில six hundred bikes வாங்கிச்சு, மறுபடியும் வாங்க மாட்டாங்க. அப்போ அது ஒரே தடவை வர்ற order.
+
+அதனால அதை எடுத்துடுங்க. அப்புறம் share-ஐ கண்டுபிடிக்கிறோம். இந்த month-ஐ, year-ஆல divide பண்ணுங்க. Twenty twenty six இன்னும் easy, ஏன்னா எடுக்க எதுவும் இல்ல.
+
+அப்போ May-ல, year-ல thirteen percent விக்கிறோம். January-ல, four. ரெண்டு years-உம் கிட்டத்தட்ட ஒரே மாதிரி இருக்கு. அது நல்ல news. அந்த shape-ஐ நம்பலாம்னு அர்த்தம்.
+
+இப்போ ரெண்டு years-ஓட average-ஐ எடுங்க. மூணு இருந்தா, மூணையும் use பண்ணுங்க.
+
+அப்புறம் lesson one-ல வந்த forecast-ஆல multiply பண்ணுங்க. அப்போ ஒவ்வொரு month-க்கும் அதோட பங்கு கிடைக்கும். Total மறுபடியும் fourteen thousand one seventy. அதை எப்பவும் check பண்ணுங்க.
+
+October eight fifty. அந்த பெரிய order-ஐ உள்ளயே விட்டிருந்தா, October-க்கு three hundred bikes அதிகமா plan பண்ணியிருப்போம். அது winter முழுக்க warehouse-ல நின்னிருக்கும்.
+
+OK, ஒரு recap. வித்தியாசமானதை எடுத்துடுங்க. ஆனா first கேளுங்க, guess பண்ணாதீங்க.
+
+Shares-ஐ use பண்ணுங்க, அப்போ அந்த shape எந்த year-க்கும் பொருந்தும்.
+
+twelve months சேர்ந்தா, இன்னும் ஒரு year வருதான்னு check பண்ணுங்க.
+
+இப்போ நீங்க பண்ணுங்க. Next, last year margin எங்க இருந்து வந்துச்சுன்னு கண்டுபிடிக்கலாம்.
+
+Welcome to Marginova. இது lesson three. Last year, margin three fifteen thousand dollars ஏறுச்சு. Owner சொல்றாங்க, பாத்தீங்களா, அதிக bikes வித்தோம்னு.
+
+five hundred அதிகமா வித்தோம். அது உண்மையிலயே என்ன கொண்டு வந்துச்சுன்னு பாக்கலாம்.
+
+Margin மாறினா, நாலு reasons-தான் இருக்கும். Volume. அதிக bikes வித்தோமா?
+
+Mix-ஐதான் எல்லாரும் மறப்பாங்க. நல்ல bikes-ஐ அதிகமா வித்தோமா? ஒரு e-bike, six forty five dollars கொண்டு வருது. ஒரு kids bike, sixty three. அப்போ எதை விக்கிறீங்கங்கிறது ரொம்ப முக்கியம்.
+
+அப்புறம் price, cost.
+
+ரெண்டு years-உம் இதோ. Units, prices, costs. அப்புறம் நாலு காலி columns, ஒவ்வொரு reason-க்கும் ஒண்ணு.
+
+First volume. எல்லா bikes-உம் ஒரே speed-ல வளர்ந்துச்சுன்னு நினைச்சுக்கோங்க, three point seven percent. அதாவது இந்த year எல்லா bikes, over last year எல்லா bikes. அப்புறம் times பழைய margin.
+
+Mix-னா மீதி units. உண்மையிலயே வித்தது, minus அதே speed-ல வித்திருக்க வேண்டியது. City bikes கீழ, e-bikes ரொம்ப மேல.
+
+Price-உம் cost-உம் easy. மாறினது, times இந்த year வித்த bikes. கீழ copy பண்ணுங்க, இப்போ ஒவ்வொரு bike-க்கும் அதோட சொந்த நாலு numbers இருக்கு.
+
+இப்போ add பண்ணுங்க. பக்கத்துலயும், கீழயும்.
+
+Check பண்ணுங்க. நாலு reasons-உம் சேர்ந்து, உண்மையான difference-ஓட match ஆகணும். three fourteen thousand eight fifty. OK-னு சொல்லுது. இல்லைன்னா, யாருக்கும் காட்டவே காட்டாதீங்க.
+
+Mix-ஐ பாருங்க. three sixty eight thousand. மொத்த growth-ஐ விட அதிகம். E-bike price-ஐ பாருங்க. Minus one ninety.
+
+Thousands-ல, ஒரு picture-ஆ இதோ. two point five million-ல start பண்றோம். அதிகமா வித்த five hundred bikes, வெறும் ninety five-தான் கொண்டு வந்துச்சு.
+
+ஆனா நிறைய பேர், விலை கம்மியான bike-க்கு பதிலா, e-bike வாங்கினாங்க. அது three sixty eight.
+
+அப்புறம், அதுல ஒரு பங்கை திரும்ப குடுத்துட்டோம். கம்மியான e-bike prices, அதிகமான costs. அப்போ owner சொன்னது தப்பு. அதிகமா விக்கல. நல்ல bikes-ஐ வித்தோம், ஆனா ரொம்ப கம்மி விலைக்கு.
+
+ஒரு recap. நாலு reasons இருக்கு, ஒண்ணு இல்ல.
+
+அது எல்லாம் சேர்ந்து match ஆகணும். Check பண்ணுங்க.
+
+Mix-தான் பல நேரம் ரொம்ப பெருசு, அதை பத்தி யாரும் பேச மாட்டாங்க.
+
+File-ல try பண்ணுங்க. Next, அந்த price cut-ஐ மறுபடியும் பாக்கலாம்.
+
+Welcome to Marginova. இது lesson four. Owner, e-bike price-ஐ five percent குறைக்க விரும்புறாங்க. வெறும் five percent-தானே, நிறைய அதிகமா விப்போம்னு சொல்றாங்க.
+
+அது உண்மைதான், விப்போம். ஆனா அது போதுமா?
+
+ஒரே ஒரு bike-ஐ பாருங்க. Price-ல one hundred seven dollars குறைக்கிறோம். ஆனா அந்த bike-ஓட cost நமக்கு அதேதான்.
+
+அப்போ five percent கம்மியா மீதி இல்ல. seventeen percent கம்மியா மீதி. Prices-ல விஷயமே அதுதான். Price-ல ஒரு சின்ன change, மீதி இருக்கிறதுல ஒரு பெரிய change.
+
+அப்போ இன்னும் எத்தனை bikes விக்கணும்? முதல்ல, ஒவ்வொரு bike-க்கும் புது margin.
+
+அப்புறம், பழைய margin over புது margin, minus one. இன்னைக்கு சம்பாதிக்கிறதை விட கம்மியாகுறதுக்கு முன்னாடி, units எவ்வளவு மாறலாம்னு அது சொல்லும்.
+
+E-bikes-க்கு, plus twenty percent. அப்போ கம்மியான price, twenty percent அதிக customers-ஐ கொண்டு வரணும். Sales team, கிட்டத்தட்ட nine வரும்னு நினைக்கிறாங்க.
+
+Price ஏத்துறதுக்கும் இது வேலை செய்யும். City bikes-க்கு, three percent அதிகம் வேணும். அப்போ கிட்டத்தட்ட eight percent buyers-ஐ இழந்தாலும், பரவாயில்ல. four-தான் இழப்போம்னு எதிர்பாக்கிறோம்.
+
+அப்போ file-ஏ முடிவு பண்ணட்டும். தேவையை விட அதிகமா எதிர்பாத்தா, yes. இல்லைன்னா, no. City bikes, yes. E-bikes, no.
+
+அதுக்கு எவ்வளவு ஆகுது? கம்மியான price-ல, two thousand two forty two e-bikes விக்கிறோம். Price-ஐ அப்படியே வச்சா, கிட்டத்தட்ட two thousand fifty. அப்போ one ninety கம்மி.
+
+ஆனா one eighteen thousand அதிகமா சம்பாதிக்கிறோம். கம்மியான bikes, கம்மியான வேலை, warehouse-ல கம்மியான boxes. Lesson one-ல, margin ஏன் நகரவே இல்லன்னா, அதனாலதான். அது அந்த price cut.
+
+Kids bikes, plus five percent? Yes-னு சொல்லுது, ஆனா பக்கத்துல பாருங்க. fourteen இழக்கலாம், twelve இழப்போம்னு எதிர்பாக்கிறோம். Sales team கொஞ்சம் தப்பா இருந்தாலே, நமக்கு loss. அதனால எனக்கு, அது இப்போ வேண்டாம்.
+
+ஒரு quick recap. Prices, margin-ஐ பலமா அடிக்கும்.
+
+இன்னும் எத்தனை customers வேணும்னு கண்டுபிடிங்க. பழைய margin over புது margin, minus one.
+
+அப்புறம் அத்தனை பேர் உண்மையிலயே வருவாங்களான்னு, sales team-கிட்ட கேளுங்க.
+
+Try பண்ணுங்க. இன்னும் ஒரு lesson இருக்கு.
+
+Welcome to Marginova. இது last lesson. உங்க forecast தப்பாதான் இருக்கும். என்னோடதும்தான். அது normal.
+
+அதனால எவ்வளவு தப்பா இருக்கலாம்னு சொல்லலாம். அதை சீக்கிரமாவே கண்டுபிடிக்கலாம்.
+
+ஒரு range-ஐ எப்படி கண்டுபிடிக்கிறது? முதல்ல உங்க பழைய forecasts-ஐ பாருங்க. பொதுவா six percent தப்பா இருந்தா, உங்க range ஒரு percent-ஆ இருக்க முடியாது. ஒவ்வொரு product-க்கும், உண்மையிலயே என்ன நடக்கலாம்னு கேளுங்க.
+
+அது useful-ஆவும் இருக்கணும். five million-ல இருந்து fifteen million-க்குள்ளன்னு சொன்னா, அது safe-தான், ஆனா அதை வச்சு யாரும் வேலை செய்ய முடியாது.
+
+ஒவ்வொரு வகை bike-க்கும், low, base, high. E-bikes இப்போ பழைய price-லயே இருக்கு, ஏன்னா அந்த cut worth இல்லன்னு நமக்கு தெரியும்.
+
+SUMPRODUCT, ஒரே step-ல பண்ணிடும். Line line-ஆ, units-ஐ growth-ஆல multiply பண்ணி, add பண்ணும். Revenue-க்கு, price-ஆலயும் multiply பண்றோம்.
+
+Margin-க்கு, price minus cost. அப்புறம் பக்கத்துல copy பண்ணுங்க.
+
+அப்போ revenue nine point two million, eight point six-க்கும் nine point seven-க்கும் நடுவுல. Margin three million. Lesson one-ல, revenue அதிகம், nine point three. Margin கம்மி, two point nine. எந்த நாளும் நான் இதைத்தான் எடுப்பேன்.
+
+இப்போ April. மூணு months-ல, two thousand three fifty bikes வித்திருக்கோம். அது நல்லதா? Times four, nine thousand four hundred. நம்ம base கிட்டத்தட்ட fourteen thousand. அப்போ பயப்படணுமா?
+
+வேண்டாம். Year-ஓட shape நமக்கு தெரியும். January-ல இருந்து March வரைக்கும், பொதுவா eighteen percent-தான்.
+
+அதனால divide பண்ணுங்க. இந்த speed-ல போனா, இந்த year thirteen thousand one hundred bikes விப்போம். அது நம்ம base-ஐ விட six percent கம்மி.
+
+நம்ம low case-ஐ விடவும் கொஞ்சம் கீழ. அப்போ அது disaster இல்ல, ஆனா ஒண்ணுமே இல்லாததும் இல்ல. இப்போ April-தான். Summer-க்கு கம்மியான bikes order பண்ணலாம். September-னா, அது ரொம்ப late.
+
+Owner-கிட்ட நாம சொல்றது இதுதான். Plan-ல, revenue nine point two million, margin three million. ஆனா மூணு months-க்கு அப்புறம், six percent பின்னாடி இருக்கோம்.
+
+அதனால summer-க்கு கம்மியான bikes order பண்றோம், பெரிய months start ஆனதும், May-ல மறுபடியும் பாக்கிறோம். சின்னதா, honest-ஆ, முன்னாடியே.
+
+உங்க final project. Supplier, e-bikes cost-ஐ four percent ஏத்துறாங்க. Cost-ஐ மாத்தி, என்ன மீதின்னு பாருங்க.
+
+அப்புறம் அதிகமான ஒரு price-ஐ test பண்ணுங்க. அது கெட்ட idea ஆகுறதுக்கு முன்னாடி, எத்தனை buyers-ஐ இழக்கலாம்? Forecast, range, உங்க decision மூணையும் ஒரே page-ல போடுங்க. எது உங்க முடிவை மாத்தும்னும் சொல்லுங்க.
+
+அவ்வளவுதான். கீழ இருந்து build பண்ணுங்க. Units, price, அப்புறம் year-ஓட shape.
+
+என்ன மாறிச்சுன்னு, நாலு parts-ல explain பண்ணுங்க.
+
+Price-ஐ மாத்துறதுக்கு முன்னாடி test பண்ணுங்க, forecast-ஐ சீக்கிரமாவே check பண்ணுங்க.
+
+பாத்ததுக்கு thank you. Next course-ல பாக்கலாம்.

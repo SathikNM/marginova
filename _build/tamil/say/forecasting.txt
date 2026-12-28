@@ -1,0 +1,195 @@
+Welcome to Marginova. இது Rolling Forecasts and Scenarios course. இப்போ June, twenty twenty seven. Pellwick budget, December-ல approve ஆச்சு.
+
+இப்பவே அது தப்பாயிடுச்சு. அது ஒரு failure இல்ல. June வந்தா, எல்லா budget-உம் தப்பாதான் இருக்கும். அதுக்கு பதிலா எதை use பண்றீங்கங்கிறதுதான் question.
+
+மூணு words-ஐ எல்லாரும் குழப்பிக்குவாங்க. Budget-னா ஒரு promise. அதை தொடாதீங்க, ஏன்னா எதை வச்சு அளக்கிறதுன்னு ஒண்ணு வேணும்.
+
+Forecast-னா, உண்மையிலயே என்ன நடக்கும்னு நீங்க நினைக்கிறது. பொதுவா December வரைக்கும்.
+
+Rolling forecast, எப்பவும் twelve months முன்னாடி பாக்கும். ஒரு month close ஆனதும், கடைசியில ஒரு புது month-ஐ add பண்ணுவீங்க.
+
+அது ஏன் முக்கியம்? October-ஐ நினைச்சுப் பாருங்க. Forecast December-ல நின்னுட்டா, மூணு months-தான் தெரியும். ராத்திரி car ஓட்டும்போது, light-ஐ குறைக்கிற மாதிரி.
+
+Rolling forecast-ல, எப்பவும் twelve months தெரியும். Pellwick-க்கு, January-உம் February-உம் வர்றது முன்னாடியே தெரியும். அந்த ரெண்டு months-லதான் loss வரும்.
+
+இப்போ build பண்ணலாம். எல்லா drivers-உம் ஒரே sheet-ல இருக்கு, மூணு versions-ல. எந்த version-ஐ use பண்றோம்னு, Live column எடுக்கும். அதை lesson three-ல பாக்கலாம். இப்போதைக்கு, அது Base.
+
+இதுதான் forecast. முதல் அஞ்சு months actuals. அதுக்கு அப்புறம், next May வரைக்கும் போகுது. எது எதுன்னு இந்த row-க்கு தெரியும்.
+
+Tent units-க்கான formula இது. Month actual-ஆ இருந்தா, real number-ஐ எடு. இல்லன்னா, budget times driver. Plan பண்ணதுல ninety five percent விப்போம்னு base சொல்லுது.
+
+பக்கத்துல copy பண்ணுங்க. June தெரியுது. two thousand two ninety two tents. மத்த எல்லா rows-உம் இதே மாதிரிதான்.
+
+அப்போ year-ஐ பத்தி நம்ம புது view இதுதான். EBITDA seven ninety seven thousand. Budget, one million ten thousand-னு சொல்லுச்சு.
+
+ஒரு month close ஆனதும், புது actuals-ஐ type பண்ணி, இந்த date-ஐ ஒரு month முன்னாடி நகர்த்துங்க. April-க்கு திரும்ப போனா என்ன ஆகுதுன்னு பாருங்க. May, forecast-ஆ மாறிடுது.
+
+திரும்ப வரலாம். May actual ஆயிடுச்சு. Update-க்கு சில minutes போதும், copy பண்றதுக்கு பதிலா, யோசிக்க உங்களுக்கு time கிடைக்கும்.
+
+இப்போ கடைசி column பாருங்க. அடுத்த twelve months. seven hundred six thousand, seven ninety seven இல்ல. ஏன்னா next January-உம் February-உம் இதுல இருக்கு, ரெண்டும் சேர்ந்து one sixty four thousand loss. December-ல நிக்கிற forecast, இதை உங்களுக்கு சொல்லியிருக்கவே மாட்டாது.
+
+ஒரு recap. Budget ஒரு promise, அதனால அதை தொடாதீங்க.
+
+Forecast, நீங்க உண்மையா நினைக்கிறது.
+
+எப்பவும் twelve months முன்னாடி பாருங்க.
+
+இப்போ நீங்க try பண்ணுங்க. அப்புறம், இந்த drivers-ல எது உங்க time-க்கு worth-னு கண்டுபிடிக்கலாம்.
+
+Welcome to Marginova. இது lesson two. two hundred lines இருக்கிற ஒரு forecast-ஐ நினைச்சுப் பாருங்க. ஒவ்வொரு month-உம், ஒருத்தர் எல்லா line-ஐயும் update பண்றாங்க.
+
+ஆனா அது ஒரு guess-ஐ விட better இல்ல, ஏன்னா முக்கியமான அஞ்சு lines-ஐ பத்தி யோசிக்க யாருக்கும் time இல்ல.
+
+அப்போ எப்படி எடுக்கிறது? சில questions கேளுங்க. அது profit-ஐ மாத்துதா? five percent ஏறி இறங்கினாலும் எதுவும் மாறலைன்னா, அதுல time செலவு பண்ணாதீங்க.
+
+அது உண்மையிலயே மாறுதா? Rent பெரிய number-தான், ஆனா அது contract-ல இருக்கு.
+
+அது வர்றது முன்னாடியே தெரியுமா? Website visits மாறினதுக்கு அப்புறம்தான், orders மாறும்.
+
+அதுக்கு யார் என்ன செய்ய முடியும்? யாராலயும் முடியாதுன்னா, அதை கவனிக்கலாம். ஆனா manage பண்ண முடியாது.
+
+இதோ ஒரு easy test. ஒவ்வொரு driver-க்கும், June-ல இருந்து December வரைக்கும் இன்னும் என்ன வரணும்னு இருக்கு. Thousands-ல.
+
+அப்புறம் ஒவ்வொண்ணுலயும் five percent எடுக்கிறேன். அந்த driver five percent better-ஆ இருந்தா, இல்ல மோசமா இருந்தா, EBITDA-க்கு என்ன ஆகும்?
+
+Tent price-தான் first, ரொம்ப தூரத்துல. ஒரு tent price-ல five percent, two eighty two thousand worth. Year profit-ல மூணுல ஒரு பங்குக்கு மேல.
+
+அடுத்து, tents-க்கு நாம குடுக்கிற விலை, அப்புறம் packs price. பாருங்க. முதல் மூணும் prices-தான். ரெண்டு நம்மோடது, ஒண்ணு supplier-ஓடது.
+
+Volume இன்னும் கீழ இருக்கு. அது நிறைய பேருக்கு ஆச்சரியமா இருக்கும். five percent அதிக tents வித்தா, ninety thousand. Price-ஐ five percent ஏத்தினா, two eighty two. ஏன்னா ஒரு tent அதிகமா வித்தா, cost ஆகும். Price ஏத்தினா, cost ஆகாது.
+
+அப்போ எங்க time செலவு பண்ணணும்னு இப்போ தெரியும். Discounts, ஒவ்வொரு week-உம். எத்தனை orders-ல code use பண்ணாங்க?
+
+Tents cost, ஒவ்வொரு month-உம். Supplier அனுப்புற letters-ஐ படிங்க.
+
+Units, ஒவ்வொரு week-உம். Ledger-க்கு முன்னாடி, website சொல்லிடும். Payroll, sign பண்ண contracts-ஐ follow பண்ணும்.
+
+மத்த எல்லாம்? Budget-லயே விடுங்க, மூணு months கழிச்சு பாருங்க. Stationery-ஐ forecast பண்ணி, யாரும் ஒரு company-ஐ காப்பாத்தினது இல்ல.
+
+சரி. ஒவ்வொரு driver-ஐயும் five percent மாத்தி, rank பண்ணுங்க.
+
+பெரும்பாலும், volume-ஐ price ஜெயிக்கும்.
+
+சின்ன lines-ஐ விட்டுடுங்க.
+
+நீங்களே try பண்ணுங்க. Next, அதே drivers-ஐ வச்சு, ஒரு நல்ல year-உம், ஒரு கெட்ட year-உம் build பண்ணலாம்.
+
+Welcome to Marginova. இது lesson three. Boss-க்கு ஒரே ஒரு number குடுத்தா, ஒண்ணு மட்டும் நிச்சயம். அது தப்பாதான் இருக்கும்.
+
+அதனால மூணு குடுங்க. ஆனா எல்லாரும் பண்ற மாதிரி இல்ல.
+
+பெரும்பாலான scenarios, base, plus ten percent, minus ten percent, அவ்வளவுதான். அதை யாராலயும் கற்பனை பண்ண முடியாது, அதனால யாரும் எதுவும் செய்ய மாட்டாங்க.
+
+உண்மையான scenario ஒரு கதை. பக்கத்துல ஒரு discount shop open ஆகுது. அதனால tent offer-ஐ நிறுத்த முடியாது. Dollar value குறையுது, அதனால tents விலை ஏறுது. இது நடக்கிறதை நீங்க பாக்கலாம். என்ன செய்யலாம்னு முடிவு பண்ணலாம்.
+
+Pellwick-ஓட மூணு scenarios இதுதான். Base-ல, May மாதிரியே போகும், tent discount June fifteen-ல முடியும்.
+
+Upside-ல, trade show வேலை செய்யுது. Plan பண்ண அளவுக்கு விக்கிறோம், buying team ஏறின விலையில கொஞ்சம் திரும்ப வாங்குது.
+
+Downside-ல, நான் சொன்ன எல்லாமே சேர்ந்து தப்பா போகுது. கம்மியான tents, கம்மியான price, நமக்கு அதிகமான cost.
+
+ஒவ்வொண்ணுக்கும் பக்கத்துல, எது உண்மையா இருக்கணும்னு இருக்கு. அந்த sentence-ஐ எழுத முடியலைன்னா, அது scenario-ஏ இல்ல. Marketing மூணுலயும் ஒரே மாதிரி இருக்கு பாருங்க. அதை நாம control பண்றோம். அது ஒரு decision, risk இல்ல.
+
+இப்போ மாத்திப் பாக்கலாம். Base-ல, year-க்கு seven ninety seven thousand. அதை இங்க எழுதி வச்சிருக்கேன்.
+
+ஒரே ஒரு cell-ல Upside-னு type பண்றேன். one thousand eighty six. அப்போ நல்லா போனா, budget-ஐ இன்னும் beat பண்ணலாம். அது தெரிஞ்சுக்கிறது நல்லது, ஏன்னா எல்லாரும் நம்பிக்கை இழக்க இருந்தாங்க.
+
+அப்புறம் Downside. three forty. Budget-ல மூணுல ஒரு பங்கு.
+
+அடுத்த twelve months பாருங்க. Minus fifteen. அப்போ கெட்ட version-ல, ஒரு முழு year-க்கு Pellwick-க்கு profit-ஏ இல்ல. இன்னைக்கு காலையில வரைக்கும், company-ல யாருக்கும் இது தெரியாது.
+
+திரும்ப Base-க்கு மாத்திடுறேன். எப்பவும் அதை பண்ணுங்க. Board-க்கு தப்பான year-ஐ அனுப்பக் கூடாது.
+
+Scenarios-ஐ useful-ஆ மாத்துற part இதுதான். பின்னாடி என்ன செய்யணும்னு, இப்பவே முடிவு பண்ணுங்க. June tents two thousand one hundred-க்கு கீழ வந்தா, downside start ஆயிடுச்சு. அப்போ புது van-ஐ வாங்காம wait பண்ணலாம்.
+
+fifteen-ஆம் தேதிக்கு அப்புறமும் discount ஓடினா, CEO அந்த week-லயே முடிவு பண்ணணும். Supplier திரும்ப விலை ஏத்தினா, வேற ரெண்டு quotes வாங்கலாம்.
+
+June two thousand four hundred-ஐ தாண்டினா, இன்னும் stock order பண்ணலாம். எல்லாரும் அமைதியா இருக்கும்போது, இன்னைக்கே இதை முடிவு பண்றது ரொம்ப easy.
+
+ஒரு recap. Scenario ஒரு கதை, drivers எல்லாம் சேர்ந்து நகரும்.
+
+எது உண்மையா இருக்கணும்னு எழுதுங்க.
+
+Trigger-ஐயும் action-ஐயும், தேவைப்படுறதுக்கு முன்னாடியே முடிவு பண்ணுங்க.
+
+மூணையும் try பண்ணுங்க. அப்புறம், நம்மளை ரொம்ப கவலைப்பட வைக்கிற ரெண்டு drivers-ஐ பக்கத்துல பாக்கலாம்.
+
+Welcome to Marginova. இது lesson four. Scenarios ஒரு கதை சொல்லும். ஆனா சில நேரம், யாராவது ஒரு சின்ன question கேப்பாங்க.
+
+Price-ஐ ten dollars குறைச்சு, five percent அதிகமா வித்தா என்ன ஆகும்? அதை கையால twenty five தடவை பண்ண வேண்டாம்.
+
+அதனால ஒரு table build பண்றோம். Side-ல, price change. Minus twenty dollars-ல இருந்து plus twenty வரைக்கும். மேல, units change.
+
+தேவையான numbers எல்லாம் மேல இருக்கு. இப்போ இருக்கிற profit, இன்னும் வர வேண்டிய units, price, cost.
+
+அப்புறம் ஒரே ஒரு formula. இன்னைக்கு EBITDA-ல start பண்ணுங்க. Tents-ஓட புது profit-ஐ add பண்ணி, பழையதை கழிங்க. இங்க dollar signs முக்கியம். Price, column A-ல lock ஆகியிருக்கு, units, row eleven-ல lock ஆகியிருக்கு.
+
+பக்கத்துலயும் கீழயும் copy பண்ணுங்க. twenty five பதில்கள், ஒரே ஒரு formula.
+
+நடுவுல check பண்ணுங்க. Price மாறல, units மாறல. seven ninety seven. அது நம்ம base, அப்போ இது சரியா வேலை செய்யுது.
+
+இப்போ question-க்கு பதில் சொல்லலாம். ten dollars கம்மி, five percent அதிக tents. seven forty six. எதுவும் செய்யாம இருக்கிறதை விட அது மோசம். இப்போ வேண்டாம்னு சொல்லலாம், ஏன்னும் காட்டலாம்.
+
+Pink-னா, seven fifty thousand-க்கு கீழன்னு அர்த்தம், bank நம்மகிட்ட எதிர்பாக்கிறது அதுதான். மேல row முழுக்க pink. Price-ஐ twenty dollars குறைச்சா, ten percent அதிக units வித்தாலும் காப்பாத்த முடியாது.
+
+ஆனா பயமா இருக்கிறது இதுதான். அதே price, five percent கம்மியான tents. அதுவும் pink.
+
+அப்போ சரியா எவ்வளவு பக்கத்துல இருக்கோம்? இழக்கக் கூடிய profit-ஐ, ஒரு tent-ல சம்பாதிக்கிறதால divide பண்ணுங்க. two point six percent. நினைச்சதை விட two point six percent கம்மியா tents வித்தா, bank phone பண்ணும்.
+
+இதை மத்தவங்களுக்கு காட்டும்போது, நடுவுல start பண்ணுங்க. அது forecast-ஓட match ஆகணும்.
+
+அப்புறம் edge-ஐ காட்டுங்க. எங்க தப்பா போகுது, அது எவ்வளவு தூரத்துல இருக்கு?
+
+அதை real விஷயத்துல சொல்லுங்க. three fifty tents. அது ஒரு busy week. எல்லாருக்கும் அது புரியும்.
+
+இதுல எது இல்லைன்னும் சொல்லுங்க. அதிகமா வித்தா, delivery-உம் marketing-உம் கொஞ்சம் ஏறும். அதனால இது பக்கத்துல இருக்கும், perfect இல்ல.
+
+ஒரு recap. Dollar signs சரியா இருந்தா, ஒரே ஒரு formula முழு table-ஐயும் fill பண்ணும்.
+
+வலிக்கிற line-ஐ mark பண்ணுங்க.
+
+எல்லாரும் கற்பனை பண்ணக் கூடிய ஒண்ணா அதை மாத்துங்க.
+
+நீங்களே try பண்ணுங்க. இன்னும் ஒரு lesson இருக்கு. அது உண்மையா இருக்கிறதை பத்தி. நம்ம forecasts உண்மையிலயே எவ்வளவு நல்லா இருக்கு?
+
+Welcome to Marginova. இது last lesson. எல்லாரும் forecasts போடுவாங்க. ஆனா திரும்ப போய் check பண்றவங்க ரொம்ப கம்மி.
+
+அதை நாம பண்ணலாம். ten minutes-தான் ஆகும், நீங்க forecast பண்ற விதத்தையே அது மாத்தும்.
+
+தப்பாகிறதுக்கு ரெண்டு வழி இருக்கு. சில நேரம் அதிகமா இருக்கும், சில நேரம் கம்மியா இருக்கும். அது normal. யாராலயும் future-ஐ பாக்க முடியாது.
+
+ஆனா எப்பவுமே அதிகமா இருந்தா, அது bad luck இல்ல. அது bias. யாரோ ரொம்ப நம்பிக்கையா இருக்காங்க. நல்ல news என்னன்னா, அதை fix பண்ணலாம்.
+
+Pellwick-ஓட கடைசி எட்டு months இதுதான். ஒரு month முன்னாடி போட்ட forecast, உண்மையிலயே நடந்தது.
+
+மூணு விஷயம் calculate பண்றேன். Error, அதாவது forecast minus actual. Error-ஓட share. அப்புறம் sign இல்லாம, அதோட size.
+
+கீழ copy பண்ணுங்க. இப்பவே தெரியுது. கிட்டத்தட்ட எல்லாமே plus, ஒரே ஒண்ணு மட்டும் minus.
+
+Average size, three point seven percent. ஒரு month முன்னாடி போட்டதுக்கு, அது ரொம்ப மோசம் இல்ல.
+
+ஆனா sign-ஓட average, plus three point five. கிட்டத்தட்ட அதே number. அப்போ நம்ம error எல்லாம் ஒரே பக்கம் போகுது. எட்டுல ஏழு months, அதிகமா சொல்லியிருக்கோம்.
+
+இதை வச்சு என்ன பண்றது? June revenue one thousand six fifty-னு model சொல்லுது.
+
+ஆனா பொதுவா நாம three point five percent அதிகமா நம்புறோம்னு தெரியும். அதனால அதை எடுத்துடுங்க. one thousand five ninety four.
+
+அதை model-க்குள்ள நான் மறைக்க மாட்டேன். ரெண்டையும் காட்டுவேன். Sales team one thousand six fifty-னு சொல்லுது. நம்ம record-ஐ பாத்தா, cash-ஐ one thousand five ninety four-ல plan பண்ணுவேன். அந்த sentence-க்கு எல்லாரும் மரியாதை குடுப்பாங்க.
+
+ஒரு warning. இதுல அன்பா இருங்க. Score forecast-க்குதான், அந்த person-க்கு இல்ல.
+
+அதிக நம்பிக்கை எங்க இருந்து வருதுன்னு கேளுங்க. Deals எப்பவும் ஒரு month late ஆகலாம். Discounts பத்தி யாரும் உங்ககிட்ட சொல்லாம இருக்கலாம். அதை fix பண்ணுங்க, number-ஐ இல்ல.
+
+ஒவ்வொரு month-உம் பண்ணுங்க. Last forecast, actual, error மூணையும் page கீழ போடுங்க. மூணு months-ல, எல்லாரும் தானாவே கவனமா இருப்பாங்க.
+
+Final project-க்கு, நாலாவது scenario ஒண்ணை build பண்ணுங்க. பேரு Repair. Tent offer முடியுது, buying team விலை கம்மியான supplier-ஐ கண்டுபிடிக்குது, நீங்க நம்புற எதுவும் இருக்கலாம். அப்புறம், எது உண்மையா இருக்கணும்னு எழுதுங்க.
+
+Trigger-ஐயும் சொல்லுங்க. முதல்ல எதை பாப்பீங்க, அன்னைக்கு என்ன செய்வீங்க? அதை interview-க்கு கொண்டு போனா, நீங்க ஒரு spreadsheet-ஐ காட்டல. நீங்க எப்படி யோசிக்கிறீங்கன்னு காட்டுறீங்க.
+
+அவ்வளவுதான். எப்பவும் ஒரு year முன்னாடி பாக்குற forecast-ஐ வச்சுக்க உங்களுக்கு தெரியும்.
+
+மூணு கதை சொல்லி, ஒவ்வொண்ணுலயும் என்ன செய்யணும்னு தெரியும்.
+
+உங்க numbers-ஐ எவ்வளவு நம்பலாம்னு சொல்லலாம்.
+
+பாத்ததுக்கு thank you. Next course-ல, P&L, balance sheet, cash flow மூணையும் ஒரே model-ல link பண்ணலாம்.

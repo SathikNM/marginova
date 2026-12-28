@@ -1,0 +1,195 @@
+Welcome to Marginova. வாங்க. Internet-ல fifty ratios இருக்கிற ஒரு list கிடைக்கும். நிறைய பேர் அதை படிச்சுட்டு, அப்புறம் ஒண்ணையும் use பண்ண மாட்டாங்க.
+
+அதனால நாம தலைகீழா பண்ணலாம். ஒரு decision-ல start பண்ணி, அதுக்கு help பண்ற ratio-வை தேடலாம்.
+
+நம்ம company, Tidewell Coffee. அது coffee roast பண்ணி, beans, machines, subscriptions விக்குது. ரெண்டாவது roastery-க்கு, owners கடன் வாங்க நினைக்கிறாங்க.
+
+Yes சொல்றதுக்கு முன்னாடி, நாலு பதில் வேணும். போதுமான அளவு சம்பாதிக்கிறோமா? Bills-ஐ pay பண்ண முடியுமா?
+
+நம்ம cash எங்க? இன்னும் கடன் வாங்க முடியுமா?
+
+ஒவ்வொரு question-க்கும், ரெண்டு மூணு ratios-தான். அவ்வளவுதான் வேணும். Lesson five-ல, முடிவு பண்ணுவோம்.
+
+முதல்ல statements-ஐ பாருங்க. Revenue, six point two million-ல இருந்து eight million-க்கு போகுது. பாக்க super-ஆ இருக்கு. ஆனா EBITDA குறையுது, eight sixty eight-ல இருந்து eight hundred-க்கு.
+
+அதை ratios-ஆ மாத்தலாம். Gross margin-னா, gross profit over revenue. EBITDA margin-னா, EBITDA over revenue.
+
+அப்புறம் ROCE. Return on capital employed. அதாவது operating profit-ஐ, business-ல ரொம்ப நாள் மாட்டியிருக்கிற பணத்தால divide பண்ணது. Total assets, minus current liabilities. Business-ல இருக்கிற ஒவ்வொரு dollar-உம் எவ்வளவு சம்பாதிக்குதுன்னு அது சொல்லும்.
+
+பக்கத்துல copy பண்ணுங்க, கதை தெரியுது. Gross margin, forty, thirty eight, thirty six. EBITDA margin, fourteen, twelve, ten. ROCE, twenty four percent-ல இருந்து seventeen. அதிகமா வேலை செய்யுறோம், கம்மியா சம்பாதிக்கிறோம்.
+
+ஆனா ஒரு ratio, ஏதோ தப்பா இருக்குன்னு மட்டும்தான் சொல்லும். எங்கன்னு சொல்லாது. அதனால split பண்ணுங்க. Beans, machines, subscriptions.
+
+Beans, forty percent. Subscriptions, fifty one. Machines, twenty one. ரெண்டு years முன்னாடி, அது thirty five. அப்போ நம்ம problem அங்கதான்.
+
+விக்கிறது, delivery, service எல்லாம் போக, machines year-க்கு thirty six thousand dollars loss. அதை two point four million-க்கு விக்கிறோம், விக்காம இருந்தா இன்னும் பணம் இருக்கும். உண்மையிலயேவா?
+
+அப்போ price-ஐ ஏத்தணுமா, குறைக்கணுமா, இல்ல machines-ஐ விட்டுடணுமா? மூணு assumptions வேணும். Price-ஐ eight percent ஏத்துறோம். ten percent buyers-ஐ இழக்கிறோம். நம்ம beans sales-ல fifteen percent, நம்மகிட்ட machine வாங்குனவங்ககிட்ட இருந்து வருது.
+
+முதல்ல machines-ஐ விட்டுப் பாக்கலாம். அந்த thirty six-ஐ save பண்றோம். ஆனா அந்த beans sales போயிடும், அதுலதான் profit அதிகம். கடைசியில one twenty three thousand இன்னும் மோசம்.
+
+இப்போ price-ஐ ஏத்தலாம். கொஞ்சம் buyers போவாங்க, அவங்க beans-உம் கொஞ்சம் போகும். ஆனா மத்த எல்லாரும் அதிகமா pay பண்ணுவாங்க. Plus one sixty thousand.
+
+அப்போ loss-ல இருக்கிற product இருக்கட்டும், price ஏறட்டும். Margin-ஐ மட்டும் பாத்தா, அது தெரிஞ்சிருக்கவே மாட்டாது. Ratio, problem-ஐ கண்டுபிடிச்சுது. Decision-க்கு, இன்னும் ஒரு step தேவைப்பட்டுச்சு.
+
+ஒரு recap. Margin, ஏதோ தப்புன்னு சொல்லும். Split பண்ணுங்க, எங்கன்னு தெரிஞ்சிடும்.
+
+அந்த பணம் எல்லாம் worth-ஆன்னு, ROCE சொல்லும்.
+
+ஒரு product-ஓட வேற என்ன போகும்னு தெரியறதுக்கு முன்னாடி, அதை விட்டுடாதீங்க.
+
+five percent-ஓட try பண்ணுங்க. அப்புறம், Tidewell இந்த month bills-ஐ pay பண்ண முடியுமான்னு பாக்கலாம்.
+
+Welcome to Marginova. இது lesson two. Liquidity. ஒரு சின்ன question-க்கு அது பெரிய word. எல்லா bills-உம் இன்னைக்கே வந்தா, நம்மால pay பண்ண முடியுமா?
+
+அதுக்கு ரெண்டு ratios இருக்கு. அதுல ஒண்ணு, கொஞ்சம் அதிகமாவே நல்லா பேசும்.
+
+Current ratio, ஒரு year-க்குள்ள cash ஆகுற எல்லாத்தையும் எடுக்கும். Cash, customers தர வேண்டியது, stock. அப்புறம் ஒரு year-க்குள்ள நாம pay பண்ண வேண்டியதால divide பண்ணும்.
+
+Quick ratio அதேதான், ஆனா stock இல்லாம. ஏன்னா stock-ஐ விக்க time ஆகும். Salary-ஐ coffee machines-ல குடுக்க முடியாது.
+
+First, current ratio. two point two, two point one, one point nine. Books பொதுவா two good-னு சொல்லும், one point five-க்கு மேல எதுவும் OK-னு சொல்லும். அதனால நிறைய பேர் இங்கயே நிறுத்தி, relax ஆயிடுவாங்க.
+
+ஆனா இப்போ stock-ஐ எடுத்துடுங்க. one point four, one point two, zero point nine seven.
+
+அது red, ஏன்னா ஒண்ணுக்கு கீழ. அப்போ machines விக்காம, நாம தர வேண்டியதை கட்ட முடியாது. ரெண்டு years முன்னாடி, easy-ஆ முடிஞ்சுது. இந்த ரெண்டு ratios-உம் விலகி போனா, கிட்டத்தட்ட எப்பவும் காரணம் stock-தான்.
+
+Ratio, முழு year-ஐயும் பாக்கும். ஆனா bills இந்த month வருது. அதனால January-ஐ பாக்கலாம். Bank-ல ninety thousand இருக்கு. Customers நமக்கு one point one million தரணும், ஆனா இந்த month உண்மையிலயே வர்றது six twenty-தான்.
+
+அப்புறம், வெளிய போக வேண்டியது. Suppliers, payroll, tax, loan-ல ஒரு பங்கு.
+
+Minus one sixteen thousand. அப்போ current ratio one point nine இருக்கிற ஒரு company, January-ல அதோட bills-ஐ pay பண்ண முடியாது. அதனாலதான் நான் ஒரே ஒரு ratio-வை மட்டும் எப்பவும் நம்ப மாட்டேன்.
+
+அப்போ decision இதுதான். நாம wait பண்ண முடியாது. முதல்ல, பெரிய அஞ்சு customers-க்கு phone பண்ணி, இப்பவே pay பண்ண சொல்லுங்க.
+
+ஒரு repayment-ஐ தள்ளி வைக்க, bank-கிட்ட கேளுங்க. அதை miss பண்றதுக்கு முன்னாடியே கேளுங்க, அப்புறம் இல்ல. ரெண்டு suppliers-கிட்ட, கொஞ்சம் late-ஆன dates பேசுங்க.
+
+Machines வாங்குறதை இன்னைக்கே நிறுத்துங்க. நம்மகிட்ட நிறைய இருக்கு. இது எதுவும் business-ஐ fix பண்ணாது. ஆனா January-ஐ தாண்டிடுவோம், சரியா fix பண்ண time கிடைக்கும்.
+
+ஒரு recap. Current ratio கொஞ்சம் அன்பானது, ஏன்னா stock-ஐயும் பணமா count பண்ணும்.
+
+Quick ratio இன்னும் honest. ஒண்ணுக்கு கீழ இருந்தா, அது ஒரு warning.
+
+அப்புறம் next thirty days-ஐ பாருங்க. Bills-க்கு dates இருக்கு, ratios-க்கு இல்ல.
+
+Try பண்ணுங்க. Next, அந்த cash எல்லாம் எங்க போச்சுன்னு கண்டுபிடிக்கலாம்.
+
+Welcome to Marginova. இது lesson three. Tidewell last year three sixty three thousand profit சம்பாதிச்சுது. ஆனா bank-ல ninety thousand-தான் மீதி இருக்கு.
+
+அப்போ cash எங்கயோ போயிருக்கு. போய் கண்டுபிடிக்கலாம்.
+
+ஒரே ஒரு dollar-ஐ நினைச்சுப் பாருங்க. அதை வச்சு ஒரு machine வாங்குறோம், அது shelf-ல இருக்கு.
+
+அப்புறம் அதை விக்கிறோம், ஆனா customer சில weeks கழிச்சுதான் pay பண்றாங்க.
+
+ஒரே ஒரு நல்ல news, நாமளும் suppliers-க்கு late-ஆதான் pay பண்றோம்.
+
+அதனால முதல் ரெண்டையும் add பண்ணி, மூணாவதை கழிங்க. அத்தனை days, நம்ம dollar நம்மகிட்ட இல்ல.
+
+First customers. அவங்க தர வேண்டியதை, ஒரு year revenue-ஆல divide பண்ணி, times three sixty five.
+
+Stock-க்கும் suppliers-க்கும், product cost-ஐ use பண்றோம், ஏன்னா நாம pay பண்ணது அதுதான். Selling price இல்ல.
+
+அப்புறம் total. fifty days, seventy days, ninety days. அப்போ ரெண்டு years முன்னாடி இருந்ததை விட, forty days late-ஆ நம்ம பணம் திரும்ப வருது.
+
+எல்லாமே மோசமாயிடுச்சு. Customers slow-ஆ pay பண்றாங்க, நாம suppliers-க்கு fast-ஆ pay பண்றோம். ஆனா ரொம்ப ஏறினது stock. sixty days-ல இருந்து eighty four.
+
+இப்போ, அது எவ்வளவு worth? இதோ ஒவ்வொண்ணுக்கும் ஒரு goal. அது கனவு இல்ல. ரெண்டு years முன்னாடி நாம இருந்த இடம்தான்.
+
+அப்போ save பண்ண வேண்டிய days, times ஒரு day sales, இல்லன்னா ஒரு day cost.
+
+six fifty six thousand dollars. அவங்க கடன் வாங்க நினைக்கிறது six hundred. Roastery-க்கான பணம் ஏற்கனவே இருக்கு. அது shelves-லயும், மத்தவங்க bank accounts-லயும் இருக்கு.
+
+மறுபடியும், split பண்ணுங்க. அது எந்த stock? Beans, machines, இல்ல subscriptions?
+
+Beans, sixty one days. Subscriptions, twenty four. Machines, one thirty five. நாலரை months shelf-லயே இருக்கு.
+
+மறுபடியும் machines-தான். அது எதுவும் சம்பாதிக்கல, seven hundred thousand dollars-ஐ பிடிச்சு வச்சிருக்கு. அப்போ decision இதுதான். கம்மியான models, சின்ன orders, sixty days-க்கு கீழ வர்ற வரைக்கும் புது machines வேண்டாம்.
+
+ஒரு quick recap. Days-ல count பண்ணுங்க, ஏன்னா எல்லாருக்கும் புரியும்.
+
+அப்புறம் days-ஐ dollars-ஆ மாத்துங்க. அப்போதான் எல்லாரும் கவனிக்க ஆரம்பிப்பாங்க.
+
+எது ரொம்ப பெருசோ, அதுல start பண்ணுங்க.
+
+இப்போ நீங்க பண்ணுங்க. அதுக்கு அப்புறம், bank-க்கு போகலாம்.
+
+Welcome to Marginova. இது lesson four. ரெண்டாவது roastery-க்கு, owners six hundred thousand dollars கேக்கிறாங்க. Bank ரொம்ப friendly-ஆ இருக்கு.
+
+ஆனா friendly-ஆன bank-உம், உங்களால கட்ட முடிஞ்ச loan-உம் ஒண்ணு இல்ல. அதனால test பண்ணலாம்.
+
+Test one. Debt to equity. Owners போட்ட ஒவ்வொரு dollar-க்கும், எத்தனை dollars கடன் வாங்கியிருக்கோம்?
+
+Test two. Interest cover. Interest-ஐ எத்தனை தடவை நம்மால pay பண்ண முடியும்?
+
+Test three, எல்லாரும் மறக்கிறது. நீங்க pay பண்றது interest மட்டும் இல்ல. வாங்குன பணத்தையும் திரும்ப குடுக்கணும். Debt service cover, ரெண்டையும் எடுத்துக்கும்.
+
+Loans-ஐயும் interest-ஐயும் ஏற்கனவே போட்டுட்டேன், இன்னைக்கு இருக்கிறதும், புது loan-ஓட இருக்கிறதும். six hundred thousand, eight percent-ல, year-க்கு one twenty திரும்ப குடுக்கிறோம்.
+
+Debt to equity. இன்னைக்கு zero point five one. Loan-ஓட, zero point seven five. அப்போ owners-ஓட ஒவ்வொரு dollar-க்கும், seventy five cents கடன் வாங்குவோம். பெரும்பாலான banks-க்கு அது OK.
+
+Interest cover. இன்னைக்கு six, loan-ஓட four. Interest-ஐ நாலு தடவை சம்பாதிப்போம். அதுவும் OK. நிறைய பேர் இப்பவே sign பண்ணிடுவாங்க.
+
+ஆனா இந்த year நாம திரும்ப குடுக்க வேண்டியதை பாருங்க. இன்னைக்கு five hundred. புது loan-ஓட six twenty.
+
+அப்போ debt service cover. EBITDA minus tax, over interest plus repayments. இன்னைக்கு அது one point one four.
+
+Loan-ஓட, zero point eight nine. ஒண்ணுக்கு கீழ. அப்போ இந்த year bank-க்கு தர வேண்டிய ஒவ்வொரு dollar-க்கும், business eighty nine cents-தான் கொண்டு வருது.
+
+Bank குறைஞ்சது one point two எதிர்பாக்குது. அப்போ முதல் year-லயே agreement-ஐ உடைச்சிடுவோம். ஒரு அழகான roastery-ஐ open பண்ணிட்டு, அதுக்கு pay பண்ண முடியாம இருப்போம்.
+
+அப்போ பதில் no-வா? ஒண்ணை try பண்ணலாம். முதல்ல business-ஐ fix பண்ணா என்ன ஆகும்? Lesson one-ல பாத்த price rise, one sixty thousand கொண்டு வரும். Lesson three-ல பாத்த cash-ஐ வச்சு, five hundred thousand short-term loan-ஐ திரும்ப குடுத்துடலாம்.
+
+அப்புறம் அதே புது loan-ஐ எடுக்கிறோம். Debt to equity, zero point five five. Interest cover, seven.
+
+Debt service cover, three point seven five. zero point eight nine-ல இருந்து three point seven five. அதே roastery, அதே loan. மாறினது order மட்டும்தான். முதல்ல fix, அப்புறம் borrow.
+
+சரி, ஒரு recap. Interest மட்டும் இல்ல. வாங்குனதையும் திரும்ப குடுக்கணும்.
+
+Debt service cover ஒண்ணுக்கு கீழ இருந்தா, business-ஆல loan-ஐ கட்ட முடியாது.
+
+இப்போ இல்லன்னு சொல்றதும் ஒரு நல்ல பதில், எப்போன்னு சொல்ல முடிஞ்சா.
+
+Try பண்ணுங்க. Last lesson-ல, எல்லாத்தையும் ஒரே page-ல போட்டு, முடிவு பண்ணலாம்.
+
+Welcome to Marginova. இது last lesson. நம்மகிட்ட பத்து ratios இருக்கு. Owners-கிட்ட கிட்டத்தட்ட மூணு minutes இருக்கு.
+
+அவங்களுக்கு பத்து ratios வேண்டாம். என்ன செய்யணும்னு தெரியணும்.
+
+தனியா ஒரு number-க்கு எந்த அர்த்தமும் இல்ல. அதனால compare பண்ணுங்க. முதல்ல உங்களோடயே. அது better ஆகுதா, மோசமாகுதா?
+
+அப்புறம், அதே business பண்ற மத்தவங்களோட. ஒரு supermarket-க்கும் software company-க்கும் முழுக்க வேற ratios இருக்கும், ரெண்டுமே healthy-ஆ இருக்கலாம். அதனால coffee roaster-ஐ bank-ஓட compare பண்ணாதீங்க.
+
+Scorecard இதுதான். பத்து ratios-உம், மூணு years-க்கு. பக்கத்துல, இதே மாதிரி அஞ்சு roasters-ஓட average.
+
+ரெண்டு years முன்னாடி இருந்ததை விட better-ஆ? Margins-க்கு, அதிகமா இருந்தா better. Days-க்கும் debt-க்கும், கம்மியா இருந்தா better. அதனால எந்த பக்கம்னு கவனிங்க. அங்கதான் எல்லாரும் தப்பு பண்ணுவாங்க.
+
+அப்புறம் மத்தவங்களோட அதையே. நம்ம margin அவங்களோடதுக்கு மேல இருந்தா, OK. கீழ இருந்தா, weak. Days-க்கும் debt-க்கும், sign-ஐ மறுபடியும் திருப்புறேன்.
+
+பத்துல பத்தும் மோசமாயிடுச்சு. எட்டு, இதே மாதிரி companies-ஐ விட weak. அது bad luck இல்ல. ரொம்ப fast-ஆ வளர்ந்த ஒரு business, அதை யாரும் கவனிக்கல.
+
+ஆனா owners-க்கு பத்து problems குடுக்காதீங்க. மத்ததுக்கு எல்லாம் காரணமா இருக்கிற ஒண்ணை தேடுங்க. Machines கிட்டத்தட்ட எதுவும் சம்பாதிக்கல. அதனால margin விழுது, ROCE-உம் விழுது.
+
+Machines shelf-லயே இருக்கு. அதனால stock days ஏறுது, quick ratio குறையுது.
+
+அதுக்கெல்லாம் pay பண்ண, கடன் வாங்கினோம். அதனால debt ratios-உம் விழுது. பத்து கெட்ட ratios. ஒரே reason.
+
+அவங்களுக்கு கிடைக்கிற page இதுதான். Decision first வரும். Fix first, then invest. இந்த quarter loan எடுக்காதீங்க. September-ல bank-கிட்ட மறுபடியும் கேளுங்க.
+
+ஏன் இப்போ இல்ல? ஒரே ratio, zero point eight nine, அதோட அர்த்தம் simple-ஆன words-ல. என்ன தப்பா இருக்கு? Machines.
+
+அப்புறம் செய்ய வேண்டிய மூணு விஷயம், ஒவ்வொண்ணும் எவ்வளவு worth-னு. Price-ஐ ஏத்துங்க, stock-ஐ வித்துடுங்க, பணத்தை fast-ஆ வாங்குங்க.
+
+அதுக்கு அப்புறம் என்ன நடக்கும், என்ன தப்பா போகலாம். ஆறு சின்ன paragraphs. ரொம்ப கம்மியான ratios. யாராவது கேட்டா, மத்தது எல்லாம் file-ல இருக்கு.
+
+உங்க final project இதுதான். Bank ஒரு சின்ன loan-ஓட திரும்ப வருது. three hundred thousand, year-க்கு sixty திரும்ப குடுக்கணும். Loan-ஐ மாத்தி, ratios-ஐ மறுபடியும் பாருங்க.
+
+அப்புறம் page-ஐ மறுபடியும் எழுதுங்க. நான் சொல்றது உங்களுக்கு சரின்னு தோணலாம், தோணாமலும் இருக்கலாம். உங்க numbers support பண்ணா, ரெண்டுமே சரிதான். ஒரு employer பாக்க விரும்புறது அதுதான். Ratio இல்ல. நீங்க எப்படி முடிவு எடுக்கிறீங்கன்னு.
+
+அவ்வளவுதான். ஒரு decision-ல start பண்ணி, அப்புறம் ratio-வை எடுங்க.
+
+Reason கிடைக்கிற வரைக்கும் split பண்ணுங்க.
+
+தெளிவான ஒரு முடிவுல முடிங்க.
+
+பாத்ததுக்கு thank you. Project-ஐ பண்ணுங்க, next course-ல பாக்கலாம்.

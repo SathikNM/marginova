@@ -1,0 +1,163 @@
+Welcome to Marginova. வாங்க. Excel-ல என்ன வேணும்னு உங்களுக்கு தெரியும். அதை எப்படி எழுதுறதுன்னுதான் தெரியல. அதுக்காக ஒரு மணி நேரம் internet-ல தேடவும் பிடிக்கல.
+
+அதனால ஒரு AI-கிட்ட கேக்கலாம். ஆனா அதை பண்ண ஒரு நல்ல வழியும் இருக்கு, ஒரு கெட்ட வழியும் இருக்கு.
+
+Airport-ல March revenue-க்கு ஒரு formula எழுதுன்னு கேட்டா, AI-க்கு உங்க columns தெரியாது. அதனால guess பண்ணும். உங்க dates column A-ல இருந்தா-ன்னு ஏதோ சொல்லும். அப்புறம் பத்து minutes அதை நீங்க fix பண்ணுவீங்க.
+
+அதனால எது எங்க இருக்குன்னு சொல்லுங்க. எந்த sheet, எந்த columns, எந்த rows. Conditions எங்க இருக்கு, பதில் எங்க போகணும். உங்க வீட்டுக்கு ஒருத்தருக்கு வழி சொல்ற மாதிரிதான்.
+
+நம்ம prompt இதுதான். Columns first வரும். அப்புறம் conditions இருக்கிற cells. இந்த line முக்கியம். அதை formula-க்குள்ள type பண்ணாத. அப்போ next month, ஒரு cell-ஐ மாத்தினா போதும்.
+
+அப்புறம் கடைசி line. இதை எப்படி test பண்றதுன்னு சொல்லு. நான் எப்பவும் அதை கேப்பேன்.
+
+Claude குடுத்த உண்மையான பதில் இதுதான். Formula, அது என்ன பண்ணுதுன்னு சொல்ற ஒரு sentence. அப்போ என்னை புரிஞ்சுக்கிச்சான்னு பாக்கலாம்.
+
+அப்புறம் tests. ஒன்பது rentals, eight thousand four ninety eight dollars. இது discount-க்கு முன்னாடின்னு warning குடுக்குது. அதை நான் யோசிக்கவே இல்ல.
+
+சரி, போட்டுப் பாக்கலாம். முதல் formula, Bnine-க்கு போகுது. eight thousand four ninety eight.
+
+ரெண்டாவது, rentals-ஐ count பண்ணும். ஒன்பது.
+
+Filter வச்சு, கையாலயும் பண்ணிப் பாத்தேன். அதே number. அப்போ இந்த case-க்கு formula சரி.
+
+அப்புறம் ரெண்டாவது test. Days-ஐ one-க்கு மாத்துங்க. Number ஏறணும், இல்ல அப்படியே இருக்கணும். ஏறுது. அப்போ இதை நம்புறேன்.
+
+ஒரு recap. எது எங்க இருக்குன்னு சொல்லுங்க.
+
+Conditions-ஐ cells-ல போடுங்க, அப்போ மாத்தலாம்.
+
+உங்களுக்கு பதில் தெரிஞ்ச ஒரு case-ல test பண்ணுங்க.
+
+உங்க சொந்த question-ஓட try பண்ணுங்க. அப்புறம், அந்த list-ஐ clean பண்ணலாம்.
+
+Welcome to Marginova. இது lesson two. Course-ல, data எப்பவும் clean-ஆ இருக்கும். உண்மையில, அது இப்படித்தான் இருக்கும்.
+
+கையால அதை clean பண்றதுதான், finance-லயே ரொம்ப boring-ஆன வேலை.
+
+இது shop system-ல இருந்து வருது. Branches-ஐ பாருங்க. முன்னாடி spaces இருக்கு. இங்க, எல்லாம் small letters-ல இருக்கு. Excel-க்கு, அது மூணு வேற வேற branches.
+
+Date பாக்க date மாதிரி இருக்கு, ஆனா அது வெறும் text. Amount-ல ஒரு dollar sign இருக்கு, அதனால அதுவும் text. அதை add பண்ண முடியாது.
+
+இதை பாத்தீங்களா? Harbro. யாரோ ரொம்ப fast-ஆ type பண்ணிட்டாங்க. நான் அதை கண்டுபிடிச்சிருக்கவே மாட்டேன்.
+
+அதனால கேக்கிறோம். ஒவ்வொரு column-ஐயும் பாத்து, என்ன தப்புன்னு சொல்லு. Raw data-வை தொட மாட்டோம். உனக்கு எது sure, எது guess-னு சொல்லுன்னும் கேக்கிறோம். அந்த ஒரு sentence, முழு பதிலையும் மாத்திடும்.
+
+மூணு problems, ஒவ்வொண்ணுக்கும் ஒரு formula. அதை கீழ copy பண்ணலாம்.
+
+அப்புறம் dates. Three slash four-னா, April மூணா, இல்ல March நாலா? அது guess பண்ணல. முதல் number, twenty eight வரைக்கும் போகுது, month twenty eight-னு ஒண்ணு இல்ல. அதனால அது sure. Dates பத்தி எப்பவும் கேளுங்க.
+
+Harbro-வையும் கண்டுபிடிச்சுடுச்சு. ரெண்டு rows-ல, one thousand four fifty six dollars. ஆனா இது Harbor-னு நினைக்கிறேன், please check-னு சொல்லுது. அப்படித்தான் இருக்கணும். கடைசியில, check பண்ண ரெண்டு numbers.
+
+Shop-கிட்ட கேட்டோம், ஆமா, அது Harbor-தான். அதனால branch-க்கு அந்த நீளமான formula-வை use பண்றேன். அதை கீழ copy பண்றேன்.
+
+அப்புறம் date. Right side-ல இருந்து year, நடுவுல இருந்து month, left side-ல இருந்து day.
+
+அப்புறம் amount. Dollar sign, comma, spaces எல்லாத்தையும் எடுத்துட்டு, அதை ஒரு number-ஆ மாத்தும்.
+
+one forty clean rows. Next month, புது list-ஐ Raw-ல paste பண்ணா, இது எல்லாம் தானாவே நடக்கும். அதனாலதான் formulas use பண்றோம், கையால fix பண்ணல.
+
+ஒரு recap. Raw list-ஐ எப்பவும் தொடாதீங்க. ரெண்டாவது sheet-ல clean பண்ணுங்க.
+
+எதை guess பண்ணுதுன்னு கேளுங்க. முக்கியமா dates-லயும் பேருலயும்.
+
+Check பண்ண ரெண்டு numbers கேளுங்க.
+
+இப்போ நீங்க பண்ணுங்க. Next, யாருக்கும் புரியாத ஒரு formula-வை திறக்கலாம்.
+
+Welcome to Marginova. இது lesson three. ஒவ்வொரு company-லயும் ஒண்ணு இருக்கும். பத்து years முன்னாடி யாரோ எழுதின ஒரு formula. அவங்க இப்போ அங்க இல்ல.
+
+யாருக்கும் அது புரியாது, அதை தொட யாருக்கும் தைரியம் இல்ல.
+
+நம்மோடது இதுதான். அது discount-ஐ கண்டுபிடிக்கும். ஒரு IF-க்குள்ள, ஒரு IF-க்குள்ள, ஒரு IF-க்குள்ள, ஒரு IF. ஒரு minute பாத்தா, உங்களுக்கு புரிஞ்சிடும். ஆனா அதுல ஒரு mistake இருந்தா, பாப்பீங்களா?
+
+நம்ம customers-க்கு கிடைக்கிற price list இதுதான். three days-ல இருந்து, five percent. seven days-ல இருந்து, ten percent. அந்த மாதிரி.
+
+ரெண்டு விஷயம் கேக்கிறேன். இதை simple-ஆன words-ல explain பண்ணு. Price list-ஓட compare பண்ணு. அது என்ன பண்ணுதுன்னு மட்டும் கேட்டா, என்ன பண்ணுதுன்னு மட்டும்தான் சொல்லும். அது சரியான்னு சொல்லாது.
+
+Explanation இதோ. அஞ்சு lines, எல்லாருக்கும் புரியும்.
+
+ஆனா அது match ஆகல. Price list, day seven-ல இருந்துன்னு சொல்லுது. Formula, seven-க்கு மேலன்னு சொல்லுது. அதனால day eight-ல start ஆகுது. ஒரு சின்ன sign missing. அது twenty five rentals.
+
+அப்புறம் இன்னும் சின்னதா ஒண்ணை suggest பண்ணுது. அது price list-ஐயே பாக்கும். கடைசி part எனக்கு பிடிச்சிருக்கு. மாத்துறதுக்கு முன்னாடி, compare பண்ணு. seven days rentals மட்டும்தான் வேற மாதிரி இருக்கணும்.
+
+அதனால அது சொல்றதையே செய்யுறோம். புது formula, அடுத்த column-க்கு போகுது. பழையதை delete பண்ணல.
+
+Dollars-ல difference எவ்வளவு? ரெண்டாவது rental-ஐ பாருங்க. seven days-க்கு ஒரு party tent. Customer thirty three dollars அதிகமா pay பண்ணியிருக்காங்க.
+
+எல்லாம் சேர்த்து, twenty five rentals, ஆறு months-ல five fifty eight dollars. அது பெரிய பணம் இல்ல. ஆனா நம்ம price list-ஐ படிக்கத் தெரிஞ்ச twenty five customers. அதனால அவங்களுக்கு phone பண்ணி, திரும்ப குடுக்கிறோம். இப்போ formula-வை fix பண்றோம்.
+
+சரி, ஒரு quick recap. அது என்ன பண்ணுதுன்னு, simple-ஆன words-ல கேளுங்க.
+
+Rule-ஐயும் குடுங்க, அப்போ அது compare பண்ண முடியும்.
+
+புது formula-வை பழையதுக்கு பக்கத்துல போட்டு, difference-ஐ பாருங்க.
+
+உங்க company-ல இருக்கிற அந்த formula-வை கண்டுபிடிங்க. அதுக்கு அப்புறம், report-ஐ build பண்ணலாம்.
+
+Welcome to Marginova. இது lesson four. List clean ஆயிடுச்சு, அடுத்து report. நாலு branches, ஆறு months.
+
+twenty four formulas எழுதலாம். இல்ல ஒண்ணே ஒண்ணு.
+
+Table-ல என்ன இருக்குன்னு சொல்றோம். ஒரு detail, months எல்லாம் உண்மையான dates-னு. அது வெறும் words-ஆ இருந்தா, வேற formula வேணும். எல்லா இடத்துலயும் copy பண்ணக் கூடிய ஒண்ணை கேக்கிறோம்.
+
+அதோ வந்துடுச்சு. ஒரே formula, dollar signs சரியான இடத்துல.
+
+அப்புறம் அது என்ன பாக்குதுன்னு. March-தான் best month. Harbor ஏறுது, அப்புறம் June-ல விழுது.
+
+அதால பாக்க முடியாததையும் சொல்லுது. Harbor ஏன் விழுந்துச்சுன்னு. Comment எழுதுறதுக்கு முன்னாடி, பெரிய rentals-ஐ பாருங்கன்னு சொல்லுது. சரி, அதையே பண்ணலாம்.
+
+Formula, முதல் cell-க்கு போகுது. Branch match ஆகி, date அந்த month-ல இருந்தா, அது amount-ஐ add பண்ணும்.
+
+பக்கத்துல copy பண்ணுங்க, அப்புறம் கீழ. twenty four cells. Right side-ல total.
+
+கீழயும் total. seventy five thousand six fifty nine. அது lesson two-ல வந்த number.
+
+Harbor. May-ல eight thousand six sixty two, June-ல one thousand two eighty nine. பாக்க disaster மாதிரி இருக்கு. எதுவும் சொல்லாம இதை அனுப்பினா, யாராவது branch manager-க்கு phone பண்ணிடுவாங்க.
+
+அதனால list-ஐ amount வச்சு sort பண்ணேன். May-ல, ரெண்டு party tents இருந்துச்சு, ஒவ்வொண்ணும் thirty days. five thousand seven hundred dollars. ஒரே festival-ஆ இருக்கலாம்.
+
+அதை எடுத்துட்டா, Harbor இன்னும் குறைஞ்சிருக்கு, ஆனா அது வேற கதை. அப்போ comment, May-ல ரெண்டு நீளமான tent rentals, June slow. வித்தியாசமான number-ஐ AI கண்டுபிடிச்சுது. Reason நம்மகிட்ட இருந்து வந்துச்சு. சேர்ந்து வேலை செய்யுறது இப்படித்தான்.
+
+ஒரு recap. Table-ஐ சொல்லுங்க. Rows-ல என்ன, columns-ல என்ன.
+
+எல்லா cells-லயும் வேலை செய்யுற ஒரே formula-வை கேளுங்க.
+
+Comment எழுதுறதுக்கு முன்னாடி, list-ஐ பாருங்க.
+
+இப்போ நீங்க பண்ணுங்க. இன்னும் ஒரு lesson இருக்கு, ஏமாறாம இருக்கிறதை பத்தி.
+
+Welcome to Marginova. இது last lesson. AI உங்களை fast ஆக்கும். தப்பு பண்றதுலயும் fast ஆக்கும்.
+
+அதனால checks வேணும். அதுக்கு ரெண்டு minutes-தான் ஆகணும், இல்லைன்னா யாரும் பண்ண மாட்டாங்க.
+
+Check one. Report-ல இருக்கிற total, against raw list-ல இருக்கிற total. Raw list வேற வழியில add ஆகுது, அதனால ரெண்டுமே ஒரே reason-ஆல தப்பா இருக்க முடியாது.
+
+Check two, எத்தனை rentals-னு. Check three, எத்தனை வேற வேற branches இருக்கு? நாலு இருக்கணும். யாராவது புது பேரு type பண்ணா, அஞ்சு ஆயிடும்.
+
+Check four. Twenty twenty six-க்கு வெளிய ஏதாவது dates இருக்கா?
+
+ரெண்டு numbers-உம் ஒண்ணா இருந்தா, OK. நாலு தடவை. இப்போ நீங்க அனுப்பலாம்.
+
+ஆனா அது உண்மையிலயே வேலை செய்யுதா? அந்த mistake-ஐ திரும்ப போடலாம். Harbro இருக்கிற ஒரு row.
+
+ரெண்டு red ஆயிடுச்சு. Total தப்பு, ஏன்னா இந்த row எந்த branch-லயும் இல்ல. இப்போ அஞ்சு branches இருக்கு. முதல் formula-வை fix பண்ணாம சும்மா paste பண்ணியிருந்தா, என்னை காப்பாத்தியிருக்கிறது இதுதான்.
+
+ஒரு prompt நல்லா வேலை செஞ்சா, அதை save பண்ணுங்க. அதுக்கு ஒரு பேரு குடுங்க, எப்போ use பண்ணுவீங்கன்னு எழுதுங்க.
+
+அப்புறம் அந்த prompt, result-ஐ எப்படி check பண்றதுன்னு. முழு team-க்கும் ஒரே ஒரு சின்ன sheet. மூணு months-ல, பத்து இருக்கும், உங்க boring-ஆன வேலை பெரும்பாலும் அதுதான்.
+
+இந்த course-ல, Excel-க்கு பக்கத்துல வேலை செஞ்சோம். ஒரு file-ஐ upload பண்ணி, பதிலை copy பண்ணீங்க. எல்லா tool-லயும் அது வேலை செய்யும், ஒவ்வொரு step-உம் உங்களுக்கு தெரியும்.
+
+Excel-க்குள்ளயே இருக்கிற assistants-உம் இருக்கு. Claude-க்கு ஒரு add-in இருக்கு, Microsoft-க்கு Copilot இருக்கு. அது உங்க cells-ஐ நேரா மாத்தும். அது fast, ஆனா எப்பவும் ஒரு copy-ல வேலை செய்யுங்க, அதே மாதிரி check பண்ணுங்க. எதை use பண்ணாலும், எந்த data-வை உள்ள போடலாம்னு, first உங்க company-கிட்ட கேளுங்க. Salaries-உம் customer names-உம், பொதுவா போடக் கூடாது.
+
+உங்க final project. ஒரு messy list எடுங்க. உங்களோடது, ஆனா private data இல்லாம. இல்லைன்னா நம்மோடதை கொஞ்சம் மாத்துங்க. அதை clean பண்ணி, ஒரு report build பண்ணுங்க.
+
+நாலு checks-லயும் pass ஆகுங்க. அப்புறம் வேணும்னே ஒண்ணை உடைச்சு, அது red ஆகுதுன்னு காட்டுங்க. Interview-ல use பண்ணா, அந்த messy list-ஐ first காட்டுங்க. அப்புறம் report. அப்புறம் check. அது ஒரு நல்ல கதை.
+
+Excel with AI அவ்வளவுதான். நல்லா கேளுங்க, எது எங்க இருக்குன்னு சொல்லுங்க.
+
+Slow-ஆன part-ஐ அது செய்யட்டும்.
+
+அது சரின்னு நீங்க prove பண்ணுங்க. அந்த part, இன்னும் உங்களோடதுதான்.
+
+பாத்ததுக்கு thank you. Next course-ல பாக்கலாம்.

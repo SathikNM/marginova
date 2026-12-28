@@ -1,0 +1,227 @@
+Welcome to Marginova. இது Excel for FP&A course. Course முடியும்போது, ஒரு cell-ஐ மாத்தினா தானாவே update ஆகுற ஒரு report உங்ககிட்ட இருக்கும்.
+
+Excel-ல கிட்டத்தட்ட five hundred functions இருக்கு. Monthly report-க்கு, நாலு functions-ஏ பெரும்பாலான வேலையை பண்ணிடும். அதை கத்துக்கலாம்.
+
+ஒவ்வொண்ணையும் ஒரு வேலையா நினைச்சுக்கோங்க. XLOOKUP ஒரு விஷயத்தை தேடும். Code குடுத்தா, name குடுக்கும்.
+
+INDEX-உம் MATCH-உம், பழைய files-ல அதே வேலையை பண்ணும். எல்லா இடத்துலயும் வரும், அதனால அதை படிக்க தெரியணும்.
+
+SUMIFS, உங்களுக்கு வேணும்கிற rows-ஐ மட்டும் add பண்ணும். தினமும் use பண்ணப் போறது இதுதான்.
+
+FILTER, அந்த rows-ஐயே ஒரு list-ஆ குடுக்கும்.
+
+இது Pellwick Outdoor-ஓட accounts list. ஒவ்வொரு code-க்கும் ஒரு name இருக்கு, report-ல ஒரு இடமும் இருக்கு.
+
+Lookups sheet-ல, வெறும் codes மட்டும்தான் இருக்கு. அதனால XLOOKUP எழுதுறேன். இந்த code-ஐ, code column-ல தேடு, match ஆகுற name-ஐ குடு. கிடைக்கலைன்னா என்ன சொல்லணும்ங்கிறது, கடைசி part. Copy பண்ணும்போது list நகராம இருக்க, dollar signs.
+
+இப்போ கீழ copy பண்றேன், names எல்லாம் வந்துடுச்சு.
+
+கடைசி line பாருங்க. அந்த code list-ல இல்ல, formula அதை தெளிவா சொல்லுது. ஒரு error-ஐ விட, தெளிவான message ரொம்ப நல்லது, தப்பான name-ஐ விட அது எவ்வளவோ மேல.
+
+இதுதான் பழைய method. MATCH, code எந்த row-ல இருக்குன்னு கண்டுபிடிக்கும். INDEX, அந்த row-க்கு போய் பதிலை கொண்டு வரும். கடைசியில இருக்கிற zero, exact match-னு அர்த்தம். அதை விட்டுட்டா, சரி மாதிரி தெரியுற தப்பான பதில் வரலாம்.
+
+அதே result, எந்த Excel version-லயும் வேலை செய்யும்.
+
+இப்போ SUMIFS. முதல்ல, add பண்ண வேண்டிய column. அப்புறம், எங்க பாக்கணும், எதை match பண்ணணும். இங்க எனக்கு இந்த account வேணும், November month வேணும்.
+
+கீழ copy பண்ணுங்க. Tent sales, eight twenty thousand. Payroll, two forty eight thousand cost. இந்த ledger-ல, income plus, costs minus. பின்னாடி நிறைய தொல்லையை இது குறைக்கும்.
+
+இந்த zero-ல கவனமா இருங்க. SUMIFS எப்பவுமே complain பண்ணாது. Code இல்லைன்னா, வெறும் zero-னு சொல்லிடும்.
+
+கடைசியா FILTER. Cost centre இந்த cell-ல இருக்கிறதா இருக்கணும், month November-ஆ இருக்கணும், அந்த ledger rows எல்லாம் எனக்கு வேணும். Brackets நடுவுல இருக்கிற சின்ன star-க்கு, and-னு அர்த்தம்.
+
+நான் ஒரே ஒரு formula type பண்ணேன், Excel இந்த எல்லா rows-ஐயும் fill பண்ணிடுச்சு. இதுக்கு பேரு dynamic array. கீழ copy பண்ண வேண்டாம். தேவையான இடத்தை அதுவே எடுத்துக்கும்.
+
+Warehouse எவ்வளவு செலவு பண்ணுச்சுன்னு யாராவது கேட்டா, Warehouse-னு type பண்ணுங்க. பதில் வந்துடும். முன்னாடி இதுக்கு ten minutes ஆகும்.
+
+மூணு mistakes-ஐ கவனிக்கணும். முதல்ல, dollar signs-ஐ மறந்துடுறது. மேல row-ல சரியா இருக்கும், கீழ போகப் போக தப்பாயிடும்.
+
+ரெண்டாவது, match ஆகாத ranges. Formula-ல இருக்கிற எல்லா ranges-உம், ஒரே row-ல start ஆகி, ஒரே row-ல முடியணும்.
+
+மூணாவது, எல்லாரையும் கடுப்பாக்கும். Text-ஆ save ஆன code-உம், number-உம் ஒண்ணு இல்ல. Next lesson-ல அதைத்தான் fix பண்ணப் போறோம்.
+
+ஒரு quick recap. XLOOKUP தேடும், SUMIFS add பண்ணும், FILTER list போடும்.
+
+எதுவும் கிடைக்கலைன்னா என்ன நடக்கணும்னு, எப்பவும் சொல்லுங்க.
+
+Check பண்ணாம, ஒரு zero-ஐ நம்பாதீங்க.
+
+இப்போ file-ஐ எடுத்து நீங்க try பண்ணுங்க. Lesson two-ல, finance-லயே ரொம்ப அசிங்கமான ஒண்ணை பாக்கப் போறோம். Trial balance export.
+
+Welcome to Marginova. இது lesson two. ஒவ்வொரு month-உம், accounting system ஒரு trial balance குடுக்கும். அது எல்லா accounts-உம், அதோட balance-உம் இருக்கிற ஒரு list.
+
+ஒவ்வொரு month-உம், அது யாராலயும் use பண்ண முடியாத shape-ல தான் வரும்.
+
+இது Pellwick-ஓடது. Code-உம் name-உம் ஒரே cell-ல ஒட்டிக்கிட்டு இருக்கு, முன்னாடி spaces வேற.
+
+நடுவுல subtotals இருக்கு, empty rows இருக்கு. இந்த column-ஐ add பண்ணா, சிலதை ரெண்டு தடவை count பண்ணிடுவீங்க.
+
+சரி, try பண்ணிப் பாக்கலாம். Credit column-ஐ add பண்றேன், zero வருது. ஏன்னா இது numbers இல்ல. Numbers மாதிரி தெரியுற text. எல்லாம் left side-ல இருக்கு பாருங்க.
+
+எதையும் fix பண்றதுக்கு முன்னாடி, clean-னா எப்படி இருக்கணும்னு முடிவு பண்ணுங்க. ஒவ்வொரு account-க்கும் ஒரே ஒரு row.
+
+ஒவ்வொரு column-லயும் ஒரே ஒரு விஷயம். Code ஒரு விஷயம், name இன்னொரு விஷயம்.
+
+Signs-க்கு ஒரே ஒரு rule. Credits-ஐ plus-ஆ வச்சுக்கறேன், debits-ஐ minus-ஆ. அப்போ income plus, costs minus, எல்லாத்தையும் add பண்ணா zero வரணும்.
+
+முதல்ல code-ஐ build பண்ணலாம். TRIM, அதிகமான spaces-ஐ எடுத்துடும். LEFT, முதல் நாலு characters-ஐ எடுக்கும். VALUE, அதை real number-ஆ மாத்தும். அது முடியலைன்னா, அது account இல்ல, அதனால empty-ஆ விட்டுடு.
+
+Name-க்கு, எட்டாவது character-ல start பண்ணி, மீதி எல்லாத்தையும் எடுக்கறேன்.
+
+அப்புறம் amount. Credit minus debit, VALUE text-ஐ numbers-ஆ மாத்தும். ஒரு side empty-ஆ இருந்தா, அது zero.
+
+மூணையும் கீழ copy பண்ணுங்க. Subtotals-க்கும் empty rows-க்கும் என்ன ஆச்சுன்னு பாருங்க. காணாம போயிடுச்சு, ஏன்னா அதுக்கு code-ஏ கிடையாது.
+
+இப்போ test. முழு column-ஐயும் add பண்ணுங்க. Zero. ஒவ்வொரு debit-க்கும் ஒரு credit இருக்கு, அதனால clean பண்ணும்போது எதுவும் தொலைஞ்சு போகல.
+
+Formulas எல்லா இடத்துலயும் வேலை செய்யும். ஆனா Excel-ல இதை ஒவ்வொரு month-உம் பண்றீங்கன்னா, இதை விட நல்ல tool இருக்கு, பேரு Power Query. அது Data tab-ல இருக்கு. நான் LibreOffice-ல record பண்றேன், அதுல இது இல்ல, அதனால steps-ஐ காட்டுறேன்.
+
+File இல்லன்னா folder எங்க இருக்குன்னு சொல்லுங்க. மேல இருக்கிற rows-ஐ remove பண்ணுங்க. Code-ஐயும் name-ஐயும் split பண்ணுங்க. Spaces-ஐ trim பண்ணி, data types set பண்ணுங்க.
+
+Code இல்லாத rows-ஐ filter பண்ணிட்டு, load பண்ணுங்க. ஒரு formula கூட இல்லாம, அதே cleaning முடிஞ்சுது.
+
+நல்ல விஷயம் இதுதான். எல்லா steps-ஐயும் அது ஞாபகம் வச்சுக்கும். Next month, புது file-ஐ folder-ல போட்டு, Refresh All click பண்ணுங்க, முடிஞ்சுது.
+
+சரி. Text, பாக்க number மாதிரியே இருக்கலாம்.
+
+Clean data-னா, ஒவ்வொரு account-க்கும் ஒரு row, signs-க்கு ஒரு rule.
+
+Trial balance, எப்பவும் zero-க்கு add ஆகும். ஒவ்வொரு தடவையும் test பண்ணுங்க.
+
+உங்க export இருந்தா, அதுல try பண்ணிப் பாருங்க. Next, இந்த clean data-கிட்ட சில questions கேக்கப் போறோம்.
+
+Welcome to Marginova. இது lesson three. உங்க boss வந்து கேக்குறாங்க, எந்த team அதிகமா செலவு பண்ணுது? எந்த product நமக்கு லாபம் தருது?
+
+அதுக்கு formulas வேண்டாம். ஒரு PivotTable போதும், ஒரு minute-ல முடிஞ்சிடும்.
+
+PivotTable, ஒரு பெரிய list-ஐ எடுத்து, நீங்க கேக்குற மாதிரி add பண்ணும். நாலு boxes fill பண்ணணும். Rows, எதுக்கெல்லாம் ஒரு line வேணுமோ அது.
+
+Columns, பக்கத்துல பக்கத்துல என்ன வேணுமோ அது.
+
+Values, எதை add பண்ணணுமோ அது.
+
+Filters, எந்த part-ஐ பாக்கணுமோ அதை எடுக்கும். அவ்வளவுதான். இப்போ பண்ணிப் பாக்கலாம்.
+
+இதுதான் ledger. ஒவ்வொரு row-லயும் ஒரு month, account, cost centre, product, amount இருக்கு. January-ல இருந்து November வரைக்கும், one seventy six rows.
+
+Excel-ல, list உள்ள click பண்ணி, Insert, PivotTable. Cost centre-ஐ rows-ல போடுறேன், amount-ஐ values-ல. ஒவ்வொரு team-க்கும் ஒரு line வந்துடுச்சு.
+
+ஆனா plus-உம் minus-உம் கலந்து இருக்கு. அதனால type-ஐ columns-ல போடுறேன், இப்போ income-உம் cost-உம் பக்கத்துல பக்கத்துல இருக்கு.
+
+Warehouse-தான் ரொம்ப அதிகமா செலவு பண்ணுது, கிட்டத்தட்ட nine point two million. ஏன்னா tents-ஐயும் packs-ஐயும் அதுதான் வாங்குது. Warehouse-ஐ குறை சொல்றதுக்கு முன்னாடி, product வாரியா பாக்கலாம்.
+
+Rows-ல இருந்து cost centre-ஐ எடுத்துட்டு, product-ஐ போடுறேன். அதே data, புது question. ரெண்டே seconds.
+
+அப்புறம் November-க்கு filter பண்றேன், ஒரே ஒரு month மட்டும் பாக்க.
+
+இப்போ இது interesting. Tents eight twenty thousand-க்கு வித்துச்சு, நமக்கு two hundred one மிச்சம். Packs அதுல பாதிதான், four ten thousand, ஆனா one seventy eight மிச்சம்.
+
+Sales-ல share-ஆ பாத்தா, tents twenty five percent நிக்குது. Packs forty three percent நிக்குது. அப்போ சின்ன product, பெரிய product அளவுக்கே சம்பாதிக்குது.
+
+அப்போ நீங்க கொண்டு போற பதில் இதுதான். Warehouse அதிகமா செலவு பண்ணுது, அது normal-தான்.
+
+Packs, tents-ல பாதி size, ஆனா கிட்டத்தட்ட அதே அளவு சம்பாதிக்குது.
+
+இப்போ ஒரு உண்மையான question வந்துடுச்சு. அடுத்த marketing dollar எங்க போகணும்?
+
+இதுல என்ன இல்லைங்கிறதையும் சொல்லிடுங்க. Payroll-உம் rent-உம் shared costs, அதனால product numbers-ல அது இல்ல.
+
+ரெண்டு விஷயம் நிறைய பேரை மாட்டி விடும். PivotTable தானா update ஆகாது. புது rows add பண்ணாலும், Refresh click பண்ற வரைக்கும் பழைய numbers-தான் காட்டும்.
+
+அப்புறம், நீங்க குடுத்த rows-ஐ மட்டும்தான் அது பாக்கும். Excel-ல, முதல்ல Control T போட்டு ledger-ஐ ஒரு Table-ஆ மாத்துங்க. அப்புறம் புது rows தானாவே உள்ள வரும்.
+
+ஒரு recap. நாலு boxes. Rows, columns, values, filters.
+
+எவ்வளவு வித்துச்சுன்னு மட்டும் பாக்காதீங்க, எவ்வளவு மிச்சம்னு பாருங்க.
+
+எதையும் அனுப்புறதுக்கு முன்னாடி refresh பண்ணுங்க.
+
+Quick questions-க்கு PivotTables super. ஆனா report-க்கு, நகராம ஒரே இடத்துல இருக்கிற ஒண்ணு வேணும். அது lesson four.
+
+Welcome to Marginova. இது lesson four. உங்க month end-ஐ மாத்தப் போறது இதுதான்.
+
+ஒரு cell-ஐ மாத்தினா, மத்த எல்லாம் தானா மாறுற ஒரு report build பண்றோம்.
+
+முதல்ல layout. நாலு வகையான sheets-ஐ தனித்தனியா வைங்க. Export, system குடுத்தது. அதை தொடவே கூடாது.
+
+அப்புறம் clean data.
+
+அப்புறம் report. அதுல வெறும் formulas மட்டும்தான். இங்க யாராவது ஒரு number type பண்ணா, முழு idea-உம் போச்சு.
+
+அப்புறம் checks. Send அழுத்தலாமா வேண்டாமான்னு அது சொல்லும்.
+
+இதுதான் report. Budget ஏற்கனவே இருக்கு. இந்த cell-ல month இருக்கு. மேல left corner பாருங்க. இந்த cell-க்கு ReportMonth-னு ஒரு name குடுத்திருக்கேன். அதனால formula-ல, cell number-க்கு பதிலா ReportMonth-னு எழுதலாம். யாராலயும் படிக்க முடியும்.
+
+இப்போ actuals. Lesson one-ல பாத்த அதே SUMIFS. Account இந்த row-ஓட match ஆகணும், month ReportMonth-ஓட match ஆகணும், அந்த ledger rows-ஐ add பண்ணு. அப்புறம் thousand-ஆல divide பண்ணு.
+
+Sales lines-ல copy பண்றேன், அப்புறம் cost lines-ல. ஒவ்வொரு தடவையும் அதே formula.
+
+Operating costs-லயும் போடுறேன். கீழ பாருங்க. EBITDA fifty five, budget one twenty seven. Accountants குடுத்த அதே பதில்.
+
+இப்போ ஜாலியான part. Boss-க்கு October வேணும். ஒரே ஒரு cell-க்கு போய், October கடைசி நாளை type பண்றேன்.
+
+முழு report-உம் இப்போ October. Actual, budget, variances எல்லாம். June வேணுமா? அதே மாதிரிதான். ஒரே ஒரு cell.
+
+Year to date-உம் மாறுது. அதே formula-தான், ஆனா இந்த month வரைக்கும் இருக்கிற எல்லா months-ஐயும் கேக்குது.
+
+தானா update ஆகுற report, தானா தப்பாகவும் ஆகலாம். அதனால மூணு checks add பண்றோம். முதல்ல, report-ல இருக்கிற EBITDA, அந்த month ledger total-ஓட match ஆகுதா? ஒண்ணுல இருந்து இன்னொண்ணை கழிச்சா, zero வரணும்.
+
+ரெண்டாவது, ledger-ல இருக்கிற எல்லா code-உம் accounts list-ல இருக்கா? கிடைக்காத codes-ஐ இது count பண்ணும். பாக்க கஷ்டமா இருக்கும், ஆனா ஒரே ஒரு தடவை எழுதினா போதும்.
+
+மூணாவது, இந்த month-க்கு budget இருக்கா? மூணு zeros. எல்லாம் OK.
+
+இப்போ வேணும்னே இதை break பண்ணலாம். Accounting-ல ஒருத்தர், travel-க்கு ஒரு புது account open பண்ணிட்டு, உங்ககிட்ட சொல்லல. six thousand dollars, ஒரு புது code-ல.
+
+Report-க்கு போங்க. EBITDA இன்னும் fifty five-னு தான் சொல்லுது. பாக்க perfect-ஆ இருக்கு. ஆனா மேல ஒரு red box இருக்கு. அந்த box இல்லன்னா, இதை அனுப்பியிருப்பீங்க.
+
+என்ன தப்புன்னு checks sheet தெளிவா சொல்லுது. Report-ல six thousand குறையுது, தெரியாத code ஒண்ணு இருக்கு. ரெண்டு minutes-ல fix பண்ணிடலாம்.
+
+ஒரு recap. ஒரே ஒரு cell, முழு report-ஐயும் ஓட்டும்.
+
+ஒரே formula, copy பண்ணது. Type பண்ண number எப்பவும் கூடாது.
+
+Check result-ஐ மேல வைங்க, கண்டிப்பா கண்ணுல படுற இடத்துல.
+
+நீங்களே try பண்ணிப் பாருங்க. Last lesson-ல, ஏதாவது சொல்ற ஒரு chart add பண்ணிட்டு, புது month ஒண்ணை load பண்ணலாம்.
+
+Welcome to Marginova. இது last lesson. Report வேலை செய்யுது, தன்னை தானே check பண்ணிக்குது. இப்போ எல்லாரும் அதை பாக்குற மாதிரி பண்ணலாம்.
+
+அப்புறம் December-ஐ load பண்ணி, இது உண்மையிலயே தானா update ஆகுதான்னு பாக்கலாம்.
+
+Chart-ல start பண்ணாதீங்க. Question-ல start பண்ணுங்க. அது time பத்தினா, line chart use பண்ணுங்க.
+
+எது பெருசுங்கிறது question-னா, bars use பண்ணி, sort பண்ணுங்க. Budget-ல இருந்து actual-க்கு எது கொண்டு வந்துச்சுன்னா, அது waterfall.
+
+ஒரே ஒரு number-தான் இருந்தா, chart-ஏ வேண்டாம். அந்த number-ஐ எழுதினா போதும்.
+
+இது tent sales-உம் cost-உம், month வாரியா, நேரா ledger-ல இருந்து. Margin, sales plus cost, divided by sales. Plus ஏன்னா, costs ஏற்கனவே minus-ல இருக்கு. Data இன்னும் வரலைன்னா, அது not available-னு காட்டும், chart-ல ஒரு gap வரும்.
+
+Pattern தெரியுதா? January-ல thirty six percent, November-ல thirty. Year முழுக்க இறங்கிட்டே இருக்கு. November-ல எல்லாரும் shock ஆனாங்க. ஆகியிருக்கவே கூடாது.
+
+இப்போ chart போடலாம். Insert Chart click பண்ணா, இதுதான் கிடைக்கும். தப்பு இல்ல. ஆனா இது எதுவுமே சொல்லல. நான் இதுல என்ன பாக்கணும்?
+
+மூணு changes. முதல்ல, இது time பத்தினது, அதனால line-ஆ மாத்துங்க. Gridlines-ஐயும் legend-ஐயும் எடுத்துடுங்க. ஒரே ஒரு line-தான் இருக்கு, legend தேவையில்ல.
+
+ரெண்டாவது, முக்கியமான ரெண்டு points-க்கு மட்டும் label போடுங்க. முதல் point, கடைசி point.
+
+மூணாவது, title. Tent margin-னு போடாதீங்க. அது வெறும் label. என்ன நடந்துச்சுன்னு சொல்லுங்க. இந்த year, thirty six percent-ல இருந்து thirty-க்கு இறங்கிடுச்சு. இப்போ யாரும் யோசிக்க வேண்டாம். ஒரு warning. இந்த axis zero-ல start ஆகல, line-க்கு அது பரவாயில்ல, bars-க்கு எப்பவும் கூடாது.
+
+இப்போ உண்மையான test. December close ஆயிடுச்சு. இதோ புது rows, ஏற்கனவே clean பண்ணது. அதை copy பண்ணி, ledger கீழ paste பண்றேன்.
+
+Report-க்கு போய், ஒரே ஒரு cell-ஐ மாத்துறேன். December thirty one.
+
+அவ்வளவுதான். EBITDA fifty eight, budget one twenty seven. ஒரு paste, ஒரு cell, முழு month report-உம் ready. மேல இருக்கிற check, இன்னும் All OK-னு சொல்லுது.
+
+Trend-உம் இதை எடுத்துக்கிச்சு. December tent margin, thirty one percent. கொஞ்சம் better, ஆனா ஒரு month-ஐ வச்சு recovery-னு சொல்ல முடியாது.
+
+இதோ உங்க final project. December-ஐ நீங்களே load பண்ணி, month-ஐ மாத்தி, இன்னும் All OK-னு சொல்லுதான்னு பாருங்க. அப்புறம் chart-க்கு உங்க சொந்த headline எழுதுங்க.
+
+Interview கிடைச்சா, இந்த file-ஐ கொண்டு போங்க. அவங்க முன்னாடி ஒரே ஒரு cell-ஐ மாத்துங்க. கையால report build பண்ண யாருக்கும், அது என்னன்னு உடனே புரியும்.
+
+அவ்வளவுதான். ஒரு அசிங்கமான export-ஐ clean பண்ணி, எதுவும் தொலையலைன்னு prove பண்ண உங்களுக்கு தெரியும்.
+
+ஒரு தடவை report build பண்ணி, ஒவ்வொரு month-உம் update பண்ண தெரியும்.
+
+உங்க charts இப்போ ஏதாவது சொல்லும்.
+
+பாத்ததுக்கு thank you. Next, நடந்ததை விட்டுட்டு, Pellwick-ஓட அடுத்த year budget-ஐ முழுசா build பண்ணலாம்.

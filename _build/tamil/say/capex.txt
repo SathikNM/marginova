@@ -1,0 +1,135 @@
+Welcome to Marginova. வாங்க. ஒரு company எல்லாத்தையும் வாங்க முடியாது. அதனால யாராவது ஒரு idea-க்கு yes சொல்லி, மத்த அஞ்சுக்கு no சொல்லணும்.
+
+இந்த course-ல, அது நீங்கதான். அது ஒரு simple question-ல start ஆகுது.
+
+Lowell Bakery-க்கு ஒரு புது oven line வேணும். Table-ல இருக்கிற ஒவ்வொரு line-க்கும் இதை கேளுங்க. நாம yes சொன்னா, அது மாறுமா? Oven price, கண்டிப்பா. Save ஆகுற hours, ஆமா. ஆனா last year வந்த consultant? நாம என்ன பண்ணாலும், அந்த பணம் போயிடுச்சு. அதனால அது வெளிய.
+
+அப்போ இன்னைக்கு நாம pay பண்றது இதுதான். Oven, four twenty thousand. Installation, forty. பழையதுக்கு fifteen கிடைக்கும். அதை மறக்காதீங்க.
+
+அப்புறம் ஒவ்வொரு year-உம். கம்மியான hours, கம்மியான energy. இன்னும் அதிகமா bake பண்ணலாம், அது forty five thousand margin. Revenue இல்ல, margin. ஏன்னா அதிக flour-உம் வேணும். புது oven-க்கு maintenance அதிகம்.
+
+அதை add பண்ணுங்க. இன்னைக்கு four forty five thousand pay பண்றோம், ஒவ்வொரு year-உம் one twenty three thousand கிடைக்குது. Tax-க்கு முன்னாடி.
+
+இப்போ tax. Depreciation, cash இல்ல. ஆனா அது tax-ஐ குறைக்கும், tax cash-தான். அந்த four sixty thousand-ஐ, ஏழு years-க்கு பிரிக்கிறோம்.
+
+அப்போ tax-னா, savings-ல இருந்து depreciation போக, மீதியில கால் பங்கு. Year-க்கு fourteen thousand.
+
+நமக்கு வேண்டிய line இதுதான். ஒவ்வொரு year-உம் one hundred nine thousand dollars. கடைசி year-ல இன்னும் அதிகம், ஏன்னா oven-ஐ விக்கலாம்.
+
+இந்த மூணும் அதுல இல்ல. Consultant-க்கு ஏற்கனவே pay பண்ணியாச்சு. Oven இருந்தாலும் இல்லைன்னாலும், head office cost அதேதான். Interest? அதை next lesson-ல பாக்கலாம், ஏன்னா அது ஏற்கனவே rate-ல இருக்கு.
+
+ஒரு recap. நாம yes சொன்னா, அது மாறுமா? இல்லைன்னா, விட்டுடுங்க.
+
+Margin-ஐ எடுங்க, revenue-ஐ இல்ல.
+
+Tax-உம் cash-தான்.
+
+இப்போ நீங்க பண்ணுங்க. Next, owner-ஓட முதல் question-க்கு பதில் சொல்லலாம்.
+
+Welcome to Marginova. இது lesson two. Owner கேக்கிறாங்க, என் பணம் எப்போ திரும்ப வரும்? அது நல்ல question. ஆனா அது மட்டும் போதாது.
+
+அதனால அதுக்கு பதில் சொல்லி, அப்புறம் அதை விட better-ஆன ஒண்ணை கேக்கலாம்.
+
+Lesson one-ல வந்த cash இதோ. இந்த row-ல, year year-ஆ அதை add பண்றோம். இன்னும் எவ்வளவு வரணும்னு அப்போ தெரியும்.
+
+நாலு years-க்கு அப்புறம், பத்து thousand. அஞ்சாவது year-ல, அது plus ஆயிடுது. அப்போ payback four point one years. கடைசியில, pay பண்ணதை விட three thirty eight thousand dollars அதிகமா இருக்கு. ஆனா இது, ஏழாவது year-ல வர்ற dollar-ஐயும், இன்னைக்கு dollar மாதிரியே count பண்ணுது. அது அப்படி இல்ல.
+
+Owner இந்த பணத்தை வேற எங்கயாவது போட்டு, year-க்கு ten percent சம்பாதிக்கலாம். அப்போ ஒரு year கழிச்சு வர்ற one hundred dollars, இன்னைக்கு ninety one worth. ஏழு years கழிச்சு வந்தா, fifty one-தான். Interest இருக்கிறது அங்கதான். இந்த ten percent-ல. Cash-லயும் அதை கழிச்சா, ரெண்டு தடவை count பண்றீங்க.
+
+அதனால ஒவ்வொரு year-க்கும் அதை பண்றோம். Cash-ஐ one point one-ஆல, நாம wait பண்ற ஒவ்வொரு year-க்கும் ஒரு தடவை divide பண்ணுங்க. அதை copy பண்ணுங்க.
+
+அப்புறம் எல்லாத்தையும் add பண்ணுங்க. ninety five thousand six thirty nine dollars. அதுதான் NPV, net present value. அதோட அர்த்தம், நம்ம பணம் திரும்ப வருது, அதுல year-க்கு ten percent சம்பாதிக்கிறோம், அதுக்கும் மேல ninety six thousand dollars. அப்போ zero-க்கு மேல இருந்தா, அது worth.
+
+Excel-ல அதுக்கு ஒரு function இருக்கு. ஆனா கவனம். NPV, ஒரு year கழிச்சுதான் start ஆகும். அதனால இன்னைக்கு pay பண்ற பணம், brackets-க்கு வெளிய போகணும். உள்ள போட்டா, result தப்பா இருக்கும், Excel உங்ககிட்ட சொல்லாது.
+
+ஒரு recap. பணம் எப்போ திரும்ப வரும்னு, payback சொல்லும்.
+
+அதுக்கு மேல எவ்வளவு சம்பாதிக்கிறீங்கன்னு, NPV சொல்லும். Zero-க்கு மேலன்னா, yes.
+
+Function-ல, இன்னைக்கு cash வெளியவே இருக்கணும்.
+
+fifteen percent-ஓட try பண்ணுங்க. அப்புறம், எல்லாருக்கும் பிடிச்ச number-ஐ பாக்கலாம்.
+
+Welcome to Marginova. இது lesson three. Meeting-ல NPV-னு சொன்னா, பாதி பேர் phone-ஐ பாப்பாங்க. sixteen percent சம்பாதிக்கும்னு சொன்னா, கவனிப்பாங்க.
+
+அதுதான் IRR. அது useful, ஆனா உங்களை ஏமாத்தவும் முடியும்.
+
+IRR-ங்கிறது, இந்த project ஒரு year-ல எவ்வளவு சம்பாதிக்குதுன்னு. Function இதோ. sixteen point one percent. நமக்கு வேண்டியது ten, அதனால அது good.
+
+அது உண்மையில என்னன்னு தெரியுமா? பாருங்க. அந்த sixteen point one four percent-ஐ நம்ம rate-ஆ போட்டா, NPV கிட்டத்தட்ட zero. அப்போ IRR-ங்கிறது, மேல எதுவும் சம்பாதிக்காத rate. அதுக்கு கீழ எல்லாமே yes.
+
+இப்போ வேற ஒருத்தருக்கு இன்னொரு idea. forty thousand dollars-க்கு ஒரு bread slicer. அஞ்சு years-க்கு, year-க்கு sixteen thousand save பண்ணும்.
+
+IRR என்ன? Oven-க்கு sixteen, slicer-க்கு கிட்டத்தட்ட twenty nine. அப்போ slicer ஜெயிக்குது, சரிதானே?
+
+இப்போ NPV. Oven-க்கு ninety six thousand dollars, slicer-க்கு twenty one. ஒண்ணு மட்டும்தான் பண்ண முடியும்னா, oven-ஐ எடுங்க. Percent-ஐ வச்சு salary குடுக்க முடியாது.
+
+அப்போ ஒரு project பெருசு, ஒண்ணு சின்னதுன்னா, IRR உங்களை ஏமாத்திடும். இல்ல ஒண்ணு மூணு years, இன்னொண்ணு பத்து years ஓடினா.
+
+நடுவுல மறுபடியும் நிறைய pay பண்ண வேண்டி இருந்தா, ரெண்டு பதில் கூட வரலாம். மூணு case-லயும், NPV-தான் சரி. அதனால IRR-ஐ காட்டுவேன், ஏன்னா எல்லாருக்கும் அது பிடிக்கும். ஆனா முடிவு எடுக்கிறது NPV-ஐ வச்சுதான்.
+
+சரி, ஒரு quick recap. ஒரு year-ல எவ்வளவு சம்பாதிக்குதுன்னு, IRR சொல்லும்.
+
+சின்ன விஷயத்துல பெரிய percent வந்தாலும், அது சின்ன விஷயம்தான்.
+
+அதனால IRR-ஐ காட்டுங்க, NPV-ஐ வச்சு முடிவு பண்ணுங்க.
+
+இப்போ நீங்க பண்ணுங்க. அதுக்கு அப்புறம், ஆறு ideas இருக்கு, ஆனா போதுமான பணம் இல்ல.
+
+Welcome to Marginova. இது lesson four. உண்மையில, எப்பவும் ஒரே idea இருக்காது. ஆறு இருக்கும், எல்லாருக்கும் அவங்களோடதுதான் best.
+
+நம்மகிட்ட six hundred thousand dollars இருக்கு. ஆறும் சேர்ந்து nine seventy ஆகும்.
+
+List இதோ. அதுல ஒண்ணு easy. Solar roof-க்கு, NPV negative. அது நல்ல idea-தான், ஆனா இந்த price-ல, நமக்கு loss. அதனால அது வெளிய, இல்ல யாராவது better offer கொண்டு வரணும்.
+
+மத்ததுக்கு, ஒரு புது question கேக்கிறோம். ஒவ்வொரு dollar-உம் என்ன கொண்டு வருது? NPV-ஐ cost-ஆல divide பண்ணுங்க. Slicer, ஒவ்வொரு dollar-க்கும் fifty two cents கொண்டு வருது. Super.
+
+அப்புறம் அதை rank பண்றோம். Slicer first, online shop second, oven மூணாவது.
+
+இப்போ ranking-ல கீழ போகப் போக, costs-ஐ add பண்றோம். six hundred thousand-க்கு கீழ இருந்து, NPV plus-ஆவும் இருக்கிற வரைக்கும், அது yes.
+
+Oven, slicer, online shop. அடுத்து van வரும், ஆனா அதுக்கு இடம் இல்ல.
+
+அது five seventy five thousand dollars, மேல one fifty seven thousand கொண்டு வருது. அப்போ owner-க்கு மூணு yes, மூணு no, ஒவ்வொண்ணுக்கும் ஒரு reason தெரியும். யாரும் கத்த வேண்டிய தேவை இல்ல.
+
+ஆனா ranking-ஐ கண்ணை மூடிக்கிட்டு follow பண்ணாதீங்க. ஒரு பெரிய project-க்கு கொஞ்சம்தான் இடம் கம்மின்னா, கையால வேற mix try பண்ணி, அதிகமான NPV இருக்கிறதை எடுங்க. ஒரு புது door வேணும்னு fire inspector சொன்னா, door-ஐ வாங்குங்க. அதுக்கு NPV calculate பண்ணாதீங்க.
+
+அந்த வேலையை யார் செய்வாங்கன்னும் கேளுங்க. பல நேரம், problem பணம் இல்ல. Time-தான்.
+
+ஒரு recap. NPV negative-னா, அது வெளிய.
+
+ஒவ்வொரு dollar-க்கும் வர்ற NPV-ஐ வச்சு rank பண்ணி, list-ல கீழ போங்க.
+
+அந்த mix-ஐ, கையால check பண்ணுங்க.
+
+seven hundred thousand-ஓட try பண்ணுங்க. Last lesson-ல, நாம எவ்வளவு தப்பா இருக்கலாம்னு கேக்கலாம்.
+
+Welcome to Marginova. இது last lesson. NPV plus-ல இருக்கு, அதனால எல்லாரும் சந்தோஷம். ஆனா எல்லா numbers-உம், oven வேணும்னு கேக்கிற person-கிட்ட இருந்துதான் வருது.
+
+அதனால owners-க்கு ரொம்ப பிடிச்ச question-ஐ கேக்கலாம்.
+
+அது worth இல்லாம போறதுக்கு முன்னாடி, savings எவ்வளவு விழலாம்? இந்த formula, NPV-ஐ எடுத்து, tax-க்கு அப்புறம் எல்லா savings-உம் இன்னைக்கு எவ்வளவு worth-ஓ, அதால divide பண்ணும்.
+
+nineteen percent. அப்போ அவங்க சொன்னதை விட savings அஞ்சுல ஒரு பங்கு கம்மியா இருந்தா, மேல எதுவும் சம்பாதிக்க மாட்டோம். அது பெரிய இடம் இல்ல. அப்போ எங்க தப்பா போகலாம்? Hours-உம் energy-உம் கிட்டத்தட்ட safe. ஆனா புது customers?
+
+அவங்களை முழுசா எடுத்துட்டு பாக்கலாம். NPV negative ஆயிடுது. அப்போ இந்த முழு decision-உம், அதிக bread விக்கிறதை பொறுத்துதான் இருக்கு. எதை பத்தி பேசணும்னு இப்போ நமக்கு தெரியும்.
+
+அப்போ ஒரே page-ல போக வேண்டியது இதுதான். Yes, ஆனா ரெண்டு hotels first sign பண்ணா மட்டும்தான். Year-க்கு ten percent-க்கும் மேல, ninety six thousand dollars கொண்டு வரும். நாலு years-க்கு அப்புறம், பணம் திரும்ப வந்துடும்.
+
+Risk-ஐயும், simple-ஆன words-ல. புது customers இல்லைன்னா, நமக்கு loss. ஏழு columns இருக்கிற ஒரு table-ஐ விட, அது எவ்வளவோ better. எதுக்கு yes சொல்றோம்னு, owner-க்கு சரியா தெரியும்.
+
+ஒரு year கழிச்சு, கிட்டத்தட்ட யாரும் பண்ணாத ஒண்ணை பண்ணுங்க. திரும்பிப் பாருங்க. என்ன promise பண்ணோம், என்ன வந்துச்சு?
+
+Energy இன்னும் better. ஆனா புது customers, plan-ஐ விட twenty three thousand கீழ. ரெண்டு hotels இன்னும் start பண்ணல. அப்போ மொத்தம், eighty percent கிடைச்சுது. அது disaster இல்ல. ஆனா இப்போ, யாராவது அந்த hotels-க்கு phone பண்ணுவாங்க. Next time, எல்லாரும் இன்னும் கவனமா promise பண்ணுவாங்க.
+
+உங்க final project. உண்மையிலயே வாங்குற ஒண்ணை எடுங்க. ஒரு car, ஒரு machine, இல்ல உங்க வீட்டுக்கு solar panels. அதோட payback, NPV, IRR மூணையும் கண்டுபிடிங்க.
+
+அது எங்க zero ஆகுதுன்னும் கண்டுபிடிங்க. ஒரே page-ல போடுங்க, yes இல்ல no-வோட. அது எதை பொறுத்து இருக்குன்னு சொல்ல முடிஞ்சா, நிறைய பேரை விட நீங்க better.
+
+Capital budgeting அவ்வளவுதான். மாறுறதை மட்டும் count பண்ணுங்க.
+
+NPV-ஐ வச்சு முடிவு பண்ணுங்க.
+
+எவ்வளவு தப்பா இருக்கலாம்னு தெரிஞ்சுக்கோங்க.
+
+பாத்ததுக்கு thank you. Next course-ல பாக்கலாம்.
