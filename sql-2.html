@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesson 2: Add it up | SQL for Finance Analysts</title>
+<meta name="description" content="GROUP BY is the pivot table of SQL.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/img/symbol-small-sizes.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/app-icon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="logo" href="index.html"><img src="assets/img/logo-slogan.svg" alt="Marginova. Light up your margins. Home" width="251" height="62"></a>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+<nav class="nav" id="nav" aria-label="Main">
+<details class="drop"><summary aria-current="true">Courses</summary><div><a href="courses.html">All courses</a><a href="course-claude-fpa.html">Claude for FP&amp;A</a><a href="courses.html#recorded">FP&amp;A series</a><a href="paths.html">Learning paths</a><a href="projects.html">Practice projects</a><a href="challenge.html">Company challenge</a><a href="training.html">Team training</a></div></details>
+<details class="drop"><summary>Free resources</summary><div><a href="resources.html">All resources</a><a href="insights.html">Articles</a><a href="videos.html">Videos</a><a href="checklists.html">Checklists</a><a href="agents.html">AI agents</a><a href="ai-prompts.html">AI prompts</a><a href="ai-check.html">AI readiness check</a><a href="checkup.html">Profit check-up</a><a href="tools.html">Calculators</a><a href="challenge.html">Company challenge</a><a href="glossary.html">Glossary</a></div></details>
+<details class="drop"><summary>Services</summary><div><a href="services.html">All services</a><a href="how-we-work.html">How we work</a><a href="short-projects.html">Short projects</a><a href="service-management-reporting.html">Management reporting</a><a href="service-budgeting-forecasting.html">Budgeting and forecasting</a><a href="service-financial-modelling.html">Financial modelling</a><a href="service-cash-flow-planning.html">Cash flow planning</a><a href="service-variance-analysis.html">Variance and KPI analysis</a><a href="service-board-investor-reporting.html">Board and investor reporting</a><a href="service-ai-finance.html">AI agents for finance</a><a href="service-pricing-profitability.html">Pricing and profitability</a><a href="service-strategic-planning.html">Strategy and growth planning</a></div></details>
+<a href="agents.html">AI agents</a>
+<a href="reports.html">Reports</a>
+<a href="about.html">About</a>
+<a class="btn" href="contact.html">Talk to us</a>
+</nav></div></header>
+<main id="main">
+
+<section class="band lessonband"><div class="in"><p class="links" style="margin:0 0 6px"><a href="courses.html">Courses</a><a href="sql.html">SQL for Finance Analysts</a></p><h1 class="ltitle">Add it up</h1><p class="lead" style="margin:12px 0 26px">GROUP BY is the pivot table of SQL.</p>
+<div class="study"><div><video class="lesson" controls preload="none" playsinline width="1920" height="1080" poster="videos/sql/sql-02.jpg" aria-label="Lesson 2: Add it up" data-lesson="2"><source src="videos/sql/sql-02.mp4" type="video/mp4"><track kind="captions" src="videos/sql/sql-02.vtt" srclang="en" label="English"></video><div class="btns" style="margin-top:18px"><button class="btn line" type="button" data-done="2" aria-pressed="false">Mark as done</button><a class="btn" href="sql-3.html">Next: lesson 3</a><a class="btn line" href="sql-1.html">Previous</a></div></div><nav aria-label="Lessons"><ol class="lessons" data-course="sql"><li data-l="1"><a href="sql-1.html"><b>1</b><span><strong>Your first query</strong></span><i>2:00</i></a></li><li data-l="2"><a href="sql-2.html" aria-current="page"><b>2</b><span><strong>Add it up</strong></span><i>1:58</i></a></li><li data-l="3"><a href="sql-3.html"><b>3</b><span><strong>Put two tables together</strong></span><i>2:17</i></a></li><li data-l="4"><a href="sql-4.html"><b>4</b><span><strong>Budget against actual</strong></span><i>2:08</i></a></li><li data-l="5"><a href="sql-5.html"><b>5</b><span><strong>Let AI write it, and check it</strong></span><i>2:40</i></a></li></ol></nav></div></div></section>
+<section class="band pale"><div class="in split even top-al"><div><h2>Try it yourself</h2><p class="lead" style="margin:18px 0 22px">Show the revenue by product ID. Then show only the products with more than 50,000 dollars.</p><ul class="ticks"><li><a href="downloads/sql/fernway.db" download>Practice database</a></li><li><a href="downloads/sql/queries.sql" download>All queries</a></li></ul></div><div><form class="paper quiz" data-answer="245"><h3>Check yourself</h3><p>One question from this lesson.</p><label for="q2" style="margin-top:18px">December had 210 orders and 51,426 dollars of revenue. What’s the average order, in dollars? Round to a whole number.<input id="q2" type="text" inputmode="text" autocomplete="off" required></label><button class="btn" type="submit" style="margin-top:14px">Check my answer</button><div class="status" role="status"></div><p class="why" hidden>51,426 ÷ 210 = 245.</p></form></div></div></section>
+
+<section class="band"><div class="in"><div class="faq"><details><summary>Read the transcript</summary><p>Lesson two. A list of orders is nice. But nobody in a meeting asks for order number 5,776. They ask, “how much was it in May?”</p><p>If you know pivot tables, you know this lesson. What you drag into the rows is “group by”. And the values are sum, count or average. A filter on the list is “where”. And a filter on the totals has its own word. “Having”.</p><p>We start with one number. The sum of the amount, and we call it revenue. And count star just counts the rows. 569,879 dollars, from 2,400 orders. Write that down. We’ll check everything against it. And now by month. The first seven letters of the date are the year and the month. So we cut those out, and we group by them. Run it. January, almost 39 thousand. And if you scroll down, you see the whole year.</p><p>The same thing by customer. The biggest one first. And look, there’s a big gap after number six. So let’s only see those. “Having revenue above thirty thousand.” Not “where”, because this is a total. The single orders are all much smaller. Six customers.</p><p>And that’s worth a slide in the next report. Six customers bring 255 thousand dollars. That’s 45 percent of all revenue. If one of them leaves, everybody will feel it. And we found that with five short lines.</p><p>To recap. Group by makes the rows of your report. Where filters the list, and having filters the totals. And remember the total. Every later query has to match it. Go and try it by product. Then we’ll finally get some names.</p></details></div></div></section>
+</main>
+<footer><div class="in">
+<div><img src="assets/img/logo-slogan.svg" alt="Marginova. Light up your margins." width="251" height="62"><p style="max-width:34ch">Finance courses you learn by doing, and finance support for companies.</p></div>
+<nav aria-label="Courses"><h3>Courses</h3><a href="courses.html">All courses</a><a href="course-claude-fpa.html">Claude for FP&amp;A</a><a href="courses.html#recorded">FP&amp;A series</a><a href="paths.html">Learning paths</a><a href="projects.html">Practice projects</a><a href="challenge.html">Company challenge</a><a href="training.html">Team training</a></nav>
+<nav aria-label="Services"><h3>Services</h3><a href="service-management-reporting.html">Management reporting</a><a href="service-budgeting-forecasting.html">Budgeting and forecasting</a><a href="service-financial-modelling.html">Financial modelling</a><a href="service-cash-flow-planning.html">Cash flow planning</a><a href="service-variance-analysis.html">Variance and KPI analysis</a><a href="service-board-investor-reporting.html">Board and investor reporting</a><a href="service-ai-finance.html">AI agents for finance</a><a href="service-pricing-profitability.html">Pricing and profitability</a><a href="service-strategic-planning.html">Strategy and growth planning</a><a href="short-projects.html">Short projects</a></nav>
+<nav aria-label="Resources"><h3>Resources</h3><a href="insights.html">Articles</a><a href="videos.html">Videos</a><a href="checklists.html">Checklists</a><a href="agents.html">AI agents</a><a href="ai-prompts.html">AI prompts</a><a href="ai-check.html">AI readiness check</a><a href="checkup.html">Profit check-up</a><a href="tools.html">Calculators</a><a href="challenge.html">Company challenge</a><a href="glossary.html">Glossary</a></nav>
+<nav aria-label="Company"><h3>Marginova</h3><a href="agents.html">AI agents</a><a href="reports.html">Reports</a><a href="how-we-work.html">How we work</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
+<div><h3>Contact</h3><a href="contact.html">Send a message</a><a data-c="email" hidden></a><a data-c="phone" hidden></a><a data-c="whatsapp" hidden></a><a data-c="linkedin" hidden></a><span data-c="location" hidden style="display:block;padding:7px 0"></span></div>
+<div class="base"><span>© 2026 Marginova</span><span>Sample figures on this site are illustrative.</span></div>
+</div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/course.js"></script>
+</body>
+</html>
