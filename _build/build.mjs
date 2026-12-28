@@ -56,9 +56,9 @@ ${site ? `<link rel="canonical" href="${url}">
 <a class="logo" href="index.html"><img src="assets/img/logo-slogan.svg" alt="Marginova. Light up your margins. Home" width="251" height="62"></a>
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
 <nav class="nav" id="nav" aria-label="Main">
+<details class="drop"><summary${['services.html', 'how-we-work.html'].includes(active) ? ' aria-current="true"' : ''}>Services</summary><div><a href="services.html">All services</a><a href="part-time-analyst.html">Part-time analyst</a><a href="short-projects.html">Short-term projects</a><a href="how-we-work.html">How we work</a>${services.map(s => `<a href="service-${s.id}.html">${s.name}</a>`).join('')}</div></details>
 <details class="drop wide"><summary${active === 'courses.html' ? ' aria-current="true"' : ''}>Courses</summary>${mega}</details>
 <details class="drop"><summary${inLibrary.includes(active) ? ' aria-current="true"' : ''}>Free resources</summary><div><a href="resources.html">All resources</a>${library.map(([u, n]) => `<a href="${u}">${n}</a>`).join('')}</div></details>
-<details class="drop"><summary${['services.html', 'how-we-work.html'].includes(active) ? ' aria-current="true"' : ''}>Services</summary><div><a href="services.html">All services</a><a href="part-time-analyst.html">Part-time analyst</a><a href="short-projects.html">Short-term projects</a><a href="how-we-work.html">How we work</a>${services.map(s => `<a href="service-${s.id}.html">${s.name}</a>`).join('')}</div></details>
 ${nav.map(([u, n]) => `<a href="${u}"${cur(u)}>${n}</a>`).join('\n')}
 <a href="about.html"${cur('about.html')}>About</a>
 <a class="btn" href="contact.html">Talk to us</a>
@@ -68,8 +68,8 @@ ${body}
 </main>
 <footer><div class="in">
 <div><img src="assets/img/logo-slogan.svg" alt="Marginova. Light up your margins." width="251" height="62"><p style="max-width:34ch">AI Finance for all: a part-time analyst, short-term projects and free courses.</p></div>
-<nav aria-label="Courses"><h3>Courses</h3>${learning.map(([u, n]) => `<a href="${u}">${n}</a>`).join('')}</nav>
 <nav aria-label="Services"><h3>Services</h3><a href="part-time-analyst.html">Part-time analyst</a><a href="short-projects.html">Short-term projects</a>${services.map(s => `<a href="service-${s.id}.html">${s.name}</a>`).join('')}</nav>
+<nav aria-label="Courses"><h3>Courses</h3>${learning.map(([u, n]) => `<a href="${u}">${n}</a>`).join('')}</nav>
 <nav aria-label="Resources"><h3>Resources</h3>${library.map(([u, n]) => `<a href="${u}">${n}</a>`).join('')}</nav>
 <nav aria-label="Company"><h3>Marginova</h3>${nav.map(([u, n]) => `<a href="${u}">${n}</a>`).join('')}<a href="how-we-work.html">How we work</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
 <div><h3>Contact</h3><a href="contact.html">Send a message</a><a data-c="email" hidden></a><a data-c="phone" hidden></a><a data-c="whatsapp" hidden></a><a data-c="linkedin" hidden></a><span data-c="location" hidden style="display:block;padding:7px 0"></span></div>
