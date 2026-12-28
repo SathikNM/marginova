@@ -105,11 +105,14 @@ class Scene:
         if d.get('rows'): from com.sun.star.chart.ChartDataRowSource import ROWS; c.Diagram.DataRowSource = ROWS
         c.HasMainTitle = bool(d.get('title')); g = c.Diagram
         if d.get('title'): c.Title.String = d['title']; c.Title.CharHeight = 15; c.Title.CharWeight = 150
-        for ax in (g.XAxis, g.YAxis): ax.CharHeight = 11
+        for ax in (g.XAxis, g.YAxis): ax.CharHeight = 9 if d.get('small') else 11
         if d.get('plain'): c.HasLegend = True
         else:
             c.HasLegend = bool(d.get('legend')); g.HasYAxisGrid = False; g.Wall.FillStyle = NOFILL
-            if 'lo' in d: g.YAxis.Min, g.YAxis.Max, g.YAxis.StepMain = d['lo'], d['hi'], d['step']
+            if 'hi' in d: g.YAxis.Min, g.YAxis.Max, g.YAxis.StepMain = d['lo'], d['hi'], d['step']
+            elif 'lo' in d: g.YAxis.Min = d['lo']
+            if d.get('legend'): c.Legend.Alignment = uno.Enum('com.sun.star.chart.ChartLegendPosition', 'BOTTOM'); c.Legend.FillStyle = NOFILL; c.Legend.CharHeight = 11
+            g.XAxis.LabelPosition = uno.Enum('com.sun.star.chart.ChartAxisLabelPosition', 'OUTSIDE_START'); g.XAxis.TextRotation = 0
             t = c.getFirstDiagram().CoordinateSystems[0].ChartTypes[0]
             for q, col in zip(t.DataSeries, d.get('colors', [0x2158D9, 0xF0AE1B, 0x8FA0CC])):
                 q.Color = col

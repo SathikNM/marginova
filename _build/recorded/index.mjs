@@ -18,4 +18,5 @@ import * as aiagents from './aiagents.mjs';
 import * as partner from './partner.mjs';
 import * as costs from './costs.mjs';
 import * as sql from './sql.mjs';
-export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql].map(m => ({ ...m.course, lessons: m.lessons }));
+import * as excelai from './excelai.mjs';
+export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai].map(m => ({ ...m.course, lessons: m.lessons }));
