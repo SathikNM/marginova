@@ -64,7 +64,7 @@ class Scene:
         t = .1
         parts, step = (list(text), .085) if text[0] == '=' or len(text) < 30 else ([w + ' ' for w in text.split(' ')], .15)
         if len(text) > 48 and text[0] == '=': step = .055  # sentences go in word by word
-        for ch in parts: run('xdotool', 'type', '--delay', '0', ch); time.sleep(.07); s.shot(b, t); t += step
+        for ch in parts: run('xdotool', 'type', '--delay', '0', ch.replace('’', "'")); time.sleep(.07); s.shot(b, t); t += step
         run('xdotool', 'key', 'Return'); time.sleep(.45); s.shot(b, t + .45)
     def a_fill(s, b, r, how='FillRight'): s.go(r); time.sleep(.2); s.points.append([b, *s.spot(r)]); s.shot(b, .6); s.do(how); time.sleep(.4); s.shot(b, 1.3)
     def a_clear(s, b, r): s.go(r); s.do('ClearContents'); time.sleep(.3); s.shot(b, .6)

@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.074
+Hello, and welcome. A question first.
+
+00:00:03.074 --> 00:00:06.596
+The report that you send every month, who reads it?
+
+00:00:06.596 --> 00:00:08.560
+And I mean, really reads it.
+
+00:00:08.840 --> 00:00:12.298
+Most of us don’t know. We’re a bit afraid to ask.
+
+00:00:13.043 --> 00:00:16.479
+So let’s ask. It takes ten minutes for each person.
+
+00:00:16.479 --> 00:00:19.652
+Did you use this page in the last three months?
+
+00:00:19.972 --> 00:00:21.790
+What did you decide with it?
+
+00:00:22.139 --> 00:00:25.178
+And what did you look for, and you couldn’t find it?
+
+00:00:25.178 --> 00:00:29.650
+People love that last question. You’ll learn more from it than from the other
+
+00:00:29.650 --> 00:00:29.937
+two.
+
+00:00:30.767 --> 00:00:33.443
+This is Larkfield. They make snacks.
+
+00:00:33.443 --> 00:00:36.916
+We asked eight managers about the monthly pack.
+
+00:00:36.916 --> 00:00:42.415
+And here are the answers. 15 sections, the pages, the hours, and if anybody
+
+00:00:42.415 --> 00:00:43.211
+used them.
+
+00:00:43.475 --> 00:00:50.182
+So how many pages? 42. And with SUMIFS, we only add up the ones that say “Yes”.
+
+00:00:50.182 --> 00:00:51.523
+14. So a third.
+
+00:00:51.909 --> 00:00:58.437
+Now the hours. 65 a month. And for the pages that nobody uses, 36.
+
+00:00:58.700 --> 00:01:03.424
+55 percent of the work. That’s almost a week every month.
+
+00:01:03.424 --> 00:01:05.786
+For pages that nobody opens.
+
+00:01:06.694 --> 00:01:09.911
+Look at what nobody uses. P&L by office.
+
+00:01:09.911 --> 00:01:15.798
+Revenue by product code. Someone asked for these once, probably years ago.
+
+00:01:15.798 --> 00:01:17.917
+And nobody ever said stop.
+
+00:01:18.230 --> 00:01:21.961
+And what do they use? The summary, and the P&L.
+
+00:01:21.961 --> 00:01:25.459
+The page that everybody reads takes 5 hours.
+
+00:01:25.459 --> 00:01:29.579
+And the two biggest pages that nobody reads take 17.
+
+00:01:29.831 --> 00:01:33.310
+So don’t work faster. Work on the right pages.
+
+00:01:34.093 --> 00:01:37.381
+Here’s the new pack. Four pages. A summary.
+
+00:01:37.381 --> 00:01:40.072
+And profit, compared with the plan.
+
+00:01:40.340 --> 00:01:43.810
+One page for the biggest problem of the month.
+
+00:01:43.810 --> 00:01:46.246
+It changes every time. And cash.
+
+00:01:46.640 --> 00:01:52.017
+Everything else goes in a file. If somebody misses a page, they’ll tell you.
+
+00:01:52.017 --> 00:01:55.508
+And in my experience, that’s one page out of ten.
+
+00:01:56.354 --> 00:02:00.090
+Time to recap. Ask your readers. It’s ten minutes.
+
+00:02:00.404 --> 00:02:04.067
+Count the hours, because that’s how you convince your boss.
+
+00:02:04.337 --> 00:02:07.552
+And every page should answer one question.
+
+00:02:07.835 --> 00:02:12.175
+Try it with your own report. Next, we build the profit page.

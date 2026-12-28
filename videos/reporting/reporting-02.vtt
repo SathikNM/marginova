@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.245
+Lesson two. Most people build this page by copying numbers from the accounting
+
+00:00:06.245 --> 00:00:08.426
+system. Every month. By hand.
+
+00:00:08.701 --> 00:00:11.561
+We’re going to do it once, and never again.
+
+00:00:12.310 --> 00:00:15.893
+This is what you download from the accounting system.
+
+00:00:15.893 --> 00:00:20.406
+One long list. Month, division, line, actual, budget and last year.
+
+00:00:20.406 --> 00:00:23.194
+It’s not pretty, but it’s perfect for us.
+
+00:00:23.194 --> 00:00:26.512
+Every month, you just paste the new list over it.
+
+00:00:26.831 --> 00:00:31.250
+And here’s the page. In B3, there’s the number of the month.
+
+00:00:31.250 --> 00:00:36.177
+9, for September. Every formula on the page will look at that cell.
+
+00:00:37.007 --> 00:00:43.077
+One SUMIFS. It adds the actual column, if the month is the one in B3, and if
+
+00:00:43.077 --> 00:00:47.097
+the line has the same name as the one on the left.
+
+00:00:47.417 --> 00:00:51.868
+And we copy it down. The dollar signs keep it in the right place.
+
+00:00:51.868 --> 00:00:55.578
+Then the same for the budget. Only one letter changes.
+
+00:00:55.847 --> 00:00:59.857
+And EBITDA is revenue minus all the costs.
+
+00:00:59.857 --> 00:01:05.081
+356, and the plan was 345. So we’re 11 thousand better.
+
+00:01:05.081 --> 00:01:09.558
+In the old pack, that was the end of the story.
+
+00:01:10.430 --> 00:01:14.857
+Now the difference. For revenue, it’s actual minus budget.
+
+00:01:14.857 --> 00:01:18.910
+But for costs, I turn it around. Budget minus actual.
+
+00:01:19.195 --> 00:01:23.945
+That way, a plus always means better, and brackets always mean worse.
+
+00:01:23.945 --> 00:01:27.406
+In the whole report. Nobody has to stop and think.
+
+00:01:27.830 --> 00:01:31.193
+And then in percent. So look at transport.
+
+00:01:31.193 --> 00:01:34.479
+45 thousand worse, and that’s 38 percent.
+
+00:01:35.280 --> 00:01:38.687
+We can’t talk about every line. So here’s a rule.
+
+00:01:38.687 --> 00:01:44.072
+We look at a line if the difference is 20 thousand or more, and also 5 percent
+
+00:01:44.072 --> 00:01:45.708
+or more. You need both.
+
+00:01:45.969 --> 00:01:50.540
+Packaging is 5 percent over, but that’s only 9 thousand dollars.
+
+00:01:50.540 --> 00:01:53.213
+So we leave it. Three lines are left.
+
+00:01:53.213 --> 00:01:57.222
+And revenue, because everybody will ask about it anyway.
+
+00:01:57.524 --> 00:02:02.773
+And one of the three is good news. Marketing’s 27 thousand under budget.
+
+00:02:02.773 --> 00:02:06.225
+Is that really good news? Remember that number.
+
+00:02:06.225 --> 00:02:07.878
+We’ll come back to it.
+
+00:02:08.630 --> 00:02:11.963
+Okay, let’s recap. One list, and one formula.
+
+00:02:11.963 --> 00:02:15.296
+Then you paste the data and change the month.
+
+00:02:15.692 --> 00:02:18.383
+A plus is better, brackets are worse.
+
+00:02:18.383 --> 00:02:19.232
+Everywhere.
+
+00:02:19.587 --> 00:02:22.059
+And use a rule to choose the lines.
+
+00:02:22.059 --> 00:02:24.187
+Dollars and percent, together.
+
+00:02:24.505 --> 00:02:28.051
+Now you. Then we’ll find out what’s wrong with transport.
