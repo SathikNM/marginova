@@ -26,4 +26,5 @@ import * as dash from './dash.mjs';
 import * as fundraise from './fundraise.mjs';
 import * as merger from './merger.mjs';
 import * as ecom from './ecom.mjs';
-export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash, fundraise, merger, ecom].map(m => ({ ...m.course, lessons: m.lessons }));
+import * as cfokit from './cfokit.mjs';
+export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash, fundraise, merger, ecom, cfokit].map(m => ({ ...m.course, lessons: m.lessons }));
