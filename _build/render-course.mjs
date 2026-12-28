@@ -30,7 +30,7 @@ const captions = (l, T) => 'WEBVTT\n\n' + l.slides.flatMap((s, i) => s.beats.fla
 })).join('\n');
 for (const l of lessons.filter(l => !ids.length || ids.includes(String(l.id)))) {
   const T = JSON.parse(readFileSync(`${out}/${l.id}.json`)), pg = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
-  await pg.setContent(`<style>${css}</style><div id="s"></div><div class="foot"><span>${course.name.replace('&', '&amp;')}, lesson ${l.id}: ${l.name}</span><span>marginova</span></div><div id="prog"></div><svg id="ptr" viewBox="0 0 40 48"><circle cx="6" cy="6" r="22" fill="#F0AE1B"/><path d="M4 3v32l8-7 5 13 6-2.600-5-12.500h11z" fill="#fff" stroke="#0E1B3D" stroke-width="2.500" stroke-linejoin="round"/></svg>`);
+  await pg.setContent(`<style>${css}</style><div id="s"></div><div class="foot"><span>${course.name.replace('&', '&amp;')}, lesson ${l.id}: ${l.name}</span><span>marginova</span></div><div id="prog"></div>${T.caps ? '<div id="cap"></div>' : ''}<svg id="ptr" viewBox="0 0 40 48"><circle cx="6" cy="6" r="22" fill="#F0AE1B"/><path d="M4 3v32l8-7 5 13 6-2.600-5-12.500h11z" fill="#fff" stroke="#0E1B3D" stroke-width="2.500" stroke-linejoin="round"/></svg>`);
   await pg.evaluate(async () => { await Promise.all(['400', '600', '700'].flatMap(w => ['Outfit', 'Figtree'].map(f => document.fonts.load(`${w} 40px ${f}`)))); 
     window.show = async (html, cls, scene) => { const s = document.querySelector('#s'); s.className = cls; s.innerHTML = html; const bad = [];
       const typed = s.querySelectorAll('[data-type]'); typed.forEach(e => { e.full = e.textContent; });
@@ -81,10 +81,11 @@ for (const l of lessons.filter(l => !ids.length || ids.includes(String(l.id)))) 
     const ds = [...s.html.matchAll(/data-(b|on|off|type)="([\d.\-]+)"/g)].map(m => [m[1], ...m[2].split('-').map(Number)]);
     const busy = new Set([0]); const add = (a, b, st = 1) => { for (let q = Math.floor(a * FPS); q <= b * FPS && q < stop - start; q += st) if (q >= 0) busy.add(q); };
     if (j === 0) add(0, .3);
+    if (T.caps) for (const [a] of T.caps) { const q = Math.round(a * FPS) - start; if (q > 0 && q < stop - start) busy.add(q); }
     if (s.live) for (const [b, k, z] of s.live.acts) if (k === 'stream') { if (j >= Math.floor(b) && j <= Math.floor(z)) add(j > b ? 0 : (b - j) * len, j < Math.floor(z) ? len : (z - j) * len + .1, 2); } else if (Math.floor(b) === j) { add((b - j) * len, (b - j) * len + 1); if (k === 'send') add((b - j) * len + 1, len, 8); }
     if (s.calc) { for (const [b] of sc.points) if (Math.floor(b) === j) add((b - j) * len, (b - j) * len + .9); for (const f of sc.frames) if (Math.floor(f.b) === j) busy.add(Math.min(stop - start - 1, Math.ceil(((f.b - j) * len + f.s) * FPS + .01))); }
     for (const [k, b] of ds) if (Math.floor(b) === j) k === 'type' ? add(0, len * .73, 2) : add((b - j) * len, (b - j) * len + .5);
-    const draw = q => pg.evaluate(a => draw(...a), [len, j, q / (stop - start), (start + q) / FPS / T.total]);
+    const said = q => T.caps?.findLast(([a]) => Math.round(a * FPS) <= start + q)?.[1] || '', draw = q => pg.evaluate(([c, ...a]) => { const e = document.querySelector('#cap'); if (e) { e.textContent = c; e.style.opacity = c ? 1 : 0; } draw(...a); }, [said(q), len, j, q / (stop - start), (start + q) / FPS / T.total]);
     const fade = q => pg.evaluate(o => { document.querySelector('#s').style.opacity = o; }, j === 0 && mode === 'video' ? Math.min(1, .25 + q / 6) : 1);
     if (mode === 'stills') { if (sc || j === s.beats.length - 1) { await draw(stop - start - 1); await pg.screenshot({ path: `${out}/still-${String(l.id).padStart(2, '0')}-${i + 1}${sc ? '-' + (j + 1) : ''}.jpg`, type: 'jpeg', quality: 80 }); } continue; }
     const ks = [...busy].sort((a, b) => a - b);
@@ -92,11 +93,11 @@ for (const l of lessons.filter(l => !ids.length || ids.includes(String(l.id)))) 
   }
   if (mode === 'video') {
     writeFileSync(`${dir}/list.txt`, items.map(([f, d]) => `file '${f}'\nduration ${d}`).join('\n') + `\nfile '${items[items.length - 1][0]}'\n`);
-    const name = `${key}-${String(l.id).padStart(2, '0')}`;
-    const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', `${dir}/list.txt`, '-i', `${out}/${l.id}.wav`, '-vf', `fps=${FPS},scale=in_range=pc:out_range=tv,format=yuv420p`, '-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'animation', '-crf', process.env.COURSE ? '26' : '23', '-g', '250', '-af', 'highpass=f=65,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=160,loudnorm=I=-16:TP=-1.5:LRA=9', '-ar', '48000', '-ac', '1', '-c:a', 'aac', '-b:a', '80k', '-t', String(T.total), '-movflags', '+faststart', `${out}/${name}.mp4`], { stdio: 'inherit' });
+    const name = `${key}-${String(l.id).padStart(2, '0')}${T.lang ? '-' + T.lang : ''}`; // the Tamil voice comes with its own timings and captions in the picture
+    const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', `${dir}/list.txt`, '-i', `${out}/${l.id}.wav`, '-vf', `fps=${FPS},scale=in_range=pc:out_range=tv,format=yuv420p`, '-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'animation', '-crf', T.lang ? '30' : process.env.COURSE ? '26' : '23', '-g', '250', '-af', 'highpass=f=65,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=160,loudnorm=I=-16:TP=-1.5:LRA=9', '-ar', '48000', '-ac', '1', '-c:a', 'aac', '-b:a', T.lang ? '48k' : '80k', '-t', String(T.total), '-movflags', '+faststart', `${out}/${name}.mp4`], { stdio: 'inherit' });
     if (r.status) throw new Error('ffmpeg failed on lesson ' + l.id);
-    writeFileSync(`${out}/${name}.vtt`, captions(l, T));
-    await pg.evaluate(async ([h, c]) => { await show(h, c); draw(9, 99, 1, 0); document.querySelector('#s').style.opacity = 1; }, [l.slides[0].html, l.slides[0].cls]); await pg.screenshot({ path: `${out}/${name}.jpg`, type: 'jpeg', quality: 84 });
+    if (!T.lang) writeFileSync(`${out}/${name}.vtt`, captions(l, T));
+    if (!T.lang) await pg.evaluate(async ([h, c]) => { await show(h, c); draw(9, 99, 1, 0); document.querySelector('#s').style.opacity = 1; }, [l.slides[0].html, l.slides[0].cls]); await pg.screenshot({ path: `${out}/${name}.jpg`, type: 'jpeg', quality: 84 });
     rmSync(dir, { recursive: true }); console.log(name, Math.round(T.total) + ' s,', n, 'frames drawn');
   }
   await pg.close();

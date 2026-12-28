@@ -25,5 +25,26 @@
   };
   all("[data-done]").forEach(function (b) { b.addEventListener("click", function () { set(b.getAttribute("data-done"), b.getAttribute("aria-pressed") !== "true"); }); });
   all("video[data-lesson]").forEach(function (v) { v.addEventListener("ended", function () { set(v.getAttribute("data-lesson"), true); }); });
+  // English or Tamil voice: swaps the video, keeps the place, and remembers the choice for the next lesson.
+  all(".voices").forEach(function (box) {
+    var v = box.parentNode.querySelector("video.lesson"), src = v && v.querySelector("source"), track = v && v.querySelector("track"), en = src && src.getAttribute("src"), now = "en", pick;
+    if (!src) return;
+    pick = function (lang, keep) {
+      if (lang !== now) {
+        var part = v.duration ? v.currentTime / v.duration : 0, playing = !v.paused && !v.ended;
+        now = lang; src.setAttribute("src", lang === "ta" ? box.getAttribute("data-ta") : en);
+        if (track) { if (lang === "ta") track.remove(); else v.appendChild(track); } // the Tamil video has its English captions in the picture
+        v.load();
+        if (part > 0 && part < .99) v.addEventListener("loadedmetadata", function () { v.currentTime = part * v.duration; }, { once: true });
+        if (part > 0 && v.preload === "none") v.preload = "metadata";
+        if (playing) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      }
+      [].forEach.call(box.querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", b.value === now); });
+      if (keep) try { localStorage.setItem("mnv-voice", now); } catch (e) {}
+    };
+    box.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) pick(b.value, true); });
+    box.hidden = false;
+    try { if (localStorage.getItem("mnv-voice") === "ta") pick("ta"); } catch (e) {}
+  });
   show();
 })();
