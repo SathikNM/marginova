@@ -13,7 +13,7 @@ export const titled = {
   'claude-fpa': ['claude', 'Claude for FP&A'],
   // drawn for the next courses: use these ids, or rename the key
   dash: ['gauges', 'Excel Dashboards'], capex: ['plant', 'NPV, IRR & Payback'], fundraise: ['rocket', 'Startup Fundraising'],
-  mergers: ['puzzle', 'M&A Modelling'], ecommerce: ['cart', 'FP&A for Online Shops'], cfotoolkit: ['toolbox', 'Fractional CFO Toolkit'],
+  merger: ['puzzle', 'M&A Modelling'], ecom: ['cart', 'FP&A for Online Shops'], cfokit: ['toolbox', 'Fractional CFO Toolkit'],
   interview: ['briefcase', 'FP&A Interview Prep'], powerquery: ['funnel', 'Power Query'], sheets: ['twocursors', 'Google Sheets'],
   // starter courses
   'monthly-report': ['read', 'Read a|Monthly|Report'], 'pricing-margin': ['tag', 'Pricing & Margin'], 'variance-analysis': ['clipboard', 'What Moved & Why'],
