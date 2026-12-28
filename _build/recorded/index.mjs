@@ -16,4 +16,5 @@ import * as headcount from './headcount.mjs';
 import * as revenue from './revenue.mjs';
 import * as aiagents from './aiagents.mjs';
 import * as partner from './partner.mjs';
-export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner].map(m => ({ ...m.course, lessons: m.lessons }));
+import * as costs from './costs.mjs';
+export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs].map(m => ({ ...m.course, lessons: m.lessons }));
