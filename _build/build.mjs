@@ -2,6 +2,9 @@
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { visuals, heroBridge, lesson } from './visuals.mjs';
 import { titled, wordless, byTopic } from './thumbs.mjs';
+import { createHash } from 'node:crypto';
+// a stamp made from the file's content, so a browser fetches a changed file at once instead of showing its old copy
+const stamps = {}, fresh = html => html.replace(/((?:src|href|poster)=")(assets\/(?:css|js|thumbs|films|img)\/[^"?#]+)"/g, (m, a, f) => { const u = new URL('../' + f, import.meta.url); if (!(f in stamps)) stamps[f] = existsSync(u) ? createHash('sha1').update(readFileSync(u)).digest('hex').slice(0, 8) : ''; return stamps[f] ? `${a}${f}?v=${stamps[f]}"` : m; });
 import { services, posts, reports, topics, classes } from './content.mjs';
 import { videos } from './videos.mjs';
 import { checklists, glossary } from './resources.mjs';
@@ -77,7 +80,7 @@ ${body}
 ${js.map(x => `<script src="assets/js/${x}"></script>\n`).join('')}</body>
 </html>
 `;
-  writeFileSync(new URL(file, root), html); made.push(file);
+  writeFileSync(new URL(file, root), fresh(html)); made.push(file);
 }
 // card pictures (thumbs.mjs): shot = picture with words, view = the same scene without words
 const pic = (src, w, h, now) => { if (!existsSync(new URL(`assets/thumbs/${src}.jpg`, root))) throw new Error(`Missing picture ${src}. Run node _build/make-thumbs.mjs`); return `<img src="assets/thumbs/${src}.jpg" alt="" width="${w}" height="${h}"${now ? '' : ' loading="lazy"'} decoding="async">`; };
