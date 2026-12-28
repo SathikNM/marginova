@@ -43,8 +43,9 @@ export const plot = (labels, series, o) => {
 const inline = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>').replace(/(^|[ (>])-(?=\$?\d)/g, '$1−');
 const markdown = src => {
   const out = [], close = d => { while (lists.length > d) out.push(`</${lists.pop()}>`); }, lists = []; let table = 0, right = [];
-  const rows = src.split('\n');
+  const rows = src.split('\n'); let code = null;
   for (const [i, raw] of rows.entries()) {
+    if (raw.startsWith('```')) { if (code) out.push(`<pre class="code">${code.join('\n').replace(/&/g, '&amp;').replace(/</g, '&lt;')}</pre>`); code = code ? null : []; continue; } if (code) { code.push(raw); continue; }
     const l = raw.trimEnd(), row = l.startsWith('|'), item = l.match(/^(\s*)(-|\d+\.) (.*)/);
     if (!row && table) { out.push('</tbody></table>'); table = 0; }
     if (row) { close(0); const c = l.slice(1, -1).split('|').map(x => x.trim()); if (/^[-: |]+$/.test(l) && /-/.test(l)) continue; const tag = table ? 'td' : 'th'; if (!table) out.push('<table><tbody>'); if (!table) right = rows[i + 1].slice(1, -1).split('|').map(x => /-:$/.test(x)); table = 1;
@@ -63,6 +64,8 @@ export const live = (key, text, file, acts, beats, o = {}) => ({ ...S(win('Claud
 // A screen recording of the spreadsheet, made by course-screens.py. start: [sheet, cell, zoom]
 // acts: [beat, 'tab', sheet], [beat, 'go' | 'range', cells], [beat, 'type', text], [beat, 'fill' | 'down', cells] copies right or down. A beat below 0 is done before the scene starts
 export const calc = (file, start, acts, beats) => ({ ...S(win(file.replace(/-(finished|version-1)/, ''), 'Screen recording', '<div class="shots"></div>'), beats, 'scr'), calc: { file, start, acts } });
+// The same for DB Browser for SQLite (sql-screens.py). start: [tab, height of the query box]
+export const sql = (file, start, acts, beats) => ({ ...S(win(file, 'Screen recording', '<div class="shots"></div>'), beats, 'scr'), calc: { file, start, acts, tool: 'sql' } });
 export const recap = (h, items, task, beats) => page(h, cols(list(items, 0, { cls: 'tickd' }), card('Your turn', `<p>${task}</p>`, items.length, 'gold'), '1.25fr 1fr'), beats);
 
 // four steps or ideas side by side: [title, text]

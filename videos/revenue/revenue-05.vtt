@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.679
+The last lesson. Your forecast will be wrong.
+
+00:00:03.679 --> 00:00:05.684
+So will mine. That’s normal.
+
+00:00:05.962 --> 00:00:08.231
+So let’s say how wrong it could be.
+
+00:00:08.231 --> 00:00:09.871
+And let’s find out early.
+
+00:00:10.622 --> 00:00:14.586
+How do you find a range? Look at your old forecasts first.
+
+00:00:14.586 --> 00:00:19.223
+If you’re usually 6 percent off, then your range can’t be 1 percent.
+
+00:00:19.223 --> 00:00:22.718
+And ask what could really happen, for each product.
+
+00:00:23.037 --> 00:00:27.163
+And keep it useful. “Something between 5 and 15 million.”
+
+00:00:27.163 --> 00:00:30.152
+That’s safe, but nobody can work with it.
+
+00:00:30.983 --> 00:00:33.943
+Low, base and high, for each kind of bike.
+
+00:00:33.943 --> 00:00:39.451
+And e-bikes keep their old price now, because we know that the cut doesn’t pay.
+
+00:00:39.781 --> 00:00:45.835
+SUMPRODUCT does it in one step. It multiplies the units by the growth, line by
+
+00:00:45.835 --> 00:00:51.046
+line, and adds them up. For revenue, we also multiply by the price.
+
+00:00:51.307 --> 00:00:54.585
+And for the margin, it’s price minus cost.
+
+00:00:54.585 --> 00:00:56.187
+Then copy it across.
+
+00:00:56.580 --> 00:01:01.088
+So revenue’s 9.2 million, between 8.6 and 9.7.
+
+00:01:01.088 --> 00:01:07.707
+And the margin’s 3 million. In lesson one, we had more revenue, 9.3.
+
+00:01:07.707 --> 00:01:12.503
+And less margin, 2.9. I’d take this one, any day.
+
+00:01:13.252 --> 00:01:18.684
+Now it’s April. We’ve sold 2,350 bikes in three months.
+
+00:01:18.684 --> 00:01:22.565
+Is that good? Times four, that’s 9,400.
+
+00:01:22.565 --> 00:01:26.737
+Our base is almost 14 thousand. So, panic?
+
+00:01:27.131 --> 00:01:32.427
+No. We know the shape of the year. January to March is normally only 18
+
+00:01:32.427 --> 00:01:33.089
+percent.
+
+00:01:33.408 --> 00:01:39.178
+So divide it. At this speed, we’ll sell about 13,100 bikes this year.
+
+00:01:39.178 --> 00:01:41.899
+That’s 6 percent below our base.
+
+00:01:42.145 --> 00:01:44.709
+And it’s even a bit below our low case.
+
+00:01:44.709 --> 00:01:47.658
+So it isn’t a disaster, but it isn’t nothing.
+
+00:01:47.658 --> 00:01:51.377
+And it’s only April. We can order fewer bikes for summer.
+
+00:01:51.377 --> 00:01:53.814
+In September, that would be too late.
+
+00:01:54.608 --> 00:01:57.305
+And this is what we tell the owner.
+
+00:01:57.305 --> 00:02:01.501
+The plan was 9.2 million revenue, and 3 million margin.
+
+00:02:01.501 --> 00:02:05.097
+But after three months, we’re 6 percent behind.
+
+00:02:05.364 --> 00:02:10.340
+So we order fewer bikes for the summer, and we look again in May, after the
+
+00:02:10.340 --> 00:02:13.483
+biggest months start. Short, honest, and early.
+
+00:02:14.381 --> 00:02:19.894
+Your final project. The supplier raises the cost of e-bikes by 4 percent.
+
+00:02:19.894 --> 00:02:22.948
+So change the cost, and see what’s left.
+
+00:02:23.299 --> 00:02:28.616
+Then test a higher price. How many buyers can you lose, before it’s a bad idea?
+
+00:02:28.616 --> 00:02:32.538
+Put the forecast, the range and your decision on one page.
+
+00:02:32.538 --> 00:02:34.997
+And say what would change your mind.
+
+00:02:35.806 --> 00:02:38.753
+And that’s it. You build it from the bottom.
+
+00:02:38.753 --> 00:02:41.439
+Units, price, and the shape of the year.
+
+00:02:41.705 --> 00:02:44.795
+You explain what changed, in four parts.
+
+00:02:45.077 --> 00:02:49.800
+And you test a price before you change it, and check the forecast early.
+
+00:02:50.134 --> 00:02:53.209
+Thanks for watching. I’ll see you in the next course.
