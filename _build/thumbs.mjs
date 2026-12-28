@@ -1,0 +1,46 @@
+// Which picture goes on which card. The scenes are our own 3D drawings in _build/scenes.
+// titled: [scene, words on the picture]. A | sets a line break by hand. After adding or changing one, run: node _build/make-thumbs.mjs [id]
+// It needs Chrome or Chromium: CHROME=/path/to/chrome node _build/make-thumbs.mjs
+export const titled = {
+  // recorded courses: the key is the course id
+  foundations: ['stairs', 'FP&A Foundations'], excel: ['grid', 'Excel|for FP&A'], budgeting: ['calendar', 'Budgets That Work'],
+  variance: ['variance', 'Variance Analysis'], forecasting: ['threeroads', 'Rolling Forecasts'], threestatement: ['gears', 'Three Statement Modelling'],
+  cash: ['runway', 'Cash Flow & Runway'], saas: ['magnet', 'SaaS Metrics'], board: ['table', 'Board Reporting'],
+  ratios: ['scale', 'Financial Ratios'], kpi: ['target', 'KPIs That Matter'], reporting: ['stack', 'Reports That Get Read'],
+  headcount: ['people', 'Headcount & Payroll'], revenue: ['tagbox', 'Price, Volume & Mix'], aiagents: ['robotdesk', 'AI Agents|for|Finance'],
+  partner: ['bubbles', 'Finance Business Partner'], costs: ['leak', 'Find the|Profit|Leaks'], sql: ['database', 'SQL for|Finance'],
+  excelai: ['gridbot', 'Excel with AI'], python: ['snake', 'Python for FP&A'], dcf: ['tower', 'DCF & Valuation'],
+  'claude-fpa': ['claude', 'Claude for FP&A'],
+  // drawn for the next courses: use these ids, or rename the key
+  dashboards: ['gauges', 'Excel Dashboards'], capitalbudgeting: ['plant', 'NPV, IRR & Payback'], fundraising: ['rocket', 'Startup Fundraising'],
+  mergers: ['puzzle', 'M&A Modelling'], ecommerce: ['cart', 'FP&A for Online Shops'], cfotoolkit: ['toolbox', 'Fractional CFO Toolkit'],
+  interview: ['briefcase', 'FP&A Interview Prep'], powerquery: ['funnel', 'Power Query'], sheets: ['twocursors', 'Google Sheets'],
+  // starter courses
+  'monthly-report': ['read', 'Read a|Monthly|Report'], 'pricing-margin': ['tag', 'Pricing & Margin'], 'variance-analysis': ['clipboard', 'What Moved & Why'],
+  'cash-forecasting': ['hourglass', 'Cash Forecasting'], 'driver-budget': ['levers', 'Budget|from|Drivers'], 'financial-modelling': ['blocks', 'Financial Modelling'],
+  'checking-ai': ['robotcheck', 'Check What AI Says'], 'strategy-payback': ['chess', 'Strategy & Payback'],
+  // practice projects
+  'bad-month': ['storm', 'Explain a Bad Month'], 'broken-model': ['bug', 'Audit a|Broken|Model'], 'thirteen-weeks': ['thirteen', '13 Weeks of Cash'],
+  'three-futures': ['doors', 'Forecast Three Futures'], 'board-page': ['onepage', 'One Page|for the|Board'],
+  // what we offer
+  'offer-analyst': ['desk', 'Part Time Analyst'], 'offer-project': ['flag', 'Short Term Projects'], 'offer-courses': ['books', 'Finance & AI Courses'],
+  // articles
+  'a-sales-up-profit-flat': ['leak', 'Sales Up,|Profit|Flat'], 'a-markup-vs-margin': ['tag', 'Markup or Margin?'], 'a-13-week-cash': ['thirteen', '13 Week Cash View'],
+  'a-driver-budget': ['levers', 'Build It|from|Drivers'], 'a-board-pack': ['table', 'A Better Board Pack'], 'a-model-checks': ['bug', 'Checks for Your Model'],
+  'a-ai-first-draft': ['robotdesk', 'AI Writes, You Check'], 'a-strategy-one-page': ['chess', 'Strategy on One Page'],
+  // short videos: the key is the file name in /videos
+  'v-profit-bridge': ['variance', 'Read a|Profit|Bridge'], 'v-markup-and-margin': ['tag', 'Markup Is Not Margin'], 'v-profit-without-cash': ['hourglass', 'Profit, but No Cash']
+};
+// Pictures without words, for places that already have a large heading.
+export const wordless = {
+  'management-reporting': 'clipboard', 'budgeting-forecasting': 'calendar', 'financial-modelling': 'gears', 'cash-flow-planning': 'umbrella', 'variance-analysis': 'variance',
+  'board-investor-reporting': 'table', 'ai-finance': 'robotdesk', 'pricing-profitability': 'tag', 'strategic-planning': 'chess',
+  'r-management-report': 'clipboard', 'r-budget-and-forecast': 'calendar', 'r-13-week-cash': 'thirteen', 'r-three-statement-model': 'gears', 'r-price-volume-mix': 'tagbox', 'r-board-pack': 'table',
+  'insights.html': 'read', 'videos.html': 'play', 'course-claude-fpa.html': 'claude', 'projects.html': 'flag', 'paths.html': 'threeroads', 'checklists.html': 'checklist', 'challenge.html': 'chess',
+  'tools.html': 'toolbox', 'agents.html': 'robotdesk', 'ai-check.html': 'gauges', 'reports.html': 'stack', 'glossary.html': 'books',
+  // short projects, in the order of the list in ai.mjs
+  'p-0': 'bug', 'p-1': 'thirteen', 'p-2': 'tag', 'p-3': 'table', 'p-4': 'target', 'p-5': 'calendar', 'p-6': 'rocket', 'p-7': 'robotdesk', 'p-8': 'levers',
+  student: 'books', analyst: 'desk', manager: 'table', owner: 'runway'
+};
+// A new course with no picture of its own gets the picture for its topic.
+export const byTopic = { reporting: 'clipboard', planning: 'calendar', profit: 'umbrella', modelling: 'gears', 'ai-tools': 'robotdesk', career: 'briefcase' };
