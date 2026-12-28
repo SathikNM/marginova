@@ -20,6 +20,10 @@ class Book:
             for row in w.iter_rows():
                 for c in row:
                     if c.value is not None and not c.font.b and isinstance(c.value, (int, float)) and c.font.color is None: c.font = Font(color=BLUE)
+        for w in s.wb:  # words right after a number get a small gap
+            for row in w.iter_rows(min_row=5):
+                for a, c in zip(row, row[1:]):
+                    if isinstance(c.value, str) and c.value[:1] not in ('', '=') and not c.alignment.horizontal and (isinstance(a.value, (int, float)) or a.number_format != 'General'): c.alignment = Alignment(horizontal='left', indent=1, wrap_text=c.alignment.wrap_text, vertical=c.alignment.vertical)
         t = tempfile.mkdtemp(); f = os.path.join(t, os.path.basename(path)); s.wb.save(f)  # LibreOffice stores the calculated values
         subprocess.run(['soffice', f'-env:UserInstallation=file://{t}/p', '--headless', '--convert-to', 'xlsx:Calc MS Excel 2007 XML', '--outdir', os.path.dirname(os.path.abspath(path)), f], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); shutil.rmtree(t)
 def head(w, r, vals, c=1):

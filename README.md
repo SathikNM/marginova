@@ -59,11 +59,13 @@ To record a course, run these with `COURSE=KEY` set and a work folder `OUT`:
 1. `python3 _build/recorded/KEY.py downloads/KEY` builds the workbooks.
 2. `node _build/render-course.mjs script OUT` writes the script and the list of screen scenes.
 3. `python _build/course-voice.py OUT/script.json OUT MODELS` records the voice.
-4. `python3 _build/course-screens.py OUT downloads/KEY` records the spreadsheet work in LibreOffice.
+4. `python3 _build/course-screens.py OUT downloads/KEY` records the spreadsheet work in LibreOffice. It hands database scenes to `sql-screens.py` (DB Browser for SQLite) and notebook scenes to `py-screens.mjs` (JupyterLab).
 5. `node _build/render-course.mjs video OUT` makes the videos, captions and posters.
 
 The Board Reporting course also has `board-pack.py`, which builds the PowerPoint file. Its lesson pictures are in `_build/recorded/board/`.
 
 `powerbi.py` builds the practice files for a Power BI course that is not on the site yet. It also prints the numbers that the dashboard must show.
+
+The `group` in `KEY.mjs` puts the course on the Courses page: `skills`, `tools`, `modelling` or `career`. Shared workbook styles are in `book.py`. The Claude answers that a lesson replays are in `_build/answers/`.
 
 Copy the videos to `videos/KEY/`, add the course to `index.mjs`, then run `node _build/build.mjs`.
