@@ -64,6 +64,8 @@ To record a course, run these with `COURSE=KEY` set and a work folder `OUT`:
 
 The Board Reporting course also has `board-pack.py`, which builds the PowerPoint file. Its lesson pictures are in `_build/recorded/board/`.
 
+`powerquery.py` and `sheets.py` build the practice files for two courses that wait for screen clips. They also print the numbers that the clips must show.
+
 `powerbi.py` builds the practice files for a Power BI course that is not on the site yet. It also prints the numbers that the dashboard must show.
 
 The `group` in `KEY.mjs` puts the course on the Courses page: `skills`, `tools`, `modelling` or `career`. Shared workbook styles are in `book.py`. The Claude answers that a lesson replays are in `_build/answers/`.
