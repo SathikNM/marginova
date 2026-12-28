@@ -41,7 +41,7 @@ ul,ol{margin:0;padding:0}
 .nav [aria-current]{color:var(--blue);background:var(--pale);border-radius:8px}
 .nav .btn{color:#fff;margin-left:10px;padding:14px 20px;min-height:46px}.nav .btn:hover{background:var(--night)}
 .drop{position:relative}
-.drop div{position:absolute;top:calc(100% + 8px);left:0;width:310px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 18px 40px #1a3f9926;display:grid}
+.drop>div{position:absolute;top:calc(100% + 8px);left:0;width:310px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 18px 40px #1a3f9926;display:grid}
 .menu{display:none;width:48px;height:48px;border:0;background:none;padding:12px;cursor:pointer}
 .menu i{display:block;height:3px;background:var(--blue);border-radius:2px;margin:5px 0;transition:transform .2s}
 @media(max-width:1240px){
@@ -49,7 +49,7 @@ ul,ol{margin:0;padding:0}
 .nav{display:none;position:absolute;inset:88px 0 auto;background:#fff;padding:12px max(5vw,18px) 28px;border-bottom:1px solid var(--line);max-height:calc(100dvh - 88px);overflow:auto;box-shadow:0 24px 40px #1a3f9926}
 .nav.open{display:grid}
 .nav a,.nav summary{font-size:1.15rem;padding:16px 10px}
-.drop div{position:static;width:auto;border:0;box-shadow:none;padding:0 0 0 16px}
+.drop>div{position:static;width:auto;border:0;box-shadow:none;padding:0 0 0 16px}
 .nav .btn{margin:12px 0 0}
 .menu[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}
 .menu[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
@@ -391,3 +391,17 @@ video.lesson{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);bac
 @media(min-width:1020px){.cgrid.two{grid-template-columns:1fr 1fr;max-width:920px;margin-inline:auto}}
 .vm{display:grid;gap:22px}@media(min-width:900px){.vm{grid-template-columns:1fr 1.15fr}}.vm article{border-radius:18px;padding:clamp(28px,4vw,52px);background:var(--pale)}.vm article+article{background:var(--cream)}.vm h2{font-size:1.5rem;color:var(--night)}.vm article+article h2{color:#5A4408}.vm p{font:500 clamp(1.3rem,2vw,1.65rem)/1.42 var(--head);margin-top:16px}
 .mark{background:#fff;border-radius:18px;padding:clamp(36px,6vw,72px)}.mark img{margin:auto;width:min(100%,300px);height:auto}
+
+/* Courses menu */
+.drop .mega{width:min(880px,90vw);grid-template-columns:1.25fr 1fr 1fr;gap:6px 14px;padding:20px 16px}.mega h3{font:500 .95rem/1.3 Figtree,sans-serif;color:var(--soft);padding:0 13px 10px}.mega section{display:flex;flex-direction:column}
+.mega section+section{border-left:1px solid var(--line);padding-left:14px}.mega a{white-space:normal;line-height:1.25;padding:11px 13px}.mega small{display:block;font:400 .95rem/1.35 Figtree,sans-serif;color:var(--soft);margin-top:3px}
+.mega i{float:right;font:500 .9rem/1.25rem var(--head);color:var(--soft)}.mega .all{color:var(--blue);margin-top:6px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1240px){.drop .mega{width:auto;grid-template-columns:1fr;padding:12px 0 10px 8px}.mega section+section{border:0;padding:12px 0 0}.mega a{font-size:1.08rem}}
+/* Courses page */
+.chead{padding-block:clamp(44px,5.5vw,76px)!important}.starts{display:grid;gap:12px;margin-top:30px}@media(min-width:760px){.starts{grid-template-columns:repeat(3,1fr)}}
+.starts a{background:#fff;border-radius:12px;padding:18px 20px;color:var(--ink);text-decoration:none;border:1px solid var(--line)}.starts a:hover{border-color:var(--blue)}.starts strong{display:block;font:600 1.12rem/1.3 var(--head);color:var(--blue)}.starts span{color:var(--soft)}
+.cbar{border-bottom:1px solid var(--line);padding:22px max(5vw,18px);scroll-margin-top:88px}.cbar .ideas{margin:0 0 16px}.cpick{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}.cpick label{display:flex;align-items:center;gap:10px;margin:0}.cpick select{margin:0;width:auto;min-height:46px;padding:8px 12px}.cpick p{margin-left:auto;font:600 1.05rem/1.2 var(--head)}
+.shelf{padding-block:clamp(36px,4vw,56px)!important}.shelf+.shelf{border-top:1px solid var(--line)}.shelf .lead{margin:10px 0 26px}.shelf{scroll-margin-top:88px}
+@media(max-width:600px){.cbar .ideas{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-inline:0 -18px}.cbar .ideas button{flex:none}.cpick label{flex:1 1 100%;justify-content:space-between}.cpick select{width:68%}.cpick p{margin:0}}
+.chead h1{margin-bottom:22px}
+@media(min-width:1241px){.top .in{position:relative}.drop.wide{position:static}.drop .mega{left:auto;right:0;top:calc(100% - 4px)}}
