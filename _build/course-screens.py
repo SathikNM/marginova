@@ -8,7 +8,8 @@ from Xlib.display import Display
 from com.sun.star.beans import PropertyValue
 out, files, only = sys.argv[1], sys.argv[2], sys.argv[3:]
 tools = {d.get('tool') for d in json.load(open(f'{out}/screens.json')) if not only or d['key'] in only} - {None}  # other programs have their own recorder
-for t in tools: subprocess.run([sys.executable, f'{os.path.dirname(os.path.abspath(__file__))}/{t}-screens.py', *sys.argv[1:]], check=True)
+here = os.path.dirname(os.path.abspath(__file__))
+for t in tools: subprocess.run([*(['node', f'{here}/py-screens.mjs'] if t == 'py' else [sys.executable, f'{here}/{t}-screens.py']), *sys.argv[1:]], check=True)
 if tools and only: sys.exit()
 W, H, TOP, LEFT, N = 1800, 884, 86, 37, os.environ.get('SCREEN', '7'); PORT = 2000 + int(N)
 os.environ.update(DISPLAY=f':{N}', SAL_USE_VCLPLUGIN='gtk3', GTK_THEME='Adwaita')

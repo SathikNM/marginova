@@ -66,6 +66,8 @@ export const live = (key, text, file, acts, beats, o = {}) => ({ ...S(win('Claud
 export const calc = (file, start, acts, beats) => ({ ...S(win(file.replace(/-(finished|version-1)/, ''), 'Screen recording', '<div class="shots"></div>'), beats, 'scr'), calc: { file, start, acts } });
 // The same for DB Browser for SQLite (sql-screens.py). start: [tab, height of the query box]
 export const sql = (file, start, acts, beats) => ({ ...S(win(file, 'Screen recording', '<div class="shots"></div>'), beats, 'scr'), calc: { file, start, acts, tool: 'sql' } });
+// The same for a Python notebook in JupyterLab (py-screens.mjs). before: the cells that have already run
+export const py = (file, before, acts, beats) => ({ ...S(win(file, 'Screen recording', '<div class="shots"></div>'), beats, 'scr'), calc: { file, start: ['', ''], before, acts, tool: 'py' } });
 export const recap = (h, items, task, beats) => page(h, cols(list(items, 0, { cls: 'tickd' }), card('Your turn', `<p>${task}</p>`, items.length, 'gold'), '1.25fr 1fr'), beats);
 
 // four steps or ideas side by side: [title, text]

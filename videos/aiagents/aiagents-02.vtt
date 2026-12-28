@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.310
+Lesson two. Imagine a new colleague on the first day.
+
+00:00:04.310 --> 00:00:08.474
+Very fast, very friendly, and has never seen your company.
+
+00:00:08.751 --> 00:00:11.600
+You wouldn’t say, “do the month end, please”.
+
+00:00:11.600 --> 00:00:14.388
+You’d write it down. And it’s the same here.
+
+00:00:15.141 --> 00:00:18.022
+Our instructions have five parts. The job.
+
+00:00:18.022 --> 00:00:21.306
+You prepare, the manager decides. And the files.
+
+00:00:21.306 --> 00:00:23.987
+Which ones to read, and where to write.
+
+00:00:23.987 --> 00:00:28.477
+Notice that it can never write into the folder with the originals.
+
+00:00:28.796 --> 00:00:33.385
+Then the steps. And the rules. Never correct an entry, just show me.
+
+00:00:33.385 --> 00:00:37.509
+And always name the voucher number, so that I can look it up.
+
+00:00:37.855 --> 00:00:41.140
+And the last part’s the one that people forget.
+
+00:00:41.140 --> 00:00:46.546
+When to stop. If a file’s missing, or the totals don’t match, stop and ask me.
+
+00:00:46.546 --> 00:00:50.105
+Without that line, an agent will try to be helpful.
+
+00:00:50.105 --> 00:00:52.980
+And helpful is dangerous, in a month end.
+
+00:00:53.799 --> 00:00:56.420
+And before it starts, I always do this.
+
+00:00:56.420 --> 00:00:58.911
+“Read the instructions and the files.
+
+00:00:58.911 --> 00:01:03.238
+Don’t start yet. Tell me your plan, and what isn’t clear to you.”
+
+00:01:03.238 --> 00:01:04.483
+It takes a minute.
+
+00:01:04.754 --> 00:01:08.905
+This is what Claude really answered, for these two files.
+
+00:01:08.905 --> 00:01:11.052
+Five steps, in its own words.
+
+00:01:11.449 --> 00:01:15.785
+And look at step one. It already counted.
+
+00:01:15.785 --> 00:01:21.671
+84 entries, 761,460 in total. That’s our control number.
+
+00:01:21.671 --> 00:01:23.840
+We’ll need it again.
+
+00:01:24.097 --> 00:01:26.815
+And then the useful part. Three questions.
+
+00:01:26.815 --> 00:01:29.976
+There’s an account that isn’t in our budget file.
+
+00:01:29.976 --> 00:01:34.212
+And it says, “you wrote ‘a usual cost’, what do you mean by that?”
+
+00:01:34.212 --> 00:01:36.299
+And that’s fair. I wasn’t clear.
+
+00:01:37.225 --> 00:01:40.528
+One serious point, before you do this at work.
+
+00:01:40.528 --> 00:01:44.885
+Ask your company which tool you may use, and with which data.
+
+00:01:44.885 --> 00:01:49.664
+And work with a copy. One folder, and only the files that it needs.
+
+00:01:49.986 --> 00:01:55.200
+Take out what it doesn’t need. For this job, the agent doesn’t need any names
+
+00:01:55.200 --> 00:01:57.071
+of people, or bank details.
+
+00:01:57.333 --> 00:01:59.893
+And let it ask before it does something.
+
+00:01:59.893 --> 00:02:03.141
+In Claude, that’s called Manual. It’s a bit slower.
+
+00:02:03.141 --> 00:02:06.389
+But in the first months, you want to see each step.
+
+00:02:07.185 --> 00:02:12.895
+So, a quick recap. Five parts. The job, the files, the steps, the rules, and
+
+00:02:12.895 --> 00:02:13.934
+when to stop.
+
+00:02:14.201 --> 00:02:18.581
+Ask for the plan first. Its questions make your text better.
+
+00:02:18.978 --> 00:02:22.046
+And give it a copy, with only what it needs.
+
+00:02:22.402 --> 00:02:26.275
+Try it with your own job. And then, we let it work.

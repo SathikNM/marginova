@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.290
+Hello, and welcome. You’ve probably asked an AI a question before.
+
+00:00:05.290 --> 00:00:08.651
+You ask, it answers, and then you do the work.
+
+00:00:08.927 --> 00:00:13.081
+An agent’s different. You give it a job, and it does the work.
+
+00:00:13.081 --> 00:00:17.368
+It opens files, it adds things up, and it writes a file for you.
+
+00:00:17.368 --> 00:00:19.808
+So we have to be a bit more careful.
+
+00:00:20.558 --> 00:00:25.387
+With a chat, you do every step. You copy the numbers in, and you copy the
+
+00:00:25.387 --> 00:00:26.170
+answer out.
+
+00:00:26.490 --> 00:00:29.789
+With an agent, you say what you want at the end.
+
+00:00:29.789 --> 00:00:34.974
+It decides on the steps, does them one by one, and comes back with a result.
+
+00:00:34.974 --> 00:00:38.207
+That’s great for a job with twenty small steps.
+
+00:00:38.207 --> 00:00:41.170
+And it can also make twenty small mistakes.
+
+00:00:41.170 --> 00:00:42.584
+So first, which job?
+
+00:00:43.419 --> 00:00:48.302
+Here’s month end at Linden Print. Eight jobs, 14 hours.
+
+00:00:48.613 --> 00:00:53.292
+And three questions for each job. Are the steps the same every month?
+
+00:00:53.292 --> 00:00:58.306
+Can we check the result quickly? And if it goes wrong, is it easy to undo?
+
+00:00:58.576 --> 00:01:02.175
+Add them up. Three points means an agent can do it.
+
+00:01:02.175 --> 00:01:05.566
+But if you can’t undo it, only a person does it.
+
+00:01:05.566 --> 00:01:07.989
+No matter how many points it gets.
+
+00:01:08.388 --> 00:01:13.805
+So there it is. Collecting files, looking for strange entries, filling in the
+
+00:01:13.805 --> 00:01:16.653
+page, and a first draft of the comments.
+
+00:01:17.429 --> 00:01:19.703
+And look at what stays with people.
+
+00:01:19.703 --> 00:01:24.063
+Paying suppliers. It’s the same every month, and it’s easy to check.
+
+00:01:24.063 --> 00:01:26.465
+But once the money’s gone, it’s gone.
+
+00:01:26.465 --> 00:01:30.572
+And talking to managers? That’s the interesting part of the job.
+
+00:01:30.572 --> 00:01:32.468
+Why would you give that away?
+
+00:01:32.895 --> 00:01:36.385
+So an agent can take 9 and a half hours out of 14.
+
+00:01:36.385 --> 00:01:40.012
+We won’t save all of them, because we have to check.
+
+00:01:40.012 --> 00:01:41.586
+But it’s a good start.
+
+00:01:42.398 --> 00:01:47.661
+Let’s recap. A good job for an agent has the same steps every month.
+
+00:01:47.913 --> 00:01:49.343
+It’s quick to check.
+
+00:01:49.648 --> 00:01:53.767
+And it’s easy to undo. If it isn’t, a person does it.
+
+00:01:54.032 --> 00:01:57.540
+Make your own list. Then we’ll write the instructions.

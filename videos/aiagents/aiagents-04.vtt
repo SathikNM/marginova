@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.457
+Lesson four. The page looks good. The numbers look good.
+
+00:00:04.457 --> 00:00:06.470
+Everything sounds very sure.
+
+00:00:06.748 --> 00:00:11.010
+And that’s the problem. An AI sounds just as sure when it’s wrong.
+
+00:00:11.010 --> 00:00:15.526
+So we never check the words. We check the numbers, and in another way.
+
+00:00:16.277 --> 00:00:21.635
+This is the page from the agent. As booked, then its questions, and then what
+
+00:00:21.635 --> 00:00:24.864
+happens if we agree. So I can always see both.
+
+00:00:25.182 --> 00:00:29.057
+And the questions are right below, with the voucher numbers.
+
+00:00:29.057 --> 00:00:32.869
+Nothing’s hidden. That already makes checking a lot easier.
+
+00:00:33.708 --> 00:00:37.754
+So here’s my check. The agent’s number is on the left.
+
+00:00:37.754 --> 00:00:41.948
+And next to it, I add up the ledger myself, with SUMIFS.
+
+00:00:41.948 --> 00:00:45.480
+That’s my own formula. The agent never sees it.
+
+00:00:45.805 --> 00:00:50.334
+Then the difference. And if it’s less than one dollar, OK.
+
+00:00:50.334 --> 00:00:51.485
+Nine times OK.
+
+00:00:51.745 --> 00:00:56.744
+But that’s not enough. Did it look at everything?
+
+00:00:56.744 --> 00:01:02.843
+So count the rows. 84. And the total of the ledger, 761,460.
+
+00:01:03.213 --> 00:01:06.632
+And the draft, plus the one entry that it left out.
+
+00:01:06.632 --> 00:01:09.657
+The difference is zero. So nothing’s missing.
+
+00:01:09.657 --> 00:01:12.024
+And you only build this sheet once.
+
+00:01:12.804 --> 00:01:18.054
+Now, does the check really work? Let’s break something.
+
+00:01:18.054 --> 00:01:21.617
+Wages are 143,200. I’ll type 134,200.
+
+00:01:21.617 --> 00:01:26.961
+Two digits in the wrong place. Would you have seen that?
+
+00:01:26.961 --> 00:01:28.086
+I wouldn’t.
+
+00:01:28.484 --> 00:01:33.166
+But the check does. Stop. And at the bottom, there’s a difference of 9
+
+00:01:33.166 --> 00:01:36.860
+thousand. So now I trust my check. Always do this once.
+
+00:01:36.860 --> 00:01:40.619
+If a check’s never been red, you don’t know if it works.
+
+00:01:41.433 --> 00:01:46.427
+Then the four questions. The agent can ask them, but it can’t answer them.
+
+00:01:46.427 --> 00:01:49.491
+So I call accounting. The rent was a mistake.
+
+00:01:49.491 --> 00:01:52.954
+And I ask production. It was a new folding machine.
+
+00:01:53.216 --> 00:01:57.802
+The electricity invoice is late. And the paper belongs to December.
+
+00:01:57.802 --> 00:02:02.860
+So I agree with all four. And accounting changes the books, not the agent.
+
+00:02:02.860 --> 00:02:07.784
+That took me ten minutes, and it was the only part that needed a person.
+
+00:02:08.574 --> 00:02:11.519
+To recap. Check it with your own formula.
+
+00:02:11.519 --> 00:02:15.025
+Don’t ask the agent if it’s right. It’ll say yes.
+
+00:02:15.296 --> 00:02:18.187
+Count the rows, and compare the total.
+
+00:02:18.579 --> 00:02:21.635
+And break it once, so you know that red works.
+
+00:02:21.995 --> 00:02:25.464
+Go and break something. Then there’s one lesson left.
