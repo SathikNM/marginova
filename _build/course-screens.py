@@ -67,7 +67,7 @@ class Scene:
     def a_type(s, b, text):
         t = .1
         parts, step = (list(text), .085) if text[0] == '=' or len(text) < 30 else ([w + ' ' for w in text.split(' ')], .15)
-        if len(text) > 48 and text[0] == '=': step = .055  # sentences go in word by word
+        if len(text) > 48 and text[0] == '=': step = .055 if len(text) < 90 else .036  # sentences go in word by word
         for ch in parts: run('xdotool', 'type', '--delay', '0', ch.replace('’', "'")); time.sleep(.07); s.shot(b, t); t += step
         run('xdotool', 'key', 'Return'); time.sleep(.45); s.shot(b, t + .45)
     def a_fill(s, b, r, how='FillRight'): s.go(r); time.sleep(.2); s.points.append([b, *s.spot(r)]); s.shot(b, .6); s.do(how); time.sleep(.4); s.shot(b, 1.3)
@@ -96,9 +96,11 @@ class Scene:
     def a_chart(s, b, d):  # draws a chart. d: ranges, box [x, y, w, h] in mm, title, plain (as it comes) or cleaned, kind line | column, lo, hi, step, marks (points with a label), rows (one line per row), legend
         from com.sun.star.drawing.FillStyle import NONE as NOFILL
         sh = s.ct.ActiveSheet; ch = sh.Charts
-        for n in ch.ElementNames: ch.removeByName(n)
+        k = d.get('name', 'c')  # a sheet can hold more than one chart
+        for n in ch.ElementNames:
+            if n == k or 'name' not in d: ch.removeByName(n)
         R = uno.createUnoStruct('com.sun.star.awt.Rectangle'); R.X, R.Y, R.Width, R.Height = [v * 100 for v in d['box']]
-        ch.addNewByName('c', R, tuple(sh.getCellRangeByName(r).RangeAddress for r in d['ranges']), True, True); c = ch.getByName('c').EmbeddedObject; c.lockControllers()
+        ch.addNewByName(k, R, tuple((s.doc.Sheets.getByName(r.split('!')[0]) if '!' in r else sh).getCellRangeByName(r.split('!')[-1]).RangeAddress for r in d['ranges']), True, True); c = ch.getByName(k).EmbeddedObject; c.lockControllers()
         if d.get('kind') == 'line': c.Diagram = c.createInstance('com.sun.star.chart.LineDiagram')
         if d.get('rows'): from com.sun.star.chart.ChartDataRowSource import ROWS; c.Diagram.DataRowSource = ROWS
         c.HasMainTitle = bool(d.get('title')); g = c.Diagram
