@@ -416,3 +416,5 @@ video.lesson{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);bac
 @media(prefers-reduced-motion:no-preference){.tile img,.ccard figure img,.post .cover img{transition:transform .45s cubic-bezier(.2,.8,.2,1)}.tile:hover img,.ccard:hover figure img,.post:hover .cover img{transform:scale(1.05)}}
 @media(max-width:680px){.shot{aspect-ratio:4/3}}
 .proj article{overflow:hidden}.proj figure{margin:-26px -26px 22px;aspect-ratio:4/3;overflow:hidden}.proj figure img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+/* moving pictures */
+.film{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}.shot .film{object-position:94% 50%}.still{text-align:center;margin-top:18px;min-height:44px}.on-blue .still .mini{background:#fff}

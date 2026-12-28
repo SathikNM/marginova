@@ -1,4 +1,4 @@
-# Draws the 3D scenes with Blender's Python module (pip install bpy). Usage: python run.py s1,s2,s3 [scene names]. FONT must be a bold .ttf.
+# Draws the 3D scenes with Blender's Python module (pip install bpy). FONT must be a bold .ttf.
 import os
 FONT = os.environ.get('FONT', '/tmp/th/outfit700.ttf')
 import bpy, math, random, sys
@@ -9,6 +9,7 @@ def lin(h):
     return tuple(x / 12.92 if x <= .04045 else ((x + .055) / 1.055) ** 2.4 for x in v) + (1,)
 _m = {}
 def mat(c, rough=.38, metal=0, glass=0, glow=0):
+    if not isinstance(c, str): return c
     k = (c, rough, metal, glass, glow)
     if k in _m: return _m[k]
     m = bpy.data.materials.new(str(k)); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']

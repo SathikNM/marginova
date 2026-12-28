@@ -23,7 +23,7 @@ export const titled = {
   'bad-month': ['storm', 'Explain a Bad Month'], 'broken-model': ['bug', 'Audit a|Broken|Model'], 'thirteen-weeks': ['thirteen', '13 Weeks of Cash'],
   'three-futures': ['doors', 'Forecast Three Futures'], 'board-page': ['onepage', 'One Page|for the|Board'],
   // what we offer
-  'offer-analyst': ['desk', 'Part Time Analyst'], 'offer-project': ['flag', 'Short Term Projects'], 'offer-courses': ['books', 'Finance & AI Courses'],
+  'offer-analyst': ['analyst', 'Part Time Analyst'], 'offer-project': ['runner', 'Short Term Projects'], 'offer-courses': ['student', 'Finance & AI Courses'],
   // articles
   'a-sales-up-profit-flat': ['leak', 'Sales Up,|Profit|Flat'], 'a-markup-vs-margin': ['tag', 'Markup or Margin?'], 'a-13-week-cash': ['thirteen', '13 Week Cash View'],
   'a-driver-budget': ['levers', 'Build It|from|Drivers'], 'a-board-pack': ['table', 'A Better Board Pack'], 'a-model-checks': ['bug', 'Checks for Your Model'],

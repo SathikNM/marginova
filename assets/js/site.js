@@ -29,6 +29,27 @@
     else if (nav && nav.classList.contains("open")) { nav.classList.remove("open"); menu.setAttribute("aria-expanded", "false"); menu.focus(); }
   });
 
+  /* ---------- moving pictures: play on screen, stop off screen, and let people pause them ---------- */
+  var films = $$("video.film"), stopped = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (films.length && "IntersectionObserver" in window) {
+    var seen = [], turn = function (v) {
+      if (!stopped && seen.indexOf(v) > -1) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause();
+    };
+    var eye = new IntersectionObserver(function (list) {
+      list.forEach(function (x) {
+        var i = seen.indexOf(x.target);
+        if (x.isIntersecting && i < 0) seen.push(x.target); else if (!x.isIntersecting && i > -1) seen.splice(i, 1);
+        turn(x.target);
+      });
+    }, { threshold: 0.25 });
+    films.forEach(function (v) { v.muted = true; eye.observe(v); });
+    $$("[data-films]").forEach(function (b) {
+      var say = function () { b.textContent = stopped ? "Play the animations" : "Pause the animations"; b.setAttribute("aria-pressed", String(stopped)); };
+      b.hidden = false; say();
+      b.addEventListener("click", function () { stopped = !stopped; say(); films.forEach(turn); });
+    });
+  }
+
   /* ---------- contact details from config.js ---------- */
   var links = {
     email: ["mailto:" + cfg.email, cfg.email],

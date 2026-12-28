@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { titled } from './thumbs.mjs';
 let chromium; try { ({ chromium } = await import('playwright-core')); } catch { ({ chromium } = await import('playwright')); }
 const at = p => fileURLToPath(new URL(p, import.meta.url)), b64 = p => readFileSync(at(p)).toString('base64');
-const only = process.argv.slice(2), esc = s => s.replace(/&/g, '&amp;');
+const wordsOnly = process.argv.includes('--words'), only = process.argv.slice(2).filter(x => x !== '--words'), esc = s => s.replace(/&/g, '&amp;');
 mkdirSync(at('../assets/thumbs/scene'), { recursive: true });
 const br = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
 const p = await br.newPage({ viewport: { width: 1120, height: 630 } });
@@ -14,7 +14,7 @@ const css = `@font-face{font-family:O;src:url(data:font/woff2;base64,${b64('../a
 .by{position:absolute;left:54px;top:48px;display:flex;align-items:center;gap:12px;font:600 27px O;color:#16264F}.by svg{width:36px;height:36px}
 h1{position:absolute;left:54px;top:334px;transform:translateY(-50%);width:max-content;font-weight:800;line-height:.98;letter-spacing:-.025em;color:#10204D}h1 span{display:block}h1 span:last-child{color:#2158D9}.warm h1 span:last-child{color:#1A47B3}`;
 // where the words may go on each scene: [widest line, tallest block, middle of the block], in pixels
-const room = { thirteen: [375, 400], robotdesk: [435, 400], table: [370, 400], bug: [385, 400], storm: [425, 400], leak: [440, 300, 420], gauges: [425, 400], gridbot: [350, 400], toolbox: [415, 400], threeroads: [440, 270, 285],
+const room = { analyst: [425, 400], runner: [440, 400], student: [430, 400], thirteen: [375, 400], robotdesk: [435, 400], table: [370, 400], bug: [385, 400], storm: [425, 400], leak: [440, 300, 420], gauges: [425, 400], gridbot: [350, 400], toolbox: [415, 400], threeroads: [440, 270, 285],
   people: [435, 400], puzzle: [380, 400], desk: [430, 400], scale: [345, 400], tagbox: [440, 400], doors: [380, 400], gears: [365, 400], variance: [350, 400], magnet: [380, 400], grid: [370, 400], stack: [405, 400], stairs: [430, 400],
   claude: [405, 400], robotcheck: [430, 400], calendar: [455, 400], tower: [440, 400], flag: [455, 300, 300], clipboard: [455, 400], rocket: [440, 400], bubbles: [410, 400], onepage: [440, 400], chess: [420, 400], target: [430, 400], tag: [435, 400] };
 // every sensible way to break the title; the one that allows the largest letters wins
@@ -29,6 +29,7 @@ const shoot = async (scene, title, file, clip) => {
     for (const lines of list) { put(lines); let s = 106; do el.style.fontSize = --s + 'px'; while (el.offsetWidth > w || el.offsetHeight > h); if (s - lines.length * 3 > best[0]) best = [s - lines.length * 3, s, lines]; }
     put(best[2]); el.style.fontSize = best[1] + 'px';
   }, [title ? splits(title) : [], w, h]);
+  if (wordsOnly) { await p.evaluate(() => { document.images[0].remove(); }); return p.screenshot({ path: at(`films/${file}.png`), omitBackground: true }); }
   await p.screenshot({ path: at(`../assets/thumbs/${file}.jpg`), type: 'jpeg', quality: 84, ...(clip ? { clip } : {}) });
 };
 for (const [id, [scene, title]] of Object.entries(titled)) if (!only.length || only.includes(id)) await shoot(scene, title, id);
