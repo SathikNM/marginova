@@ -2,9 +2,8 @@
 (function () {
   "use strict";
   var all = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
-  var KEY = "mnv-learn", store = {}, claude = [];
-  try { store = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
-  try { claude = JSON.parse(localStorage.getItem("mnv-course-claude-fpa")) || []; } catch (e) {}
+  var read = function (k, none) { try { return JSON.parse(localStorage.getItem(k)) || none; } catch (e) { return none; } };
+  var KEY = "mnv-learn", store = read(KEY, {});
   var list = document.querySelector(".csteps"), id = list && list.getAttribute("data-course");
   var show = function () {
     if (list) {
@@ -17,13 +16,11 @@
       if (mine.length) say.textContent = mine.length === items.length ? "Course finished. Well done." : mine.length + " of " + items.length + " steps done.";
       else say.textContent = "Mark each step when you finish it. Your browser remembers.";
     }
-    all(".ccard[data-course]").forEach(function (c) {
-      var n = (store[c.getAttribute("data-course")] || []).length, s = c.querySelector("[data-say]"), m = /(\d+) steps/.exec(s.textContent);
-      if (n && m) { s.textContent = n >= +m[1] ? "Finished" : n + " of " + m[1] + " steps done"; c.querySelector("b").textContent = n >= +m[1] ? "Look again" : "Continue"; }
-    });
-    all("[data-done-course]").forEach(function (li) {
-      var k = li.getAttribute("data-done-course"), of = +li.getAttribute("data-of"), n = k === "claude" ? claude.length : (store[k] || []).length;
-      li.classList.toggle("done", n >= of); li.querySelector("i").textContent = n >= of ? "Finished" : n ? n + " of " + of : "";
+    all("[data-of]").forEach(function (c) {
+      var rec = c.getAttribute("data-rec"), of = +c.getAttribute("data-of"), n = (rec ? read(rec, []) : store[c.getAttribute("data-course")] || []).length, s = c.querySelector("[data-say]");
+      c.classList.toggle("done", n >= of);
+      if (!s) { c.querySelector("i").textContent = n >= of ? "Finished" : n ? n + " of " + of : ""; return; }
+      if (n) { s.textContent = n >= of ? "Finished" : n + " of " + of + (rec ? " lessons" : " steps") + " done"; c.querySelector("b").textContent = n >= of ? "Look again" : "Continue"; }
     });
   };
   var set = function (n, on) {
@@ -36,14 +33,38 @@
   });
   // three right answers finish the last step
   if (list) all(".quiz").forEach(function (q) { q.addEventListener("submit", function () { setTimeout(function () { if (all(".quiz").every(function (x) { return x.classList.contains("done"); })) set(String(all("li", list).length), true); }, 0); }); });
-  var picks = all("[data-pick]");
-  picks.forEach(function (b) {
-    b.addEventListener("click", function () {
-      var v = b.getAttribute("data-pick"), n = 0;
-      picks.forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
-      all("#practice .ccard").forEach(function (c) { var on = !v || c.getAttribute("data-cat") === v; c.hidden = !on; if (on) n++; });
-      document.getElementById("pick-say").textContent = "Showing " + n + (n === 1 ? " course" : " courses");
-    });
-  });
+  // Courses page: topic, level, type and search work together
+  var find = document.getElementById("c-find");
+  if (find) {
+    var topics = all("[data-t]"), level = document.getElementById("c-level"), type = document.getElementById("c-type"), topic = "";
+    var words = function (s) { return s.toLowerCase().split(/[^a-z0-9&]+/).filter(function (w) { return w && ["a", "the", "to", "for", "and", "of", "in", "how", "course", "courses"].indexOf(w) < 0; }).map(function (w) { return w.length > 4 ? w.replace(/(ing|s)$/, "") : w; }); };
+    var filter = function () {
+      var want = words(find.value), n = 0;
+      all(".shelf").forEach(function (box) {
+        var some = 0;
+        all(".ccard", box).forEach(function (c) {
+          var text = c.getAttribute("data-text").toLowerCase();
+          var on = (!topic || box.id === topic) && (!level.value || c.getAttribute("data-level") === level.value) && (!type.value || c.getAttribute("data-type") === type.value) && want.every(function (w) { return (" " + text).search(new RegExp("[^a-z0-9]" + w)) >= 0; });
+          c.hidden = !on; if (on) some++;
+        });
+        box.hidden = !some; n += some;
+      });
+      topics.forEach(function (b) { var on = b.getAttribute("data-t") === topic; b.setAttribute("aria-pressed", String(on)); if (on) b.parentNode.scrollLeft = b.offsetLeft - b.parentNode.offsetLeft - 20; });
+      document.getElementById("c-none").hidden = !!n;
+      all("[data-clear]")[0].hidden = !(topic || find.value || level.value || type.value);
+      document.getElementById("c-say").textContent = n + (n === 1 ? " course" : " courses");
+    };
+    var top = function () { document.getElementById("catalogue").scrollIntoView(); };
+    topics.forEach(function (b) { b.addEventListener("click", function () { topic = b.getAttribute("data-t"); filter(); top(); }); });
+    [level, type].forEach(function (x) { x.addEventListener("change", filter); });
+    find.addEventListener("input", filter);
+    find.form.addEventListener("submit", function (e) { e.preventDefault(); top(); });
+    all("[data-clear]").forEach(function (b) { b.addEventListener("click", function () { topic = find.value = level.value = type.value = ""; filter(); top(); }); });
+    // menu links such as courses.html#planning open that topic
+    var hash = function () { var h = location.hash.slice(1), hit = topics.some(function (b) { return h && b.getAttribute("data-t") === h; }); if (hit) { topic = h; find.value = level.value = type.value = ""; filter(); top(); } };
+    window.addEventListener("hashchange", hash);
+    document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest('a[href^="courses.html#"]'); if (a && a.hash === location.hash) hash(); });
+    hash();
+  }
   show();
 })();

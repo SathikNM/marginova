@@ -16,6 +16,12 @@
     menu.setAttribute("aria-expanded", String(nav.classList.toggle("open")));
   });
   document.addEventListener("click", function (e) { drops.forEach(function (d) { if (!d.contains(e.target)) d.open = false; }); });
+  // a menu link can lead to a place on the page you are on, so put the menu away
+  if (nav) nav.addEventListener("click", function (e) {
+    if (!e.target.closest("a")) return;
+    drops.forEach(function (d) { d.open = false; });
+    if (menu) { nav.classList.remove("open"); menu.setAttribute("aria-expanded", "false"); }
+  });
   document.addEventListener("keydown", function (e) {
     if (e.key !== "Escape") return;
     var drop = drops.filter(function (d) { return d.open; })[0];
