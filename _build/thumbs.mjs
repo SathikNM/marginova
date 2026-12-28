@@ -12,7 +12,7 @@ export const titled = {
   excelai: ['gridbot', 'Excel with AI'], python: ['snake', 'Python for FP&A'], dcf: ['tower', 'DCF & Valuation'],
   'claude-fpa': ['claude', 'Claude for FP&A'],
   // drawn for the next courses: use these ids, or rename the key
-  dash: ['gauges', 'Excel Dashboards'], capex: ['plant', 'NPV, IRR & Payback'], fundraising: ['rocket', 'Startup Fundraising'],
+  dash: ['gauges', 'Excel Dashboards'], capex: ['plant', 'NPV, IRR & Payback'], fundraise: ['rocket', 'Startup Fundraising'],
   mergers: ['puzzle', 'M&A Modelling'], ecommerce: ['cart', 'FP&A for Online Shops'], cfotoolkit: ['toolbox', 'Fractional CFO Toolkit'],
   interview: ['briefcase', 'FP&A Interview Prep'], powerquery: ['funnel', 'Power Query'], sheets: ['twocursors', 'Google Sheets'],
   // starter courses
