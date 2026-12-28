@@ -1,0 +1,134 @@
+## 1
+#
+- இந்த course-ல tents-ஐ விட்டுட்டு வர்றோம். இப்போ Lumora-ங்கிற ஒரு software company-ல இருக்கோம். அது clinics-க்கு booking software விக்குது.
+- Investors, software companies-ஐ வேற மாதிரி பாப்பாங்க. எப்பவும் கேக்கிற numbers ஒரு பத்து இருக்கு. Customer list-ல இருந்து start பண்ணி, ஒவ்வொண்ணையும் build பண்ணப் போறோம்.
+#
+- ARR-னா annual recurring revenue. இன்னைக்கு இருக்கிற customers-ஐ எடுங்க, இன்னைக்கு prices-ல. புதுசா யாரும் வராம, யாரும் போகாம இருந்தா, ஒரு year-ல எவ்வளவு pay பண்ணுவாங்க? MRR அதேதான், ஒரு month-க்கு.
+- அது revenue இல்ல. Revenue, கடைசி 12 months-ஐ பத்தி சொல்லும். அது cash-உம் இல்ல, invoices-உம் இல்ல. Sales team excited-ஆ இருக்கிற எல்லாமே ARR இல்ல.
+#
+- Problem இதுதான். Sales report, 5.98 million-னு சொல்லுது. அதுல என்ன இருக்குன்னு பாக்கலாம்.
+- Live subscriptions. ஆமா, அது ARR. Set-up fees, training fees? அதை ஒரு தடவைதான் pay பண்ணுவாங்க. அதனால இல்ல.
+- மூணு months trials. இருப்போம்னு அவங்க promise பண்ணல. அதனால இல்ல. இந்த customers sign பண்ணிட்டாங்க, ஆனா March-லதான் start பண்றாங்க. அது super news, அதை தனி line-ல காட்டலாம். ஆனா அது இன்னும் ARR இல்ல.
+- அப்போ ARR 5.6 million, 5.98 இல்ல. 380 thousand கம்மி. அதை நீங்களே first சொல்லிட்டா ரொம்ப நல்லது. Investor கண்டுபிடிச்சா, நீங்க சொன்ன எல்லாத்தையும் check பண்ணுவாங்க.
+#
+- அங்க எப்படி வந்தோம்? ஒரு year முன்னாடி 4 million இருந்துச்சு. இதோ எல்லா customers-உம், ஒரு year முன்னாடி எவ்வளவு pay பண்ணாங்க, இப்போ எவ்வளவு pay பண்றாங்கன்னு.
+- முதல்ல, change.
+- அப்புறம் ஒவ்வொரு customer-க்கும் ஒரு word குடுக்கிறேன். முன்னாடி எதுவும் pay பண்ணலைன்னா, new. இப்போ எதுவும் pay பண்ணலைன்னா, lost. அதிகமா pay பண்ணா, grew. கம்மியா pay பண்ணா, shrank.
+- ஒவ்வொரு customer-க்கும் ஒரு word. அவ்வளவுதான் trick. இங்க இருந்து, எல்லாமே வெறும் கூட்டல்தான்.
+#
+- அப்போ Bridge sheet-ல, New-னு mark பண்ண எல்லா customers-ஓட change-ஐயும் add பண்றேன். அது SUMIFS, word-ஐ column A-ல இருந்து எடுக்கும்.
+- கீழ copy பண்ணுங்க. New customers, 1.48 million. Grew, 560 thousand. Shrank, minus 134. Lost, minus 306.
+- 4 million, plus அது எல்லாம் சேர்த்தா, 5.6. Customer list-ஓட அது match ஆகுது. இந்த page-ல இருக்கிற ஒவ்வொரு dollar-க்கும் பின்னாடி, ஒரு customer name இருக்கு.
+#
+- Investors கேக்கிற chart இதுதான். நாம 40 percent வளர்ந்திருக்கோம், பெரும்பாலும் new customers-ல இருந்து வந்துச்சு.
+- ஏற்கனவே இருந்தவங்ககிட்ட இருந்து, 440 thousand இழந்துட்டோம். அது அதிகமா? இங்க இருந்து சொல்ல முடியாது. அதுதான் next lesson.
+#
+- சரி, ஒரு quick recap. ARR-னா live subscriptions, வேற எதுவும் இல்ல.
+- ஒவ்வொரு customer-க்கும் ஒரு word குடுங்க.
+- Total-ஐ மட்டும் இல்ல, bridge-ஐயும் காட்டுங்க.
+- நீங்களே build பண்ணுங்க. அப்புறம், அந்த ARR-ல எவ்வளவு நம்மகிட்டயே இருக்கும்னு கண்டுபிடிக்கலாம்.
+## 2
+#
+- இது lesson two. Software-ல ரொம்ப முக்கியமான number இதுதான்னு நான் நினைக்கிறேன்.
+- முழு sales team-உம், ஒரு year holiday போயிட்டாங்கன்னு நினைச்சுக்கோங்க. New customers யாருமே இல்ல. Company வளருமா, சின்னதாகுமா?
+#
+- Gross retention, கெட்ட news-ஐ மட்டும் பாக்கும். யார் போனாங்க, யார் கம்மியா pay பண்றாங்க. அதனால maximum 100 percent-தான் வரும். Bucket எவ்வளவு full-ஆ இருக்குன்னு அது சொல்லும்.
+- Net retention, வளர்ந்த customers-ஐயும் add பண்ணும். அது 100-க்கு மேல இருந்தா, உங்க பழைய customers மட்டுமே உங்களை பெருசாக்குறாங்க. New customers அதுல எப்பவும் கிடையாது. எல்லாரும் பண்ற mistake அதுதான். அவங்களை இதுல போட்டா, 140 percent வரும், அது தப்பு.
+#
+- சரி, Lumora-க்கு பண்ணலாம். Gross retention-னா, start-ல இருந்தது, plus shrank, plus lost. அது ஏற்கனவே minus-ல இருக்கு. அதை start-ஆல divide பண்ணுங்க. 89 percent.
+- Net retention-க்கு, grew-ஐயும் add பண்றேன். 103. அப்போ sales team-ஏ இல்லாம, இன்னும் 3 percent வளருவோம். மோசம் இல்ல. நிறைய பேர் இங்கயே நிறுத்திடுவாங்க.
+#
+- ஆனா இதை split பண்ணலாம். அதே SUMIFS, இன்னும் ஒரு condition-ஓட. Customer-ஓட size. Large, small.
+- ரெண்டு retention formulas-ஐயும் பக்கத்துல copy பண்ணுங்க.
+- Large customers-ஐ பாருங்க. 95 percent நம்மகிட்டயே இருக்கு, growth-ஓட சேர்த்தா, 113. அது உண்மையிலயே நல்ல business.
+- Small ones? 74, அப்புறம் 78. ஒவ்வொரு year-உம், அந்த பணத்துல கால் பங்கு போகுது. அப்போ 103 உண்மையே இல்ல. அது ஒரு super business-உம், ஒழுகுற ஒரு business-உம் சேர்ந்த average.
+#
+- இந்த மாதிரி ஒண்ணை கண்டுபிடிச்சா, number-லயே நிக்காதீங்க. யாருக்காவது phone பண்ணுங்க. போறதுக்கு முன்னாடியே use பண்றதை நிறுத்திட்டாங்களா? Clinic-ஐ மூடிட்டாங்களா, இல்ல வேற company-க்கு போயிட்டாங்களா?
+- பெரிய discount-ல வந்தாங்களா? அவங்ககிட்ட கடைசியா யார் பேசினது? சில நேரம் பதில், யாருமே இல்ல. நாலு customers போயிருக்காங்க. Lunch-க்கு முன்னாடி நாலு பேரை பத்தியும் கண்டுபிடிக்கலாம்.
+#
+- ஒரு recap. Bucket எவ்வளவு full-ஆ இருக்குன்னு, gross retention காட்டும்.
+- Net retention, growth-ஐ add பண்ணும், ஆனா new customers-ஐ எப்பவும் இல்ல.
+- எப்பவும் split பண்ணுங்க, ஏன்னா average ஒரு leak-ஐ மறைச்சிடும்.
+- Try பண்ணுங்க. Next, அந்த customers-ஐ பிடிக்க எவ்வளவு cost ஆகுது, அவங்க அதை திரும்ப குடுக்கிறாங்களா?
+## 3
+#
+- இது lesson three. Unit economics. கேக்க பெருசா இருக்கும், ஆனா அது ஒரு simple question.
+- ஒரு customer-ஐ பிடிக்க பணம் செலவு பண்றோம். அது திரும்ப வருதா? அதுக்கு எவ்வளவு நாள் wait பண்ணணும்?
+#
+- CAC-னா customer acquisition cost. Sales, marketing எல்லாத்தையும், new customers-ஆல divide பண்ணது. எல்லாத்தையும். Salaries, bonuses, tools, trade shows. Ads மட்டும் இல்ல.
+- Payback-னா, அதை திரும்ப சம்பாதிக்க எவ்வளவு நாள் ஆகும்னு. அதுக்கு full price இல்ல, gross margin-ஐ use பண்ணணும். ஏன்னா software-ஐ run பண்ணவும் cost ஆகும்.
+- அப்புறம் LTV, lifetime value. ஒரு customer போறதுக்கு முன்னாடி எவ்வளவு குடுக்கிறாங்க. எவ்வளவு நாள் இருப்பாங்க? ஒவ்வொரு year-உம் இழக்கிற share-ஆல, ஒண்ணை divide பண்ணுங்க. பத்துல ஒண்ணை இழந்தா, பத்து years இருப்பாங்க. Paper-ல மட்டும்.
+#
+- சரி, பண்ணலாம். 14 customers-க்கு 2.2 million dollars. அப்போ ஒருத்தரை பிடிக்க 159 thousand.
+- Year-க்கு 106 thousand pay பண்றாங்க, அதுல 78 percent நம்மகிட்ட இருக்கும். அதனால திரும்ப சம்பாதிக்க 23 months ஆகுது.
+- ஒவ்வொரு year-உம் ARR-ல 11 percent இழக்கிறோம். அப்போ paper-ல, ஒரு customer ஒன்பது years இருப்பாங்க. 750 thousand கொண்டு வருவாங்க.
+- அதை அவங்க cost-ஆல divide பண்ணுங்க. 4.7. 3-க்கு மேல எதுவும் good-னு சொல்லுவாங்க. அதனால இது slide-ல போகும், எல்லாரும் கை தட்டுவாங்க.
+#
+- ஒரே ஒரு problem. Lumora ஆரம்பிச்சு நாலு years-தான் ஆகுது. அப்போ ஒன்பது years இருந்த அந்த customers யாரு?
+- அதனால ஒரு limit வைக்கிறோம். Maximum அஞ்சு years. அது ஒரு choice-தான், ஆனா honest-ஆன choice.
+- அந்த limit-ஐ, number-க்கு பக்கத்துலயே எழுதுங்க. அப்போ யாரும் கேக்க வேண்டியதே இல்ல.
+#
+- அப்போ அஞ்சு, ஒன்பது, இதுல எது சின்னதோ அது. இப்போ 4.7 இல்ல, 2.6. அதே company, அதே customers.
+- இப்போ split. Large-க்கும் small-க்கும், எல்லாத்தையும் பக்கத்துல copy பண்றேன்.
+- Large customers. ஒருத்தரை பிடிக்க 240 thousand, 19 months-ல திரும்ப வருது. நம்ம limit வச்சும், 3.2. Good.
+- Small customers. திரும்ப சம்பாதிக்க 41 months. 46 months-ல அவங்க போயிடுறாங்க. அப்போ நம்ம பணத்தை திரும்ப எடுக்க, மூணரை years வேலை செய்யுறோம், அப்புறம் அவங்க இல்ல. 1.1. அது year-க்கு 780 thousand dollars, கிட்டத்தட்ட எதுக்குமே இல்லாம.
+#
+- பெரும்பாலான companies இதுல பொய் சொல்றது இல்ல. சின்ன சின்ன choices பண்ணுவாங்க, எல்லாமே ஒரே பக்கம் போகும். CAC-ல ads மட்டும். Margin இல்ல, full price.
+- Years-க்கு limit இல்ல. எல்லாருக்கும் ஒரே number. Meeting-க்கு முன்னாடி அதை fix பண்றது நீங்களா இருந்தா, உங்க CEO-ஐ ஒரு மோசமான நேரத்துல இருந்து காப்பாத்திட்டீங்க.
+#
+- முடிக்கலாம். எல்லா cost-ஐயும் CAC-ல போடுங்க.
+- LTV-ஐ விட payback-ஐ மாத்தி காட்டுறது கஷ்டம், அதனால அதை first பாருங்க.
+- Lifetime-க்கு ஒரு limit வைங்க.
+- இப்போ நீங்க try பண்ணுங்க. Next lesson-ல, இந்த numbers எதுலயும் இன்னும் தெரியாத ஒரு problem-ஐ கண்டுபிடிக்கலாம்.
+## 4
+#
+- இது lesson four. Retention, ஒரு year முன்னாடி இருந்தவங்களை பாக்கும். அதனால last spring-ல சேர்ந்தவங்களை அதால பாக்க முடியாது.
+- பொதுவா problem அங்கதான் ஆரம்பிக்கும். அதனால நமக்கு cohorts வேணும்.
+#
+- Cohort-னா, ஒண்ணா start பண்ண ஒரு group. School-ல ஒரு class மாதிரி.
+- அந்த class-ஐ follow பண்ணி, ஒவ்வொரு quarter-க்கும் அப்புறம் கேப்பீங்க, அவங்க ARR-ல இன்னும் எவ்வளவு இருக்கு?
+- அப்புறம் compare பண்ணுவீங்க. இந்த year class, last year class-ஐ விட better-ஆ இருக்கா, அதே age-ல? அதே date-ல இல்ல. அதே age-ல.
+#
+- இதோ எட்டு cohorts. முதல் row, twenty twenty six start-ல சேர்ந்தவங்க, 260 thousand ARR-ஓட. Right side போனா, ஒவ்வொரு quarter-க்கு அப்புறமும் எவ்வளவு மீதி இருந்துச்சுன்னு தெரியும்.
+- 260-ஐயும் 380-ஐயும் compare பண்ண முடியாது. அதனால அதை share-ஆ மாத்துறோம். ஒவ்வொரு number-ஐயும், அந்த row-ல first இருக்கிறதால divide பண்ணுங்க. Dollar sign, column B-ஐ lock பண்ணும்.
+- இப்போ colours வேலை செய்யும். Last year classes எல்லாம் green. மூணு quarters-க்கு அப்புறம் 97 percent. இந்த year? 96, 90, 84. ரொம்ப fast-ஆ yellow ஆகி, அப்புறம் red ஆகுது.
+#
+- இதை இன்னும் simple-ஆ பண்ணலாம். Twenty twenty six-ல சேர்ந்த எல்லாருக்கும் ஒரு line, twenty twenty seven-க்கு ஒரு line. மீதி இருக்கிறதை add பண்ணி, அதே groups start பண்ணதால divide பண்றேன்.
+- அப்புறம் ஒரு chart. ரெண்டு lines. மூணு quarters-க்கு அப்புறம், last year customers 97 percent-ல இருந்தாங்க. இந்த year 84.
+- இதையும் பாருங்க. இந்த year customers, 1.61 million-ல start பண்ணாங்க, 1.48 மீதி இருக்கு. அப்போ 134 thousand, ஒரே year-க்குள்ள வந்துட்டு போயிடுச்சு. அது bridge-லயும் இல்ல, retention-லயும் இல்ல. List, December-ஐ மட்டும்தான் பாக்குது, December-க்குள்ள அவங்க போயிட்டாங்க.
+#
+- Cohort chart உங்களுக்கு ஒரு date குடுக்கும். அது உண்மையிலயே useful. Twenty twenty seven January பக்கத்துல ஏதோ மாறியிருக்கு, முதல் quarter-ல இருந்தே அது வலிக்குது.
+- அதனால போய் கேளுங்க. ஏதாவது discount start பண்ணோமா? Sales team வேற மாதிரி customers-ஐ தேடினாங்களா? அவங்களுக்கு start பண்ண help பண்ற விதத்தை மாத்தினோமா? பதில் spreadsheet-ல தெரியாது. ஆனா என்ன கேக்கணும், அது எப்போ நடந்துச்சுன்னு, இப்போ சரியா தெரியும்.
+#
+- சரி, ஒரு recap. Customers-ஐ அதே age-ல compare பண்ணுங்க.
+- ஒவ்வொரு column-ஐயும் கீழ பாருங்க. ஒவ்வொரு class-உம், முன்னாடி இருந்ததை விட better-ஆ?
+- Cohorts உங்களுக்கு முன்னாடியே warning குடுக்கும். Retention-உம் அதையேதான் சொல்லும், ஆனா ஒரு year late-ஆ.
+- Chart-ஐ build பண்ணுங்க. அப்புறம் எல்லாத்தையும் ஒரே page-ல போடலாம்.
+## 5
+#
+- இது last lesson. Customers-ஐ பாத்தோம். இப்போ முழு company-ஐயும் பாக்கலாம்.
+- ரெண்டு numbers, அப்புறம் ஒரு investor-க்கு அனுப்பக் கூடிய ஒரே ஒரு page.
+#
+- Rule of 40, ரெண்டு விஷயத்தை add பண்ணும். எவ்வளவு fast-ஆ வளர்றீங்க, ஒவ்வொரு revenue dollar-லயும் எவ்வளவு cash வருது. சேர்த்து 40 இல்ல அதுக்கு மேல வந்தா, good. போதுமான அளவு fast-ஆ வளர்ந்தா, loss-ல இருக்கலாம்.
+- Burn multiple என்ன கேக்கும்னா, ஒரு புது ARR dollar-க்கு, எவ்வளவு cash burn பண்ணீங்க? 1 பக்கத்துல இருந்தா good-னும், 2-க்கு மேல போனா கவலைப்படணும்னும் பொதுவா சொல்லுவாங்க. ஒரு புது company-க்கு, நான் first இதைத்தான் பாப்பேன்.
+#
+- Page-ஐ fill பண்ணலாம். ARR, lesson one-ல வந்த 5,600. Last year-ஐ விட 40 percent அதிகம்.
+- Burn பண்ண cash 1.6 million, add பண்ண ARR-உம் 1.6 million. அப்போ burn multiple சரியா 1. ஒரு dollar வெளிய, ஒரு dollar உள்ள. Last year 1.3, அதனால இது better.
+- Rule of 40. Growth 40, ஆனா revenue-ல மூணுல ஒரு பங்கை burn பண்ணிட்டோம். அதனால வெறும் 6-தான். கேக்க மோசமா இருக்கு. ஆனா last year அது minus 3. இவ்வளவு புது company-க்கு, எந்த பக்கம் போகுதுங்கிறதுதான் முக்கியம்.
+- அப்புறம் runway. Bank-ல 3.2 million, year-க்கு 1.6 burn பண்றோம். அப்போ 24 months.
+#
+- முடிஞ்ச page இதுதான். இப்போ இதை ஒரு investor மாதிரி படிங்க. Growth good, burn better. ஆனா net retention, 108-ல இருந்து 103-க்கு போயிடுச்சு. Gross, 92-ல இருந்து 89.
+- Payback, 19 months-ல இருந்து 23 ஆயிடுச்சு. அப்போ customers-ஐ பிடிக்கிறதும் கஷ்டமாகுது, வச்சுக்கிறதும் கஷ்டமாகுது. இந்த page சொல்ற கதை அதுதான். அது எங்க இருந்து வருதுன்னு நமக்கு தெரியும். Small clinics.
+- ஆனா எனக்கு ரொம்ப பிடிச்ச part, right side-ல இருக்கு. ஒவ்வொரு number-க்கும், அதை எப்படி count பண்றோம்னு ஒரு sentence இருக்கு. Investors, net retention-ஓட நூறு versions-ஐ பாத்திருக்காங்க. உங்க rule-ஐ காட்டிட்டா, trick எங்கன்னு தேடுறதை நிறுத்திடுவாங்க.
+#
+- அப்புறம் அவங்க உங்களுக்கு phone பண்ணுவாங்க. இந்த ARR-ல, இன்னும் live ஆகாதது இருக்கா? இல்ல. 80 thousand sign ஆயிருக்கு, அது தனி line-ல இருக்கு.
+- Retention ஏன் குறைஞ்சுது? Small clinics. அங்க 74 percent-தான் நிக்குது, large-ல 95. இன்னும் மோசமாகுதா? ஆமா, இந்த year சேர்ந்த customers-ல. Chart இதோ.
+- அப்புறம், இதுக்கு நீங்க என்ன செய்யப் போறீங்க? அந்த பதில், உங்களோடது.
+#
+- உங்க final project இதுதான். Small clinics-க்கு போற marketing பணத்துல பாதி, 390 thousand-ஐ எடுத்து, large-க்கு மாத்துங்க. எத்தனை customers கிடைப்பாங்க, எத்தனை பேர் கிடைக்க மாட்டாங்க? முதல்ல அதே CAC-ல, அப்புறம் 25 percent அதிகமான CAC-ல. ஏன்னா அடுத்த customer-ஐ பிடிக்கிறது எப்பவும் இன்னும் கஷ்டம்.
+- அப்புறம் investors-க்கு மூணு sentences எழுதுங்க. என்ன பாத்தோம், என்ன மாத்தினோம், என்ன எதிர்பாக்கிறோம். அதை cohort chart-ஓட ஒரு software company-கிட்ட காட்டினா, ரொம்ப நல்ல conversation நடக்கும்.
+#
+- SaaS Metrics and Unit Economics அவ்வளவுதான். Customer list-ல இருந்து ARR build பண்ண உங்களுக்கு தெரியும்.
+- Retention number-ல வர்றதுக்கு முன்னாடியே, leak-ஐ கண்டுபிடிக்க தெரியும்.
+- எல்லாத்தையும் ஒரே page-ல போடத் தெரியும்.
+- பாத்ததுக்கு thank you. Next, இந்த மாதிரி numbers-ஐ boardroom-க்கு கொண்டு போகலாம்.
