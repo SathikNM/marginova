@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.132
+Lesson three. Here’s an easy question.
+
+00:00:03.132 --> 00:00:06.574
+How many active members does the Harbour gym have?
+
+00:00:06.854 --> 00:00:13.827
+Sales says 400. Finance says 373. And the gym manager says 251.
+
+00:00:13.827 --> 00:00:16.332
+And they’re all right.
+
+00:00:17.039 --> 00:00:20.051
+This is the list. One row for each contract.
+
+00:00:20.051 --> 00:00:25.272
+When they joined, their last payment, if they’ve frozen their membership, and
+
+00:00:25.272 --> 00:00:26.476
+their last visit.
+
+00:00:26.795 --> 00:00:29.419
+So let’s count like the sales team.
+
+00:00:29.419 --> 00:00:35.105
+Everybody with a contract. 400. For sales that makes sense, because they sell
+
+00:00:35.105 --> 00:00:35.907
+contracts.
+
+00:00:36.737 --> 00:00:41.726
+Now finance. They only count people who paid in September.
+
+00:00:41.726 --> 00:00:48.323
+So COUNTIFS, and the payment date has to be the first of September, or later.
+
+00:00:48.323 --> 00:00:48.746
+373.
+
+00:00:49.061 --> 00:00:52.424
+And the gym manager wants to see real people.
+
+00:00:52.424 --> 00:00:58.056
+So they have to pay, they can’t be frozen, and they have to come in at least
+
+00:00:58.056 --> 00:01:02.809
+once that month. It’s the same formula with two more conditions.
+
+00:01:02.809 --> 00:01:03.175
+251.
+
+00:01:03.438 --> 00:01:08.187
+So look at the difference. 122 people pay, and they don’t come.
+
+00:01:08.187 --> 00:01:12.343
+And from lesson two, we know what happens to them next.
+
+00:01:13.234 --> 00:01:16.801
+So who’s right? It depends on what you want to decide.
+
+00:01:16.801 --> 00:01:19.914
+The contract number is good for counting sales.
+
+00:01:19.914 --> 00:01:22.702
+But it includes people who stopped paying.
+
+00:01:22.998 --> 00:01:27.888
+Finance’s number is good for cash. But it hides the people who are about to
+
+00:01:27.888 --> 00:01:28.339
+leave.
+
+00:01:28.766 --> 00:01:31.856
+And paid and came, that’s the best one for us.
+
+00:01:31.856 --> 00:01:35.670
+It tells us if members are happy. So that’s what “active”
+
+00:01:35.670 --> 00:01:39.089
+means from now on. For everybody. In every meeting.
+
+00:01:39.903 --> 00:01:42.595
+And write it down. This is a KPI card.
+
+00:01:42.595 --> 00:01:45.564
+What do we count? Where does it come from?
+
+00:01:45.564 --> 00:01:50.190
+One sentence each. If you need a whole page, it’s too complicated.
+
+00:01:50.450 --> 00:01:53.397
+Who owns it? One person, not a department.
+
+00:01:53.397 --> 00:01:55.248
+And when do we look at it?
+
+00:01:55.552 --> 00:01:59.474
+And the last line is the one that most companies leave out.
+
+00:01:59.474 --> 00:02:04.573
+What do we do if it’s red? If you can’t answer that, then you don’t need this
+
+00:02:04.573 --> 00:02:04.900
+KPI.
+
+00:02:05.659 --> 00:02:11.090
+Okay, quick recap. If one word gives you three numbers, fix the word first.
+
+00:02:11.486 --> 00:02:16.184
+Choose the definition that helps you decide, and use it everywhere.
+
+00:02:16.539 --> 00:02:19.861
+And write the card. What, where, who, when, and what if.
+
+00:02:20.190 --> 00:02:25.669
+Now you try. After this, we decide when a number is good, and when it’s bad.
