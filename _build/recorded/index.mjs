@@ -23,4 +23,5 @@ import * as python from './python.mjs';
 import * as dcf from './dcf.mjs';
 import * as capex from './capex.mjs';
 import * as dash from './dash.mjs';
-export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash].map(m => ({ ...m.course, lessons: m.lessons }));
+import * as fundraise from './fundraise.mjs';
+export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash, fundraise].map(m => ({ ...m.course, lessons: m.lessons }));
