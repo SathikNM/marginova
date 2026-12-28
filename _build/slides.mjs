@@ -5,7 +5,7 @@
 //   data-off="3"  disappears when group 3 starts
 import { readFileSync } from 'node:fs';
 const at = b => b == null || b === 0 ? '' : ` data-b="${b}"`;
-const num = v => /^[+\-−(]?[$]?[\d.,]+[)%x]?( ?(months|pts|points|m))?$/.test(String(v).replace(/<[^>]+>/g, '').trim()) || /^[+\-−]\$?[\d,]+/.test(String(v).replace(/<[^>]+>/g, ''));
+const num = v => /^[+\-−(]?[$]?[\d.,]+(–[\d.,]+)?[)%x]?( ?(months|pts|points|m))?$/.test(String(v).replace(/<[^>]+>/g, '').trim()) || /^[+\-−]\$?[\d,]+/.test(String(v).replace(/<[^>]+>/g, ''));
 export const S = (html, beats, cls = '') => ({ html, beats, cls });
 export const title = (n, t, sub, beats) => S(`<div class="cover"><div><p class="kick">Lesson ${n}</p><h1>${t}</h1><p class="sub">${sub}</p></div><svg viewBox="30 18 540 522"><path d="M30 108H144V540H30Z" fill="#fff"/><path d="M162 108 291 264V438L162 282Z" fill="#A9C2FA"/><path d="M309 264 438 18V246L309 438Z" fill="#F0AE1B"/><path d="M456 18H570V540H456Z" fill="#fff"/></svg></div>`, beats, 'blue');
 export const page = (h, body, beats, cls = '') => S(`<h2>${h}</h2><div class="body">${body}</div>`, beats, cls);
@@ -71,4 +71,4 @@ export const py = (file, before, acts, beats) => ({ ...S(win(file, 'Screen recor
 export const recap = (h, items, task, beats) => page(h, cols(list(items, 0, { cls: 'tickd' }), card('Your turn', `<p>${task}</p>`, items.length, 'gold'), '1.25fr 1fr'), beats);
 
 // four steps or ideas side by side: [title, text]
-export const four = (items, from = 0) => `<div class="flow4">${items.map(([a, b], i) => `<div${at(from + i)}><b>${a}</b><span>${b}</span></div>`).join('')}</div>`;
+export const four = (items, from = 0) => `<div class="flow4"${items.length < 4 ? ` style="grid-template-columns:repeat(${items.length},1fr)"` : ''}>${items.map(([a, b], i) => `<div${at(from + i)}><b>${a}</b><span>${b}</span></div>`).join('')}</div>`;

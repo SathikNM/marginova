@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesson 3: Compare with the budget | Python for FP&amp;A</title>
+<meta name="description" content="42 lines, and only four that you need to talk about.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/img/symbol-small-sizes.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/app-icon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="logo" href="index.html"><img src="assets/img/logo-slogan.svg" alt="Marginova. Light up your margins. Home" width="251" height="62"></a>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+<nav class="nav" id="nav" aria-label="Main">
+<details class="drop"><summary aria-current="true">Courses</summary><div><a href="courses.html">All courses</a><a href="course-claude-fpa.html">Claude for FP&amp;A</a><a href="courses.html#recorded">FP&amp;A series</a><a href="paths.html">Learning paths</a><a href="projects.html">Practice projects</a><a href="challenge.html">Company challenge</a><a href="training.html">Team training</a></div></details>
+<details class="drop"><summary>Free resources</summary><div><a href="resources.html">All resources</a><a href="insights.html">Articles</a><a href="videos.html">Videos</a><a href="checklists.html">Checklists</a><a href="agents.html">AI agents</a><a href="ai-prompts.html">AI prompts</a><a href="ai-check.html">AI readiness check</a><a href="checkup.html">Profit check-up</a><a href="tools.html">Calculators</a><a href="challenge.html">Company challenge</a><a href="glossary.html">Glossary</a></div></details>
+<details class="drop"><summary>Services</summary><div><a href="services.html">All services</a><a href="part-time-analyst.html">Part-time analyst</a><a href="short-projects.html">Short-term projects</a><a href="how-we-work.html">How we work</a><a href="service-management-reporting.html">Management reporting</a><a href="service-budgeting-forecasting.html">Budgeting and forecasting</a><a href="service-financial-modelling.html">Financial modelling</a><a href="service-cash-flow-planning.html">Cash flow planning</a><a href="service-variance-analysis.html">Variance and KPI analysis</a><a href="service-board-investor-reporting.html">Board and investor reporting</a><a href="service-ai-finance.html">AI agents for finance</a><a href="service-pricing-profitability.html">Pricing and profitability</a><a href="service-strategic-planning.html">Strategy and growth planning</a></div></details>
+<a href="agents.html">AI agents</a>
+<a href="reports.html">Reports</a>
+<a href="about.html">About</a>
+<a class="btn" href="contact.html">Talk to us</a>
+</nav></div></header>
+<main id="main">
+
+<section class="band lessonband"><div class="in"><p class="links" style="margin:0 0 6px"><a href="courses.html">Courses</a><a href="python.html">Python for FP&amp;A</a></p><h1 class="ltitle">Compare with the budget</h1><p class="lead" style="margin:12px 0 26px">42 lines, and only four that you need to talk about.</p>
+<div class="study"><div><video class="lesson" controls preload="none" playsinline width="1920" height="1080" poster="videos/python/python-03.jpg" aria-label="Lesson 3: Compare with the budget" data-lesson="3"><source src="videos/python/python-03.mp4" type="video/mp4"><track kind="captions" src="videos/python/python-03.vtt" srclang="en" label="English"></video><div class="btns" style="margin-top:18px"><button class="btn line" type="button" data-done="3" aria-pressed="false">Mark as done</button><a class="btn" href="python-4.html">Next: lesson 4</a><a class="btn line" href="python-2.html">Previous</a></div></div><nav aria-label="Lessons"><ol class="lessons" data-course="python"><li data-l="1"><a href="python-1.html"><b>1</b><span><strong>Twelve files, one line</strong></span><i>2:07</i></a></li><li data-l="2"><a href="python-2.html"><b>2</b><span><strong>Find what’s missing</strong></span><i>1:50</i></a></li><li data-l="3"><a href="python-3.html" aria-current="page"><b>3</b><span><strong>Compare with the budget</strong></span><i>1:47</i></a></li><li data-l="4"><a href="python-4.html"><b>4</b><span><strong>Draw it, and look ahead</strong></span><i>1:54</i></a></li><li data-l="5"><a href="python-5.html"><b>5</b><span><strong>One click, one Excel file</strong></span><i>2:35</i></a></li></ol></nav></div></div></section>
+<section class="band pale"><div class="in split even top-al"><div><h2>Try it yourself</h2><p class="lead" style="margin:18px 0 22px">Show the four lines with the best difference, not the worst. Which gym is that?</p><ul class="ticks"><li><a href="downloads/python/halden-files.zip" download>Monthly files and budget</a></li><li><a href="downloads/python/halden-report.ipynb" download>Finished notebook</a></li><li><a href="downloads/python/halden-report.xlsx" download>The report</a></li></ul></div><div><form class="paper quiz" data-answer="68261"><h3>Check yourself</h3><p>One question from this lesson.</p><label for="q3" style="margin-top:18px">Station is 140,150 dollars above budget, and all six gyms together are 71,889 above. How far below budget are the other five?<input id="q3" type="text" inputmode="text" autocomplete="off" required></label><button class="btn" type="submit" style="margin-top:14px">Check my answer</button><div class="status" role="status"></div><p class="why" hidden>140,150 − 71,889 = 68,261.</p></form></div></div></section>
+
+<section class="band"><div class="in"><div class="faq"><details><summary>Read the transcript</summary><p>Lesson three. Six gyms with seven lines. That’s 42 numbers against 42 budgets. By hand, that’s an afternoon. Here, it’s four lines.</p><p>First, we read the budget. Then we add up the year, by gym and by line. And now the merge. That’s your VLOOKUP. But it looks for two things at the same time, the gym and the line. And then a new column with the difference. One line, and it works for all the rows. And the total? We’re 71,889 dollars above budget. So everybody’s happy, right?</p><p>Let’s sort it, and look at the worst four. Parkside, memberships. 39 thousand dollars below budget. Then Riverside, energy. 17 thousand more than planned. And two more from Parkside. So we don’t have 42 topics. We have two. And by gym? Station’s 140 thousand above budget, and that hides everything else. Parkside’s 53 thousand below. If you only look at the total, you don’t see a gym in trouble.</p><p>So here’s the message. Station’s doing great, and it hides the rest. Parkside loses members every month. Riverside pays too much for energy. And the other three are on plan. Four sentences, from 504 rows.</p><p>So, a quick recap. Merge is your VLOOKUP. Sort it, and look at the first few. And don’t trust the total. A good gym can hide a bad one. Go and find the four best lines. Then we’ll look at that energy bill.</p></details></div></div></section>
+</main>
+<footer><div class="in">
+<div><img src="assets/img/logo-slogan.svg" alt="Marginova. Light up your margins." width="251" height="62"><p style="max-width:34ch">AI Finance for all: a part-time analyst, short-term projects and free courses.</p></div>
+<nav aria-label="Courses"><h3>Courses</h3><a href="courses.html">All courses</a><a href="course-claude-fpa.html">Claude for FP&amp;A</a><a href="courses.html#recorded">FP&amp;A series</a><a href="paths.html">Learning paths</a><a href="projects.html">Practice projects</a><a href="challenge.html">Company challenge</a><a href="training.html">Team training</a></nav>
+<nav aria-label="Services"><h3>Services</h3><a href="part-time-analyst.html">Part-time analyst</a><a href="short-projects.html">Short-term projects</a><a href="service-management-reporting.html">Management reporting</a><a href="service-budgeting-forecasting.html">Budgeting and forecasting</a><a href="service-financial-modelling.html">Financial modelling</a><a href="service-cash-flow-planning.html">Cash flow planning</a><a href="service-variance-analysis.html">Variance and KPI analysis</a><a href="service-board-investor-reporting.html">Board and investor reporting</a><a href="service-ai-finance.html">AI agents for finance</a><a href="service-pricing-profitability.html">Pricing and profitability</a><a href="service-strategic-planning.html">Strategy and growth planning</a></nav>
+<nav aria-label="Resources"><h3>Resources</h3><a href="insights.html">Articles</a><a href="videos.html">Videos</a><a href="checklists.html">Checklists</a><a href="agents.html">AI agents</a><a href="ai-prompts.html">AI prompts</a><a href="ai-check.html">AI readiness check</a><a href="checkup.html">Profit check-up</a><a href="tools.html">Calculators</a><a href="challenge.html">Company challenge</a><a href="glossary.html">Glossary</a></nav>
+<nav aria-label="Company"><h3>Marginova</h3><a href="agents.html">AI agents</a><a href="reports.html">Reports</a><a href="how-we-work.html">How we work</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
+<div><h3>Contact</h3><a href="contact.html">Send a message</a><a data-c="email" hidden></a><a data-c="phone" hidden></a><a data-c="whatsapp" hidden></a><a data-c="linkedin" hidden></a><span data-c="location" hidden style="display:block;padding:7px 0"></span></div>
+<div class="base"><span>© 2026 Marginova</span><span>Sample figures on this site are illustrative.</span></div>
+</div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/course.js"></script>
+</body>
+</html>
