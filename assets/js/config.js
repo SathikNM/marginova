@@ -7,7 +7,7 @@ window.MARGINOVA = {
   linkedin: "",      // full address, e.g. "https://www.linkedin.com/company/..."
   location: "",      // e.g. "London, United Kingdom"
   formEndpoint: "",  // needed for report downloads: a form service address, e.g. "https://formspree.io/f/abcdwxyz". It receives the emails visitors leave.
-  signName: "",      // printed on course certificates, e.g. "Your Name". Until it is set they say "Issued by Marginova".
-  signTitle: "",     // the job title under that name, e.g. "Founder"
+  signImage: "assets/img/signature.png", // the signature on course certificates, on a clear background. Set to "" to print "Issued by Marginova" instead.
+  signTitle: "CEO of Marginova",         // printed under the signature
   siteUrl: ""        // e.g. "https://www.yourdomain.com". Used by _build/build.mjs for search and sharing tags.
 };

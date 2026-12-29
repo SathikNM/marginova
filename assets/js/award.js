@@ -35,7 +35,7 @@
   var HEAD = 'Outfit,"Segoe UI","Nirmala UI",system-ui,sans-serif', TEXT = 'Figtree,"Segoe UI","Nirmala UI",system-ui,sans-serif';
   var picture = function (src) { return new Promise(function (ok, no) { var i = new Image(); i.onload = function () { ok(i); }; i.onerror = no; i.src = src; }); };
   var ready, load = function () {
-    return ready = ready || Promise.all([picture("assets/img/medal.svg"), picture("assets/img/logo-certificate.svg"), document.fonts.load("600 40px Outfit"), document.fonts.load("700 40px Outfit"), document.fonts.load("500 16px Outfit"), document.fonts.load("400 16px Figtree")]).then(function (r) { return { medal: r[0], logo: r[1] }; }, function (e) { ready = null; throw e; });
+    return ready = ready || Promise.all([picture("assets/img/medal.svg"), picture("assets/img/logo-certificate.svg"), C.signImage ? picture(C.signImage).catch(function () { return null; }) : null, document.fonts.load("600 40px Outfit"), document.fonts.load("700 40px Outfit"), document.fonts.load("500 16px Outfit"), document.fonts.load("400 16px Figtree")]).then(function (r) { return { medal: r[0], logo: r[1], sign: r[2] }; }, function (e) { ready = null; throw e; });
   };
   var wide = function (g, font, t) { g.font = font; return g.measureText(t).width; };
   var wrap = function (g, font, t, w) {
@@ -92,9 +92,10 @@
     var half = c.name.replace(": ", ":\n").split("\n"); if (title.length === 2 && half.length === 2 && half.every(function (r) { return wide(g, tf, r) <= W; })) title = half;
     y += 1; title.forEach(function (r) { y += 36; put("600 31px " + HEAD, BLUE, r, X, y); });
     y += 13; if (c.skills) wrap(g, "400 15.5px " + TEXT, c.skills, W).forEach(function (r) { y += 23; put("400 15.5px " + TEXT, SOFT, r, X, y); });
-    [[X, nice(got.date), "Date completed"], [X + 253, C.signName || "Marginova", C.signName ? (C.signTitle ? C.signTitle + ", Marginova" : "For Marginova") : "Issued by"]].forEach(function (d) {
+    [[X, nice(got.date), "Date completed"], [X + 253, art.sign ? "" : "Marginova", art.sign ? C.signTitle || "For Marginova" : "Issued by"]].forEach(function (d) {
       put("500 16px " + HEAD, INK, d[1], d[0], 654); g.fillStyle = "#9FB0DA"; g.fillRect(d[0], 662, 221, 1); put("400 13.5px " + TEXT, SOFT, d[2], d[0], 685);
     });
+    if (art.sign) { var sw = 158, sh = sw * art.sign.naturalHeight / art.sign.naturalWidth; g.drawImage(art.sign, X + 257, 657 - sh, sw, sh); }
     put("400 13px " + TEXT, SOFT, "Certificate number " + got.no, X, 722);
   };
   var blob = function (canvas, type, q) { return new Promise(function (ok, no) { canvas.toBlob(function (b) { if (b) ok(b); else no(new Error("No picture")); }, type, q); }); };
