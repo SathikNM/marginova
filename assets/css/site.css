@@ -419,3 +419,11 @@ video.lesson{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);bac
 .proj article{overflow:hidden}.proj figure{margin:-26px -26px 22px;aspect-ratio:4/3;overflow:hidden}.proj figure img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 /* moving pictures */
 .film{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}.shot .film{object-position:94% 50%}.still{text-align:center;margin-top:18px;min-height:44px}.on-blue .still .mini{background:#fff}
+/* badges and certificates */
+.award{padding-block:clamp(36px,4.4vw,64px)}.award .in{gap:28px 64px}.award h2{margin-bottom:14px}.award .btn{margin-top:22px}.award canvas{display:block;width:min(300px,72vw);height:auto;aspect-ratio:1;margin-inline:auto}
+.award:not(.won) canvas{opacity:.55}
+.awgrid{display:grid;gap:28px 36px;margin-top:32px;align-items:start}.awgrid>canvas{display:block;width:100%;height:auto;background:#fff;box-shadow:0 14px 40px #2158d91f}
+@media(min-width:1020px){.awgrid{grid-template-columns:380px 1fr}}
+.awgrid .btns{margin-top:20px}.awgrid .btns .btn{flex:1 1 100%}.awbadge{display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:center;margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}.awbadge canvas{width:110px;height:110px}
+@media(max-width:1019px){.awgrid>canvas{order:-1}}
+.award h1+.rows,#award h1+[data-none][hidden]+.rows{margin-top:32px}

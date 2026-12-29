@@ -22,6 +22,7 @@
       if (!s) { c.querySelector("i").textContent = n >= of ? "Finished" : n ? n + " of " + of : ""; return; }
       if (n) { s.textContent = n >= of ? "Finished" : n + " of " + of + (rec ? " lessons" : " steps") + " done"; c.querySelector("b").textContent = n >= of ? "Look again" : "Continue"; }
     });
+    document.dispatchEvent(new Event("mnv-progress")); // award.js opens the badge and certificate
   };
   var set = function (n, on) {
     var a = (store[id] || []).filter(function (x) { return x !== n; }); if (on) a.push(n); store[id] = a;

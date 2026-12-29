@@ -25,6 +25,7 @@ The free agents (`agents.html`, `agent.html`) also run in the browser, on formul
 - `assets/js/chat.js`: works out the chat answers from the result, the visitor's figures and the site's pages
 - `assets/js/chat-know.js`: finance questions and answers for the chat. Copy a line to teach it a new one
 - `_build/resources.mjs`: checklists and glossary terms
+- `_build/certificates.mjs`: the skills line on each course certificate. `assets/js/award.js` draws the badge and certificate in the visitor's browser and works for every course the build knows. Set `signName` and `signTitle` in `assets/js/config.js` to print a signatory. `_build/badge.py` made the medal, `assets/img/medal.svg`
 - `_build/videos.mjs`: the video list. To add your own recording, put the `.mp4` and a `.jpg` cover in `videos/`, or paste a YouTube link into `youtube`. `_build/render-videos.mjs` made the three animated ones
 - `_build/course-claude.mjs`: the Claude for FP&A course: slides, narration, tasks and questions. `_build/course-prompts.mjs` holds its prompts and `_build/answers` the answers Claude gave. `live(...)` replays a prompt and its answer, and `calc(...)` lists what to do in the spreadsheet recording. The files are in `downloads/claude-fpa` (made by `_build/course-files.py`) and are open to everyone, without the email step
 - `downloads/`: the report files. To add one, put it here and add an entry to `reports` in `_build/content.mjs`

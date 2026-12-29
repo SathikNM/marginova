@@ -17,6 +17,7 @@
     var items = all(".lessons li"), open = items.filter(function (li) { return !li.classList.contains("done"); }), say = document.querySelector("[data-progress]"), go = document.querySelector("[data-resume]");
     if (say) say.textContent = done.length ? done.length + " of " + items.length + " lessons done." : "";
     if (go && done.length && open.length) { go.href = open[0].querySelector("a").getAttribute("href"); go.textContent = "Continue with lesson " + open[0].getAttribute("data-l"); }
+    document.dispatchEvent(new Event("mnv-progress")); // award.js opens the badge and certificate
   };
   var set = function (id, on) {
     done = done.filter(function (x) { return x !== id; }); if (on) done.push(id);
