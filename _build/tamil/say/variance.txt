@@ -2,7 +2,7 @@ Welcome to Marginova. இது Variance Analysis course. FP&A-ல எல்ல�
 
 ஒரு நல்ல analysis, என்ன நடந்துச்சுன்னு சொல்லாது. அது எல்லாருக்கும் தெரியும். ஏன் நடந்துச்சுன்னு சொல்லும்.
 
-இப்போ June, twenty twenty seven. இதுதான் Pellwick-ஓட May result, போன course-ல build பண்ண budget-ஓட. EBITDA one thirty six thousand. Plan பண்ணது one fifty four. அப்போ eighteen குறையுது.
+இப்போ June, twenty twenty seven. இதுதான் Pellwick-ஓட May result, போன course-ல build பண்ண budget-ஓட. எபிட்டா one thirty six thousand. Plan பண்ணது one fifty four. அப்போ eighteen குறையுது.
 
 இந்த page-ல sixteen lines இருக்கு, ஒண்ணை தவிர எல்லாமே budget-ல இருந்து மாறியிருக்கு. எல்லாத்தையும் explain பண்ணா, யாரும் படிக்க மாட்டாங்க. அதனால எதை விடணும்னு முடிவு பண்றதுதான் முதல் வேலை.
 
@@ -18,13 +18,13 @@ Totals-ல கவனமா இருங்க. Revenue வெறும் twenty
 
 என்னோட ரெண்டு limits-ஐயும் இங்க தனி cells-ல வைக்கிறேன். five thousand dollars, five percent. CFO வேற limits கேட்டா, ஒரே ஒரு தடவை மாத்தினா போதும்.
 
-அப்புறம் flag. Size முதல் limit-ஐ தாண்டி, share ரெண்டாவது limit-ஐ தாண்டினா, Explain-னு காட்டு. ABS-னா, minus sign-ஐ கண்டுக்காதேன்னு அர்த்தம். நல்ல surprise-ஐயும் explain பண்ணணும்.
+அப்புறம் flag. Size முதல் limit-ஐ தாண்டி, share ரெண்டாவது limit-ஐ தாண்டினா, Explain-னு காட்டு. abs-னா, minus sign-ஐ கண்டுக்காதேன்னு அர்த்தம். நல்ல surprise-ஐயும் explain பண்ணணும்.
 
 எல்லா line-க்கும் copy பண்றேன், totals-க்கு மட்டும் வேண்டாம்.
 
 sixteen-ல seven lines. இதை யாராவது படிப்பாங்க. ஆனா software-ஐ பாருங்க. three thousand அதிகம். நம்ம limit-க்கு கீழ இருக்கு, அதனால flag ஆகல. இதை ஞாபகம் வச்சுக்கோங்க.
 
-அந்த number-ஐ எப்படி choose பண்றது? Profit-ல start பண்ணுங்க. five thousand, ஒரு normal month profit-ல கிட்டத்தட்ட three percent.
+அந்த number-ஐ எப்படி choose பண்றது? Profit-ல start பண்ணுங்க. five thousand, May-க்கு plan பண்ண எபிட்டா-ல கிட்டத்தட்ட three percent.
 
 அப்புறம் last month-ல test பண்ணுங்க. twenty lines வந்தா, limit ரொம்ப கம்மி. five-ல இருந்து eight வரைக்கும் சரி.
 
@@ -138,7 +138,7 @@ Budget, December-ல எழுதினது. May-ல three thousand eight eigh
 
 இப்போ build பண்ணலாம். இது budget, flexed budget இங்க வரும்.
 
-Revenue. உண்மையிலயே வித்த units, budget price-ல. SUMPRODUCT, ஒவ்வொரு pair-ஐயும் multiply பண்ணி, add பண்ணும்.
+Revenue. உண்மையிலயே வித்த units, budget price-ல. sumproduct, ஒவ்வொரு pair-ஐயும் multiply பண்ணி, add பண்ணும்.
 
 Product cost, அதே மாதிரி. Real units, budget cost-ல.
 
@@ -188,7 +188,7 @@ Costs அதிகமானதால, delivery மோசமா இருந்�
 
 கடைசியா ஒரு decision. என்ன, யார், எப்போ.
 
-இப்போ May-ஐ எழுதலாம். EBITDA one fifty four-க்கு பதிலா one thirty six. Gap பாக்க சின்னது, ஆனா எதுவும் மாறலைன்னா, December-ல கிட்டத்தட்ட two eighty thousand ஆகும். ஒரே line-ல, result-உம் தெரியுது, அது முக்கியம்னும் தெரியுது.
+இப்போ May-ஐ எழுதலாம். எபிட்டா one fifty four-க்கு பதிலா one thirty six. Gap பாக்க சின்னது, ஆனா எதுவும் மாறலைன்னா, December-ல கிட்டத்தட்ட two eighty thousand ஆகும். ஒரே line-ல, result-உம் தெரியுது, அது முக்கியம்னும் தெரியுது.
 
 ஏன்? Tents seven percent கம்மியா வித்தோம், ஒவ்வொண்ணுக்கும் eight dollars discount குடுத்தோம். Packs நல்லா போச்சு, ஆனா ஒரு pack, tent-ல பாதிதான் சம்பாதிக்கும். முழு bridge-உம் இதுதான், இதுல ஒரு finance word கூட இல்ல.
 

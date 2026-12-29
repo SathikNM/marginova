@@ -42,7 +42,7 @@ Welcome to Marginova. இது lesson two. ஒரே ஒரு page மட்�
 
 நிறைய பேர் அதை waste பண்ணிடுவாங்க. Past-ல start பண்ணி, problem-ஐ மூணாவது paragraph-ல மறைச்சிடுவாங்க.
 
-முதல்ல, இந்த quarter-ஐ புரிஞ்சுக்கலாம். Revenue three point five million, budget-ஐ விட கொஞ்சம் அதிகம். ஆனா EBITDA thirty one thousand, plan பண்ணது ninety six.
+முதல்ல, இந்த quarter-ஐ புரிஞ்சுக்கலாம். Revenue three point five million, budget-ஐ விட கொஞ்சம் அதிகம். ஆனா எபிட்டா thirty one thousand, plan பண்ணது ninety six.
 
 Costs எல்லாம் இங்க minus-ஓட type ஆகியிருக்கு. அதனால actual minus budget, எப்பவும் profit-ல என்ன effect-னு சொல்லும். Plus நல்லது, minus கெட்டது.
 
@@ -58,7 +58,7 @@ one hundred tents கம்மியா வித்தோம். அது four
 
 Last time நாம எழுதினது இதுதான். Qone revenue three point five million, budget-ஐ விட two point five percent அதிகம், packs-ஆல ஏறுச்சு, tents-ஆல கொஞ்சம் குறைஞ்சுது.
 
-ஒவ்வொரு word-உம் உண்மை. ஆனா ஒரு board member மாதிரி படிங்க. இது நல்லதா? கெட்டதா? நான் ஏதாவது செய்யணுமா? உண்மையிலயே சொல்ல முடியாது. EBITDA மூணுல ரெண்டு பங்கு விழுந்துடுச்சு, அது கடைசிக்கு முந்தின sentence-ல இருக்கு.
+ஒவ்வொரு word-உம் உண்மை. ஆனா ஒரு board member மாதிரி படிங்க. இது நல்லதா? கெட்டதா? நான் ஏதாவது செய்யணுமா? உண்மையிலயே சொல்ல முடியாது. எபிட்டா, budget-ஐ விட மூணுல ரெண்டு பங்கு கம்மி, அது கடைசிக்கு முந்தின sentence-ல இருக்கு.
 
 அதனால மறுபடியும் எழுதலாம். நாலு lines போதும்.
 
@@ -170,7 +170,7 @@ Welcome to Marginova. இது last lesson. Pack ready. இப்போ யா�
 
 கண்டிப்பா வரப் போற question இதுதான். six percent buyers-ஐ இழப்போம்னு சொல்றீங்க. அது அதிகமா இருந்தா? அதுக்கு பதிலை ready-ஆ வச்சுக்கலாம்.
 
-ஒவ்வொரு row-க்கும், வேற வேற share buyers இழந்தா, EBITDA என்னன்னு மறுபடியும் கண்டுபிடிக்கிறேன். அதை கீழ copy பண்றேன்.
+ஒவ்வொரு row-க்கும், வேற வேற share buyers இழந்தா, எபிட்டா என்னன்னு மறுபடியும் கண்டுபிடிக்கிறேன். அதை கீழ copy பண்றேன்.
 
 nine percent-ல, இன்னும் limit-க்கு கொஞ்சம் மேல இருக்கோம். twelve-ல, இல்ல. thirty three கம்மியா இருப்போம்.
 

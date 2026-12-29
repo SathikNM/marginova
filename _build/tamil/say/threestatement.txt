@@ -26,7 +26,7 @@ Gross margin போக மீதி இருக்கிறதுதான் p
 
 Operating costs, revenue-ல ஒரு share. அப்புறம் பக்கத்துல copy பண்றேன். எல்லா year-லயும் ஒரே formula. இது ஒரு முக்கியமான rule. ஒரு row, ஒரு formula.
 
-அப்போ EBITDA, seven thirty nine-ல இருந்து eight hundred eight-க்கு போகுது, அப்புறம் twenty twenty nine-ல கிட்டத்தட்ட one point three million. இந்த assumptions அப்படித்தான் சொல்லுது. ரொம்ப நல்லா இருக்கிற மாதிரி தோணுச்சுன்னா, assumptions-க்கு திரும்ப போங்க, இந்த page-க்கு இல்ல.
+அப்போ எபிட்டா, seven thirty nine-ல இருந்து eight hundred eight-க்கு போகுது, அப்புறம் twenty twenty nine-ல கிட்டத்தட்ட one point three million. இந்த assumptions அப்படித்தான் சொல்லுது. ரொம்ப நல்லா இருக்கிற மாதிரி தோணுச்சுன்னா, assumptions-க்கு திரும்ப போங்க, இந்த page-க்கு இல்ல.
 
 மூணு rules. ஒரு row, ஒரு formula. Twenty twenty eight special-ஆ இருந்தா, அதை assumptions-ல போடுங்க. Row நடுவுல formula-வை மாத்தாதீங்க. அதை யாரும் கண்டுபிடிக்கவே மாட்டாங்க.
 
@@ -104,7 +104,7 @@ Loan ரொம்ப easy. three eighty-ல open பண்ணி, year-க்க
 
 அப்புறம் overdraft. இதுதான் clever-ஆன part. Bank-ல two fifty thousand-க்கு கீழ எப்பவும் போகக் கூடாது. அதனால cash அதுக்கு கீழ போற மாதிரி இருந்தா, model கடன் வாங்கும். போதுமான அளவு இருந்தா, திரும்ப குடுக்கும்.
 
-அப்போ formula என்ன சொல்லுதுன்னா, பழைய overdraft-ஐ எடு, நமக்கு வேண்டிய cash-ஐ add பண்ணு, இருக்கிற cash-ஐ கழி. MAX-ல zero இருக்கிறதால, அது negative-ஆ ஆகாது. ஏன்னா negative overdraft-னா, அது வெறும் cash-தான்.
+அப்போ formula என்ன சொல்லுதுன்னா, பழைய overdraft-ஐ எடு, நமக்கு வேண்டிய cash-ஐ add பண்ணு, இருக்கிற cash-ஐ கழி. max-ல zero இருக்கிறதால, அது negative-ஆ ஆகாது. ஏன்னா negative overdraft-னா, அது வெறும் cash-தான்.
 
 Interest-னா, January first அன்னைக்கு நாம தர வேண்டியது, times rate. ஏன் January-ஐ use பண்றேன்னு next lesson-ல சொல்றேன்.
 
@@ -152,7 +152,7 @@ Cash-ஐ வச்சுதான், எவ்வளவு கடன் வா�
 
 அப்போ எவ்வளவு accuracy-ஐ விட்டுக் குடுக்கிறோம்? Opening balance-ல, interest thirty point four thousand. Average-ல, twenty five point six.
 
-five seventy eight thousand profit-ல, அது five thousand dollars-ஐ விட கம்மி. அதோட உங்க revenue growth-ஏ ஒரு guess-தான். அதனால நான் simple-ஆனதை எடுத்துட்டு, நல்லா தூங்குவேன். ரொம்ப பெரிய debt இருக்கிற company-ஐ model பண்ணா, அது வேற. அப்போ சரியா பண்றது worth.
+அது five thousand dollars-ஐ விட கம்மி. Tax-க்கு முன்னாடி profit five seventy eight thousand. அதோட உங்க revenue growth-ஏ ஒரு guess-தான். அதனால நான் simple-ஆனதை எடுத்துட்டு, நல்லா தூங்குவேன். ரொம்ப பெரிய debt இருக்கிற company-ஐ model பண்ணா, அது வேற. அப்போ சரியா பண்றது worth.
 
 ஒரு quick recap. Circular reference வந்தா, முதல்ல interest-ஐ பாருங்க.
 

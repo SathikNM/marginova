@@ -240,7 +240,7 @@ Enterprise-ஐ ஒரு percent-ல இருந்து மூணுக்க
 
 Date, April-ல இருந்து June-க்கு போகுது. அதே model, அதே company. ஒரே ஒரு guess, இன்னும் ரெண்டு months.
 
-இப்போதைக்கு EBITDA-உம் cash-உம் ஒண்ணுன்னு எடுத்துக்க, Claude-கிட்ட சொன்னோம். பண்ணிட்டு, அது எதை மறைக்குதுன்னு warning-உம் குடுத்துச்சு. EBITDA-ஐ தொடாத seventy four thousand five hundred payments வரப் போகுது.
+இப்போதைக்கு எபிட்டா-உம் cash-உம் ஒண்ணுன்னு எடுத்துக்க, Claude-கிட்ட சொன்னோம். பண்ணிட்டு, அது எதை மறைக்குதுன்னு warning-உம் குடுத்துச்சு. எபிட்டாவை தொடாத seventy four thousand five hundred payments வரப் போகுது.
 
 அதை மட்டும் போட்டா, மூணு scenarios-உம் February-ல minimum-ஐ தொட்டுடும்.
 
@@ -296,7 +296,7 @@ March closing cash-ஐ பாருங்க. முன்னாடி minus six
 
 March-ல cash காலியாகவும் இல்ல. sixty thousand மீதியோட, year-ஐ தாண்டிடும். அது இன்னும் tight-ஆதான் இருக்கு, ஆனா அது முழுக்க வேற meeting.
 
-இப்போ, இந்த part ரொம்ப clever. அந்த check-ஐ repair பண்ண, cash மாறினதை EBITDA-ஓட compare பண்ணலாம்னு தோணும். ஆனா cash-ஏ EBITDA-ல இருந்துதான் calculate ஆகுது. அப்போ ஒரு number-ஐ அதோடயே compare பண்றீங்க. Rent missing-ஆ இருந்தாலும், அது pass ஆயிடும்.
+இப்போ, இந்த part ரொம்ப clever. அந்த check-ஐ repair பண்ண, cash மாறினதை எபிட்டா-ஓட compare பண்ணலாம்னு தோணும். ஆனா cash-ஏ எபிட்டா-ல இருந்துதான் calculate ஆகுது. அப்போ ஒரு number-ஐ அதோடயே compare பண்றீங்க. Rent missing-ஆ இருந்தாலும், அது pass ஆயிடும்.
 
 Claude அதை சொல்லி, அதுக்கு பதிலா, ஒவ்வொரு line-ஐயும் தனியா add பண்ற ஒரு check-ஐ build பண்ணுச்சு. Fail ஆக வேண்டிய நேரத்துல, அது fail ஆகும். ஒரு நல்ல check, அது check பண்ற விஷயத்தை நம்பி இருக்கக் கூடாது.
 

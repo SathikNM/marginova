@@ -102,7 +102,7 @@
 - இல்லன்னா ஒரு switch build பண்ணலாம். உடைஞ்சா, loop-ஐ off பண்ணிடலாம். நிறைய bankers அப்படி பண்ணுவாங்க. Model-ஐ use பண்ற எல்லாருக்கும் அது இருக்குன்னு தெரிஞ்சா, அது சரிதான்.
 #
 - அப்போ எவ்வளவு accuracy-ஐ விட்டுக் குடுக்கிறோம்? Opening balance-ல, interest 30.4 thousand. Average-ல, 25.6.
-- 578 thousand profit-ல, அது 5 thousand dollars-ஐ விட கம்மி. அதோட உங்க revenue growth-ஏ ஒரு guess-தான். அதனால நான் simple-ஆனதை எடுத்துட்டு, நல்லா தூங்குவேன். ரொம்ப பெரிய debt இருக்கிற company-ஐ model பண்ணா, அது வேற. அப்போ சரியா பண்றது worth.
+- அது 5 thousand dollars-ஐ விட கம்மி. Tax-க்கு முன்னாடி profit 578 thousand. அதோட உங்க revenue growth-ஏ ஒரு guess-தான். அதனால நான் simple-ஆனதை எடுத்துட்டு, நல்லா தூங்குவேன். ரொம்ப பெரிய debt இருக்கிற company-ஐ model பண்ணா, அது வேற. அப்போ சரியா பண்றது worth.
 #
 - ஒரு quick recap. Circular reference வந்தா, முதல்ல interest-ஐ பாருங்க.
 - Debt ரொம்ப பெருசா இல்லன்னா, opening balances-ஐ use பண்ணுங்க.

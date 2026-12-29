@@ -80,7 +80,7 @@ nine thousand six hundred-க்கு ஒரு repair. அது உண்ம�
 
 அப்புறம் கண்டுபிடிக்க கஷ்டமான ஒண்ணு. Electricity bill இல்லவே இல்ல. இல்லாத ஒரு entry-ஐ, படிச்சு கண்டுபிடிக்க முடியாது. அது அங்க இருக்கணும்னு உங்களுக்கு தெரிஞ்சிருக்கணும். ஒரு invoice-ல, December date இருக்கு.
 
-நாலுக்கும் நான் ஒத்துக்கிட்டா, EBITDA கிட்டத்தட்ட sixty four thousand, thirty three இல்ல. கடைசி sentence-ஐ பாருங்க. Why revenue is lower is not in the files. அது சொந்தமா ஒரு reason-ஐ உருவாக்கல. ஏன்னா அப்படி பண்ணக் கூடாதுன்னு சொல்லியிருந்தோம்.
+நாலுக்கும் நான் ஒத்துக்கிட்டா, எபிட்டா கிட்டத்தட்ட sixty four thousand, thirty three இல்ல. கடைசி sentence-ஐ பாருங்க. Why revenue is lower is not in the files. அது சொந்தமா ஒரு reason-ஐ உருவாக்கல. ஏன்னா அப்படி பண்ணக் கூடாதுன்னு சொல்லியிருந்தோம்.
 
 முடிக்கலாம். என்ன பண்ணுச்சுன்னு first படிங்க. Count, total.
 
@@ -98,7 +98,7 @@ Agent குடுத்த page இதுதான். Books-ல இருக�
 
 Questions கீழயே இருக்கு, voucher numbers-ஓட. எதுவும் மறைக்கல. Check பண்றதை அது இப்பவே easy ஆக்கிடுது.
 
-என்னோட check இதுதான். Agent-ஓட number left side-ல. பக்கத்துல, ledger-ஐ நானே add பண்றேன், SUMIFS வச்சு. அது என்னோட சொந்த formula. Agent அதை பாக்கவே பாக்காது.
+என்னோட check இதுதான். Agent-ஓட number left side-ல. பக்கத்துல, ledger-ஐ நானே add பண்றேன், சம் இஃப்ஸ் வச்சு. அது என்னோட சொந்த formula. Agent அதை பாக்கவே பாக்காது.
 
 அப்புறம் difference. ஒரு dollar-ஐ விட கம்மியா இருந்தா, OK. ஒன்பது தடவை OK.
 

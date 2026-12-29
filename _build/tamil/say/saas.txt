@@ -22,7 +22,7 @@ Live subscriptions. ஆமா, அது ARR. Set-up fees, training fees? அத
 
 ஒவ்வொரு customer-க்கும் ஒரு word. அவ்வளவுதான் trick. இங்க இருந்து, எல்லாமே வெறும் கூட்டல்தான்.
 
-அப்போ Bridge sheet-ல, New-னு mark பண்ண எல்லா customers-ஓட change-ஐயும் add பண்றேன். அது SUMIFS, word-ஐ column A-ல இருந்து எடுக்கும்.
+அப்போ Bridge sheet-ல, New-னு mark பண்ண எல்லா customers-ஓட change-ஐயும் add பண்றேன். அது சம் இஃப்ஸ், word-ஐ column A-ல இருந்து எடுக்கும்.
 
 கீழ copy பண்ணுங்க. New customers, one point four eight million. Grew, five sixty thousand. Shrank, minus one thirty four. Lost, minus three hundred six.
 
@@ -52,7 +52,7 @@ Net retention, வளர்ந்த customers-ஐயும் add பண்ண�
 
 Net retention-க்கு, grew-ஐயும் add பண்றேன். one hundred three. அப்போ sales team-ஏ இல்லாம, இன்னும் three percent வளருவோம். மோசம் இல்ல. நிறைய பேர் இங்கயே நிறுத்திடுவாங்க.
 
-ஆனா இதை split பண்ணலாம். அதே SUMIFS, இன்னும் ஒரு condition-ஓட. Customer-ஓட size. Large, small.
+ஆனா இதை split பண்ணலாம். அதே சம் இஃப்ஸ், இன்னும் ஒரு condition-ஓட. Customer-ஓட size. Large, small.
 
 ரெண்டு retention formulas-ஐயும் பக்கத்துல copy பண்ணுங்க.
 

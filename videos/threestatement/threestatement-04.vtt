@@ -96,32 +96,32 @@ On the opening balance, interest is 30.4 thousand.
 00:01:51.015 --> 00:01:53.383
 On the average, it’s 25.6.
 
-00:01:53.763 --> 00:01:58.078
-That’s less than five thousand dollars, on a profit of 578.
+00:01:53.763 --> 00:01:58.817
+That’s less than five thousand dollars, on a profit before tax of 578.
 
-00:01:58.078 --> 00:02:00.667
+00:01:58.817 --> 00:02:01.380
 And your revenue growth is a guess.
 
-00:02:00.667 --> 00:02:03.831
+00:02:01.380 --> 00:02:04.513
 So I’d take the simple one, and sleep well.
 
-00:02:03.831 --> 00:02:08.290
+00:02:04.513 --> 00:02:08.927
 If you’re modelling a company with huge debt, it’s different.
 
-00:02:08.290 --> 00:02:10.591
+00:02:08.927 --> 00:02:11.205
 Then it’s worth doing properly.
 
-00:02:11.436 --> 00:02:16.021
+00:02:12.050 --> 00:02:16.635
 Quick recap. If you get a circular reference, look at interest first.
 
-00:02:16.343 --> 00:02:20.288
+00:02:16.957 --> 00:02:20.902
 Use opening balances, unless the debt’s really big.
 
-00:02:20.544 --> 00:02:23.570
+00:02:21.158 --> 00:02:24.184
 And save a copy before you try things.
 
-00:02:23.850 --> 00:02:28.128
+00:02:24.464 --> 00:02:28.742
 Do break it once yourself. It’s much less scary the second time.
 
-00:02:28.128 --> 00:02:33.197
+00:02:28.742 --> 00:02:33.811
 In the last lesson, we find mistakes that don’t give you any warning at all.

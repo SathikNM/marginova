@@ -10,13 +10,13 @@ Yes சொல்றதுக்கு முன்னாடி, நாலு ப
 
 ஒவ்வொரு question-க்கும், ரெண்டு மூணு ratios-தான். அவ்வளவுதான் வேணும். Lesson five-ல, முடிவு பண்ணுவோம்.
 
-முதல்ல statements-ஐ பாருங்க. Revenue, six point two million-ல இருந்து eight million-க்கு போகுது. பாக்க super-ஆ இருக்கு. ஆனா EBITDA குறையுது, eight sixty eight-ல இருந்து eight hundred-க்கு.
+முதல்ல statements-ஐ பாருங்க. Revenue, six point two million-ல இருந்து eight million-க்கு போகுது. பாக்க super-ஆ இருக்கு. ஆனா எபிட்டா குறையுது, eight sixty eight-ல இருந்து eight hundred-க்கு.
 
-அதை ratios-ஆ மாத்தலாம். Gross margin-னா, gross profit over revenue. EBITDA margin-னா, EBITDA over revenue.
+அதை ratios-ஆ மாத்தலாம். Gross margin-னா, gross profit over revenue. எபிட்டா margin-னா, எபிட்டா over revenue.
 
 அப்புறம் ROCE. Return on capital employed. அதாவது operating profit-ஐ, business-ல ரொம்ப நாள் மாட்டியிருக்கிற பணத்தால divide பண்ணது. Total assets, minus current liabilities. Business-ல இருக்கிற ஒவ்வொரு dollar-உம் எவ்வளவு சம்பாதிக்குதுன்னு அது சொல்லும்.
 
-பக்கத்துல copy பண்ணுங்க, கதை தெரியுது. Gross margin, forty, thirty eight, thirty six. EBITDA margin, fourteen, twelve, ten. ROCE, twenty four percent-ல இருந்து seventeen. அதிகமா வேலை செய்யுறோம், கம்மியா சம்பாதிக்கிறோம்.
+பக்கத்துல copy பண்ணுங்க, கதை தெரியுது. Gross margin, forty, thirty eight, thirty six. எபிட்டா margin, fourteen, twelve, ten. ROCE, twenty four percent-ல இருந்து seventeen. அதிகமா வேலை செய்யுறோம், கம்மியா சம்பாதிக்கிறோம்.
 
 ஆனா ஒரு ratio, ஏதோ தப்பா இருக்குன்னு மட்டும்தான் சொல்லும். எங்கன்னு சொல்லாது. அதனால split பண்ணுங்க. Beans, machines, subscriptions.
 
@@ -132,7 +132,7 @@ Interest cover. இன்னைக்கு six, loan-ஓட four. Interest-ஐ 
 
 ஆனா இந்த year நாம திரும்ப குடுக்க வேண்டியதை பாருங்க. இன்னைக்கு five hundred. புது loan-ஓட six twenty.
 
-அப்போ debt service cover. EBITDA minus tax, over interest plus repayments. இன்னைக்கு அது one point one four.
+அப்போ debt service cover. எபிட்டா minus tax, over interest plus repayments. இன்னைக்கு அது one point one four.
 
 Loan-ஓட, zero point eight nine. ஒண்ணுக்கு கீழ. அப்போ இந்த year bank-க்கு தர வேண்டிய ஒவ்வொரு dollar-க்கும், business eighty nine cents-தான் கொண்டு வருது.
 
@@ -172,7 +172,7 @@ Scorecard இதுதான். பத்து ratios-உம், மூணு 
 
 Machines shelf-லயே இருக்கு. அதனால stock days ஏறுது, quick ratio குறையுது.
 
-அதுக்கெல்லாம் pay பண்ண, கடன் வாங்கினோம். அதனால debt ratios-உம் விழுது. பத்து கெட்ட ratios. ஒரே reason.
+அதுக்கெல்லாம் pay பண்ண, கடன் வாங்கினோம். அதனால interest cover-உம், debt service cover-உம் விழுது. பத்து கெட்ட ratios. ஒரே reason.
 
 அவங்களுக்கு கிடைக்கிற page இதுதான். Decision first வரும். Fix first, then invest. இந்த quarter loan எடுக்காதீங்க. September-ல bank-கிட்ட மறுபடியும் கேளுங்க.
 

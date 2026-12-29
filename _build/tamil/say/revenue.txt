@@ -142,7 +142,7 @@ Welcome to Marginova. இது last lesson. உங்க forecast தப்ப�
 
 ஒவ்வொரு வகை bike-க்கும், low, base, high. E-bikes இப்போ பழைய price-லயே இருக்கு, ஏன்னா அந்த cut worth இல்லன்னு நமக்கு தெரியும்.
 
-SUMPRODUCT, ஒரே step-ல பண்ணிடும். Line line-ஆ, units-ஐ growth-ஆல multiply பண்ணி, add பண்ணும். Revenue-க்கு, price-ஆலயும் multiply பண்றோம்.
+sumproduct, ஒரே step-ல பண்ணிடும். Line line-ஆ, units-ஐ growth-ஆல multiply பண்ணி, add பண்ணும். Revenue-க்கு, price-ஆலயும் multiply பண்றோம்.
 
 Margin-க்கு, price minus cost. அப்புறம் பக்கத்துல copy பண்ணுங்க.
 

@@ -50,7 +50,7 @@ Gym-ஐ விட்டு போற ஒருத்தரை நினைச்
 
 அதை வரைஞ்சு பாக்கலாம். Visits குறையுது. கொஞ்சம் கழிச்சு, cancellations ஏறுது. உங்க கண்ணாலயே பாக்கலாம். ஆனா ஒரு number வச்சும் check பண்ணலாம்.
 
-அந்த function பேரு CORREL. ரெண்டு columns எவ்வளவு சேர்ந்து நகருதுன்னு அது சொல்லும். Zero-னா, சேர்ந்து நகரல. One, இல்லன்னா minus one-னா, twins மாதிரி நகருது. இங்க, minus zero point nine three.
+அந்த function பேரு correl. ரெண்டு columns எவ்வளவு சேர்ந்து நகருதுன்னு அது சொல்லும். Zero-னா, சேர்ந்து நகரல. One, இல்லன்னா minus one-னா, twins மாதிரி நகருது. இங்க, minus zero point nine three.
 
 இப்போ interesting-ஆன part. Visits-ஐ, ரெண்டு months கழிச்சு வர்ற cancellations-ஓட compare பண்றேன். அதனால ரெண்டாவது column, ரெண்டு rows கீழ start ஆகுது. Minus zero point nine nine. அது இன்னும் close.
 

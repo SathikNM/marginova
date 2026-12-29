@@ -1,4 +1,4 @@
-Welcome to Marginova. இது Budgeting That Works course. அஞ்சு lessons-ல, ஒரு year-க்கான முழு budget-ஐ build பண்ணி, எல்லாரையும் ஒத்துக்க வைக்கப் போறீங்க.
+Welcome to Marginova. இது பட்ஜெட்டிங் தட் வொர்க்ஸ் course. அஞ்சு lessons-ல, ஒரு இயருக்கான முழு budget-ஐ build பண்ணி, எல்லாரையும் ஒத்துக்க வைக்கப் போறீங்க.
 
 அந்த ரெண்டாவது part-தான், முதல் part-ஐ விட கஷ்டம்.
 
@@ -8,13 +8,13 @@ Bottom up, அதுக்கு நேர் எதிர். ஒவ்வொ�
 
 Zero based-னா, ஒவ்வொரு cost-உம் zero-ல start ஆகும். Last year எவ்வளவு செலவு பண்ணோம்னு கேக்க மாட்டீங்க. இது நமக்கு வேணுமான்னு கேப்பீங்க. வேலை செய்யும், ஆனா slow. அதனால சில lines-க்கு மட்டும் use பண்ணுங்க.
 
-முதல் ரெண்டையும் Pellwick-ல try பண்ணலாம், twenty twenty seven year-க்கு. CEO-க்கு ten percent growth வேணும், revenue-ல eight percent EBITDA-ஆ நிக்கணும்.
+முதல் ரெண்டையும் Pellwick-ல try பண்ணலாம், twenty twenty seven year-க்கு. CEO-க்கு ten percent growth வேணும், revenue-ல eight percent எபிட்டாவா நிக்கணும்.
 
-அப்போ top down revenue, last year plus ten percent. EBITDA அதுல eight percent. one thousand two sixty six வருது. அதாவது கிட்டத்தட்ட one point three million dollars.
+அப்போ top down revenue, last year plus ten percent. எபிட்டா அதுல eight percent. one thousand two sixty six வருது. அதாவது கிட்டத்தட்ட one point three million dollars.
 
 Gross margin அப்படியே இருந்தா, operating costs-க்கு எவ்வளவு மிச்சம்னு தெரியும். கிட்டத்தட்ட five point two million.
 
-இப்போ departments. அவங்க அனுப்பினது இதுதான். Sales team, revenue fifteen million வரும்னு நினைக்குது. மத்த எல்லாருக்கும் அதிகமா பணம் வேணும். எல்லாத்தையும் add பண்ணா, EBITDA four eighteen.
+இப்போ departments. அவங்க அனுப்பினது இதுதான். Sales team, revenue fifteen million வரும்னு நினைக்குது. மத்த எல்லாருக்கும் அதிகமா பணம் வேணும். எல்லாத்தையும் add பண்ணா, எபிட்டா four eighteen.
 
 இப்போ gap-ஐ பாக்கலாம். முக்கியமான ஒவ்வொரு line-லயும், bottom up minus top down.
 
@@ -54,7 +54,7 @@ Revenue sheet-ல, last year ஒவ்வொரு month-உம் எவ்வ�
 
 Year முழுக்க copy பண்ணுங்க. Real months-ல இருந்து start பண்ணதால, season ஏற்கனவே உள்ள இருக்கு. June, January-ஐ விட ரெண்டு மடங்குக்கும் மேல. Year-ஐ twelve-ஆல divide பண்ணியிருந்தா, எல்லா month-உம் தப்பா இருக்கும்.
 
-இப்போ price. Last year price-ஐ எடுத்து, rise-ஐ add பண்றேன். ஆனா அந்த rise start ஆகுற month-ல இருந்து மட்டும்தான். IF அதைத்தான் பண்ணுது.
+இப்போ price. Last year price-ஐ எடுத்து, rise-ஐ add பண்றேன். ஆனா அந்த rise start ஆகுற month-ல இருந்து மட்டும்தான். if அதைத்தான் பண்ணுது.
 
 அப்போ February-ல four ten, March-ல இருந்து four twenty six. Revenue, units times price, thousands-ல.
 
@@ -152,7 +152,7 @@ Rent, month-ஐ பாக்கும். July-ல இருந்து பு�
 
 நாம வாங்குற மூணு பொருட்கள் இதுதான். ஒரு website, அந்த machine, ஒரு van. ஒவ்வொண்ணுக்கும் cost, month, எத்தனை years ஓடும்னு இருக்கு.
 
-Formula ரெண்டு விஷயம் கேக்கும். இதை வாங்கிட்டோமா? இன்னும் அதோட life-க்குள்ள இருக்கா? ரெண்டும் உண்மைன்னா, cost-ஐ எத்தனை months-ஓ அதால divide பண்ணு. EDATE, கடைசி month-ஐ கண்டுபிடிக்கும், அவ்வளவுதான்.
+Formula ரெண்டு விஷயம் கேக்கும். இதை வாங்கிட்டோமா? இன்னும் அதோட life-க்குள்ள இருக்கா? ரெண்டும் உண்மைன்னா, cost-ஐ எத்தனை months-ஓ அதால divide பண்ணு. ஈடேட், கடைசி month-ஐ கண்டுபிடிக்கும், அவ்வளவுதான்.
 
 பக்கத்துலயும் கீழயும் copy பண்ணுங்க. அதோ machine, April-ல மாசம் three thousand-ல start ஆகுது.
 
@@ -170,7 +170,7 @@ Welcome to Marginova. இது last lesson. Model முடிஞ்சுத�
 
 இப்போ, வேற வேற விஷயம் கேக்குற அஞ்சு பேரோட, ஒரு room-ல உக்காரப் போறீங்க.
 
-இதுதான் version one, முழு year-உம் ஒரே page-ல. Type பண்ண number ஒண்ணு கூட இல்ல. Revenue fifteen point seven million, EBITDA nine fifteen thousand.
+இதுதான் version one, முழு year-உம் ஒரே page-ல. Type பண்ண number ஒண்ணு கூட இல்ல. Revenue fifteen point seven million, எபிட்டா nine fifteen thousand.
 
 Months-ஐ பாருங்க. January-ல seventy nine thousand loss, February-ல sixty nine. அது கெட்ட news இல்ல, winter அப்படித்தான். June-ல one eighty nine profit. ஆனா இதை board-கிட்ட இப்பவே budget-ல சொல்லிடுங்க. February-ல சொன்னா, அது ஒரு excuse மாதிரி இருக்கும்.
 
@@ -186,7 +186,7 @@ Model-ஐ live-ஆ மாத்துங்க, ஒவ்வொரு idea-க�
 
 பண்ணிப் பாக்கலாம். எங்க start பண்ணோம்னு எழுதி வைக்கிறேன். Marketing team சொல்றாங்க, four point seven percent போதும், ஏன்னா புது analyst வந்தா அதை நல்லா செலவு பண்ணலாம்.
 
-அது forty seven thousand worth. EBITDA இப்போ nine sixty two. உடனே log-ல எழுதுறேன்.
+அது forty seven thousand worth. எபிட்டா இப்போ nine sixty two. உடனே log-ல எழுதுறேன்.
 
 IT team சொல்றாங்க, புது support person wait பண்ணலாம். அவங்க தேவைப்படுற project, September-லதான் start ஆகுது. அதனால start month-ஐ மாத்துறேன்.
 
@@ -204,7 +204,7 @@ CEO கேட்டது, கிட்டத்தட்ட one point three mil
 
 கடைசியில one million-ல வந்து நிக்கிறோம், ஒவ்வொரு dollar-க்கும் ஒரு driver-உம் ஒரு owner-உம் இருக்கு. CEO-க்கு எல்லாமே கிடைக்கல. ஆனா இது உண்மையிலயே நடக்கக் கூடியது.
 
-அவ்வளவுதான், Budgeting That Works முடிஞ்சுது. Drivers-ல இருந்து ஒரு year-ஐ build பண்ண உங்களுக்கு தெரியும்.
+அவ்வளவுதான், பட்ஜெட்டிங் தட் வொர்க்ஸ் முடிஞ்சுது. Drivers-ல இருந்து ஒரு year-ஐ build பண்ண உங்களுக்கு தெரியும்.
 
 எல்லாரும் room-ல இருக்கும்போதே, அவங்க idea-க்கு எவ்வளவு worth-னு சொல்லலாம்.
 

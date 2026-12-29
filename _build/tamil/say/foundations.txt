@@ -58,7 +58,7 @@ Welcome to Marginova. இது lesson three. Lesson one-லயும் two-ல
 
 இதுதான் Pellwick-ஓட timetable. Month, November thirty-ல முடியுது, ஒவ்வொரு step பக்கத்துலயும் ஒரு working day இருக்கு. அது date இல்ல. Working day.
 
-இதை Excel-ஐ வச்சு dates-ஆ மாத்தலாம். அந்த function பேரு WORKDAY. அதுக்கு month end-ஐயும், எத்தனை working days-னும் குடுக்கறேன். Copy பண்ணும்போது month end மாறாம இருக்க, dollar sign use பண்றோம்.
+இதை Excel-ஐ வச்சு dates-ஆ மாத்தலாம். அந்த function பேரு வொர்க்டே. அதுக்கு month end-ஐயும், எத்தனை working days-னும் குடுக்கறேன். Copy பண்ணும்போது month end மாறாம இருக்க, dollar sign use பண்றோம்.
 
 அப்புறம் கீழ copy பண்றேன், எல்லா step-க்கும் date வந்துடுச்சு. Weekends-ஐ அதுவே விட்டுடும்.
 
@@ -70,7 +70,7 @@ Formula வச்சு build பண்றதுக்கு இதுதான�
 
 அதை மாத்துங்க. December thirty one.
 
-முழு timetable-உம் January-க்கு மாறிடுச்சு. ஒண்ணு மட்டும் கவனிக்கணும். Public holidays அதுக்கு தெரியாது, அதனால New Year day-ஐயும் working day-னு எடுத்துக்கும். WORKDAY-ல மூணாவது input-ஆ, holidays list குடுக்கலாம். உங்க list-ஐ add பண்ணுங்க.
+முழு timetable-உம் January-க்கு மாறிடுச்சு. ஒண்ணு மட்டும் கவனிக்கணும். Public holidays அதுக்கு தெரியாது, அதனால New Year day-ஐயும் working day-னு எடுத்துக்கும். வொர்க்டே-ல மூணாவது input-ஆ, holidays list குடுக்கலாம். உங்க list-ஐ add பண்ணுங்க.
 
 இப்போ முழு year-ஐ பாக்கலாம். ஒவ்வொரு month-உம் explain பண்ணி, update பண்ணுவீங்க. ஒவ்வொரு quarter-உம், பெரிய assumptions இன்னும் சரியான்னு கேப்பீங்க.
 
@@ -140,7 +140,7 @@ Welcome to Marginova. இது last lesson. உங்ககிட்ட margins
 
 வெறும் number, insight ஆகாது. Tent margin thirty percent. சரி, அதனால என்ன?
 
-அதனால so what-னு கேளுங்க. eight twenty thousand sales-ல five points, அது forty one thousand dollars. நாம இழந்த EBITDA-ல பாதிக்கு மேல அதுதான்.
+அதனால so what-னு கேளுங்க. eight twenty thousand sales-ல five points, அது forty one thousand dollars. நாம இழந்த எபிட்டா-ல பாதிக்கு மேல அதுதான்.
 
 திரும்பவும் கேளுங்க. எல்லா month-உம் இப்படியே இருந்தா, year-க்கு கிட்டத்தட்ட அரை million. இப்போ எல்லாரும் கவனிப்பாங்க.
 
@@ -162,7 +162,7 @@ Packs forty குறைஞ்சிடுச்சு, அதோட margin fift
 
 அப்புறம் next என்ன செய்யப் போறோம். ஒரு action, ஒரு person, ஒரு date. Date இல்லன்னா, அது வெறும் ஆசைதான்.
 
-இதோ நான் எழுதினது, Summary sheet-ல. Revenue budget மாதிரியே வந்துச்சு, ஆனா EBITDA one twenty seven-க்கு பதிலா fifty five thousand. நல்ல news-உம் கெட்ட news-உம், ஒரே line-ல.
+இதோ நான் எழுதினது, Summary sheet-ல. Revenue budget மாதிரியே வந்துச்சு, ஆனா எபிட்டா one twenty seven-க்கு பதிலா fifty five thousand. நல்ல news-உம் கெட்ட news-உம், ஒரே line-ல.
 
 ஏன்? Tents-ஐ கம்மி margin-ல அதிகமா வித்தோம், operating costs-ல twenty five thousand அதிகமா செலவு பண்ணோம். அதுல nine, அதிகமான orders-ஆலதான்னு lesson four-ல பாத்தோம்.
 

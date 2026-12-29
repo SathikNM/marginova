@@ -10,7 +10,7 @@ Welcome to Marginova. வாங்க. முதல்ல ஒரு question. �
 
 இது Larkfield. அவங்க snacks தயாரிக்கிறாங்க. Monthly pack பத்தி, எட்டு managers-கிட்ட கேட்டோம். இதோ பதில்கள். fifteen sections, pages, hours, யாராவது use பண்ணாங்களான்னு.
 
-அப்போ எத்தனை pages? forty two. SUMIFS வச்சு, yes-னு இருக்கிறதை மட்டும் add பண்றோம். fourteen. அப்போ மூணுல ஒரு பங்கு.
+அப்போ எத்தனை pages? forty two. சம் இஃப்ஸ் வச்சு, yes-னு இருக்கிறதை மட்டும் add பண்றோம். fourteen. அப்போ மூணுல ஒரு பங்கு.
 
 இப்போ hours. Month-க்கு sixty five. யாரும் use பண்ணாத pages-க்கு, thirty six.
 
@@ -44,11 +44,11 @@ Accounting system-ல இருந்து நீங்க download பண்�
 
 Page இதுதான். Bthree-ல, month-ஓட number இருக்கு. September-க்கு nine. இந்த page-ல இருக்கிற ஒவ்வொரு formula-வும், அந்த cell-ஐதான் பாக்கும்.
 
-ஒரே ஒரு SUMIFS. Month Bthree-ல இருக்கிறதா இருந்து, line-உம் left side-ல இருக்கிற அதே பேரா இருந்தா, actual column-ஐ அது add பண்ணும்.
+ஒரே ஒரு சம் இஃப்ஸ். Month Bthree-ல இருக்கிறதா இருந்து, line-உம் left side-ல இருக்கிற அதே பேரா இருந்தா, actual column-ஐ அது add பண்ணும்.
 
 அதை கீழ copy பண்றோம். Dollar signs அதை சரியான இடத்துல வச்சிருக்கும். அப்புறம் budget-க்கும் அதேதான். ஒரே ஒரு letter-தான் மாறும்.
 
-EBITDA-னா, revenue minus எல்லா costs-உம். three fifty six, plan three forty five. அப்போ eleven thousand better. பழைய pack-ல, கதை அங்கயே முடிஞ்சிடும்.
+எபிட்டா-னா, revenue minus எல்லா costs-உம். three fifty six, plan three forty five. அப்போ eleven thousand better. பழைய pack-ல, கதை அங்கயே முடிஞ்சிடும்.
 
 இப்போ difference. Revenue-க்கு, actual minus budget. ஆனா costs-க்கு, அதை திருப்புறேன். Budget minus actual.
 
@@ -146,7 +146,7 @@ Welcome to Marginova. இது last lesson. Day twenty-ல வர்ற ஒர�
 
 ஏன்னா day twenty-க்குள்ள, எல்லாரும் next month-ஐ பத்தி யோசிக்க ஆரம்பிச்சிடுவாங்க.
 
-ஆனா fast-ஆ தப்பா அனுப்பினா, அது இன்னும் மோசம். அதனால மூணு checks. First one. Page-ல இருக்கிற EBITDA, data-ல இருக்கிறதோட match ஆகுதா? ரெண்டு பக்கமும் வேற வேற வழியில கண்டுபிடிச்சது, அதனால அது ஒரு real test.
+ஆனா fast-ஆ தப்பா அனுப்பினா, அது இன்னும் மோசம். அதனால மூணு checks. First one. Page-ல இருக்கிற எபிட்டா, data-ல இருக்கிறதோட match ஆகுதா? ரெண்டு பக்கமும் வேற வேற வழியில கண்டுபிடிச்சது, அதனால அது ஒரு real test.
 
 ரெண்டாவது, budget-க்கும் அதேதான். ரெண்டுமே OK.
 

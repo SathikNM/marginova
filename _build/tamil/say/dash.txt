@@ -32,9 +32,9 @@ Calc-ல, எல்லா formulas-உம் இருக்கும்.
 
 Dashboard, results-ஐ மட்டும் காட்டும். ஏதாவது தப்பா இருந்தா, எங்க பாக்கணும்னு உங்களுக்கு தெரியும்.
 
-படிக்கிறவங்க என்ன choose பண்ணாங்களோ, அதுல start பண்றோம். Month ஒரு word, Dec மாதிரி. MATCH, அதை ஒரு number-ஆ மாத்தும். twelve.
+படிக்கிறவங்க என்ன choose பண்ணாங்களோ, அதுல start பண்றோம். Month ஒரு word, Dec மாதிரி. match, அதை ஒரு number-ஆ மாத்தும். twelve.
 
-ஒரு சின்ன trick இதோ. All shops-னு choose பண்ணா, ஒரு star-ஐ use பண்றோம். SUMIFS-க்கு, star-னா எதுவா வேணும்னாலும் இருக்கலாம். அப்போ ஒரே formula, ஒரு shop-க்கும், எல்லா shops-க்கும் வேலை செய்யும்.
+ஒரு சின்ன trick இதோ. All shops-னு choose பண்ணா, ஒரு star-ஐ use பண்றோம். சம் இஃப்ஸ்-க்கு, star-னா எதுவா வேணும்னாலும் இருக்கலாம். அப்போ ஒரே formula, ஒரு shop-க்கும், எல்லா shops-க்கும் வேலை செய்யும்.
 
 இப்போ revenue. Month இதுவா, இல்ல இதுக்கு முன்னாடி இருந்து, shop-உம் match ஆனா, அதை add பண்ணு. அப்போ இது இந்த year இதுவரைக்கும். five thousand two forty four thousand dollars.
 
@@ -44,7 +44,7 @@ Dashboard, results-ஐ மட்டும் காட்டும். ஏதா
 
 Gross margin-னா, gross profit-ஐ revenue-ஆல divide பண்ணது. கிட்டத்தட்ட sixty one percent. Staff cost twenty nine.
 
-இன்னும் ஒரு table, shops-க்கு. அதே SUMIFS, ஆனா இந்த column-ல இருக்கிற shop பேரோட. Budget-க்கு அதை right side-க்கு copy பண்ணுங்க, அப்புறம் percent, எல்லாத்தையும் கீழ copy பண்ணுங்க.
+இன்னும் ஒரு table, shops-க்கு. அதே சம் இஃப்ஸ், ஆனா இந்த column-ல இருக்கிற shop பேரோட. Budget-க்கு அதை right side-க்கு copy பண்ணுங்க, அப்புறம் percent, எல்லாத்தையும் கீழ copy பண்ணுங்க.
 
 இதை பாருங்க. Station, budget-ஐ விட six point six percent கீழ. Total, நல்லா இருக்கோம்னு சொல்லுச்சு. Shops வேற ஒண்ணை சொல்லுது. இந்த table இங்க இருக்கிறது அதனாலதான்.
 
@@ -112,7 +112,7 @@ Welcome to Marginova. இது last lesson. Page பாக்க நல்ல�
 
 அதனால Excel-ஐயே அதை எழுத வைக்கலாம்.
 
-இந்த formula நீளமா இருக்கு, ஆனா simple. Words-ஐ quotes-ல போடுங்க, நடுவுல numbers, and sign-ஐ வச்சு ஒட்டுங்க. Below-ஆ above-ஆன்னு, IF choose பண்ணும். ரொம்ப weak-ஆன shop பேரை, INDEX-உம் MATCH-உம் கண்டுபிடிக்கும்.
+இந்த formula நீளமா இருக்கு, ஆனா simple. Words-ஐ quotes-ல போடுங்க, நடுவுல numbers, and sign-ஐ வச்சு ஒட்டுங்க. Below-ஆ above-ஆன்னு, if choose பண்ணும். ரொம்ப weak-ஆன shop பேரை, index-உம் match-உம் கண்டுபிடிக்கும்.
 
 Revenue is zero point two percent below budget. Station is the weakest shop, at minus six point six percent. அதுதான் message. இப்போ month-ஐ June-க்கு மாத்துறேன்.
 

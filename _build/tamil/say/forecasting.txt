@@ -20,7 +20,7 @@ Tent units-க்கான formula இது. Month actual-ஆ இருந்�
 
 பக்கத்துல copy பண்ணுங்க. June தெரியுது. two thousand two ninety two tents. மத்த எல்லா rows-உம் இதே மாதிரிதான்.
 
-அப்போ year-ஐ பத்தி நம்ம புது view இதுதான். EBITDA seven ninety seven thousand. Budget, one million ten thousand-னு சொல்லுச்சு.
+அப்போ year-ஐ பத்தி நம்ம புது view இதுதான். எபிட்டா seven ninety seven thousand. Budget, one million ten thousand-னு சொல்லுச்சு.
 
 ஒரு month close ஆனதும், புது actuals-ஐ type பண்ணி, இந்த date-ஐ ஒரு month முன்னாடி நகர்த்துங்க. April-க்கு திரும்ப போனா என்ன ஆகுதுன்னு பாருங்க. May, forecast-ஆ மாறிடுது.
 
@@ -50,7 +50,7 @@ Welcome to Marginova. இது lesson two. two hundred lines இருக்க
 
 இதோ ஒரு easy test. ஒவ்வொரு driver-க்கும், June-ல இருந்து December வரைக்கும் இன்னும் என்ன வரணும்னு இருக்கு. Thousands-ல.
 
-அப்புறம் ஒவ்வொண்ணுலயும் five percent எடுக்கிறேன். அந்த driver five percent better-ஆ இருந்தா, இல்ல மோசமா இருந்தா, EBITDA-க்கு என்ன ஆகும்?
+அப்புறம் ஒவ்வொண்ணுலயும் five percent எடுக்கிறேன். அந்த driver five percent better-ஆ இருந்தா, இல்ல மோசமா இருந்தா, எபிட்டா-க்கு என்ன ஆகும்?
 
 Tent price-தான் first, ரொம்ப தூரத்துல. ஒரு tent price-ல five percent, two eighty two thousand worth. Year profit-ல மூணுல ஒரு பங்குக்கு மேல.
 
@@ -122,7 +122,7 @@ Price-ஐ ten dollars குறைச்சு, five percent அதிகமா 
 
 தேவையான numbers எல்லாம் மேல இருக்கு. இப்போ இருக்கிற profit, இன்னும் வர வேண்டிய units, price, cost.
 
-அப்புறம் ஒரே ஒரு formula. இன்னைக்கு EBITDA-ல start பண்ணுங்க. Tents-ஓட புது profit-ஐ add பண்ணி, பழையதை கழிங்க. இங்க dollar signs முக்கியம். Price, column A-ல lock ஆகியிருக்கு, units, row eleven-ல lock ஆகியிருக்கு.
+அப்புறம் ஒரே ஒரு formula. இன்னைக்கு எபிட்டா-ல start பண்ணுங்க. Tents-ஓட புது profit-ஐ add பண்ணி, பழையதை கழிங்க. இங்க dollar signs முக்கியம். Price, column A-ல lock ஆகியிருக்கு, units, row eleven-ல lock ஆகியிருக்கு.
 
 பக்கத்துலயும் கீழயும் copy பண்ணுங்க. twenty five பதில்கள், ஒரே ஒரு formula.
 

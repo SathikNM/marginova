@@ -4,11 +4,11 @@ Excel-ல கிட்டத்தட்ட five hundred functions இருக�
 
 ஒவ்வொண்ணையும் ஒரு வேலையா நினைச்சுக்கோங்க. XLOOKUP ஒரு விஷயத்தை தேடும். Code குடுத்தா, name குடுக்கும்.
 
-INDEX-உம் MATCH-உம், பழைய files-ல அதே வேலையை பண்ணும். எல்லா இடத்துலயும் வரும், அதனால அதை படிக்க தெரியணும்.
+index-உம் match-உம், பழைய files-ல அதே வேலையை பண்ணும். எல்லா இடத்துலயும் வரும், அதனால அதை படிக்க தெரியணும்.
 
-SUMIFS, உங்களுக்கு வேணும்கிற rows-ஐ மட்டும் add பண்ணும். தினமும் use பண்ணப் போறது இதுதான்.
+சம் இஃப்ஸ், உங்களுக்கு வேணும்கிற rows-ஐ மட்டும் add பண்ணும். தினமும் use பண்ணப் போறது இதுதான்.
 
-FILTER, அந்த rows-ஐயே ஒரு list-ஆ குடுக்கும்.
+filter, அந்த rows-ஐயே ஒரு list-ஆ குடுக்கும்.
 
 இது Pellwick Outdoor-ஓட accounts list. ஒவ்வொரு code-க்கும் ஒரு name இருக்கு, report-ல ஒரு இடமும் இருக்கு.
 
@@ -18,17 +18,17 @@ Lookups sheet-ல, வெறும் codes மட்டும்தான் �
 
 கடைசி line பாருங்க. அந்த code list-ல இல்ல, formula அதை தெளிவா சொல்லுது. ஒரு error-ஐ விட, தெளிவான message ரொம்ப நல்லது, தப்பான name-ஐ விட அது எவ்வளவோ மேல.
 
-இதுதான் பழைய method. MATCH, code எந்த row-ல இருக்குன்னு கண்டுபிடிக்கும். INDEX, அந்த row-க்கு போய் பதிலை கொண்டு வரும். கடைசியில இருக்கிற zero, exact match-னு அர்த்தம். அதை விட்டுட்டா, சரி மாதிரி தெரியுற தப்பான பதில் வரலாம்.
+இதுதான் பழைய method. match, code எந்த row-ல இருக்குன்னு கண்டுபிடிக்கும். index, அந்த row-க்கு போய் பதிலை கொண்டு வரும். கடைசியில இருக்கிற zero, exact match-னு அர்த்தம். அதை விட்டுட்டா, சரி மாதிரி தெரியுற தப்பான பதில் வரலாம்.
 
 அதே result, எந்த Excel version-லயும் வேலை செய்யும்.
 
-இப்போ SUMIFS. முதல்ல, add பண்ண வேண்டிய column. அப்புறம், எங்க பாக்கணும், எதை match பண்ணணும். இங்க எனக்கு இந்த account வேணும், November month வேணும்.
+இப்போ சம் இஃப்ஸ். முதல்ல, add பண்ண வேண்டிய column. அப்புறம், எங்க பாக்கணும், எதை match பண்ணணும். இங்க எனக்கு இந்த account வேணும், November month வேணும்.
 
 கீழ copy பண்ணுங்க. Tent sales, eight twenty thousand. Payroll, two forty eight thousand cost. இந்த ledger-ல, income plus, costs minus. பின்னாடி நிறைய தொல்லையை இது குறைக்கும்.
 
-இந்த zero-ல கவனமா இருங்க. SUMIFS எப்பவுமே complain பண்ணாது. Code இல்லைன்னா, வெறும் zero-னு சொல்லிடும்.
+இந்த zero-ல கவனமா இருங்க. சம் இஃப்ஸ் எப்பவுமே complain பண்ணாது. Code இல்லைன்னா, வெறும் zero-னு சொல்லிடும்.
 
-கடைசியா FILTER. Cost centre இந்த cell-ல இருக்கிறதா இருக்கணும், month November-ஆ இருக்கணும், அந்த ledger rows எல்லாம் எனக்கு வேணும். Brackets நடுவுல இருக்கிற சின்ன star-க்கு, and-னு அர்த்தம்.
+கடைசியா filter. Cost centre இந்த cell-ல இருக்கிறதா இருக்கணும், month November-ஆ இருக்கணும், அந்த ledger rows எல்லாம் எனக்கு வேணும். Brackets நடுவுல இருக்கிற சின்ன star-க்கு, and-னு அர்த்தம்.
 
 நான் ஒரே ஒரு formula type பண்ணேன், Excel இந்த எல்லா rows-ஐயும் fill பண்ணிடுச்சு. இதுக்கு பேரு dynamic array. கீழ copy பண்ண வேண்டாம். தேவையான இடத்தை அதுவே எடுத்துக்கும்.
 
@@ -40,7 +40,7 @@ Warehouse எவ்வளவு செலவு பண்ணுச்சுன�
 
 மூணாவது, எல்லாரையும் கடுப்பாக்கும். Text-ஆ save ஆன code-உம், number-உம் ஒண்ணு இல்ல. Next lesson-ல அதைத்தான் fix பண்ணப் போறோம்.
 
-ஒரு quick recap. XLOOKUP தேடும், SUMIFS add பண்ணும், FILTER list போடும்.
+ஒரு quick recap. XLOOKUP தேடும், சம் இஃப்ஸ் add பண்ணும், filter list போடும்.
 
 எதுவும் கிடைக்கலைன்னா என்ன நடக்கணும்னு, எப்பவும் சொல்லுங்க.
 
@@ -64,11 +64,11 @@ Welcome to Marginova. இது lesson two. ஒவ்வொரு month-உம�
 
 Signs-க்கு ஒரே ஒரு rule. Credits-ஐ plus-ஆ வச்சுக்கறேன், debits-ஐ minus-ஆ. அப்போ income plus, costs minus, எல்லாத்தையும் add பண்ணா zero வரணும்.
 
-முதல்ல code-ஐ build பண்ணலாம். TRIM, அதிகமான spaces-ஐ எடுத்துடும். LEFT, முதல் நாலு characters-ஐ எடுக்கும். VALUE, அதை real number-ஆ மாத்தும். அது முடியலைன்னா, அது account இல்ல, அதனால empty-ஆ விட்டுடு.
+முதல்ல code-ஐ build பண்ணலாம். ட்ரிம், அதிகமான spaces-ஐ எடுத்துடும். left, முதல் நாலு characters-ஐ எடுக்கும். value, அதை real number-ஆ மாத்தும். அது முடியலைன்னா, அது account இல்ல, அதனால empty-ஆ விட்டுடு.
 
 Name-க்கு, எட்டாவது character-ல start பண்ணி, மீதி எல்லாத்தையும் எடுக்கறேன்.
 
-அப்புறம் amount. Credit minus debit, VALUE text-ஐ numbers-ஆ மாத்தும். ஒரு side empty-ஆ இருந்தா, அது zero.
+அப்புறம் amount. Credit minus debit, value text-ஐ numbers-ஆ மாத்தும். ஒரு side empty-ஆ இருந்தா, அது zero.
 
 மூணையும் கீழ copy பண்ணுங்க. Subtotals-க்கும் empty rows-க்கும் என்ன ஆச்சுன்னு பாருங்க. காணாம போயிடுச்சு, ஏன்னா அதுக்கு code-ஏ கிடையாது.
 
@@ -152,11 +152,11 @@ Welcome to Marginova. இது lesson four. உங்க month end-ஐ மா�
 
 இதுதான் report. Budget ஏற்கனவே இருக்கு. இந்த cell-ல month இருக்கு. மேல left corner பாருங்க. இந்த cell-க்கு ReportMonth-னு ஒரு name குடுத்திருக்கேன். அதனால formula-ல, cell number-க்கு பதிலா ReportMonth-னு எழுதலாம். யாராலயும் படிக்க முடியும்.
 
-இப்போ actuals. Lesson one-ல பாத்த அதே SUMIFS. Account இந்த row-ஓட match ஆகணும், month ReportMonth-ஓட match ஆகணும், அந்த ledger rows-ஐ add பண்ணு. அப்புறம் thousand-ஆல divide பண்ணு.
+இப்போ actuals. Lesson one-ல பாத்த அதே சம் இஃப்ஸ். Account இந்த row-ஓட match ஆகணும், month ReportMonth-ஓட match ஆகணும், அந்த ledger rows-ஐ add பண்ணு. அப்புறம் thousand-ஆல divide பண்ணு.
 
 Sales lines-ல copy பண்றேன், அப்புறம் cost lines-ல. ஒவ்வொரு தடவையும் அதே formula.
 
-Operating costs-லயும் போடுறேன். கீழ பாருங்க. EBITDA fifty five, budget one twenty seven. Accountants குடுத்த அதே பதில்.
+Operating costs-லயும் போடுறேன். கீழ பாருங்க. எபிட்டா fifty five, budget one twenty seven. Accountants குடுத்த அதே பதில்.
 
 இப்போ ஜாலியான part. Boss-க்கு October வேணும். ஒரே ஒரு cell-க்கு போய், October கடைசி நாளை type பண்றேன்.
 
@@ -164,7 +164,7 @@ Operating costs-லயும் போடுறேன். கீழ பாரு
 
 Year to date-உம் மாறுது. அதே formula-தான், ஆனா இந்த month வரைக்கும் இருக்கிற எல்லா months-ஐயும் கேக்குது.
 
-தானா update ஆகுற report, தானா தப்பாகவும் ஆகலாம். அதனால மூணு checks add பண்றோம். முதல்ல, report-ல இருக்கிற EBITDA, அந்த month ledger total-ஓட match ஆகுதா? ஒண்ணுல இருந்து இன்னொண்ணை கழிச்சா, zero வரணும்.
+தானா update ஆகுற report, தானா தப்பாகவும் ஆகலாம். அதனால மூணு checks add பண்றோம். முதல்ல, report-ல இருக்கிற எபிட்டா, அந்த month ledger total-ஓட match ஆகுதா? ஒண்ணுல இருந்து இன்னொண்ணை கழிச்சா, zero வரணும்.
 
 ரெண்டாவது, ledger-ல இருக்கிற எல்லா code-உம் accounts list-ல இருக்கா? கிடைக்காத codes-ஐ இது count பண்ணும். பாக்க கஷ்டமா இருக்கும், ஆனா ஒரே ஒரு தடவை எழுதினா போதும்.
 
@@ -172,7 +172,7 @@ Year to date-உம் மாறுது. அதே formula-தான், ஆ�
 
 இப்போ வேணும்னே இதை break பண்ணலாம். Accounting-ல ஒருத்தர், travel-க்கு ஒரு புது account open பண்ணிட்டு, உங்ககிட்ட சொல்லல. six thousand dollars, ஒரு புது code-ல.
 
-Report-க்கு போங்க. EBITDA இன்னும் fifty five-னு தான் சொல்லுது. பாக்க perfect-ஆ இருக்கு. ஆனா மேல ஒரு red box இருக்கு. அந்த box இல்லன்னா, இதை அனுப்பியிருப்பீங்க.
+Report-க்கு போங்க. எபிட்டா இன்னும் fifty five-னு தான் சொல்லுது. பாக்க perfect-ஆ இருக்கு. ஆனா மேல ஒரு red box இருக்கு. அந்த box இல்லன்னா, இதை அனுப்பியிருப்பீங்க.
 
 என்ன தப்புன்னு checks sheet தெளிவா சொல்லுது. Report-ல six thousand குறையுது, தெரியாத code ஒண்ணு இருக்கு. ரெண்டு minutes-ல fix பண்ணிடலாம்.
 
@@ -210,7 +210,7 @@ Pattern தெரியுதா? January-ல thirty six percent, November-ல t
 
 Report-க்கு போய், ஒரே ஒரு cell-ஐ மாத்துறேன். December thirty one.
 
-அவ்வளவுதான். EBITDA fifty eight, budget one twenty seven. ஒரு paste, ஒரு cell, முழு month report-உம் ready. மேல இருக்கிற check, இன்னும் All OK-னு சொல்லுது.
+அவ்வளவுதான். எபிட்டா fifty eight, budget one twenty seven. ஒரு paste, ஒரு cell, முழு month report-உம் ready. மேல இருக்கிற check, இன்னும் All OK-னு சொல்லுது.
 
 Trend-உம் இதை எடுத்துக்கிச்சு. December tent margin, thirty one percent. கொஞ்சம் better, ஆனா ஒரு month-ஐ வச்சு recovery-னு சொல்ல முடியாது.
 

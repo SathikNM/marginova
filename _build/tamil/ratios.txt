@@ -118,7 +118,7 @@
 #
 - ஆனா owners-க்கு பத்து problems குடுக்காதீங்க. மத்ததுக்கு எல்லாம் காரணமா இருக்கிற ஒண்ணை தேடுங்க. Machines கிட்டத்தட்ட எதுவும் சம்பாதிக்கல. அதனால margin விழுது, ROCE-உம் விழுது.
 - Machines shelf-லயே இருக்கு. அதனால stock days ஏறுது, quick ratio குறையுது.
-- அதுக்கெல்லாம் pay பண்ண, கடன் வாங்கினோம். அதனால debt ratios-உம் விழுது. பத்து கெட்ட ratios. ஒரே reason.
+- அதுக்கெல்லாம் pay பண்ண, கடன் வாங்கினோம். அதனால interest cover-உம், debt service cover-உம் விழுது. பத்து கெட்ட ratios. ஒரே reason.
 #
 - அவங்களுக்கு கிடைக்கிற page இதுதான். Decision first வரும். Fix first, then invest. இந்த quarter loan எடுக்காதீங்க. September-ல bank-கிட்ட மறுபடியும் கேளுங்க.
 - ஏன் இப்போ இல்ல? ஒரே ratio, 0.89, அதோட அர்த்தம் simple-ஆன words-ல. என்ன தப்பா இருக்கு? Machines.

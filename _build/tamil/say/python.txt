@@ -40,7 +40,7 @@ five hundred four rows. Profit கிட்டத்தட்ட twelve thousand
 
 மத்த rows-ஐயும் பாருங்க. Station, year முழுக்க better ஆகுது. Parkside, month-க்கு seventeen thousand-ல இருந்து seven-க்கு இறங்குது. அதுக்கு திரும்ப வருவோம்.
 
-இது எல்லாம் என்ன பண்ணுதுன்னு, உங்களுக்கு ஏற்கனவே தெரியும். அதுக்கு ஒரு புது பேரு மட்டும்தான் கத்துக்கிறீங்க. Pivot table, pivot table-தான். SUMIFS-னா group by, sum. VLOOKUP-க்கு இங்க பேரு merge.
+இது எல்லாம் என்ன பண்ணுதுன்னு, உங்களுக்கு ஏற்கனவே தெரியும். அதுக்கு ஒரு புது பேரு மட்டும்தான் கத்துக்கிறீங்க. Pivot table, pivot table-தான். சம் இஃப்ஸ்-னா group by, sum. VLOOKUP-க்கு இங்க பேரு merge.
 
 Filter-க்கு, condition-ஐ square brackets-ல எழுதுவீங்க. Sort-னா, sort values. இந்த அஞ்சை வச்சு, உங்க வேலையில பெரும்பாலானதை பண்ணலாம்.
 
