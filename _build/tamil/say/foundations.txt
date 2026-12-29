@@ -72,7 +72,7 @@ Formula வச்சு build பண்றதுக்கு இதுதான�
 
 முழு timetable-உம் January-க்கு மாறிடுச்சு. ஒண்ணு மட்டும் கவனிக்கணும். Public holidays அதுக்கு தெரியாது, அதனால New Year day-ஐயும் working day-னு எடுத்துக்கும். வொர்க்டே-ல மூணாவது input-ஆ, holidays list குடுக்கலாம். உங்க list-ஐ add பண்ணுங்க.
 
-இப்போ முழு year-ஐ பாக்கலாம். ஒவ்வொரு month-உம் explain பண்ணி, update பண்ணுவீங்க. ஒவ்வொரு quarter-உம், பெரிய assumptions இன்னும் சரியான்னு கேப்பீங்க.
+இப்போ முழு இயரை பாக்கலாம். ஒவ்வொரு month-உம் explain பண்ணி, update பண்ணுவீங்க. ஒவ்வொரு quarter-உம், பெரிய assumptions இன்னும் சரியான்னு கேப்பீங்க.
 
 அப்புறம் budget season வரும். December-ல year முடியுற company-க்கு, இப்படித்தான் இருக்கும். September-ல targets, October-ல department budgets, November-ல approval.
 
@@ -142,7 +142,7 @@ Welcome to Marginova. இது last lesson. உங்ககிட்ட margins
 
 அதனால so what-னு கேளுங்க. eight twenty thousand sales-ல five points, அது forty one thousand dollars. நாம இழந்த எபிட்டா-ல பாதிக்கு மேல அதுதான்.
 
-திரும்பவும் கேளுங்க. எல்லா month-உம் இப்படியே இருந்தா, year-க்கு கிட்டத்தட்ட அரை million. இப்போ எல்லாரும் கவனிப்பாங்க.
+திரும்பவும் கேளுங்க. எல்லா month-உம் இப்படியே இருந்தா, இயருக்கு கிட்டத்தட்ட அரை million. இப்போ எல்லாரும் கவனிப்பாங்க.
 
 அப்புறம், now what? அந்த discount-ஐ யாராவது இந்த week பாக்கணும். ஏதாவது மாத்துறது அந்த sentence-தான்.
 

@@ -2,13 +2,13 @@ Welcome to Marginova. இந்த course-ல tents-ஐ விட்டுட்
 
 Investors, software companies-ஐ வேற மாதிரி பாப்பாங்க. எப்பவும் கேக்கிற numbers ஒரு பத்து இருக்கு. Customer list-ல இருந்து start பண்ணி, ஒவ்வொண்ணையும் build பண்ணப் போறோம்.
 
-ARR-னா annual recurring revenue. இன்னைக்கு இருக்கிற customers-ஐ எடுங்க, இன்னைக்கு prices-ல. புதுசா யாரும் வராம, யாரும் போகாம இருந்தா, ஒரு year-ல எவ்வளவு pay பண்ணுவாங்க? MRR அதேதான், ஒரு month-க்கு.
+ARR-னா annual recurring revenue. இன்னைக்கு இருக்கிற customers-ஐ எடுங்க, இன்னைக்கு prices-ல. புதுசா யாரும் வராம, யாரும் போகாம இருந்தா, ஒரு இயர்ல எவ்வளவு pay பண்ணுவாங்க? MRR அதேதான், ஒரு month-க்கு.
 
 அது revenue இல்ல. Revenue, கடைசி twelve months-ஐ பத்தி சொல்லும். அது cash-உம் இல்ல, invoices-உம் இல்ல. Sales team excited-ஆ இருக்கிற எல்லாமே ARR இல்ல.
 
 Problem இதுதான். Sales report, five point nine eight million-னு சொல்லுது. அதுல என்ன இருக்குன்னு பாக்கலாம்.
 
-Live subscriptions. ஆமா, அது ARR. Set-up fees, training fees? அதை ஒரு தடவைதான் pay பண்ணுவாங்க. அதனால இல்ல.
+லைவ் subscriptions. ஆமா, அது ARR. Set-up fees, training fees? அதை ஒரு தடவைதான் pay பண்ணுவாங்க. அதனால இல்ல.
 
 மூணு months trials. இருப்போம்னு அவங்க promise பண்ணல. அதனால இல்ல. இந்த customers sign பண்ணிட்டாங்க, ஆனா March-லதான் start பண்றாங்க. அது super news, அதை தனி line-ல காட்டலாம். ஆனா அது இன்னும் ARR இல்ல.
 
@@ -58,7 +58,7 @@ Net retention-க்கு, grew-ஐயும் add பண்றேன். one 
 
 Large customers-ஐ பாருங்க. ninety five percent நம்மகிட்டயே இருக்கு, growth-ஓட சேர்த்தா, one thirteen. அது உண்மையிலயே நல்ல business.
 
-Small ones? seventy four, அப்புறம் seventy eight. ஒவ்வொரு year-உம், அந்த பணத்துல கால் பங்கு போகுது. அப்போ one hundred three உண்மையே இல்ல. அது ஒரு super business-உம், ஒழுகுற ஒரு business-உம் சேர்ந்த average.
+Small ones? seventy four, அப்புறம் seventy eight. ஒவ்வொரு இயரும், அந்த பணத்துல கால் பங்கு போகுது. அப்போ one hundred three உண்மையே இல்ல. அது ஒரு super business-உம், ஒழுகுற ஒரு business-உம் சேர்ந்த average.
 
 இந்த மாதிரி ஒண்ணை கண்டுபிடிச்சா, number-லயே நிக்காதீங்க. யாருக்காவது phone பண்ணுங்க. போறதுக்கு முன்னாடியே use பண்றதை நிறுத்திட்டாங்களா? Clinic-ஐ மூடிட்டாங்களா, இல்ல வேற company-க்கு போயிட்டாங்களா?
 
@@ -80,13 +80,13 @@ CAC-னா customer acquisition cost. Sales, marketing எல்லாத்த�
 
 Payback-னா, அதை திரும்ப சம்பாதிக்க எவ்வளவு நாள் ஆகும்னு. அதுக்கு full price இல்ல, gross margin-ஐ use பண்ணணும். ஏன்னா software-ஐ run பண்ணவும் cost ஆகும்.
 
-அப்புறம் LTV, lifetime value. ஒரு customer போறதுக்கு முன்னாடி எவ்வளவு குடுக்கிறாங்க. எவ்வளவு நாள் இருப்பாங்க? ஒவ்வொரு year-உம் இழக்கிற share-ஆல, ஒண்ணை divide பண்ணுங்க. பத்துல ஒண்ணை இழந்தா, பத்து years இருப்பாங்க. Paper-ல மட்டும்.
+அப்புறம் LTV, lifetime value. ஒரு customer போறதுக்கு முன்னாடி எவ்வளவு குடுக்கிறாங்க. எவ்வளவு நாள் இருப்பாங்க? ஒவ்வொரு இயரும் இழக்கிற share-ஆல, ஒண்ணை divide பண்ணுங்க. பத்துல ஒண்ணை இழந்தா, பத்து years இருப்பாங்க. Paper-ல மட்டும்.
 
 சரி, பண்ணலாம். fourteen customers-க்கு two point two million dollars. அப்போ ஒருத்தரை பிடிக்க one fifty nine thousand.
 
 Year-க்கு one hundred six thousand pay பண்றாங்க, அதுல seventy eight percent நம்மகிட்ட இருக்கும். அதனால திரும்ப சம்பாதிக்க twenty three months ஆகுது.
 
-ஒவ்வொரு year-உம் ARR-ல eleven percent இழக்கிறோம். அப்போ paper-ல, ஒரு customer ஒன்பது years இருப்பாங்க. seven fifty thousand கொண்டு வருவாங்க.
+ஒவ்வொரு இயரும் ARR-ல eleven percent இழக்கிறோம். அப்போ paper-ல, ஒரு customer ஒன்பது years இருப்பாங்க. seven fifty thousand கொண்டு வருவாங்க.
 
 அதை அவங்க cost-ஆல divide பண்ணுங்க. four point seven. three-க்கு மேல எதுவும் good-னு சொல்லுவாங்க. அதனால இது slide-ல போகும், எல்லாரும் கை தட்டுவாங்க.
 
@@ -102,7 +102,7 @@ Year-க்கு one hundred six thousand pay பண்றாங்க, அத�
 
 Large customers. ஒருத்தரை பிடிக்க two forty thousand, nineteen months-ல திரும்ப வருது. நம்ம limit வச்சும், three point two. Good.
 
-Small customers. திரும்ப சம்பாதிக்க forty one months. forty six months-ல அவங்க போயிடுறாங்க. அப்போ நம்ம பணத்தை திரும்ப எடுக்க, மூணரை years வேலை செய்யுறோம், அப்புறம் அவங்க இல்ல. one point one. அது year-க்கு seven eighty thousand dollars, கிட்டத்தட்ட எதுக்குமே இல்லாம.
+Small customers. திரும்ப சம்பாதிக்க forty one months. forty six months-ல அவங்க போயிடுறாங்க. அப்போ நம்ம பணத்தை திரும்ப எடுக்க, மூணரை years வேலை செய்யுறோம், அப்புறம் அவங்க இல்ல. one point one. அது இயருக்கு seven eighty thousand dollars, கிட்டத்தட்ட எதுக்குமே இல்லாம.
 
 பெரும்பாலான companies இதுல பொய் சொல்றது இல்ல. சின்ன சின்ன choices பண்ணுவாங்க, எல்லாமே ஒரே பக்கம் போகும். CAC-ல ads மட்டும். Margin இல்ல, full price.
 
@@ -136,7 +136,7 @@ two sixty-ஐயும் three eighty-ஐயும் compare பண்ண ம�
 
 அப்புறம் ஒரு chart. ரெண்டு lines. மூணு quarters-க்கு அப்புறம், last year customers ninety seven percent-ல இருந்தாங்க. இந்த year eighty four.
 
-இதையும் பாருங்க. இந்த year customers, one point six one million-ல start பண்ணாங்க, one point four eight மீதி இருக்கு. அப்போ one thirty four thousand, ஒரே year-க்குள்ள வந்துட்டு போயிடுச்சு. அது bridge-லயும் இல்ல, retention-லயும் இல்ல. List, December-ஐ மட்டும்தான் பாக்குது, December-க்குள்ள அவங்க போயிட்டாங்க.
+இதையும் பாருங்க. இந்த year customers, one point six one million-ல start பண்ணாங்க, one point four eight மீதி இருக்கு. அப்போ one thirty four thousand, ஒரே இயருக்குள்ள வந்துட்டு போயிடுச்சு. அது bridge-லயும் இல்ல, retention-லயும் இல்ல. List, December-ஐ மட்டும்தான் பாக்குது, December-க்குள்ள அவங்க போயிட்டாங்க.
 
 Cohort chart உங்களுக்கு ஒரு date குடுக்கும். அது உண்மையிலயே useful. Twenty twenty seven January பக்கத்துல ஏதோ மாறியிருக்கு, முதல் quarter-ல இருந்தே அது வலிக்குது.
 
@@ -158,13 +158,13 @@ Rule of forty, ரெண்டு விஷயத்தை add பண்ணு�
 
 Burn multiple என்ன கேக்கும்னா, ஒரு புது ARR dollar-க்கு, எவ்வளவு cash burn பண்ணீங்க? one பக்கத்துல இருந்தா good-னும், two-க்கு மேல போனா கவலைப்படணும்னும் பொதுவா சொல்லுவாங்க. ஒரு புது company-க்கு, நான் first இதைத்தான் பாப்பேன்.
 
-Page-ஐ fill பண்ணலாம். ARR, lesson one-ல வந்த five thousand six hundred. Last year-ஐ விட forty percent அதிகம்.
+Page-ஐ fill பண்ணலாம். ARR, lesson one-ல வந்த five thousand six hundred. Last இயரை விட forty percent அதிகம்.
 
 Burn பண்ண cash one point six million, add பண்ண ARR-உம் one point six million. அப்போ burn multiple சரியா one. ஒரு dollar வெளிய, ஒரு dollar உள்ள. Last year one point three, அதனால இது better.
 
 Rule of forty. Growth forty, ஆனா revenue-ல மூணுல ஒரு பங்கை burn பண்ணிட்டோம். அதனால வெறும் six-தான். கேக்க மோசமா இருக்கு. ஆனா last year அது minus three. இவ்வளவு புது company-க்கு, எந்த பக்கம் போகுதுங்கிறதுதான் முக்கியம்.
 
-அப்புறம் runway. Bank-ல three point two million, year-க்கு one point six burn பண்றோம். அப்போ twenty four months.
+அப்புறம் runway. Bank-ல three point two million, இயருக்கு one point six burn பண்றோம். அப்போ twenty four months.
 
 முடிஞ்ச page இதுதான். இப்போ இதை ஒரு investor மாதிரி படிங்க. Growth good, burn better. ஆனா net retention, one hundred eight-ல இருந்து one hundred three-க்கு போயிடுச்சு. Gross, ninety two-ல இருந்து eighty nine.
 

@@ -8,7 +8,7 @@ Bottom up, அதுக்கு நேர் எதிர். ஒவ்வொ�
 
 Zero based-னா, ஒவ்வொரு cost-உம் zero-ல start ஆகும். Last year எவ்வளவு செலவு பண்ணோம்னு கேக்க மாட்டீங்க. இது நமக்கு வேணுமான்னு கேப்பீங்க. வேலை செய்யும், ஆனா slow. அதனால சில lines-க்கு மட்டும் use பண்ணுங்க.
 
-முதல் ரெண்டையும் Pellwick-ல try பண்ணலாம், twenty twenty seven year-க்கு. CEO-க்கு ten percent growth வேணும், revenue-ல eight percent எபிட்டாவா நிக்கணும்.
+முதல் ரெண்டையும் Pellwick-ல try பண்ணலாம், twenty twenty seven இயருக்கு. CEO-க்கு ten percent growth வேணும், revenue-ல eight percent எபிட்டாவா நிக்கணும்.
 
 அப்போ top down revenue, last year plus ten percent. எபிட்டா அதுல eight percent. one thousand two sixty six வருது. அதாவது கிட்டத்தட்ட one point three million dollars.
 
@@ -26,7 +26,7 @@ Shop platform? அது இல்லாம விக்க முடியா�
 
 Email, company-ஐ விட்டுப் போன twelve பேருக்கு இன்னும் பணம் கட்டுறோம். Support tool-ஐ twelve பேர்தான் use பண்றாங்க. ரெண்டாவது reporting tool, முதல் tool பண்ற அதே வேலையை பண்ணுது. Design suite-ஐ, year முழுக்க யாரும் open பண்ணவே இல்ல.
 
-two sixty eight. அவங்க கேட்டதை விட one twenty four thousand கம்மி, யாரும் use பண்ற எதையும் இழக்கல. அதனாலதான் இதை ஒவ்வொரு year-உம், சில lines-ல பண்ணணும்.
+two sixty eight. அவங்க கேட்டதை விட one twenty four thousand கம்மி, யாரும் use பண்ற எதையும் இழக்கல. அதனாலதான் இதை ஒவ்வொரு இயரும், சில lines-ல பண்ணணும்.
 
 ஒரு recap. Top down ஆசையை குடுக்கும், bottom up நிஜத்தை குடுக்கும்.
 
@@ -170,7 +170,7 @@ Welcome to Marginova. இது last lesson. Model முடிஞ்சுத�
 
 இப்போ, வேற வேற விஷயம் கேக்குற அஞ்சு பேரோட, ஒரு room-ல உக்காரப் போறீங்க.
 
-இதுதான் version one, முழு year-உம் ஒரே page-ல. Type பண்ண number ஒண்ணு கூட இல்ல. Revenue fifteen point seven million, எபிட்டா nine fifteen thousand.
+இதுதான் version one, முழு இயரும் ஒரே page-ல. Type பண்ண number ஒண்ணு கூட இல்ல. Revenue fifteen point seven million, எபிட்டா nine fifteen thousand.
 
 Months-ஐ பாருங்க. January-ல seventy nine thousand loss, February-ல sixty nine. அது கெட்ட news இல்ல, winter அப்படித்தான். June-ல one eighty nine profit. ஆனா இதை board-கிட்ட இப்பவே budget-ல சொல்லிடுங்க. February-ல சொன்னா, அது ஒரு excuse மாதிரி இருக்கும்.
 
@@ -204,7 +204,7 @@ CEO கேட்டது, கிட்டத்தட்ட one point three mil
 
 கடைசியில one million-ல வந்து நிக்கிறோம், ஒவ்வொரு dollar-க்கும் ஒரு driver-உம் ஒரு owner-உம் இருக்கு. CEO-க்கு எல்லாமே கிடைக்கல. ஆனா இது உண்மையிலயே நடக்கக் கூடியது.
 
-அவ்வளவுதான், பட்ஜெட்டிங் தட் வொர்க்ஸ் முடிஞ்சுது. Drivers-ல இருந்து ஒரு year-ஐ build பண்ண உங்களுக்கு தெரியும்.
+அவ்வளவுதான், பட்ஜெட்டிங் தட் வொர்க்ஸ் முடிஞ்சுது. Drivers-ல இருந்து ஒரு இயரை build பண்ண உங்களுக்கு தெரியும்.
 
 எல்லாரும் room-ல இருக்கும்போதே, அவங்க idea-க்கு எவ்வளவு worth-னு சொல்லலாம்.
 

@@ -130,7 +130,7 @@ Hours பத்தி உண்மையா பேசலாம். முன்�
 
 இப்போ ஒரு புது line இருக்கு. Agent-ஐ check பண்ண ஒரு hour. நிறைய பேர் அதை count பண்ண மறந்துடுவாங்க. நாலரை hours, எப்படியும் people-கிட்டதான் இருக்கும்.
 
-அப்போ month-க்கு seven hours save பண்றோம், year-க்கு eighty four. அது பாதி. Ads-ல சொல்ற மாதிரி ninety percent இல்ல.
+அப்போ month-க்கு seven hours save பண்றோம், இயருக்கு eighty four. அது பாதி. Ads-ல சொல்ற மாதிரி ninety percent இல்ல.
 
 Setup-க்கு sixteen hours ஆச்சு, அதனால ரெண்டு months-க்கு கொஞ்சம் மேல ஆனா, அது திரும்ப வந்துடும். Agent, month-க்கு அரை hour-தான் save பண்ணும்னா, பண்ணாதீங்க. உண்மையா சொல்றேன்.
 

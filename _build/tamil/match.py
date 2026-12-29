@@ -26,7 +26,7 @@ def cut(t0, t1, P, sizes, like):   # the cheapest way to split t0..t1 into parts
         best = new
     return best[len(S) - 1][1]
 # Words Sarvam's voice spells out letter by letter or misreads when they are in English letters, written the way they sound.
-SOUND = [(r'\bBudgeting That Works\b', 'பட்ஜெட்டிங் தட் வொர்க்ஸ்'), (r'\bEBITDA-ஐ', 'எபிட்டாவை'), (r'\bEBITDA-ஆ\b', 'எபிட்டாவா'), (r'\bEBITDA\b', 'எபிட்டா'), (r'\bEBIT\b', 'எபிட்'), (r'\bWORKDAY\b', 'வொர்க்டே'), (r'\bEDATE\b', 'ஈடேட்'), (r'\bTRIM\b', 'ட்ரிம்'), (r'\bSUMIFS\b', 'சம் இஃப்ஸ்'), (r'\bWACC\b', 'வாக்'), (r'\byear-க்கான', 'இயருக்கான'), (r'\b(LEFT|VALUE|FILTER|INDEX|MATCH|IF|MAX|MIN|RANK|ABS|SUMPRODUCT|CORREL)\b', lambda m: m[0].lower())]
+SOUND = [(r'\bBudgeting That Works\b', 'பட்ஜெட்டிங் தட் வொர்க்ஸ்'), (r'\bEBITDA-ஐ', 'எபிட்டாவை'), (r'\bEBITDA-ஆ\b', 'எபிட்டாவா'), (r'\bEBITDA\b', 'எபிட்டா'), (r'\bEBIT\b', 'எபிட்'), (r'\bWORKDAY\b', 'வொர்க்டே'), (r'\bEDATE\b', 'ஈடேட்'), (r'\bTRIM\b', 'ட்ரிம்'), (r'\bSUMIFS\b', 'சம் இஃப்ஸ்'), (r'\bWACC\b', 'வாக்'), (r'\byear-க்கான', 'இயருக்கான'), (r'\byear-ஐ', 'இயரை'), (r'\byear-உம்', 'இயரும்'), (r'\byear-க்கு', 'இயருக்கு'), (r'\byear-ஓட', 'இயரோட'), (r'\byear-ல', 'இயர்ல'), (r'\bLive\b', 'லைவ்'), (r'\bSUMPRODUCT\b', 'சம் ப்ராடக்ட்'), (r'\b(LEFT|VALUE|FILTER|INDEX|MATCH|IF|MAX|MIN|RANK|ABS|SUMPRODUCT|CORREL)\b', lambda m: m[0].lower())]
 def words(t):   # numbers as English words, so the voice never says them in Tamil
     for a, b in SOUND: t = re.sub(a, b, t)
     def one(m):

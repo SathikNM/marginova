@@ -106,7 +106,7 @@ Trade show, timing. Analyst June-ல start பண்றாங்க, அதன�
 
 இதோ நம்ம சின்ன software. மாசம் three thousand. நம்ம limit-ஐ தாண்டல. ஆனா அது twelve months contract, அதனால ஒவ்வொரு month-உம் கட்டுவோம்.
 
-இது மீதி year-ஐ என்ன பண்ணும்? Timing-னா, அது திரும்ப போயிடும். Permanent-னா, ஒவ்வொண்ணோட value, times இன்னும் எத்தனை வரப் போகுதோ அது. One off-னா, zero.
+இது மீதி இயரை என்ன பண்ணும்? Timing-னா, அது திரும்ப போயிடும். Permanent-னா, ஒவ்வொண்ணோட value, times இன்னும் எத்தனை வரப் போகுதோ அது. One off-னா, zero.
 
 கீழ copy பண்ணுங்க. முதல் line பாருங்க. Discount, May-ல seventeen thousand. ஆனா இந்த year இன்னும் fourteen thousand tents விக்க plan பண்றோம். அதனால இன்னொரு one eighteen thousand.
 
@@ -138,7 +138,7 @@ Budget, December-ல எழுதினது. May-ல three thousand eight eigh
 
 இப்போ build பண்ணலாம். இது budget, flexed budget இங்க வரும்.
 
-Revenue. உண்மையிலயே வித்த units, budget price-ல. sumproduct, ஒவ்வொரு pair-ஐயும் multiply பண்ணி, add பண்ணும்.
+Revenue. உண்மையிலயே வித்த units, budget price-ல. சம் ப்ராடக்ட், ஒவ்வொரு pair-ஐயும் multiply பண்ணி, add பண்ணும்.
 
 Product cost, அதே மாதிரி. Real units, budget cost-ல.
 
@@ -208,4 +208,4 @@ Gap-ஐ split பண்ணி, எது திரும்ப நடக்க�
 
 அதை ஒரு decision-ஆ மாத்தலாம்.
 
-Final project-க்கு, என்னோட நாலு lines-ஐ delete பண்ணிட்டு, இன்னும் better-ஆ எழுதுங்க. Next course-ல, May சொன்னதை வச்சு, மீதி year-ஐ forecast பண்ணலாம்.
+Final project-க்கு, என்னோட நாலு lines-ஐ delete பண்ணிட்டு, இன்னும் better-ஆ எழுதுங்க. Next course-ல, May சொன்னதை வச்சு, மீதி இயரை forecast பண்ணலாம்.

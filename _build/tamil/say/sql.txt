@@ -38,9 +38,9 @@ List-ல ஒரு filter-னா, அது where. Totals-ல ஒரு filter-�
 
 ஒரே ஒரு number-ல start பண்றோம். Amount-ஓட sum, அதுக்கு revenue-னு பேரு வைக்கிறோம். Count star, rows-ஐ மட்டும் count பண்ணும்.
 
-five sixty nine thousand eight seventy nine dollars, two thousand four hundred orders-ல இருந்து. அதை எழுதி வைங்க. எல்லாத்தையும் அதோட check பண்ணுவோம். இப்போ month வாரியா. Date-ல முதல் ஏழு letters, year-உம் month-உம். அதனால அதை மட்டும் எடுத்து, அதை வச்சு group பண்றோம்.
+five sixty nine thousand eight seventy nine dollars, two thousand four hundred orders-ல இருந்து. அதை எழுதி வைங்க. எல்லாத்தையும் அதோட check பண்ணுவோம். இப்போ month வாரியா. Date-ல முதல் ஏழு letters, இயரும் month-உம். அதனால அதை மட்டும் எடுத்து, அதை வச்சு group பண்றோம்.
 
-Run பண்ணுங்க. January, கிட்டத்தட்ட thirty nine thousand. கீழ scroll பண்ணா, முழு year-உம் தெரியும்.
+Run பண்ணுங்க. January, கிட்டத்தட்ட thirty nine thousand. கீழ scroll பண்ணா, முழு இயரும் தெரியும்.
 
 அதேதான், customer வாரியா. ரொம்ப பெரியது first. பாருங்க, number ஆறுக்கு அப்புறம் ஒரு பெரிய gap இருக்கு.
 

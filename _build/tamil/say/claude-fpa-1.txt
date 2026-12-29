@@ -162,7 +162,7 @@ Enterprise, five point four percent-ல இருந்து four point five-�
 
 அதே பதில்ல இன்னும் கீழ, sales-ல இருந்து வந்த note. அதுல ரெண்டு விஷயம் சொல்லியிருக்காங்க, ரெண்டையும் Claude test பண்ணுச்சு.
 
-புது customers-க்கு record month? எத்தனை பேர்னு count பண்ணா, உண்மைதான். fifty eight, இந்த year-லயே அதிகம். ஆனா March-ல சேர்ந்த forty one customers-ஐ விட, இவங்க கம்மியான பணம்தான் கொண்டு வந்தாங்க.
+புது customers-க்கு record month? எத்தனை பேர்னு count பண்ணா, உண்மைதான். fifty eight, இந்த இயர்லயே அதிகம். ஆனா March-ல சேர்ந்த forty one customers-ஐ விட, இவங்க கம்மியான பணம்தான் கொண்டு வந்தாங்க.
 
 Discounts-தான் காரணமா? இல்ல. ரெண்டு சின்ன plans-ல price கம்மியானதால, கிட்டத்தட்ட four thousand போச்சு. Enterprise price ஏறினதால, அது கிட்டத்தட்ட எல்லாமே திரும்ப வந்துடுச்சு.
 
@@ -194,9 +194,9 @@ Commentary-ஐ நாலு sentences-ல வைங்க.
 
 Welcome to Marginova. இது lesson four. November-ல என்ன நடந்துச்சுன்னு தெரியும். இப்போ, அடுத்து என்ன நடக்கும்?
 
-Excel-ல ஒரு சரியான forecast-ஐ, Claude-ஐ build பண்ண வைக்கலாம். Live formulas, மூணு scenarios, ஒரே switch.
+Excel-ல ஒரு சரியான forecast-ஐ, Claude-ஐ build பண்ண வைக்கலாம். லைவ் formulas, மூணு scenarios, ஒரே switch.
 
-Drivers-ஐ ஏன் use பண்றோம்னு ஒரு quick reminder. Last year-ஐ எடுத்து, eight percent add பண்ணலாம், ரெண்டு minutes-தான் ஆகும். ஆனா அது தப்பா போனா, ஏன்னு சொல்ல முடியாது.
+Drivers-ஐ ஏன் use பண்றோம்னு ஒரு quick reminder. Last இயரை எடுத்து, eight percent add பண்ணலாம், ரெண்டு minutes-தான் ஆகும். ஆனா அது தப்பா போனா, ஏன்னு சொல்ல முடியாது.
 
 Drivers இருந்தா, காரணங்களை forecast பண்றீங்க. உள்ள வர்ற customers, வெளிய போற customers, அவங்க pay பண்ற price, அதனால வர்ற costs. Forecast miss ஆனா, எந்த assumption-ஐ பத்தி பேசணும்னு சரியா தெரியும்.
 
@@ -270,7 +270,7 @@ Model இதோ. கீழ checks-க்கு ஒரு row இருக்க�
 
 வேலையை ஆரம்பிச்சுடுச்சு. முதல் line, இதை இன்னும் அனுப்பாதீங்க. ஆறையும் கண்டுபிடிச்சுடுச்சு, size வாரியா rank பண்ணி.
 
-பெரிய error இதுதான். ஒரு புது engineer-க்கு year-க்கு one thirty two thousand ஆகும், யாரோ அந்த முழு salary-ஐயும் ஒவ்வொரு month-உம் போட்டிருக்காங்க. இல்லவே இல்லாத one point three million cost அது.
+பெரிய error இதுதான். ஒரு புது engineer-க்கு இயருக்கு one thirty two thousand ஆகும், யாரோ அந்த முழு salary-ஐயும் ஒவ்வொரு month-உம் போட்டிருக்காங்க. இல்லவே இல்லாத one point three million cost அது.
 
 June-ல இருந்து, payment fees, hosting rate-ஐ பாக்குது. மூணுக்கு பதிலா thirteen percent. Formula நல்லாதான் வேலை செய்யுது. ஆனா தப்பான இடத்தை பாக்குது.
 
@@ -290,11 +290,11 @@ Drivers sheet-ல, Btwenty-ல one thirty two thousand இருக்கு. La
 
 March closing cash-ஐ பாருங்க. முன்னாடி minus sixty five thousand. இப்போ two ninety seven thousand. ஒரே ஒரு formula.
 
-அப்போ பதில்ல அது என்ன பண்ணுது? Lumora, year-ல one point seven million loss ஆகும்னு model சொல்லுச்சு.
+அப்போ பதில்ல அது என்ன பண்ணுது? Lumora, இயர்ல one point seven million loss ஆகும்னு model சொல்லுச்சு.
 
 ஆறையும் fix பண்ணா, loss three fifty one thousand.
 
-March-ல cash காலியாகவும் இல்ல. sixty thousand மீதியோட, year-ஐ தாண்டிடும். அது இன்னும் tight-ஆதான் இருக்கு, ஆனா அது முழுக்க வேற meeting.
+March-ல cash காலியாகவும் இல்ல. sixty thousand மீதியோட, இயரை தாண்டிடும். அது இன்னும் tight-ஆதான் இருக்கு, ஆனா அது முழுக்க வேற meeting.
 
 இப்போ, இந்த part ரொம்ப clever. அந்த check-ஐ repair பண்ண, cash மாறினதை எபிட்டா-ஓட compare பண்ணலாம்னு தோணும். ஆனா cash-ஏ எபிட்டா-ல இருந்துதான் calculate ஆகுது. அப்போ ஒரு number-ஐ அதோடயே compare பண்றீங்க. Rent missing-ஆ இருந்தாலும், அது pass ஆயிடும்.
 

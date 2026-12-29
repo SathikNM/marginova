@@ -32,7 +32,7 @@ Welcome to Marginova. இது lesson two. Norden-தான் நம்ம bes
 
 Customers இதோ. Norden, revenue one point two million, gross margin four twenty two thousand. Number one, ரொம்ப தூரத்துல.
 
-ஆனா அடுத்த columns-ஐ பாருங்க. ஒரு year-ல three ten orders, four twenty deliveries. தினமும் ஏதாவது order பண்றாங்கன்னு சொன்னது அதுதான். City of Lorne, sixty four orders.
+ஆனா அடுத்த columns-ஐ பாருங்க. ஒரு இயர்ல three ten orders, four twenty deliveries. தினமும் ஏதாவது order பண்றாங்கன்னு சொன்னது அதுதான். City of Lorne, sixty four orders.
 
 அதுக்கு என்ன cost-னு operations-கிட்ட கேட்டோம். Office-ல ஒரு order-க்கு, one forty dollars. ரெண்டு பேரும் ஒரு truck-உம் போற ஒரு delivery-க்கு, three ten. அது exact இல்ல. ஆனா operations ஒத்துக்கிட்டாங்க, அதுதான் இன்னும் முக்கியம்.
 
@@ -132,7 +132,7 @@ Welcome to Marginova. இது last lesson. Sam yes சொல்லிட்ட
 
 இது நம்ம log. நாலு decisions, யாரோட எடுத்தோம், என்ன எதிர்பாத்தோம். பக்கத்துல, இதுவரைக்கும் உண்மையிலயே என்ன நடந்துச்சு.
 
-ஒரு முழு year-க்கு அது எவ்வளவு? இதுவரைக்கும் வந்ததை, months-ஆல divide பண்ணி, times twelve. எதிர்பாத்ததோட compare பண்ணுங்க.
+ஒரு முழு இயருக்கு அது எவ்வளவு? இதுவரைக்கும் வந்ததை, months-ஆல divide பண்ணி, times twelve. எதிர்பாத்ததோட compare பண்ணுங்க.
 
 ninety percent-க்கு மேல இருந்தா, வேலை செய்யுது. sixty-க்கு மேல, கவனிக்கிறோம். அதுக்கு கீழ, பேசுறோம்.
 

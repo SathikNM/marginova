@@ -12,7 +12,7 @@ Rolling forecast, எப்பவும் twelve months முன்னாட�
 
 Rolling forecast-ல, எப்பவும் twelve months தெரியும். Pellwick-க்கு, January-உம் February-உம் வர்றது முன்னாடியே தெரியும். அந்த ரெண்டு months-லதான் loss வரும்.
 
-இப்போ build பண்ணலாம். எல்லா drivers-உம் ஒரே sheet-ல இருக்கு, மூணு versions-ல. எந்த version-ஐ use பண்றோம்னு, Live column எடுக்கும். அதை lesson three-ல பாக்கலாம். இப்போதைக்கு, அது Base.
+இப்போ build பண்ணலாம். எல்லா drivers-உம் ஒரே sheet-ல இருக்கு, மூணு versions-ல. எந்த version-ஐ use பண்றோம்னு, லைவ் column எடுக்கும். அதை lesson three-ல பாக்கலாம். இப்போதைக்கு, அது Base.
 
 இதுதான் forecast. முதல் அஞ்சு months actuals. அதுக்கு அப்புறம், next May வரைக்கும் போகுது. எது எதுன்னு இந்த row-க்கு தெரியும்.
 
@@ -20,7 +20,7 @@ Tent units-க்கான formula இது. Month actual-ஆ இருந்�
 
 பக்கத்துல copy பண்ணுங்க. June தெரியுது. two thousand two ninety two tents. மத்த எல்லா rows-உம் இதே மாதிரிதான்.
 
-அப்போ year-ஐ பத்தி நம்ம புது view இதுதான். எபிட்டா seven ninety seven thousand. Budget, one million ten thousand-னு சொல்லுச்சு.
+அப்போ இயரை பத்தி நம்ம புது view இதுதான். எபிட்டா seven ninety seven thousand. Budget, one million ten thousand-னு சொல்லுச்சு.
 
 ஒரு month close ஆனதும், புது actuals-ஐ type பண்ணி, இந்த date-ஐ ஒரு month முன்னாடி நகர்த்துங்க. April-க்கு திரும்ப போனா என்ன ஆகுதுன்னு பாருங்க. May, forecast-ஆ மாறிடுது.
 
@@ -72,7 +72,7 @@ Units, ஒவ்வொரு week-உம். Ledger-க்கு முன்ன
 
 சின்ன lines-ஐ விட்டுடுங்க.
 
-நீங்களே try பண்ணுங்க. Next, அதே drivers-ஐ வச்சு, ஒரு நல்ல year-உம், ஒரு கெட்ட year-உம் build பண்ணலாம்.
+நீங்களே try பண்ணுங்க. Next, அதே drivers-ஐ வச்சு, ஒரு நல்ல இயரும், ஒரு கெட்ட இயரும் build பண்ணலாம்.
 
 Welcome to Marginova. இது lesson three. Boss-க்கு ஒரே ஒரு number குடுத்தா, ஒண்ணு மட்டும் நிச்சயம். அது தப்பாதான் இருக்கும்.
 
@@ -90,15 +90,15 @@ Downside-ல, நான் சொன்ன எல்லாமே சேர்ந
 
 ஒவ்வொண்ணுக்கும் பக்கத்துல, எது உண்மையா இருக்கணும்னு இருக்கு. அந்த sentence-ஐ எழுத முடியலைன்னா, அது scenario-ஏ இல்ல. Marketing மூணுலயும் ஒரே மாதிரி இருக்கு பாருங்க. அதை நாம control பண்றோம். அது ஒரு decision, risk இல்ல.
 
-இப்போ மாத்திப் பாக்கலாம். Base-ல, year-க்கு seven ninety seven thousand. அதை இங்க எழுதி வச்சிருக்கேன்.
+இப்போ மாத்திப் பாக்கலாம். Base-ல, இயருக்கு seven ninety seven thousand. அதை இங்க எழுதி வச்சிருக்கேன்.
 
 ஒரே ஒரு cell-ல Upside-னு type பண்றேன். one thousand eighty six. அப்போ நல்லா போனா, budget-ஐ இன்னும் beat பண்ணலாம். அது தெரிஞ்சுக்கிறது நல்லது, ஏன்னா எல்லாரும் நம்பிக்கை இழக்க இருந்தாங்க.
 
 அப்புறம் Downside. three forty. Budget-ல மூணுல ஒரு பங்கு.
 
-அடுத்த twelve months பாருங்க. Minus fifteen. அப்போ கெட்ட version-ல, ஒரு முழு year-க்கு Pellwick-க்கு profit-ஏ இல்ல. இன்னைக்கு காலையில வரைக்கும், company-ல யாருக்கும் இது தெரியாது.
+அடுத்த twelve months பாருங்க. Minus fifteen. அப்போ கெட்ட version-ல, ஒரு முழு இயருக்கு Pellwick-க்கு profit-ஏ இல்ல. இன்னைக்கு காலையில வரைக்கும், company-ல யாருக்கும் இது தெரியாது.
 
-திரும்ப Base-க்கு மாத்திடுறேன். எப்பவும் அதை பண்ணுங்க. Board-க்கு தப்பான year-ஐ அனுப்பக் கூடாது.
+திரும்ப Base-க்கு மாத்திடுறேன். எப்பவும் அதை பண்ணுங்க. Board-க்கு தப்பான இயரை அனுப்பக் கூடாது.
 
 Scenarios-ஐ useful-ஆ மாத்துற part இதுதான். பின்னாடி என்ன செய்யணும்னு, இப்பவே முடிவு பண்ணுங்க. June tents two thousand one hundred-க்கு கீழ வந்தா, downside start ஆயிடுச்சு. அப்போ புது van-ஐ வாங்காம wait பண்ணலாம்.
 

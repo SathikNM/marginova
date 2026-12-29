@@ -22,7 +22,7 @@ Yes சொல்றதுக்கு முன்னாடி, நாலு ப
 
 Beans, forty percent. Subscriptions, fifty one. Machines, twenty one. ரெண்டு years முன்னாடி, அது thirty five. அப்போ நம்ம problem அங்கதான்.
 
-விக்கிறது, delivery, service எல்லாம் போக, machines year-க்கு thirty six thousand dollars loss. அதை two point four million-க்கு விக்கிறோம், விக்காம இருந்தா இன்னும் பணம் இருக்கும். உண்மையிலயேவா?
+விக்கிறது, delivery, service எல்லாம் போக, machines இயருக்கு thirty six thousand dollars loss. அதை two point four million-க்கு விக்கிறோம், விக்காம இருந்தா இன்னும் பணம் இருக்கும். உண்மையிலயேவா?
 
 அப்போ price-ஐ ஏத்தணுமா, குறைக்கணுமா, இல்ல machines-ஐ விட்டுடணுமா? மூணு assumptions வேணும். Price-ஐ eight percent ஏத்துறோம். ten percent buyers-ஐ இழக்கிறோம். நம்ம beans sales-ல fifteen percent, நம்மகிட்ட machine வாங்குனவங்ககிட்ட இருந்து வருது.
 
@@ -44,7 +44,7 @@ Welcome to Marginova. இது lesson two. Liquidity. ஒரு சின்ன
 
 அதுக்கு ரெண்டு ratios இருக்கு. அதுல ஒண்ணு, கொஞ்சம் அதிகமாவே நல்லா பேசும்.
 
-Current ratio, ஒரு year-க்குள்ள cash ஆகுற எல்லாத்தையும் எடுக்கும். Cash, customers தர வேண்டியது, stock. அப்புறம் ஒரு year-க்குள்ள நாம pay பண்ண வேண்டியதால divide பண்ணும்.
+Current ratio, ஒரு இயருக்குள்ள cash ஆகுற எல்லாத்தையும் எடுக்கும். Cash, customers தர வேண்டியது, stock. அப்புறம் ஒரு இயருக்குள்ள நாம pay பண்ண வேண்டியதால divide பண்ணும்.
 
 Quick ratio அதேதான், ஆனா stock இல்லாம. ஏன்னா stock-ஐ விக்க time ஆகும். Salary-ஐ coffee machines-ல குடுக்க முடியாது.
 
@@ -54,7 +54,7 @@ First, current ratio. two point two, two point one, one point nine. Books பொ
 
 அது red, ஏன்னா ஒண்ணுக்கு கீழ. அப்போ machines விக்காம, நாம தர வேண்டியதை கட்ட முடியாது. ரெண்டு years முன்னாடி, easy-ஆ முடிஞ்சுது. இந்த ரெண்டு ratios-உம் விலகி போனா, கிட்டத்தட்ட எப்பவும் காரணம் stock-தான்.
 
-Ratio, முழு year-ஐயும் பாக்கும். ஆனா bills இந்த month வருது. அதனால January-ஐ பாக்கலாம். Bank-ல ninety thousand இருக்கு. Customers நமக்கு one point one million தரணும், ஆனா இந்த month உண்மையிலயே வர்றது six twenty-தான்.
+Ratio, முழு இயரையும் பாக்கும். ஆனா bills இந்த month வருது. அதனால January-ஐ பாக்கலாம். Bank-ல ninety thousand இருக்கு. Customers நமக்கு one point one million தரணும், ஆனா இந்த month உண்மையிலயே வர்றது six twenty-தான்.
 
 அப்புறம், வெளிய போக வேண்டியது. Suppliers, payroll, tax, loan-ல ஒரு பங்கு.
 
@@ -124,7 +124,7 @@ Test two. Interest cover. Interest-ஐ எத்தனை தடவை நம்
 
 Test three, எல்லாரும் மறக்கிறது. நீங்க pay பண்றது interest மட்டும் இல்ல. வாங்குன பணத்தையும் திரும்ப குடுக்கணும். Debt service cover, ரெண்டையும் எடுத்துக்கும்.
 
-Loans-ஐயும் interest-ஐயும் ஏற்கனவே போட்டுட்டேன், இன்னைக்கு இருக்கிறதும், புது loan-ஓட இருக்கிறதும். six hundred thousand, eight percent-ல, year-க்கு one twenty திரும்ப குடுக்கிறோம்.
+Loans-ஐயும் interest-ஐயும் ஏற்கனவே போட்டுட்டேன், இன்னைக்கு இருக்கிறதும், புது loan-ஓட இருக்கிறதும். six hundred thousand, eight percent-ல, இயருக்கு one twenty திரும்ப குடுக்கிறோம்.
 
 Debt to equity. இன்னைக்கு zero point five one. Loan-ஓட, zero point seven five. அப்போ owners-ஓட ஒவ்வொரு dollar-க்கும், seventy five cents கடன் வாங்குவோம். பெரும்பாலான banks-க்கு அது OK.
 
@@ -136,7 +136,7 @@ Interest cover. இன்னைக்கு six, loan-ஓட four. Interest-ஐ 
 
 Loan-ஓட, zero point eight nine. ஒண்ணுக்கு கீழ. அப்போ இந்த year bank-க்கு தர வேண்டிய ஒவ்வொரு dollar-க்கும், business eighty nine cents-தான் கொண்டு வருது.
 
-Bank குறைஞ்சது one point two எதிர்பாக்குது. அப்போ முதல் year-லயே agreement-ஐ உடைச்சிடுவோம். ஒரு அழகான roastery-ஐ open பண்ணிட்டு, அதுக்கு pay பண்ண முடியாம இருப்போம்.
+Bank குறைஞ்சது one point two எதிர்பாக்குது. அப்போ முதல் இயர்லயே agreement-ஐ உடைச்சிடுவோம். ஒரு அழகான roastery-ஐ open பண்ணிட்டு, அதுக்கு pay பண்ண முடியாம இருப்போம்.
 
 அப்போ பதில் no-வா? ஒண்ணை try பண்ணலாம். முதல்ல business-ஐ fix பண்ணா என்ன ஆகும்? Lesson one-ல பாத்த price rise, one sixty thousand கொண்டு வரும். Lesson three-ல பாத்த cash-ஐ வச்சு, five hundred thousand short-term loan-ஐ திரும்ப குடுத்துடலாம்.
 
@@ -182,7 +182,7 @@ Machines shelf-லயே இருக்கு. அதனால stock days ஏ�
 
 அதுக்கு அப்புறம் என்ன நடக்கும், என்ன தப்பா போகலாம். ஆறு சின்ன paragraphs. ரொம்ப கம்மியான ratios. யாராவது கேட்டா, மத்தது எல்லாம் file-ல இருக்கு.
 
-உங்க final project இதுதான். Bank ஒரு சின்ன loan-ஓட திரும்ப வருது. three hundred thousand, year-க்கு sixty திரும்ப குடுக்கணும். Loan-ஐ மாத்தி, ratios-ஐ மறுபடியும் பாருங்க.
+உங்க final project இதுதான். Bank ஒரு சின்ன loan-ஓட திரும்ப வருது. three hundred thousand, இயருக்கு sixty திரும்ப குடுக்கணும். Loan-ஐ மாத்தி, ratios-ஐ மறுபடியும் பாருங்க.
 
 அப்புறம் page-ஐ மறுபடியும் எழுதுங்க. நான் சொல்றது உங்களுக்கு சரின்னு தோணலாம், தோணாமலும் இருக்கலாம். உங்க numbers support பண்ணா, ரெண்டுமே சரிதான். ஒரு employer பாக்க விரும்புறது அதுதான். Ratio இல்ல. நீங்க எப்படி முடிவு எடுக்கிறீங்கன்னு.
 

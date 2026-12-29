@@ -56,7 +56,7 @@ Welcome to Marginova. இது lesson three. ஆறு gyms, ஏழு lines. �
 
 கையால, அது ஒரு முழு மதியம். இங்க, நாலு lines.
 
-முதல்ல, budget-ஐ படிக்கிறோம். அப்புறம் year-ஐ add பண்றோம், gym வச்சும், line வச்சும்.
+முதல்ல, budget-ஐ படிக்கிறோம். அப்புறம் இயரை add பண்றோம், gym வச்சும், line வச்சும்.
 
 இப்போ merge. அதுதான் உங்க VLOOKUP. ஆனா அது ஒரே நேரத்துல ரெண்டு விஷயத்தை தேடும், gym-உம் line-உம். அப்புறம் difference-க்கு ஒரு புது column. ஒரே line, எல்லா rows-க்கும் வேலை செய்யும்.
 
@@ -94,7 +94,7 @@ Filter பண்றோம். Gym Riverside, line energy. And sign-னா, ர�
 
 உடனே தெரியுது. January-ல இருந்து August வரைக்கும், month-க்கு கிட்டத்தட்ட six thousand six hundred dollars. September-ல, eleven thousand-க்கு தாவி, அங்கயே நிக்குது. அது குளிர்னால இல்ல. ஏதோ உடைஞ்சிருக்கு, இல்ல யாரோ ஒரு புது contract sign பண்ணியிருக்காங்க.
 
-அப்போ next year-க்கு என்ன ஆகும்? கடைசி நாலு months-ஐ எடுக்கிறோம். Minus four-னா, கடைசியில இருந்து count பண்ணுங்க. அப்புறம் average, times twelve.
+அப்போ next இயருக்கு என்ன ஆகும்? கடைசி நாலு months-ஐ எடுக்கிறோம். Minus four-னா, கடைசியில இருந்து count பண்ணுங்க. அப்புறம் average, times twelve.
 
 one thirty thousand dollars. இந்த year budget eighty. அப்போ யாரும் எதுவும் செய்யலைன்னா, ஒரே ஒரு gym-ல, fifty thousand dollars அதிகம்.
 
