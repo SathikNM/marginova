@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.948
+Lesson four. The slides look great.
+
+00:00:02.948 --> 00:00:07.302
+And that’s the problem. Nobody checks a slide that looks great.
+
+00:00:07.581 --> 00:00:10.277
+So I’ve hidden a few mistakes in our file.
+
+00:00:10.277 --> 00:00:12.033
+Let’s see if you find them.
+
+00:00:12.785 --> 00:00:15.848
+Here’s slide two. Take a second. What’s wrong?
+
+00:00:16.168 --> 00:00:19.187
+Well, two things. One’s the last number.
+
+00:00:19.187 --> 00:00:24.636
+26.1. It should be 25.1. It’s in the title, and in the chart, so it looks
+
+00:00:24.636 --> 00:00:27.950
+right. The other one’s the size of the bars.
+
+00:00:27.950 --> 00:00:31.706
+It looks as if we’d lost two thirds of our margin.
+
+00:00:31.706 --> 00:00:35.167
+That’s because the axis doesn’t start at zero.
+
+00:00:35.996 --> 00:00:38.729
+There are twelve numbers on these slides.
+
+00:00:38.729 --> 00:00:43.156
+So we make a list. What the slide says, and what the workbook says.
+
+00:00:43.156 --> 00:00:45.044
+And then, are they the same?
+
+00:00:45.377 --> 00:00:48.594
+No. And it takes ten seconds for each number.
+
+00:00:48.594 --> 00:00:52.651
+You do it once, and next month, you only change column C.
+
+00:00:53.400 --> 00:00:56.318
+The AI can do the same for all twelve.
+
+00:00:56.318 --> 00:00:59.086
+Titles, charts, text, and the notes.
+
+00:00:59.086 --> 00:01:01.480
+People always forget the notes.
+
+00:01:01.875 --> 00:01:06.736
+And don’t let it correct anything. If it changes things on its own, you don’t
+
+00:01:06.736 --> 00:01:08.107
+know what it changed.
+
+00:01:08.406 --> 00:01:09.585
+We send it.
+
+00:01:09.977 --> 00:01:15.145
+Three numbers are wrong. The margin, the share of the subcontractors, and the
+
+00:01:15.145 --> 00:01:16.802
+money that a crew saves.
+
+00:01:17.127 --> 00:01:21.128
+And it found the axis, too. It starts at 24 percent.
+
+00:01:21.382 --> 00:01:27.260
+And look at this. On slide five, the title says 440, and the notes say 340.
+
+00:01:27.260 --> 00:01:31.901
+You’d have read one number, and they’d have seen the other.
+
+00:01:31.901 --> 00:01:33.525
+That’s a bad moment.
+
+00:01:34.306 --> 00:01:39.504
+And here’s the good one. The right number, and an axis that starts at zero.
+
+00:01:39.777 --> 00:01:42.652
+It looks less dramatic, and that’s fine.
+
+00:01:42.652 --> 00:01:45.248
+4.4 points are still a lot of money.
+
+00:01:45.248 --> 00:01:49.106
+But now, nobody can say that you wanted to scare them.
+
+00:01:49.999 --> 00:01:53.379
+So, make a list with one line for each number.
+
+00:01:53.732 --> 00:01:55.685
+Bars start at zero.
+
+00:01:55.975 --> 00:02:00.512
+And the title, the chart, and the notes have to say the same thing.
+
+00:02:00.777 --> 00:02:04.481
+There’s one mistake that we haven’t looked at closely.
+
+00:02:04.481 --> 00:02:07.916
+Find it on slide three. And then, you’re on stage.
