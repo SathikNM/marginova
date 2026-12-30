@@ -9,7 +9,7 @@ window.MARGINOVA = {
   inbox: "https://script.google.com/macros/s/AKfycbzu8nROLiry8CZw7EBmNY9SLhHHfNzwpYEvdsN1KkhhN69CIAjBYrqPnMJiAg051u6Q/exec",         // the web address of your Marginova admin inbox. Contact messages, report downloads, the learner list and visit counts go there. Empty turns them off.
   formEndpoint: "",  // instead of the inbox, for messages and downloads only: a form service address, e.g. "https://formspree.io/f/abcdwxyz". It receives the emails visitors leave.
   entryForm: "",     // student competitions: the address of the form where students send their entry, e.g. a Google Form that accepts files
-  signImage: "",      // the signature on course certificates, on a clear background, e.g. "assets/img/sign.png". Empty prints "Issued by Marginova".
+  signImage: "assets/img/certificate-sign.png",      // the signature on course certificates, on a clear background, e.g. "assets/img/sign.png". Empty prints "Issued by Marginova".
   signTitle: "CEO of Marginova",         // printed under the signature
   siteUrl: "https://marginovaai.com"  // e.g. "https://www.yourdomain.com". Used by _build/build.mjs for search and sharing tags.
 };
