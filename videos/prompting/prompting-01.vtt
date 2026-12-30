@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:06.078
+Hi, and welcome. Most people type one short question into an AI, get a weak
+
+00:00:06.078 --> 00:00:08.501
+answer, and say it doesn’t work.
+
+00:00:08.775 --> 00:00:13.476
+But if you gave a new colleague one short sentence, you’d get a weak answer,
+
+00:00:13.476 --> 00:00:15.736
+too. So let’s learn to ask properly.
+
+00:00:16.490 --> 00:00:20.883
+This is Orchard Lane, a small coffee roaster.
+
+00:00:20.883 --> 00:00:25.563
+In November, they wanted to earn 68,500 dollars.
+
+00:00:25.563 --> 00:00:27.473
+They earned 39,900.
+
+00:00:27.763 --> 00:00:32.591
+And a big part of that is overheads.
+
+00:00:32.591 --> 00:00:40.030
+160,000, and the plan was 144,700. So we’re 15,300 over.
+
+00:00:40.312 --> 00:00:43.500
+The reasons are in here, in the list of bills.
+
+00:00:43.500 --> 00:00:47.706
+Priya runs the roastery, and she wants to know what happened.
+
+00:00:48.526 --> 00:00:53.576
+So, most people would type this. “Why were our overheads so high in November?”
+
+00:00:53.849 --> 00:00:56.846
+And the AI has to guess. Who’s the reader?
+
+00:00:56.846 --> 00:01:00.890
+High compared to what? Can I add reasons that sound good?
+
+00:01:00.890 --> 00:01:06.049
+One line, or two pages? It guesses four times, and you get something that
+
+00:01:06.049 --> 00:01:07.164
+nobody can use.
+
+00:01:08.060 --> 00:01:11.117
+So we give it five things. First, the reader.
+
+00:01:11.117 --> 00:01:13.842
+Who’s it for, and what will they decide?
+
+00:01:14.136 --> 00:01:18.050
+Then the data. Which sheet, which month, which currency.
+
+00:01:18.472 --> 00:01:22.345
+The task. That’s one job, and it should have a number in it.
+
+00:01:22.673 --> 00:01:25.894
+The rules. Above all, what it must never do.
+
+00:01:26.151 --> 00:01:29.731
+And the shape. What comes first, and how long it is.
+
+00:01:29.731 --> 00:01:34.528
+Reader, data, task, rules, shape. You can write that on a sticky note.
+
+00:01:35.318 --> 00:01:38.716
+Here’s the full prompt. Look at the second line.
+
+00:01:38.716 --> 00:01:43.709
+Priya isn’t from finance, and she decides what we stop, change or keep.
+
+00:01:43.709 --> 00:01:46.483
+That one line changes the whole answer.
+
+00:01:46.755 --> 00:01:51.904
+The task has the number in it. And this rule’s the most important one in
+
+00:01:51.904 --> 00:01:55.501
+finance. If the file doesn’t say why, don’t guess.
+
+00:01:55.501 --> 00:01:55.854
+Ask.
+
+00:01:56.251 --> 00:01:59.444
+It takes about a minute to write. Then we send it.
+
+00:01:59.806 --> 00:02:03.485
+And look at the first sentence. Three bills explain it.
+
+00:02:03.485 --> 00:02:07.492
+A broken roaster, a campaign that came early, and the audit.
+
+00:02:07.492 --> 00:02:10.383
+Priya can stop reading there, if she wants.
+
+00:02:10.705 --> 00:02:13.072
+The table tells her what comes back.
+
+00:02:13.072 --> 00:02:17.934
+The Christmas campaign was planned for December, so that’s not extra money.
+
+00:02:17.934 --> 00:02:21.068
+It’s only early. The audit has one more payment.
+
+00:02:21.337 --> 00:02:28.563
+And at the end, the check. 15,900 for these three, then payroll and software,
+
+00:02:28.563 --> 00:02:31.064
+and you’re back at 15,300.
+
+00:02:31.812 --> 00:02:35.690
+And we still look. The roaster, 7,200.
+
+00:02:35.690 --> 00:02:39.370
+It’s there. And the campaign, 5,200.
+
+00:02:39.668 --> 00:02:43.123
+And here’s the audit. Three bills, thirty seconds.
+
+00:02:43.123 --> 00:02:47.933
+That’s how fast checking is, if you ask for numbers that you can find.
+
+00:02:48.784 --> 00:02:53.978
+Let’s recap. Say who reads it, what data to use, and give it one job.
+
+00:02:54.277 --> 00:02:55.778
+Tell it not to guess.
+
+00:02:56.156 --> 00:02:58.808
+And say what the answer should look like.
+
+00:02:59.168 --> 00:03:01.929
+Now try it with a question of your own.
+
+00:03:01.929 --> 00:03:06.969
+Next, we fix the reason why two good analysts get two different numbers.

@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.633
+Lesson two. A simple question. What was our gross margin in November?
+
+00:00:05.907 --> 00:00:09.877
+There are two right answers. And only one of them is yours.
+
+00:00:10.625 --> 00:00:13.905
+It’s all about this line. Delivery to customers.
+
+00:00:13.905 --> 00:00:17.318
+Is that part of the product, or is it an overhead?
+
+00:00:17.638 --> 00:00:22.540
+If it’s part of the product, our margin is 54.8 percent.
+
+00:00:22.865 --> 00:00:27.839
+And if it isn’t, it’s 61.5. That’s the same month, and the same file.
+
+00:00:27.839 --> 00:00:32.528
+A shop would do it one way, and a software company the other way.
+
+00:00:32.528 --> 00:00:37.858
+The AI doesn’t know what you do. So it picks one, and it doesn’t tell you.
+
+00:00:38.673 --> 00:00:43.560
+So we write our rules down, once. The first one says where things go.
+
+00:00:43.828 --> 00:00:50.145
+The second one’s about signs. If costs go up by 5,000, is that plus 5,000, or
+
+00:00:50.145 --> 00:00:53.222
+minus 5,000? People fight about this.
+
+00:00:53.222 --> 00:00:57.433
+We say better or worse, and worse goes in brackets.
+
+00:00:57.822 --> 00:01:02.295
+Then, what’s big? For us, it’s 2,000 dollars, and 5 percent.
+
+00:01:02.295 --> 00:01:08.162
+It has to be both, or you’ll write comments about 80 dollars of coffee filters.
+
+00:01:08.449 --> 00:01:13.209
+And what to do if it doesn’t know. You can use this block in every prompt.
+
+00:01:13.209 --> 00:01:18.032
+In Claude, you can also put it into the project instructions, and then it’s
+
+00:01:18.032 --> 00:01:18.921
+always there.
+
+00:01:19.847 --> 00:01:23.369
+Now the rules go on top, and the task’s very small.
+
+00:01:23.369 --> 00:01:26.756
+Which lines do I have to explain? No reasons yet.
+
+00:01:26.756 --> 00:01:31.837
+And I like the last sentence. “Tell me if one of our rules hides something
+
+00:01:31.837 --> 00:01:32.650
+important.”
+
+00:01:32.975 --> 00:01:35.456
+And there’s the list, biggest first.
+
+00:01:35.717 --> 00:01:40.464
+Six lines. Together, they’re 37,800 worse.
+
+00:01:40.464 --> 00:01:47.971
+The other lines are 9,200 better. So that’s 28,600, and it adds up.
+
+00:01:48.233 --> 00:01:52.331
+And this is why I asked. Wholesale’s 9,600 better.
+
+00:01:52.331 --> 00:01:56.832
+But that’s only 4.7 percent, so our rule leaves it out.
+
+00:01:56.832 --> 00:02:00.369
+It’s the second biggest change on the page.
+
+00:02:00.369 --> 00:02:02.378
+Good news can hide, too.
+
+00:02:03.122 --> 00:02:06.787
+Let’s do it ourselves, because we want to trust this.
+
+00:02:06.787 --> 00:02:09.638
+Sales minus budget. And then the percent.
+
+00:02:10.038 --> 00:02:15.339
+And the rule. If it’s at least 2,000 dollars, and at least 5 percent, write
+
+00:02:15.339 --> 00:02:15.687
+yes.
+
+00:02:16.042 --> 00:02:21.493
+Copy it down. For costs, we turn it around, budget minus actual, so that more
+
+00:02:21.493 --> 00:02:24.009
+cost is worse. And online says yes.
+
+00:02:24.009 --> 00:02:27.782
+In the finished file, you’ll find the same six lines.
+
+00:02:28.588 --> 00:02:31.510
+So, let’s recap. Write your rules down.
+
+00:02:31.510 --> 00:02:33.191
+Five lines are enough.
+
+00:02:33.450 --> 00:02:36.076
+Put them on top of every prompt.
+
+00:02:36.354 --> 00:02:38.560
+And ask what your rules hide.
+
+00:02:38.883 --> 00:02:42.955
+Your turn. In the next lesson, it learns to write like you.

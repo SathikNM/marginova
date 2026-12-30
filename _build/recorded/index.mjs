@@ -28,4 +28,6 @@ import * as merger from './merger.mjs';
 import * as ecom from './ecom.mjs';
 import * as cfokit from './cfokit.mjs';
 import * as interview from './interview.mjs';
-export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash, fundraise, merger, ecom, cfokit, interview].map(m => ({ ...m.course, lessons: m.lessons }));
+import * as prompting from './prompting.mjs';
+import * as firstweek from './firstweek.mjs';
+export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash, fundraise, merger, ecom, cfokit, interview, firstweek, prompting].map(m => ({ ...m.course, lessons: m.lessons }));

@@ -11,6 +11,8 @@ export const titled = {
   partner: ['bubbles', 'Finance Business Partner'], costs: ['leak', 'Find the|Profit|Leaks'], sql: ['database', 'SQL for|Finance'],
   excelai: ['gridbot', 'Excel with AI'], python: ['snake', 'Python for FP&A'], dcf: ['tower', 'DCF & Valuation'],
   'claude-fpa': ['claude', 'Claude for FP&A'],
+  firstweek: ['student', 'AI for Finance Beginners'], datasafe: ['umbrella', 'Keep Client Data Safe with AI'],
+  prompting: ['bubbles', 'Prompt Writing for Finance'],
   // drawn for the next courses: use these ids, or rename the key
   dash: ['gauges', 'Excel Dashboards'], capex: ['plant', 'NPV, IRR & Payback'], fundraise: ['rocket', 'Startup Fundraising'],
   merger: ['puzzle', 'M&A Modelling'], ecom: ['cart', 'FP&A for Online Shops'], cfokit: ['toolbox', 'Fractional CFO Toolkit'],

@@ -21,6 +21,8 @@ export const skills = {
   costs: 'Finding costs that grow faster than sales, spotting waste and double payments, and tracking real savings.',
   sql: 'Writing queries for revenue by month, region and customer, joining tables for margin, and comparing budget with actual.',
   excelai: 'Prompting for formulas, cleaning lists, explaining old files and checking every answer that AI gives.',
+  firstweek: 'Explaining cash with real numbers, reading a bank letter, writing a clear request, catching wrong answers and choosing tasks for AI.',
+  prompting: 'Writing prompts with five parts, setting house rules, giving examples, working in steps, and testing prompts on known months.',
   python: 'Reading many files at once, building profit tables, comparing budget with actual and writing the Excel report.',
   dcf: 'Forecasting free cash flow, setting a discount rate, valuing a company and its shares, and testing the result.',
   capex: 'Finding the cash flows that change, comparing NPV, IRR and payback, ranking ideas and reviewing the result.',

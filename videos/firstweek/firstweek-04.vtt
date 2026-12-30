@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.488
+Today’s the most important day of the week.
+
+00:00:03.488 --> 00:00:05.865
+Because today, the answer’s wrong.
+
+00:00:06.145 --> 00:00:08.869
+And it doesn’t look wrong. That’s the problem.
+
+00:00:09.626 --> 00:00:13.378
+Somebody asked, “How much do we have to pay next week?”
+
+00:00:13.378 --> 00:00:14.719
+One short sentence.
+
+00:00:15.038 --> 00:00:21.167
+And they got this. Ten bills, 20,765 dollars, and the two largest ones are
+
+00:00:21.167 --> 00:00:27.459
+correct. It sounds sure. I made this one for practice, but answers like this
+
+00:00:27.459 --> 00:00:30.483
+really happen. So, would you pay it?
+
+00:00:31.303 --> 00:00:35.323
+We do three checks. First, count. Did it read the whole list?
+
+00:00:35.657 --> 00:00:39.175
+Second, the total. One formula of your own.
+
+00:00:39.432 --> 00:00:43.968
+And third, one by hand. Not the biggest row, and not the first.
+
+00:00:43.968 --> 00:00:45.031
+The strangest.
+
+00:00:45.927 --> 00:00:51.099
+There are 24 bills. But only 23 of them have a real date.
+
+00:00:51.370 --> 00:00:55.766
+Here it is. The van. Somebody typed “Friday 23 October”
+
+00:00:55.766 --> 00:00:58.750
+as text. So Excel doesn’t see a date.
+
+00:00:59.163 --> 00:01:03.063
+Now the total. Between the two dates, and not paid yet.
+
+00:01:03.385 --> 00:01:11.543
+That’s 18,270. But the van’s still missing, so we type the date again.
+
+00:01:11.543 --> 00:01:13.956
+And now it’s 18,960.
+
+00:01:14.170 --> 00:01:19.245
+So the answer was 1,805 dollars too high.
+
+00:01:19.984 --> 00:01:26.045
+Three mistakes. The credit note. That’s money we get back, 1,150.
+
+00:01:26.045 --> 00:01:31.647
+It was added, and not taken off. That’s 2,300 of difference.
+
+00:01:31.897 --> 00:01:34.247
+One bill was already paid.
+
+00:01:34.627 --> 00:01:36.732
+And the van was missing.
+
+00:01:37.072 --> 00:01:39.606
+And the number of bills was still ten.
+
+00:01:39.606 --> 00:01:42.399
+That’s why you never check only one thing.
+
+00:01:43.210 --> 00:01:46.511
+So let’s ask in a better way. Check the list first.
+
+00:01:46.511 --> 00:01:50.129
+How many rows, what’s the total, and what looks strange?
+
+00:01:50.129 --> 00:01:53.113
+And don’t correct anything without telling me.
+
+00:01:53.381 --> 00:01:54.871
+We send it again.
+
+00:01:55.146 --> 00:02:00.878
+24 rows. And it finds the van, the credit note, and the bill that’s paid.
+
+00:02:01.199 --> 00:02:07.597
+And one that I hadn’t seen. Parts Direct, twice the same amount, in two days.
+
+00:02:07.597 --> 00:02:12.274
+Is it one bill or two? That could save us 2,260 dollars.
+
+00:02:12.617 --> 00:02:18.220
+And this total’s the same as ours. 18,960.
+
+00:02:18.950 --> 00:02:22.563
+That’s Thursday. Count, total, and one by hand.
+
+00:02:22.933 --> 00:02:25.748
+Let it check the list before it answers.
+
+00:02:26.104 --> 00:02:28.761
+And remember, it always sounds sure.
+
+00:02:29.167 --> 00:02:33.151
+Now you try it. Tomorrow’s Friday, and we make a plan.
