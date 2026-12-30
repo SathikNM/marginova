@@ -1,0 +1,83 @@
+// Fernwood Garden Centres: the queries of the course, for Power Query. Make a blank query for each one, open the Advanced Editor, and paste it.
+// Change the folder in the first one. The names have to be the same as here.
+
+// ---- 1. Folder ----
+// The folder with the exports. If it moves, change it only here.
+"C:\Fernwood\Months"
+
+// ---- 2. CleanFile ----
+// A function. It takes one export, and gives back a clean table.
+(File as binary) as table =>
+let
+    Source = Csv.Document(File, [Delimiter = ",", Encoding = 65001]),
+    NoTitle = Table.Skip(Source, 3),
+    Headers = Table.PromoteHeaders(NoTitle, [PromoteAllScalars = true]),
+    // The third column has different names, so we take it by its position
+    SameNames = Table.RenameColumns(Headers, {{Table.ColumnNames(Headers){2}, "Amount"}}),
+    EmptyToNull = Table.ReplaceValue(SameNames, "", null, Replacer.ReplaceValue, {"Shop"}),
+    FillShop = Table.FillDown(EmptyToNull, {"Shop"}),
+    NoTotals = Table.SelectRows(FillShop, each [Category] <> "Total"),
+    Types = Table.TransformColumnTypes(NoTotals, {{"Shop", type text}, {"Category", type text}, {"Amount", type number}}, "en-US")
+in
+    Types
+
+// ---- 3. Actual ----
+// All files in the folder, under each other
+let
+    Source = Folder.Files(Folder),
+    OnlyExports = Table.SelectRows(Source, each [Extension] = ".csv" and not Text.Contains([Name], "copy", Comparer.OrdinalIgnoreCase)),
+    Cleaned = Table.AddColumn(OnlyExports, "Data", each CleanFile([Content])),
+    Keep = Table.SelectColumns(Cleaned, {"Name", "Data"}),
+    Expanded = Table.ExpandTableColumn(Keep, "Data", {"Shop", "Category", "Amount"}),
+    AddMonth = Table.AddColumn(Expanded, "Month", each Date.FromText(Text.Start([Name], 7) & "-01"), type date),
+    Result = Table.SelectColumns(AddMonth, {"Month", "Shop", "Category", "Amount"})
+in
+    Result
+
+// ---- 4. BudgetLong ----
+// The budget: mark the table in the sheet Budget, press Ctrl + T, and call it Budget
+let
+    Source = Excel.CurrentWorkbook(){[Name = "Budget"]}[Content],
+    CleanShop = Table.TransformColumns(Source, {{"Shop", each Text.Proper(Text.Trim(_)), type text}}),
+    Long = Table.UnpivotOtherColumns(CleanShop, {"Shop", "Category"}, "MonthName", "Budget"),
+    AddMonth = Table.AddColumn(Long, "Month", each Date.FromText("1 " & [MonthName] & " 2026", [Culture = "en-US"]), type date),
+    Result = Table.SelectColumns(AddMonth, {"Month", "Shop", "Category", "Budget"})
+in
+    Result
+
+// ---- 5. Compare ----
+// Actual and budget next to each other
+let
+    Joined = Table.NestedJoin(Actual, {"Month", "Shop", "Category"}, BudgetLong, {"Month", "Shop", "Category"}, "B", JoinKind.LeftOuter),
+    AddBudget = Table.ExpandTableColumn(Joined, "B", {"Budget"}),
+    AddDifference = Table.AddColumn(AddBudget, "Difference", each [Amount] - [Budget], type number)
+in
+    AddDifference
+
+// ---- 6. Control ----
+// One row for each file: how many rows, how much, and is it the same as the last line of the file?
+let
+    Source = Folder.Files(Folder),
+    Rows = Table.AddColumn(Source, "Rows", each Table.RowCount(CleanFile([Content])), Int64.Type),
+    Amount = Table.AddColumn(Rows, "Amount", each List.Sum(CleanFile([Content])[Amount]), type number),
+    LastLine = Table.AddColumn(Amount, "Last line", each Number.FromText(List.Last(Csv.Document([Content], [Delimiter = ",", Encoding = 65001])[Column3]), "en-US"), type number),
+    AddOk = Table.AddColumn(LastLine, "Ok", each if Text.Contains([Name], "copy", Comparer.OrdinalIgnoreCase) then "twice" else if Number.Abs([Amount] - [Last line]) < 0.01 then "ok" else "look", type text),
+    Result = Table.SelectColumns(AddOk, {"Name", "Rows", "Amount", "Last line", "Ok"})
+in
+    Result
+
+// ---- 7. NoBudget ----
+// Lesson 5: sales that don't find a budget. This list should be empty
+let
+    Joined = Table.NestedJoin(Actual, {"Month", "Shop", "Category"}, BudgetLong, {"Month", "Shop", "Category"}, "B", JoinKind.LeftAnti),
+    Result = Table.RemoveColumns(Joined, {"B"})
+in
+    Result
+
+// ---- 8. AlwaysTheSameCafe ----
+// Lesson 5: put this step into CleanFile, after "Types". Write a comma after the step before, and "SameCafe" under "in"
+let
+    Types = Actual,
+    SameCafe = Table.ReplaceValue(Types, "Cafe", "Café", Replacer.ReplaceValue, {"Category"})
+in
+    SameCafe
