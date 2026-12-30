@@ -61,6 +61,7 @@ export const skills = {
   aiprice: 'Finding what each customer leaves, testing a price increase and practising the talk with a buyer.',
   aismall: 'Reading a bank account with AI, finding the daily break-even, pricing time and keeping five weekly numbers.',
   aifcfo: 'Serving several clients with AI, keeping them apart, following up promises, and changing to a fixed fee.',
+  aijob: 'Choosing jobs that fit, writing a CV with proof, practising interviews aloud with AI and comparing offers.',
   aiifrs: 'Researching IFRS and US GAAP with AI, checking the source, comparing results and writing a memo.',
   aiexpense: 'Checking expense claims with Excel and AI, finding double payments, and asking for money back.',
   ailate: 'Sorting late invoices, finding the reasons, writing reminders, agreeing on payment deals and forecasting when money arrives.',

@@ -1,0 +1,33 @@
+# Builds the workbook for Finance Job Search and Interviews with AI: Robin looks for a job. Run: python aijob.py OUTDIR
+import sys, os, random
+from book import *
+SK = ['Excel', 'Forecasting', 'Power BI', 'SQL', 'Month-end', 'Presenting', 'AI tools', 'IFRS', 'Industry']
+ME = [2, 2, 0, 1, 2, 1, 2, 1, 1]
+# 12 ads: 2 = must have, 1 = nice to have, 0 = not in the ad
+ADS = [('FP&A analyst, bakery group', [2, 2, 1, 0, 2, 1, 1, 0, 0]), ('Controller, car parts', [2, 1, 2, 1, 2, 1, 0, 2, 2]), ('FP&A analyst, software', [2, 2, 2, 1, 0, 2, 1, 0, 1]), ('Finance manager, hospital', [1, 1, 0, 0, 2, 2, 0, 2, 2]), ('Business analyst, online shop', [2, 1, 2, 2, 0, 1, 1, 0, 0]), ('Junior controller, machines', [2, 0, 1, 0, 2, 0, 0, 1, 0]), ('FP&A partner, travel', [2, 2, 1, 0, 1, 2, 2, 0, 0]), ('Treasury analyst, bank', [2, 1, 0, 1, 0, 1, 0, 2, 2]), ('Reporting analyst, insurance', [2, 0, 2, 2, 1, 0, 0, 2, 1]), ('FP&A analyst, logistics', [2, 2, 2, 0, 1, 1, 1, 0, 0]), ('Head of finance, start-up', [1, 2, 0, 0, 2, 2, 1, 1, 2]), ('Data analyst, energy', [1, 1, 2, 2, 0, 1, 1, 0, 1])]
+ROUTE = [('Button “Apply now”', 28, 1, 6), ('My own application', 8, 3, 45), ('Somebody I know', 4, 2, 30)]
+CV = [('Responsible for the monthly report', 'Prepared the monthly report for 6 departments; ready on day 6 instead of day 9', 'yes', 'Calendar of the close, 2025'), ('Forecasting', 'Built a rolling forecast for sales; off by 4% on average in 2025', 'yes', 'My table, plan and actual'), ('Helped with the budget', 'Led the budget process and cut costs by 15%', 'no', 'Invented. I collected the numbers of 6 departments'), ('Excel', 'Excel: Power Query, XLOOKUP, PivotTables; replaced 11 files with one', 'yes', 'The file'), ('Worked with AI tools', 'Introduced AI across the finance department', 'no', 'Invented. I wrote first drafts of comments with it'), ('Good communicator', 'Presented results to 6 department heads each month', 'yes', 'Invitations'), ('Cost analysis', 'Found duplicate freight invoices, 18,400 dollars', 'yes', 'E-mail to the carrier'), ('Team player', 'Managed a team of three', 'no', 'Invented. I trained one intern')]
+Q = [('Tell me about yourself', 171, 82, 2, 4), ('Why do you want to leave?', 95, 48, 2, 4), ('Your forecast was wrong. What did you do?', 204, 105, 3, 5), ('Explain a variance to me. I’m from sales', 152, 88, 2, 4), ('How do you work with AI?', 64, 79, 1, 4), ('What don’t you know yet?', 38, 42, 1, 3)]
+def book(path, done):
+    b = Book('Robin looks for a job', 'A made-up financial analyst with four years of experience, for the Marginova finance courses. In dollars.', [('Ads', 'Lesson 1: 12 ads, and what they really want'), ('CV', 'Lesson 2: eight lines. Can I prove them?'), ('Applications', 'Lesson 3: 40 applications, and who has called'), ('Practice', 'Lesson 4: six answers, first and third try'), ('Offers', 'Lesson 5: two offers')])
+    ans = lambda w, c, v: w.__setitem__(c, v) if done else None
+    w = b.sheet('Ads', '12 ads, and what they really want', '2 = must have, 1 = nice to have, and empty = not in the ad. Robin: 2 = good, 1 = a little, 0 = no', [32, 10, 12, 11, 10, 12, 12, 11, 10, 11, 12], 'B5'); head(w, 4, ['Ad', *SK, 'Fits'])
+    put(w, 5, ['Robin', *ME]); w['A5'].font = Font(bold=True, color='0E1B3D')
+    for i, (n, s) in enumerate(ADS): k = 6 + i; put(w, k, [n, *[x or None for x in s]]); ans(w, f'K{k}', f'=SUMPRODUCT(B{k}:J{k},B$5:J$5)/(2*SUM(B{k}:J{k}))')
+    w['A18'] = 'How many ads want it?'; [ans(w, f'{c}18', f'=COUNT({c}6:{c}17)') for c in 'BCDEFGHIJ']; total(w, 18, 11); fmt(w, 'B5:J17', '0'); todo(w, 'K6:K17', '0%'); todo(w, 'B18:J18', '0')
+    w = b.sheet('CV', 'Eight lines. Can I prove them?', 'On the left, Robin’s old CV. Next to it, what a free CV tool on the web has made from it', [34, 62, 14, 46], 'A5'); head(w, 4, ['Before', 'The tool wrote', 'Can I prove it?', 'How? Or what’s really true?'])
+    for i, r in enumerate(CV): put(w, 5 + i, list(r[:2])); ans(w, f'C{5+i}', r[2]); ans(w, f'D{5+i}', r[3])
+    w['B14'] = 'Lines without a proof'; ans(w, 'C14', '=COUNTIF(C5:C12,"no")'); todo(w, 'C5:D12', 'General'); todo(w, 'C14:C14', '0')
+    w = b.sheet('Applications', '40 applications, and who has called', 'Eight weeks', [8, 24, 14, 12, 4, 24, 14, 12, 14, 18], 'A5'); head(w, 4, ['No.', 'How?', 'Minutes', 'A call?']); head(w, 4, ['How?', 'Applications', 'Calls', 'Share', 'Minutes for a call'], 6)
+    L = [(n, m, 'yes' if j < c else 'no') for n, k, c, m in ROUTE for j in range(k)]; random.Random(7).shuffle(L)
+    for i, (n, m, y) in enumerate(L): put(w, 5 + i, [i + 1, n, m, y])
+    for i, (n, *_) in enumerate(ROUTE): k = 5 + i; w[f'F{k}'] = n; ans(w, f'G{k}', f'=COUNTIF($B$5:$B$44,F{k})'); ans(w, f'H{k}', f'=COUNTIFS($B$5:$B$44,F{k},$D$5:$D$44,"yes")'); ans(w, f'I{k}', f'=H{k}/G{k}'); ans(w, f'J{k}', f'=SUMIF($B$5:$B$44,F{k},$C$5:$C$44)/H{k}')
+    fmt(w, 'C5:C44', '0'); todo(w, 'G5:H7', '0'); todo(w, 'I5:I7', '0%'); todo(w, 'J5:J7', '0')
+    w = b.sheet('Practice', 'Six answers, first and third try', 'Seconds, spoken aloud. Points from 1 to 5: is there a clear answer, an example, and a number?', [44, 14, 14, 14, 14], 'A5'); head(w, 4, ['Question', 'Seconds, try 1', 'Seconds, try 3', 'Points, try 1', 'Points, try 3'])
+    for i, r in enumerate(Q): put(w, 5 + i, list(r))
+    w['A11'] = 'Average'; [ans(w, f'{c}11', f'=AVERAGE({c}5:{c}10)') for c in 'BCDE']; total(w, 11, 5); fmt(w, 'B5:E10', '0'); todo(w, 'B11:C11', '0'); todo(w, 'D11:E11', '0.0')
+    w = b.sheet('Offers', 'Two offers', 'One year. 260 weekdays, and 10 public holidays', [44, 18, 18], 'A5'); head(w, 4, ['', 'Offer A, car parts', 'Offer B, travel'])
+    for i, r in enumerate([('Salary', 78000, 72000), ('Bonus, in the contract', .10, .05), ('How often was it paid in the last 3 years?', 1, 3), ('Pension from the company', .03, .06), ('Hours a week', 44, 39), ('Days of holiday', 22, 28), ('Days in the office, each week', 5, 2), ('Way there and back, minutes', 70, 40)]): put(w, 5 + i, list(r))
+    for k, (t, f) in enumerate([('Money for one year', '={c}5*(1+{c}6*{c}7/3+{c}8)'), ('Working days', '=260-10-{c}10'), ('Hours at work', '={c}15*{c}9/5'), ('Hours on the way', '={c}15*{c}11/5*{c}12/60'), ('Money for one hour', '={c}14/({c}16+{c}17)')], 14): w[f'A{k}'] = t; [ans(w, f'{c}{k}', f.replace('{c}', c)) for c in 'BC']
+    fmt(w, 'B5:C5', N); fmt(w, 'B6:C6', '0%'); fmt(w, 'B7:C7', '0'); fmt(w, 'B8:C8', '0%'); fmt(w, 'B9:C12', '0'); todo(w, 'B14:C17', N); todo(w, 'B18:C18', '0.00'); b.save(path)
+if __name__ == '__main__': o = sys.argv[1]; os.makedirs(o, exist_ok=True); book(f'{o}/robin.xlsx', False); book(f'{o}/robin-finished.xlsx', True); show(f'{o}/robin-finished.xlsx')
