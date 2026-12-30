@@ -1,5 +1,5 @@
 /* The home page: figures that settle into the Marginova M, an agent that runs in front of the visitor,
-   the list of agents, the course rail and "find the mistake".
+   the course rail and "find the mistake".
    The agents are the ones in agents.js. They use finance rules in the visitor's browser and call no AI service. */
 (function () {
   "use strict";
@@ -145,13 +145,6 @@
       load(function () { (function type() { if (touched) { if (input.value === q.slice(0, n)) input.value = ""; return; } input.value = q.slice(0, ++n); if (n < q.length) setTimeout(type, 42); else setTimeout(function () { if (!touched) ask(q, b.getAttribute("data-do"), true); }, 450); })(); });
     }, 5200);
   })();
-
-  /* ---------- every agent: the line under the list says what the one you point at does ---------- */
-  var wall = $("#wall"), line = $("#wall-say");
-  if (wall && line) {
-    var tell = function (e) { var a = e.target.closest("a[data-line]"); if (a) { line.textContent = ""; line.appendChild(make("b", "", a.textContent + ". ")); line.appendChild(document.createTextNode(a.getAttribute("data-line"))); } };
-    wall.addEventListener("pointerover", tell); wall.addEventListener("focusin", tell);
-  }
 
   /* ---------- course rail ---------- */
   $$("[data-rail]").forEach(function (b) { b.hidden = false; b.addEventListener("click", function () { var r = $("#rail"); r.scrollBy({ left: (b.getAttribute("data-rail") === "next" ? 1 : -1) * r.clientWidth * 0.8, behavior: calm ? "auto" : "smooth" }); }); });
