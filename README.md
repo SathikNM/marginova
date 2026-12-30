@@ -28,6 +28,7 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 - `_build/content.mjs`: services, articles, the report library, practice questions and course dates
 - `_build/ai.mjs`: the AI agents, readiness questions, prompts and short projects
 - `assets/js/agents.js`: the free agents that visitors use on `agent.html`. Copy an `add(...)` block to add one, then run the build so it joins the list and the search
+- `assets/js/home-ai.js`: the home page: the M drawn in figures, the box that picks and runs an agent, and "find the mistake" (its lines are in `_build/build.mjs`)
 - `assets/js/agent-run.js`: the page that runs them, with the chat window
 - `assets/js/chat.js`: works out the chat answers from the result, the visitor's figures and the site's pages
 - `assets/js/chat-know.js`: finance questions and answers for the chat. Copy a line to teach it a new one
