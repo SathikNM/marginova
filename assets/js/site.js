@@ -50,6 +50,14 @@
     });
   }
 
+  /* ---------- forms go to the admin inbox, or to a form service ---------- */
+  var formsOn = !!(cfg.inbox || cfg.formEndpoint);
+  var sendForm = function (kind, f) {
+    if (!cfg.inbox) return fetch(cfg.formEndpoint, { method: "POST", body: f, headers: { Accept: "application/json" } }).then(function (r) { if (!r.ok) throw 0; });
+    var o = {}; f.forEach(function (v, k) { o[k] = v; }); o.form = kind;
+    return fetch(cfg.inbox, { method: "POST", body: JSON.stringify(o) }).then(function (r) { return r.json(); }).then(function (r) { if (!r.ok) throw 0; });
+  };
+
   /* ---------- contact details from config.js ---------- */
   var links = {
     email: ["mailto:" + cfg.email, cfg.email],
@@ -351,20 +359,20 @@
     });
     gform.addEventListener("submit", function (e) {
       e.preventDefault();
-      if (!cfg.formEndpoint && /^(file:|http:\/\/(localhost|127\.0\.0\.1))/.test(location.href)) {
+      if (!formsOn && /^(file:|http:\/\/(localhost|127\.0\.0\.1))/.test(location.href)) {
         gsay.textContent = "Preview on your own computer: the file is downloading, and no email was sent.";
         save(want1.getAttribute("data-file"));
         return;
       }
-      if (!cfg.formEndpoint) {
+      if (!formsOn) {
         gsay.textContent = "Downloads are not open yet, so nothing was sent. Site owner: add a form address in assets/js/config.js.";
         return;
       }
       var btn = $("button[type=submit]", gform), f = new FormData(gform);
       f.append("form", "Report download"); f.append("report", want1.getAttribute("data-report")); f.append("file", want1.getAttribute("data-file"));
       btn.disabled = true; gsay.textContent = "One moment.";
-      fetch(cfg.formEndpoint, { method: "POST", body: f, headers: { Accept: "application/json" } })
-        .then(function (r) { if (!r.ok) throw 0; known = true; try { sessionStorage.setItem("mnv-reports", "1"); } catch (e) {}
+      sendForm("download", f)
+        .then(function () { known = true; try { sessionStorage.setItem("mnv-reports", "1"); } catch (e) {}
           gsay.textContent = "Thank you. Your download has started, and the other reports will not ask again in this tab."; save(want1.getAttribute("data-file")); })
         .catch(function () { gsay.textContent = "That did not go through. Check your email address and connection, then try again."; })
         .then(function () { btn.disabled = false; });
@@ -630,10 +638,10 @@
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var say = $("#form-status"), f = new FormData(form), btn = $("button", form);
-      if (cfg.formEndpoint) {
+      if (formsOn) {
         btn.disabled = true; say.textContent = "Sending your message.";
-        fetch(cfg.formEndpoint, { method: "POST", body: f, headers: { Accept: "application/json" } })
-          .then(function (r) { if (!r.ok) throw 0; form.reset(); say.textContent = "Message sent. Thank you, we will reply by email."; })
+        sendForm("enquiry", f)
+          .then(function () { form.reset(); say.textContent = "Message sent. Thank you, we will reply by email."; })
           .catch(function () { say.textContent = "Your message was not sent. Check your connection and try again" + (cfg.email ? ", or write to " + cfg.email + "." : "."); })
           .then(function () { btn.disabled = false; });
       } else if (cfg.email) {

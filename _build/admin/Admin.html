@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base target="_blank">
+<meta charset="utf-8">
+<style>
+:root{color-scheme:light;--blue:#2158D9;--night:#12398F;--ink:#0E1B3D;--soft:#46527A;--line:#DCE4F6;--wash:#F6F9FF;--pale:#E9EFFD;--gold:#F0AE1B;--cream:#FFF5DB}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wash);color:var(--ink);font:400 15px/1.5 Figtree,"Segoe UI",system-ui,sans-serif}
+h1,h2,h3{font-family:Outfit,"Segoe UI",system-ui,sans-serif;font-weight:600;line-height:1.2;margin:0}
+h1{font-size:1.4rem}h2{font-size:1.15rem;margin-bottom:14px}h3{font-size:1rem}p{margin:0}
+header{background:var(--night);color:#fff;padding:16px max(4vw,16px)}
+header div,main,nav div{max-width:1180px;margin:auto}
+header div{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+header p{color:#C9D9FD;font-size:.9rem}
+select,button{font:inherit;min-height:40px;border-radius:8px;border:1px solid #A9BDEB;background:#fff;color:var(--blue);padding:6px 14px;cursor:pointer;font-weight:600}
+button:hover{background:var(--pale)}:focus-visible{outline:3px solid #6E97F2;outline-offset:2px}
+nav{background:#fff;border-bottom:1px solid var(--line);padding:0 max(4vw,16px)}
+nav div{display:flex;overflow-x:auto}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--soft);min-height:50px;white-space:nowrap;flex:none}
+nav button[aria-selected=true]{color:var(--blue);border-color:var(--gold)}
+nav b{background:var(--gold);color:var(--ink);border-radius:99px;padding:1px 8px;margin-left:7px;font-size:.8rem}
+main{padding:24px 0 60px;width:92%}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:18px}
+.tiles .card{margin:0}.tiles span{color:var(--soft);font-size:.9rem;display:block}.tiles strong{font:600 1.9rem/1.2 Outfit,"Segoe UI",sans-serif;display:block}.tiles small{color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-bottom:18px}.two .card{margin:0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:600;font-size:.85rem;white-space:nowrap}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}tr:last-child td{border:0}
+.bars{display:flex;align-items:flex-end;gap:2px;height:170px;border-bottom:1px solid #9FB0DA}
+.bars button{flex:1;max-width:44px;height:100%;min-height:0;padding:0;border:0;background:none;display:flex;align-items:flex-end;border-radius:0}.bars i{display:block;width:100%;background:var(--blue);border-radius:4px 4px 0 0}
+.bars button:hover i,.bars button:focus i{background:var(--night)}
+.ends{display:flex;justify-content:space-between;color:var(--soft);font-size:.85rem;margin-top:6px}
+.row{margin:0 0 11px}.row div{display:flex;justify-content:space-between;gap:12px}.row span{overflow-wrap:anywhere}.row u{display:block;height:7px;border-radius:0 4px 4px 0;background:var(--blue);margin-top:4px}
+.msg{border-left:4px solid var(--line)}.msg.new{border-color:var(--gold)}.msg header{all:unset;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between}.msg p{margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}.msg .meta{color:var(--soft);margin:2px 0}
+.act{display:flex;flex-wrap:wrap;gap:10px}a{color:var(--blue)}a.btn{display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600}
+.empty{color:var(--soft)}#err{background:var(--cream);padding:14px 18px;border-radius:10px;margin-bottom:18px}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div><div style="margin:0;display:block"><h1>Marginova admin</h1><p id="stamp">Loading your data.</p></div><div style="margin:0"><label><select id="days" aria-label="Period"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="0">All time</option></select></label><button id="again" type="button">Refresh</button></div></div></header>
+<nav><div role="tablist" id="tabs"></div></nav>
+<main><p id="err" role="alert" hidden></p><div id="view" role="tabpanel"></div></main>
+<script>
+(function () {
+  "use strict";
+  var $ = function (i) { return document.getElementById(i); }, D = null, tab = "Overview", TABS = ["Overview", "Enquiries", "Learners", "Courses", "Visitors", "Downloads"];
+  // every value is placed as text, never as HTML, because visitors wrote it
+  var el = function (tag, cls, kids) { var e = document.createElement(tag); if (cls) e.className = cls; [].concat(kids === undefined ? [] : kids).forEach(function (k) { e.append(k); }); return e; };
+  var num = function (n) { return n.toLocaleString("en-US"); };
+  var when = function (t) { return new Date(t).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }); };
+  var date = function (s) { return new Date(s + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }); };
+  var card = function (title, kids) { return el("section", "card", [el("h2", "", title)].concat(kids)); };
+  var none = function (t) { return el("p", "empty", t); };
+  var mail = function (a, s) { var x = el("a", "", a); x.href = "mailto:" + encodeURIComponent(a).replace("%40", "@") + (s ? "?subject=" + encodeURIComponent(s) : ""); return x; };
+  var table = function (heads, rows, empty) { // a head that starts with # is a number column
+    if (!rows.length) return none(empty);
+    var cls = heads.map(function (h) { return h[0] === "#" ? "n" : ""; });
+    return el("div", "scroll", el("table", "", [el("thead", "", el("tr", "", heads.map(function (h, i) { var x = el("th", cls[i], h.replace("#", "")); x.scope = "col"; return x; }))), el("tbody", "", rows.map(function (r) { return el("tr", "", r.map(function (c, i) { return el("td", cls[i], typeof c === "number" ? num(c) : c || "–"); })); }))]));
+  };
+  var rows = function (list, empty, name) {
+    if (!list.length) return none(empty);
+    return el("div", "", list.map(function (r) { var u = el("u"); u.style.width = Math.max(1, r[1] / list[0][1] * 100) + "%"; return el("div", "row", [el("div", "", [el("span", "", name ? name(r[0]) : r[0]), el("strong", "", num(r[1]))]), u]); }));
+  };
+  var tile = function (name, k) {
+    var t = D.tiles[k], d = t.now - t.was;
+    return el("div", "card", [el("span", "", name), el("strong", "", num(t.now)), el("small", "", !D.days ? "All time" : !d ? "Same as the period before" : (d > 0 ? "Up " : "Down ") + num(Math.abs(d)) + " from " + num(t.was))]);
+  };
+  var chart = function () {
+    var max = Math.max.apply(null, D.bars.map(function (b) { return b[1]; }).concat(1)), say = el("p", "empty"), total = D.tiles.visits.now;
+    var idle = num(total) + (total === 1 ? " visit" : " visits") + " in this period. Highest " + (D.weekly ? "week" : "day") + ": " + num(max === 1 && !total ? 0 : max) + ".";
+    say.textContent = idle; say.style.marginBottom = "12px"; say.setAttribute("aria-live", "polite");
+    var box = el("div", "bars", D.bars.map(function (b) {
+      var i = el("i"), x = el("button", "", i), t = (D.weekly ? "Week from " : "") + date(b[0]) + ": " + num(b[1]) + (b[1] === 1 ? " visit" : " visits");
+      i.style.height = b[1] ? Math.max(2, b[1] / max * 100) + "%" : "0"; x.type = "button"; x.title = t; x.setAttribute("aria-label", t);
+      x.onmouseenter = x.onfocus = function () { say.textContent = t; }; x.onmouseleave = x.onblur = function () { say.textContent = idle; };
+      return x;
+    }));
+    return card(D.weekly ? "Visits a week" : "Visits a day", [say, box, el("div", "ends", D.bars.length ? [el("span", "", date(D.bars[0][0])), el("span", "", "Today")] : [])]);
+  };
+  var message = function (m) {
+    var open = m.status !== "Answered", b = el("button", "", open ? "Mark as answered" : "Mark as new"), reply = mail(m.email, "Your message to Marginova"); reply.textContent = "Reply by email"; reply.className = "btn"; b.type = "button";
+    b.onclick = function () { b.disabled = true; ask("setStatus", [m.id, open ? "Answered" : "New"], function () { m.status = open ? "Answered" : "New"; D.unanswered += open ? -1 : 1; draw(); }, function () { b.disabled = false; }); };
+    return el("article", "card msg" + (open ? " new" : ""), [el("header", "", [el("h3", "", m.name + (m.company ? ", " + m.company : "")), el("span", "empty", when(m.when))]), el("p", "meta", m.email + (m.need ? ". " + m.need : "")), el("p", "", m.message), el("div", "act", [reply, b])]);
+  };
+  var place = function (z) { return z.indexOf("/") < 0 ? z : z.split("/").slice(1).join(", ").replace(/_/g, " ") + " (" + z.split("/")[0] + ")"; };
+  var page = function (p) { return p === "index.html" ? "Home page" : p.replace(".html", ""); };
+  var courses = function () { return table(["Course", "#Started", "#Lessons done", "#Finished", "#Finish rate", "#Certificates"], D.courses.map(function (c) { return [c.name, c.start, c.lesson, c.finish, c.start ? Math.round(c.finish / c.start * 100) + "%" : "–", c.certificate]; }), "Nobody has started a course in this period."); };
+  var views = {
+    Overview: function () {
+      var fresh = D.enquiries.filter(function (m) { return m.status !== "Answered"; }).slice(0, 3);
+      return [el("div", "tiles", [tile("Enquiries", "enquiries"), tile("Visits", "visits"), tile("Courses started", "starts"), tile("Courses finished", "finishes"), tile("Certificates", "certificates"), tile("New learners", "learners"), tile("Report downloads", "downloads")]),
+        fresh.length ? el("div", "", [el("h2", "", "Waiting for your answer")].concat(fresh.map(message))) : "", chart(), card("Courses", courses())];
+    },
+    Enquiries: function () { return D.enquiries.length ? D.enquiries.map(message) : [card("Enquiries", none("No enquiries yet. Messages from the contact page appear here, and you also get an email."))]; },
+    Learners: function () { return [card("People who joined the learner list", [table(["Name", "Email", "Started", "#Lessons", "Finished", "Last active", "News"], D.learners.map(function (p) { return [p.name, mail(p.email), p.started.join(", ") || p.course, p.lessons, p.finished.join(", "), when(p.last), p.news ? "Yes" : "No"]; }), "Nobody has joined yet. Learners join from a course page if they want to.")]), el("p", "empty", "Email news only to people with Yes in the last column.")]; },
+    Courses: function () { return [card("Courses", courses()), card("Certificates made", table(["When", "Course", "Number", "Learner"], D.certificates.map(function (c) { return [when(c.when), c.course, c.no, c.who || "Did not share a name"]; }), "No certificates yet."))]; },
+    Visitors: function () { return [chart(), el("div", "two", [card("Most viewed pages", rows(D.pages, "No views yet.", page)), card("Where visits come from", rows(D.sources, "No visits yet.")), card("Time zone of the visitor", rows(D.zones, "No visits yet.", place)), card("Phone or computer", rows(D.devices, "No visits yet."))])]; },
+    Downloads: function () { return [card("Report downloads", table(["When", "Report", "Name", "Email", "News"], D.downloads.map(function (d) { return [when(d.when), d.report, d.name, mail(d.email), d.news ? "Yes" : "No"]; }), "No downloads yet."))]; }
+  };
+  var draw = function () {
+    $("tabs").replaceChildren.apply($("tabs"), TABS.map(function (t) { var b = el("button", "", t); if (t === "Enquiries" && D && D.unanswered) b.append(el("b", "", num(D.unanswered))); b.type = "button"; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", t === tab); b.onclick = function () { tab = t; draw(); }; return b; }));
+    if (!D) return;
+    $("view").replaceChildren.apply($("view"), views[tab]());
+    if (D.sheet) { var a = el("a", "", "Open the full data in Google Sheets"); a.href = D.sheet; $("view").append(el("p", "", a)); }
+  };
+  var ask = function (fn, args, ok, bad) {
+    $("err").hidden = true;
+    var run = google.script.run.withSuccessHandler(ok).withFailureHandler(function (e) { $("err").textContent = "That did not work: " + e.message + " Try Refresh."; $("err").hidden = false; if (bad) bad(); });
+    run[fn].apply(run, args);
+  };
+  var load = function () {
+    $("again").disabled = true; $("stamp").textContent = "Loading your data.";
+    ask("getData", [Number($("days").value)], function (j) { D = JSON.parse(j); $("again").disabled = false; $("stamp").textContent = "Updated " + when(Date.now()) + ". Only you can open this page."; draw(); }, function () { $("again").disabled = false; $("stamp").textContent = "Not updated."; });
+  };
+  $("days").onchange = load; $("again").onclick = load; draw(); load();
+})();
+</script>
+</body>
+</html>
