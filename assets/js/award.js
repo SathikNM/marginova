@@ -172,6 +172,7 @@
     if (!who && what !== "badge") { input.setAttribute("aria-invalid", "true"); say.textContent = "Type your name first."; input.focus(); return; }
     try { if (who) localStorage.setItem("mnv-name", who); } catch (e) {}
     b.disabled = true; say.textContent = "Preparing your file.";
+    if (what !== "badge") document.dispatchEvent(new CustomEvent("mnv-certificate", { detail: { id: id, name: c.name, no: got.no } })); // counted by signal.js, without the name
     load().then(function (art) {
       var k = document.createElement("canvas");
       if (what === "badge") { k.width = k.height = 1200; badge(k.getContext("2d"), art, c.name, 0, 0, 1200); return blob(k, "image/png").then(function (x) { give(x, "marginova-badge-" + id + ".png"); }); }

@@ -6,7 +6,8 @@ window.MARGINOVA = {
   whatsapp: "",      // digits only, with country code, e.g. "447700900000"
   linkedin: "",      // full address, e.g. "https://www.linkedin.com/company/..."
   location: "",      // e.g. "London, United Kingdom"
-  formEndpoint: "",  // needed for report downloads: a form service address, e.g. "https://formspree.io/f/abcdwxyz". It receives the emails visitors leave.
+  inbox: "",         // the web address of your Marginova admin inbox. Contact messages, report downloads, the learner list and visit counts go there. Empty turns them off.
+  formEndpoint: "",  // instead of the inbox, for messages and downloads only: a form service address, e.g. "https://formspree.io/f/abcdwxyz". It receives the emails visitors leave.
   entryForm: "",     // student competitions: the address of the form where students send their entry, e.g. a Google Form that accepts files
   signImage: "assets/img/signature.png",      // the signature on course certificates, on a clear background, e.g. "assets/img/signature.png". Empty prints "Issued by Marginova".
   signTitle: "CEO of Marginova",         // printed under the signature
