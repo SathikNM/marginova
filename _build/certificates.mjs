@@ -43,6 +43,8 @@ export const skills = {
   aicase: 'Finding the real problem, comparing offers, proving savings and writing a one-page proposal.',
   aipitch: 'Telling a story with proof, counting a market, finding the amount to raise and checking a pitch deck.',
   aibankrec: 'Matching bank and books with a formula, proving tricky pairs, reconciling to zero and writing rules.',
+  aiexpense: 'Checking expense claims with Excel and AI, finding double payments, and asking for money back.',
+  ailate: 'Sorting late invoices, finding the reasons, writing reminders, agreeing on payment deals and forecasting when money arrives.',
   aiinvoice: 'Reading invoices with AI, checking them in Excel, matching orders and stopping dangerous payments.',
   aiscenario: 'Finding the two questions that matter, building four worlds, testing options in all of them and setting signals.',
   aislides: 'Writing titles with a message, choosing the picture, building a PowerPoint file, checking each number and preparing hard questions.',
