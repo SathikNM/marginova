@@ -56,6 +56,7 @@ export const skills = {
   aiapp: 'Building a small finance app with AI: writing the plan, testing with known answers, protecting data and watching how it’s used.',
   aiinternal: 'Planning internal audits by risk, testing controls on all data, writing fair findings and checking follow-up with AI.',
   aifraud: 'Finding anomalies in payments with first digits, list matching and points, and handling a suspicion fairly.',
+  aipolicy: 'Writing a one-page AI policy and testing the controls behind it.',
   aiifrs: 'Researching IFRS and US GAAP with AI, checking the source, comparing results and writing a memo.',
   aiexpense: 'Checking expense claims with Excel and AI, finding double payments, and asking for money back.',
   ailate: 'Sorting late invoices, finding the reasons, writing reminders, agreeing on payment deals and forecasting when money arrives.',
