@@ -44,6 +44,8 @@ export const skills = {
   aipitch: 'Telling a story with proof, counting a market, finding the amount to raise and checking a pitch deck.',
   aibankrec: 'Matching bank and books with a formula, proving tricky pairs, reconciling to zero and writing rules.',
   ailease: 'Reading leases and contracts with AI, finding risky clauses, calculating the real cost and IFRS 16.',
+  aigst: 'Checking GST invoices, sales, GSTR-2B and input tax credit in India with AI and Excel.',
+  aitally: 'Exporting, cleaning and analysing Tally data with AI and Excel.',
   aiifrs: 'Researching IFRS and US GAAP with AI, checking the source, comparing results and writing a memo.',
   aiexpense: 'Checking expense claims with Excel and AI, finding double payments, and asking for money back.',
   ailate: 'Sorting late invoices, finding the reasons, writing reminders, agreeing on payment deals and forecasting when money arrives.',

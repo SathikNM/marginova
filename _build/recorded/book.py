@@ -47,3 +47,4 @@ def show(path):  # prints the calculated values, for checking the script against
         for r in w.iter_rows():
             t = [f'{c.coordinate}={round(c.value, 4) if isinstance(c.value, float) else str(c.value)[:34]}' for c in r if c.value is not None]
             if t: print(' | '.join(t))
+IN = '[>=100000]##\\,##\\,##0;[>0]#,##0;#,##0'  # rupees with lakhs: 5,80,000
