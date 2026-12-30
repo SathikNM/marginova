@@ -86,7 +86,7 @@
     y = 262;
     rows.forEach(function (r) { y += size * 1.12; put(nf(size), INK, r, X, y - size * .12); });
     y += 16; g.fillStyle = "#F0AE1B"; g.fillRect(X, y, W, 3);
-    y += 37; put("400 17px " + TEXT, SOFT, "for completing the " + c.count + "-" + c.kind + " course", X, y);
+    y += 37; put("400 17px " + TEXT, SOFT, "for completing the " + c.count + "-" + c.kind + " " + (c.what || "course"), X, y);
     var tf = "600 31px " + HEAD, title = wrap(g, tf, c.name, W), tw = W; // even out two lines, so no word stands alone
     while (title.length === 2 && tw > 200) { var t = wrap(g, tf, c.name, tw -= 8); if (t.length > 2 || t.some(function (r) { return wide(g, tf, r) > W; })) break; title = t; }
     var half = c.name.replace(": ", ":\n").split("\n"); if (title.length === 2 && half.length === 2 && half.every(function (r) { return wide(g, tf, r) <= W; })) title = half;

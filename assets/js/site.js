@@ -614,7 +614,7 @@
       e.preventDefault();
       var v = parseFloat($("input", q).value.replace(/[\u2212\u2013]/g, "-").replace(/[,\s%]/g, "")), say = $(".status", q);
       if (!isFinite(v)) { say.textContent = "Enter a number."; return; }
-      var ok = Math.abs(v - Number(q.getAttribute("data-answer"))) < 0.05;
+      var ok = Math.abs(v - Number(q.getAttribute("data-answer"))) < (Number(q.getAttribute("data-tol")) || 0.05);
       say.textContent = ok ? "Correct." : "Not yet. The working is below, so follow it and try again.";
       $(".why", q).hidden = false;
       q.classList.toggle("done", ok);
