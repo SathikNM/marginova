@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marginova Admin</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#12398F">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:28px;background:#12398F;color:#fff;font:400 1.05rem/1.5 "Segoe UI",Roboto,system-ui,sans-serif;text-align:center}
+main{max-width:360px;width:100%}img{border-radius:24px;border:2px solid #3F62B4}h1{font-size:1.7rem;margin:20px 0 8px}p{margin:0 0 22px;color:#C9D9FD}
+a,button{display:block;width:100%;font:600 1.05rem/1.2 inherit;font-family:inherit;padding:17px;border-radius:12px;border:2px solid #F0AE1B;background:#F0AE1B;color:#0E1B3D;text-decoration:none;cursor:pointer;margin-bottom:12px}
+.line{background:none;border-color:#6E97F2;color:#fff}.small{border:0;background:none;color:#C9D9FD;text-decoration:underline;font-weight:400}[hidden]{display:none}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<img src="icon-192.png" alt="" width="104" height="104">
+<h1>Marginova Admin</h1>
+<p id="say">For the site owner only. Google checks your account before anything opens.</p>
+<button id="install" type="button" hidden>Install the app</button>
+<p id="how" hidden>To install: open Chrome’s ⋮ menu, tap “Add to home screen”, then “Install”.</p>
+<a id="open" href="https://script.google.com/macros/s/AKfycbyQT1ivGJI3sEVJvj0yQhN0VkXU_n-9nUlQ6u8RyotWU7dy9hhZWWcTXEk3ynKcsdnr/exec">Open my insights</a>
+<a class="small" href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fscript.google.com%2Fmacros%2Fs%2FAKfycbyQT1ivGJI3sEVJvj0yQhN0VkXU_n-9nUlQ6u8RyotWU7dy9hhZWWcTXEk3ynKcsdnr%2Fexec">Choose another Google account</a>
+</main>
+<script>
+// This page holds no data. It only opens the private page, and Google decides who may see that.
+(function () {
+  "use strict";
+  var $ = function (i) { return document.getElementById(i); }, app = matchMedia("(display-mode: standalone)").matches, ask;
+  if (app) { // the installed app goes straight in. Coming back here shows the buttons instead
+    var been = false; try { been = sessionStorage.getItem("opened") === "1"; sessionStorage.setItem("opened", "1"); } catch (e) { been = true; }
+    if (!been) { $("say").textContent = "Opening your insights."; location.href = $("open").href; }
+    return;
+  }
+  $("how").hidden = false; $("open").className = "line";
+  addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); ask = e; $("install").hidden = false; $("how").hidden = true; });
+  $("install").addEventListener("click", function () { ask.prompt(); ask.userChoice.then(function () { $("install").hidden = true; }); });
+  addEventListener("appinstalled", function () { $("install").hidden = true; $("how").hidden = true; $("say").textContent = "Installed. Open Marginova Admin from your phone’s apps."; });
+})();
+</script>
+</body>
+</html>
