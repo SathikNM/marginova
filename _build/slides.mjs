@@ -40,7 +40,7 @@ export const plot = (labels, series, o) => {
   return `<svg class="chart" viewBox="0 0 ${W} ${H}">${grid}${body}${floor}${labels.map((l, i) => `<text x="${x(i)}" y="645" class="tick" text-anchor="middle">${l}</text>`).join('')}</svg>`;
 };
 // The answers Claude really gave, one file per prompt, in answers/
-const inline = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>').replace(/(^|[ (>])-(?=\$?\d)/g, '$1−');
+const inline = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/`([^`]+)`/g, (_, c) => `<code>${c.replace(/\*/g, '&#42;')}</code>`).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>').replace(/(^|[ (>])-(?=\$?\d)/g, '$1−');
 const markdown = src => {
   const out = [], close = d => { while (lists.length > d) out.push(`</${lists.pop()}>`); }, lists = []; let table = 0, right = [];
   const rows = src.split('\n'); let code = null;

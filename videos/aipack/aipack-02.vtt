@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.469
+Lesson two. This is what the accounting system gives you.
+
+00:00:04.469 --> 00:00:05.633
+A trial balance.
+
+00:00:05.912 --> 00:00:10.733
+It’s not pretty. But if you do it right once, it takes you two minutes a month.
+
+00:00:11.488 --> 00:00:14.476
+30 accounts, with the amounts for November.
+
+00:00:14.476 --> 00:00:17.193
+Sales have a minus here. That’s normal.
+
+00:00:17.193 --> 00:00:20.181
+It’s how accounting systems write a credit.
+
+00:00:20.500 --> 00:00:24.324
+And in this column, each account gets a line in our pack.
+
+00:00:24.324 --> 00:00:27.226
+Most of them have one. But three are empty.
+
+00:00:27.226 --> 00:00:28.808
+They’re new this month.
+
+00:00:29.645 --> 00:00:35.543
+This is a good job for an AI. It reads the names, and it suggests a line.
+
+00:00:35.862 --> 00:00:39.355
+But if the accounting rules matter, we want to decide.
+
+00:00:39.355 --> 00:00:41.959
+And it may not touch the other accounts.
+
+00:00:42.232 --> 00:00:43.447
+Let’s send it.
+
+00:00:43.834 --> 00:00:46.973
+Corporate contracts, that’s sales to companies.
+
+00:00:46.973 --> 00:00:49.655
+It even found the customer in our notes.
+
+00:00:49.950 --> 00:00:53.183
+But look at the treadmills. It says, please check.
+
+00:00:53.610 --> 00:00:58.134
+Under IFRS, a lease for three years usually isn’t in EBITDA.
+
+00:00:58.134 --> 00:01:01.027
+Then we’d have 49,000, and not 45,100.
+
+00:01:01.027 --> 00:01:04.587
+That’s a big difference for one little account.
+
+00:01:04.587 --> 00:01:09.111
+So you ask your accountant, and you don’t let the AI choose.
+
+00:01:09.111 --> 00:01:13.117
+Harrow Street uses US GAAP, so it stays in the costs.
+
+00:01:13.923 --> 00:01:16.466
+So we type in the three lines.
+
+00:01:16.712 --> 00:01:23.387
+And the page is done. One formula adds up all the accounts with the same line.
+
+00:01:23.387 --> 00:01:29.893
+EBITDA, 45,100. Before we did this, it was 6,200 too low, and nothing looked
+
+00:01:29.893 --> 00:01:30.484
+wrong.
+
+00:01:31.259 --> 00:01:35.317
+That’s why we need checks. Does the export add up to zero?
+
+00:01:35.317 --> 00:01:38.068
+And is there an account without a line?
+
+00:01:38.068 --> 00:01:38.343
+No.
+
+00:01:38.615 --> 00:01:43.696
+Then the most important one. The profit in the export, and the EBITDA in our
+
+00:01:43.696 --> 00:01:44.092
+pack.
+
+00:01:44.494 --> 00:01:48.159
+Between them, there’s only depreciation and interest.
+
+00:01:48.159 --> 00:01:53.182
+And the difference is zero. So we didn’t lose a single dollar on the way.
+
+00:01:54.031 --> 00:01:58.995
+To recap. Every account gets a line, and new ones show up all the time.
+
+00:01:59.314 --> 00:02:02.098
+The AI suggests, and you decide.
+
+00:02:02.346 --> 00:02:05.032
+And you check that nothing got lost.
+
+00:02:05.317 --> 00:02:08.592
+Your turn. Next, the page about the members.

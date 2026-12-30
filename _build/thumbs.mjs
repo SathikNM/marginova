@@ -12,6 +12,7 @@ export const titled = {
   excelai: ['gridbot', 'Excel with AI'], python: ['snake', 'Python for FP&A'], dcf: ['tower', 'DCF & Valuation'],
   'claude-fpa': ['claude', 'Claude for FP&A'],
   aivariance: ['clipboard', 'Variance|Commentary|with AI'], aipack: ['onepage', 'Monthly Management Pack with AI'],
+  aibudget: ['plan', 'Build a Budget with AI'], aicash: ['calendar', '13-Week Cash Forecast|with AI'],
   firstweek: ['student', 'AI for Finance Beginners'], datasafe: ['umbrella', 'Keep Client Data Safe with AI'],
   prompting: ['bubbles', 'Prompt Writing for Finance'],
   // drawn for the next courses: use these ids, or rename the key
