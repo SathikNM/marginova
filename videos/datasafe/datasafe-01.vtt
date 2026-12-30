@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.078
+Hi, and welcome. Everybody wants to use AI with client files.
+
+00:00:05.078 --> 00:00:07.958
+And everybody’s a little afraid of it.
+
+00:00:08.232 --> 00:00:13.090
+Both are right. So let’s find a way that works, and that you can explain to a
+
+00:00:13.090 --> 00:00:13.589
+client.
+
+00:00:14.341 --> 00:00:17.167
+Think about what you have on your computer.
+
+00:00:17.167 --> 00:00:22.177
+What people earn. Who owes money. Maybe even that the owner wants to sell the
+
+00:00:22.177 --> 00:00:23.911
+company, and nobody knows.
+
+00:00:24.233 --> 00:00:27.689
+If that lands in the wrong place, you can’t get it back.
+
+00:00:27.689 --> 00:00:30.539
+And you’re the one who has to call the client.
+
+00:00:31.380 --> 00:00:34.096
+We sort everything into three colours.
+
+00:00:34.096 --> 00:00:39.528
+Red stays here. That’s salaries, health, bank details, passwords and secrets.
+
+00:00:39.857 --> 00:00:42.629
+Yellow gets a code. Names and emails.
+
+00:00:42.629 --> 00:00:48.175
+And green can go in. Amounts, dates and margins, if there’s no name next to
+
+00:00:48.175 --> 00:00:48.612
+them.
+
+00:00:49.358 --> 00:00:52.746
+Here are 14 columns from our client, Halden Tools.
+
+00:00:52.746 --> 00:00:55.802
+We ask two things. Does it point to somebody?
+
+00:00:55.802 --> 00:00:57.994
+And would it hurt if it got out?
+
+00:00:58.397 --> 00:01:03.199
+If it would hurt, it’s red. If it only points to somebody, it’s yellow.
+
+00:01:03.199 --> 00:01:05.200
+And everything else is green.
+
+00:01:05.494 --> 00:01:08.443
+Salary’s red, of course. And look at this one.
+
+00:01:08.443 --> 00:01:13.462
+The offer to buy the company. There’s no name in it, and it’s still the biggest
+
+00:01:13.462 --> 00:01:17.352
+secret in the building. But an amount without a name is fine.
+
+00:01:18.279 --> 00:01:23.115
+And here’s a nice trick. You can ask the AI for help, and give it nothing.
+
+00:01:23.115 --> 00:01:25.631
+We only send the names of the columns.
+
+00:01:25.631 --> 00:01:27.759
+There isn’t one number in there.
+
+00:01:28.086 --> 00:01:32.808
+And we ask for the mix. Which harmless columns could point to one customer, if
+
+00:01:32.808 --> 00:01:34.182
+you see them together?
+
+00:01:34.452 --> 00:01:35.631
+We send it.
+
+00:01:35.905 --> 00:01:39.450
+And it comes to the same result as our formula.
+
+00:01:39.450 --> 00:01:42.700
+Six stay, three get a code, five can go in.
+
+00:01:42.968 --> 00:01:46.499
+And this is clever. An exact amount, and a due date.
+
+00:01:46.499 --> 00:01:49.565
+If you know that invoice, you know who it is.
+
+00:01:49.565 --> 00:01:51.830
+So round the amounts, if you can.
+
+00:01:52.231 --> 00:01:56.437
+And it’s right about the password. Why’s that in a file at all?
+
+00:01:56.437 --> 00:01:58.606
+That’s a problem without any AI.
+
+00:01:59.457 --> 00:02:02.061
+So, two questions for each column.
+
+00:02:02.374 --> 00:02:06.326
+Red stays, yellow gets a code, and green can go in.
+
+00:02:06.581 --> 00:02:09.829
+And you can always send only the headers first.
+
+00:02:10.120 --> 00:02:15.737
+Now take a file of your own. Next, we take the names out, and we put them back
+
+00:02:15.737 --> 00:02:16.022
+in.

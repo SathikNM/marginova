@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.060
+Lesson four. We took out every name.
+
+00:00:03.060 --> 00:00:04.791
+So now it’s safe, right?
+
+00:00:05.069 --> 00:00:07.134
+Not always. Look at this.
+
+00:00:07.870 --> 00:00:10.624
+Average pay by team. No names at all.
+
+00:00:10.624 --> 00:00:13.595
+First, we count the people in each team.
+
+00:00:13.909 --> 00:00:16.160
+And then the average for each one.
+
+00:00:16.507 --> 00:00:19.793
+And here’s the problem. IT, 63,400.
+
+00:00:19.793 --> 00:00:24.265
+There’s one person in IT. That isn’t an average.
+
+00:00:24.265 --> 00:00:26.639
+That’s somebody’s salary.
+
+00:00:26.946 --> 00:00:30.646
+So we make a rule. At least five people in a group.
+
+00:00:30.646 --> 00:00:33.634
+And office and IT together? That’s three.
+
+00:00:33.634 --> 00:00:34.702
+Still too few.
+
+00:00:35.449 --> 00:00:40.445
+This happens all the time. One person in a team, and the average’s their
+
+00:00:40.445 --> 00:00:40.993
+salary.
+
+00:00:41.394 --> 00:00:47.108
+One very big customer. You write “our largest customer”, and everybody in town
+
+00:00:47.108 --> 00:00:48.482
+knows who that is.
+
+00:00:48.771 --> 00:00:52.445
+Or a date and a place. “The manager who left in May.”
+
+00:00:52.445 --> 00:00:56.257
+So ask yourself, who’d know it, if they saw this table?
+
+00:00:57.178 --> 00:01:00.593
+And what if the numbers themselves are the secret?
+
+00:01:00.593 --> 00:01:04.141
+Halden Tools wants to know why the profit went down.
+
+00:01:04.465 --> 00:01:10.038
+Then we change the size. We multiply every number by one secret number.
+
+00:01:10.038 --> 00:01:15.146
+Here, it’s 1.37. You choose your own, and you don’t tell anybody.
+
+00:01:15.397 --> 00:01:19.250
+Now nobody can see how big the company really is.
+
+00:01:19.545 --> 00:01:23.275
+But look at the margin. 41 percent, and 38.2.
+
+00:01:23.275 --> 00:01:26.924
+That’s exactly the same as in the real file.
+
+00:01:26.924 --> 00:01:30.411
+The size is wrong, but the shape is right.
+
+00:01:31.153 --> 00:01:35.267
+We tell the AI what we did. “Only the relations are real.”
+
+00:01:35.267 --> 00:01:39.381
+Otherwise, it writes about the dollars, and they’re wrong.
+
+00:01:39.779 --> 00:01:42.862
+And we send only the two hidden columns.
+
+00:01:43.212 --> 00:01:49.967
+And it finds the reason. Materials went from 36.6 percent of sales to 39.7.
+
+00:01:49.967 --> 00:01:53.433
+That’s true for the real company, too.
+
+00:01:53.732 --> 00:01:57.716
+And the profit would be 17,285 higher.
+
+00:01:57.716 --> 00:02:00.782
+That’s not a real amount yet.
+
+00:02:01.493 --> 00:02:05.975
+So we divide it by our secret number.
+
+00:02:05.975 --> 00:02:08.451
+12,617 real dollars.
+
+00:02:08.691 --> 00:02:11.025
+And that’s what we tell the client.
+
+00:02:11.025 --> 00:02:13.295
+The AI never saw their real sales.
+
+00:02:14.117 --> 00:02:16.551
+So, at least five people in a group.
+
+00:02:16.911 --> 00:02:21.517
+If the size is a secret, multiply everything by one number.
+
+00:02:21.816 --> 00:02:25.420
+The percentages stay right, and you turn the dollars back.
+
+00:02:25.805 --> 00:02:30.118
+Go and try it. And in the last lesson, something goes wrong.

@@ -26,7 +26,9 @@ class Doc:
         for i, l in enumerate(text.split('\n')): x = c.paragraphs[0] if not i else c.add_paragraph(); x.paragraph_format.space_after = Pt(3); r = x.add_run(l); r.font.size = Pt(10.5)
         s.d.add_paragraph().paragraph_format.space_after = Pt(2); return s
     def table(s, head, rows, w=None):
-        t = s.d.add_table(1, len(head)); t.style = 'Table Grid'
+        t = s.d.add_table(1, len(head)); t.style = 'Table Grid'; t.autofit = not w
+        if w:
+            for i, x in enumerate(w): t.columns[i].width = Cm(x)
         for r, vals in enumerate([head] + rows):
             cs = t.rows[0].cells if not r else t.add_row().cells
             for i, v in enumerate(vals):

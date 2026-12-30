@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.710
+Lesson two. Halden Tools has twelve customers who pay late, and we want help
+
+00:00:05.710 --> 00:00:06.793
+with the calls.
+
+00:00:07.073 --> 00:00:09.987
+But the AI doesn’t need to know who they are.
+
+00:00:09.987 --> 00:00:12.585
+It only needs to know how late they are.
+
+00:00:13.337 --> 00:00:18.950
+It’s four steps. First, a key. Every customer gets a code, and that list never
+
+00:00:18.950 --> 00:00:20.229
+leaves your file.
+
+00:00:20.544 --> 00:00:23.526
+Then a second list, with codes only.
+
+00:00:23.857 --> 00:00:26.869
+Then a check. And please don’t skip that one.
+
+00:00:27.202 --> 00:00:30.295
+And when the answer’s back, you look up the names.
+
+00:00:31.053 --> 00:00:34.215
+Here’s the key. The codes are mixed on purpose.
+
+00:00:34.215 --> 00:00:39.089
+If the first name in the alphabet was number one, anybody could guess it.
+
+00:00:39.493 --> 00:00:43.777
+And in the list, a VLOOKUP brings the code for each customer.
+
+00:00:44.068 --> 00:00:47.679
+We copy it down. Twelve customers, twelve codes.
+
+00:00:48.595 --> 00:00:52.781
+This is the list for the AI. Codes, amounts, days and notes.
+
+00:00:52.781 --> 00:00:57.517
+And now the check. Are there still names in the first three columns?
+
+00:00:57.517 --> 00:00:57.929
+Zero.
+
+00:00:58.252 --> 00:01:02.274
+But what about the notes? This formula looks inside the text.
+
+00:01:02.274 --> 00:01:03.376
+And it says one.
+
+00:01:03.641 --> 00:01:06.864
+Here it is. “Fjord Timber owns them since May.”
+
+00:01:06.864 --> 00:01:09.953
+Somebody wrote a customer’s name into a note.
+
+00:01:09.953 --> 00:01:15.259
+That’s where names hide. So we put the code there, and the check goes to zero.
+
+00:01:15.563 --> 00:01:21.498
+And the total’s still 120,700. So we lost nothing.
+
+00:01:22.205 --> 00:01:25.024
+We only copy this one block into the chat.
+
+00:01:25.024 --> 00:01:28.041
+Not the workbook, because the key’s in there.
+
+00:01:28.041 --> 00:01:30.467
+And we tell it that these are codes.
+
+00:01:30.869 --> 00:01:32.214
+And we send it.
+
+00:01:32.554 --> 00:01:39.770
+It works just as well. C-05 and C-07 belong together, so it’s one call, for
+
+00:01:39.770 --> 00:01:43.758
+41,100 dollars. I hadn’t thought of that.
+
+00:01:44.052 --> 00:01:47.493
+Four customers, and that’s almost half of the money.
+
+00:01:47.760 --> 00:01:50.781
+And one customer says the invoice is wrong.
+
+00:01:50.781 --> 00:01:52.909
+So don’t send them a reminder.
+
+00:01:53.682 --> 00:01:59.185
+And now we bring the names back. INDEX and MATCH look up the code in our key.
+
+00:01:59.512 --> 00:02:05.941
+C-05 is Baker Marine. The AI never saw that name, and we’ve got a list that we
+
+00:02:05.941 --> 00:02:07.162
+can call from.
+
+00:02:07.998 --> 00:02:11.404
+To recap. Codes go in, and codes come out.
+
+00:02:11.699 --> 00:02:14.682
+Search the notes, because names hide there.
+
+00:02:15.061 --> 00:02:18.016
+And copy the block, never the whole file.
+
+00:02:18.369 --> 00:02:22.405
+Go and try it. After this, we read the small print.
