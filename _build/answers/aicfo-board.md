@@ -1,13 +1,13 @@
 **Here’s your page. The first sentence is the one that they’ll remember.**
 
 > **Up to now, AI costs us more than it brings. From January, that changes, because we’ve decided three things.**
->
-> | Dollars a month | Now | From January |
-> |---|---|---|
-> | We pay for AI | 4,410 | 2,600 |
-> | We save, in real money | 96 | 3,996 |
-> | **Left over** | **−4,314** | **+1,396** |
->
+
+| Dollars a month | Now | From January |
+|---|---|---|
+| We pay for AI | 4,410 | 2,600 |
+| We save, in real money | 96 | 3,996 |
+| **Left over** | **−4,314** | **+1,396** |
+
 > **1.** The agency contract ends. **2.** 37 logins go back. **3.** The forecast tool stops.
 > **What we also want:** the close in six days by April. Name: Joost.
 > **What didn’t work:** the forecast. We’ll look at it again when our sales data is clean.
