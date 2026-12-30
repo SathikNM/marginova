@@ -3,7 +3,7 @@ import sys
 from book import *
 DAYS = [('Monday', 6240, 5410, 8, 1050), ('Tuesday', 5980, 4576, 8, 1050), ('Wednesday', 8900, 8320, 8, 1050), ('Thursday', 9100, 8900, 8, 1050), ('Friday', 19300, 18900, 11, 1700), ('Saturday', 27800, 27500, 11, 1700), ('Sunday', 22600, 21900, 11, 1700)]
 M = ['December', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November']
-L = [11900, 9100, 8300, 8600, 7700, 6900, 6500, 7400, 8100, 7200, 8620, 9600]; T = [11100, 8450, 7700, 7950, 7100, 6250, 5900, 9100, 9000, 6300, 7806, 8850]; SN = [3.12, 3.08, 3.15, 4.02, 4.21, 4.30, 4.28, 4.35, 4.31, 4.38, 4.40, None]
+L = [11900, 9100, 8300, 8600, 7700, 6900, 6500, 7400, 8100, 7200, 8620, 9600]; T = [11100, 8450, 7700, 7950, 7100, 6250, 5900, 9100, 9000, 6300, 7806, 8850]; SN = [3.12, 3.08, 3.15, 4.12, 4.35, 4.44, 4.42, 4.49, 4.45, 4.52, 4.54, None]
 V0, V1 = sum(d[1] for d in DAYS), sum(d[2] for d in DAYS); assert (V0, V1) == (sum(L), sum(T)) == (99920, 95506), (sum(L), sum(T))
 sn = [round(a * b) for a, b in zip(T, SN) if b]; sn.append(round(V1 * 4.05) - sum(sn)); print('last month snack', sn[-1] / T[-1])
 def book(path, done):
@@ -28,6 +28,7 @@ def book(path, done):
     w = b.sheet('Months', 'Month by month', 'A new popcorn machine and a menu with popcorn and a drink since 1 March', [16, 13, 13, 13, 15, 15], 'B5'); head(w, 4, ['Month', 'Visitors last year', 'Visitors this year', 'Change', 'Snacks, dollars', 'Per visitor'])
     for i in range(12): r = 5 + i; put(w, r, [M[i], L[i], T[i], None, sn[i]]); ans(w, f'D{r}', f'=C{r}/B{r}-1'); ans(w, f'F{r}', f'=E{r}/C{r}')
     w['A17'] = 'All'; [w.__setitem__(f'{c}17', f'=SUM({c}5:{c}16)') for c in 'BCE']; ans(w, 'D17', '=C17/B17-1'); ans(w, 'F17', '=E17/C17'); total(w, 17, 6); fmt(w, 'B5:C17', N); fmt(w, 'E5:E17', N); todo(w, 'D5:D17', '0.0%'); todo(w, 'F5:F17', '0.00')
+    w['A19'] = 'July and August: we showed the one film that everybody wanted to see.'
     w = b.sheet('Days', 'Visitors for each day of the week', '52 weeks', [16, 14, 14, 14, 20], 'B5'); head(w, 4, ['Day', 'Last year', 'This year', 'Shows a day', 'Staff and power, one day'])
     for i, d in enumerate(DAYS): put(w, 5 + i, list(d))
     w['A12'] = 'All'; w['B12'] = '=SUM(B5:B11)'; w['C12'] = '=SUM(C5:C11)'; total(w, 12, 5); fmt(w, 'B5:E12', N); b.save(path)

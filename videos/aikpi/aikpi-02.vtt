@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.123
+Lesson two. Most of the numbers that we report are about the past.
+
+00:00:05.123 --> 00:00:09.471
+Sales, profit, cancellations. When they’re red, it’s too late.
+
+00:00:09.749 --> 00:00:12.795
+So we want a number that moves before that.
+
+00:00:13.540 --> 00:00:18.078
+Think of a chain. Before customers cancel, something annoyed them.
+
+00:00:18.078 --> 00:00:20.923
+Before sales fall, we wrote fewer offers.
+
+00:00:21.241 --> 00:00:25.344
+Before cash gets low, customers pay a bit later each month.
+
+00:00:25.344 --> 00:00:28.421
+And before people leave, they work too much.
+
+00:00:28.421 --> 00:00:31.362
+You often know the chain. Now you test it.
+
+00:00:32.195 --> 00:00:35.083
+There’s a function for that. CORREL.
+
+00:00:35.083 --> 00:00:38.439
+It says how close two lines move together.
+
+00:00:38.439 --> 00:00:41.327
+One is perfect, and zero is nothing.
+
+00:00:41.327 --> 00:00:46.244
+In the same week, late deliveries and cancellations have 0.79.
+
+00:00:46.564 --> 00:00:53.377
+But now we move one of them. Late deliveries, against the cancellations five
+
+00:00:53.377 --> 00:00:55.058
+weeks later. 0.97.
+
+00:00:55.306 --> 00:00:59.770
+If you try all of them from zero to eight weeks, five’s the highest.
+
+00:00:59.770 --> 00:01:03.393
+So people don’t cancel on the day when the food’s late.
+
+00:01:03.393 --> 00:01:07.986
+They wait, they get annoyed again, and five weeks later, they’re gone.
+
+00:01:08.888 --> 00:01:13.402
+Careful, though. If two lines go up, they always look similar.
+
+00:01:13.402 --> 00:01:17.414
+Ice cream and sunburn. So we tell the AI to be careful.
+
+00:01:17.703 --> 00:01:20.583
+And we ask what else could be the reason.
+
+00:01:21.006 --> 00:01:22.185
+We send it.
+
+00:01:22.478 --> 00:01:25.613
+Late deliveries move first, by five weeks.
+
+00:01:25.613 --> 00:01:27.508
+It tested it in two ways.
+
+00:01:27.764 --> 00:01:32.824
+But it isn’t a proof. The numbers at four and six weeks are nearly as good.
+
+00:01:32.824 --> 00:01:36.219
+So say “about five weeks”, and not “exactly five”.
+
+00:01:36.526 --> 00:01:41.656
+And what else could it be? A price change, a new competitor, or a boring menu.
+
+00:01:41.656 --> 00:01:46.721
+And the best test’s right here. Do customers from the South depot cancel more
+
+00:01:46.721 --> 00:01:51.202
+often than the others? That’s a question that you can really answer.
+
+00:01:51.961 --> 00:01:55.078
+Let’s recap. What happens before it happens?
+
+00:01:55.476 --> 00:01:58.043
+Move one of the lines, and test it.
+
+00:01:58.397 --> 00:02:01.311
+And don’t fall in love with your idea.
+
+00:02:01.624 --> 00:02:06.024
+Your turn. And in lesson three, the number starts to talk to us.
