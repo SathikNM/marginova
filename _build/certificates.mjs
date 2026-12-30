@@ -50,6 +50,7 @@ export const skills = {
   aipq: 'Cleaning and combining finance data in Power Query with AI: messy exports, folders, budgets, steps and a monthly refresh.',
   aisql: 'Asking a finance database questions with AI: understanding tables, checking SQL against the ledger, and testing it each month.',
   aipython: 'Getting Python code from AI for finance work without a coding background: large files, errors, matching, risk and a monthly report.',
+  aisheets: 'Working in Google Sheets with Gemini: project tables, the AI function, formulas, closed months and safe sharing.',
   aiifrs: 'Researching IFRS and US GAAP with AI, checking the source, comparing results and writing a memo.',
   aiexpense: 'Checking expense claims with Excel and AI, finding double payments, and asking for money back.',
   ailate: 'Sorting late invoices, finding the reasons, writing reminders, agreeing on payment deals and forecasting when money arrives.',
