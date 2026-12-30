@@ -34,6 +34,8 @@ export const skills = {
   aikpi: 'Finding out what is normal, testing which number moves first, writing alarms, finding the source of a problem and turning it into money.',
   aistory: 'Asking so what, making numbers small, building a story with a choice, writing for three readers and staying honest.',
   aiannual: 'Choosing the pages to read, comparing cash and profit, checking adjusted numbers, reading the notes and writing a decision with quotes.',
+  aiforecast: 'Cleaning the data, testing five methods, giving a range, adding events and setting a rule for changes.',
+  aiscenario: 'Finding the two questions that matter, building four worlds, testing options in all of them and setting signals.',
   aislides: 'Writing titles with a message, choosing the picture, building a PowerPoint file, checking each number and preparing hard questions.',
   aiboard: 'Finding what teams say differently, writing a one-page decision, facing hard questions, checking every source and writing minutes.',
   firstweek: 'Explaining cash with real numbers, reading a bank letter, writing a clear request, catching wrong answers and choosing tasks for AI.',
