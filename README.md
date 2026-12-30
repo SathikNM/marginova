@@ -12,6 +12,13 @@ The profit check-up (`checkup.html`) and the company challenge (`challenge.html`
 
 The free agents (`agents.html`, `agent.html`) also run in the browser, on formulas and rules. They send nothing, need no account and cost nothing. The page says so. A live AI service can be added later, but it needs a paid account and a small server to keep its key private.
 
+## Competitions, winners, build labs and live cohorts
+The words and data are in `_build/student.mjs`, and the pages are built by `_build/student-pages.mjs`.
+- **Open a competition:** put the case file in `downloads/competitions`, fill in `file`, `opens`, `closes` and `results`, and paste your entry form address into `entryForm` in `assets/js/config.js`. The page then opens and closes by its dates. The build stops if a part is missing. The answer key and the case stay out of this public repository until the opening day.
+- **Add a winner:** add one line to `winners`, after the student agrees to be named.
+- **Set a live cohort date:** fill in `start`, `time` and `join` for that cohort. The menu then shows how many are open.
+- **Add a build lab:** copy an entry in `labs`. `_build/practice.py` makes the Excel files for labs and newer projects, and prints the numbers that the pages must show.
+
 ## Publish with GitHub Pages
 1. Create a repository on GitHub and push this folder to the `main` branch.
 2. In the repository, open Settings, then Pages.

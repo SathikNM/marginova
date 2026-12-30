@@ -27,6 +27,12 @@ export const titled = {
   // practice projects
   'bad-month': ['storm', 'Explain a Bad Month'], 'broken-model': ['bug', 'Audit a|Broken|Model'], 'thirteen-weeks': ['thirteen', '13 Weeks of Cash'],
   'three-futures': ['doors', 'Forecast Three Futures'], 'board-page': ['onepage', 'One Page|for the|Board'],
+  'shop-products': ['cart', 'Which Products Lose Money?'], 'make-or-buy': ['factory', 'Make It|or Buy It?'], 'clinic-budget': ['clinic', 'Budget|the People'],
+  'late-payers': ['phonebill', 'Who Do We Call First?'], 'two-sites': ['twoshops', 'Which Site Should Open?'],
+  // build labs
+  'lab-price': ['tag', 'Price & Break-Even Tool'], 'lab-duplicates': ['read', 'Find What|Was Paid|Twice'], 'lab-dashboard': ['gauges', 'Build a Sales Dashboard'], 'lab-ai': ['robotcheck', 'AI Writes, You Check'],
+  // student competitions
+  'margin-cup': ['trophy', 'The|Margin|Cup'], 'cash-cup': ['hourglass', 'The|Cash|Cup'], 'ai-check-cup': ['robotcheck', 'The|AI Check'], 'winners': ['podium', 'Your Name Here?'], 'cohorts': ['livecall', 'Live Cohorts'], 'labs': ['labbench', 'Build Labs'],
   // what we offer
   'offer-analyst': ['analyst', 'Part Time Analyst'], 'offer-project': ['runner', 'Short Term Projects'], 'offer-courses': ['student', 'Finance & AI Courses'],
   // articles
@@ -42,7 +48,7 @@ export const wordless = {
   'board-investor-reporting': 'table', 'ai-finance': 'robotdesk', 'pricing-profitability': 'tag', 'strategic-planning': 'chess',
   'r-management-report': 'clipboard', 'r-budget-and-forecast': 'calendar', 'r-13-week-cash': 'thirteen', 'r-three-statement-model': 'gears', 'r-price-volume-mix': 'tagbox', 'r-board-pack': 'table',
   'insights.html': 'read', 'videos.html': 'play', 'course-claude-fpa.html': 'claude', 'projects.html': 'flag', 'paths.html': 'threeroads', 'checklists.html': 'checklist', 'challenge.html': 'chess',
-  'tools.html': 'toolbox', 'agents.html': 'robotdesk', 'ai-check.html': 'gauges', 'reports.html': 'stack', 'glossary.html': 'books',
+  'labs.html': 'labbench', 'competitions.html': 'trophy', 'tools.html': 'toolbox', 'agents.html': 'robotdesk', 'ai-check.html': 'gauges', 'reports.html': 'stack', 'glossary.html': 'books',
   // short projects, in the order of the list in ai.mjs
   'p-0': 'bug', 'p-1': 'thirteen', 'p-2': 'tag', 'p-3': 'table', 'p-4': 'target', 'p-5': 'calendar', 'p-6': 'rocket', 'p-7': 'robotdesk', 'p-8': 'levers',
   student: 'books', analyst: 'desk', manager: 'table', owner: 'runway'
