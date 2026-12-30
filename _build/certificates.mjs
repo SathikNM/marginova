@@ -52,6 +52,7 @@ export const skills = {
   aipython: 'Getting Python code from AI for finance work without a coding background: large files, errors, matching, risk and a monthly report.',
   aisheets: 'Working in Google Sheets with Gemini: project tables, the AI function, formulas, closed months and safe sharing.',
   aiflow: 'Planning finance flows in Power Automate with AI: choosing tasks, testing approvals, safe AI steps, daily checks and going live.',
+  aibot: 'Building a finance chatbot on company documents: choosing topics, cleaning documents, writing instructions, testing and monthly care.',
   aiifrs: 'Researching IFRS and US GAAP with AI, checking the source, comparing results and writing a memo.',
   aiexpense: 'Checking expense claims with Excel and AI, finding double payments, and asking for money back.',
   ailate: 'Sorting late invoices, finding the reasons, writing reminders, agreeing on payment deals and forecasting when money arrives.',
