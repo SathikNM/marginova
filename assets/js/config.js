@@ -10,5 +10,5 @@ window.MARGINOVA = {
   entryForm: "",     // student competitions: the address of the form where students send their entry, e.g. a Google Form that accepts files
   signImage: "assets/img/signature.png",      // the signature on course certificates, on a clear background, e.g. "assets/img/signature.png". Empty prints "Issued by Marginova".
   signTitle: "CEO of Marginova",         // printed under the signature
-  siteUrl: ""        // e.g. "https://www.yourdomain.com". Used by _build/build.mjs for search and sharing tags.
+  siteUrl: "https://marginovaai.com"  // e.g. "https://www.yourdomain.com". Used by _build/build.mjs for search and sharing tags.
 };
