@@ -30,6 +30,8 @@ export const skills = {
   aiclose: 'Moving tasks out of the queue, finding missing bills, writing entries with a reason, and reviewing a ledger before the month is locked.',
   copilotxl: 'Cleaning an export with a plan, proving that nothing got lost, testing formulas, finding the right margin and writing a skill.',
   whichai: 'Sorting jobs by where the work is, testing AI tools without names, counting what they save after checking, and getting a second opinion.',
+  aistudent: 'Writing entries with hints, finding a mistake with the difference, proving a profit with the balance sheet, and explaining it to an owner.',
+  aiboard: 'Finding what teams say differently, writing a one-page decision, facing hard questions, checking every source and writing minutes.',
   firstweek: 'Explaining cash with real numbers, reading a bank letter, writing a clear request, catching wrong answers and choosing tasks for AI.',
   prompting: 'Writing prompts with five parts, setting house rules, giving examples, working in steps, and testing prompts on known months.',
   python: 'Reading many files at once, building profit tables, comparing budget with actual and writing the Excel report.',

@@ -1,7 +1,7 @@
 // AI for Accounting Students: what each lesson shows and says. The files come from aistudent.py. Claude answered each prompt with those files, and its answers are in ../answers.
 import { title, page, list, cols, card, four, recap, calc, table, live } from '../slides.mjs';
 const F = 'fern.xlsx', D = 'fern-finished.xlsx', T = 'AI for Accounting Students';
-const APP = { project: 'Accounting 1' };
+const APP = { project: 'Accounting 1', instr: 'Hints first, no answers' };
 export const tutorPrompt = `I’m learning debit and credit. You’re my tutor, so don’t give me the answers.
 We work on the eight lines in the sheet Journal. Ask me about one line at a time.
 If I’m wrong, give me a hint first. If I’m wrong again, explain it with something from everyday life.
