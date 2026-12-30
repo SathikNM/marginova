@@ -7,7 +7,7 @@
 | More talks | 23 new talks × 81 × 20% | 373 |
 | A better rate | 25% and not 20%: then 18 talks are enough | the same with 5 fewer talks |
 | Larger deals | 100 and not 81 on average: then 18 talks are enough | the same with 5 fewer talks |
-| Faster signatures | 10 days earlier | No new money, but Dune Travel is safe |
+| Faster signatures | 10 days earlier | No new money, but Delta Travel is safe |
 
 **No longer possible before July:** deals from talks that start after the middle of February. A won deal takes 78 days on average, and building takes 56. So 23 talks have to start in the next six or seven weeks. If you usually have fewer, a part of the gap will stay. Say it now.
 

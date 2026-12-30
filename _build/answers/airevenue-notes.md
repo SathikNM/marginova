@@ -3,7 +3,7 @@
 | Deal | The words |
 |---|---|
 | Kestrel Foods | “The contract is with their lawyer” |
-| Dune Travel | “The budget is approved”, and there’s a date |
+| Delta Travel | “The budget is approved”, and there’s a date |
 
 **Open (7)**
 
