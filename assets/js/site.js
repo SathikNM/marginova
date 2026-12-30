@@ -643,4 +643,7 @@
       } else say.textContent = "This form is not connected yet, so nothing was sent. Site owner: add an email address in assets/js/config.js.";
     });
   }
+  // Lesson videos are for watching here: no Download in the player, and no "Save video as" on a right-click or a long press.
+  document.addEventListener("contextmenu", function (e) { if (e.target.closest && e.target.closest("video")) e.preventDefault(); });
+  $$("video[controls]").forEach(function (v) { v.setAttribute("controlslist", "nodownload"); v.style.webkitTouchCallout = "none"; });
 })();
