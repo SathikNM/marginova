@@ -1,7 +1,7 @@
 // Puts the short title on each scene and saves the card pictures. See thumbs.mjs.
 import { readFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { titled } from './thumbs.mjs';
+import { titled, cinematic } from './thumbs.mjs';
 let chromium; try { ({ chromium } = await import('playwright-core')); } catch { ({ chromium } = await import('playwright')); }
 const at = p => fileURLToPath(new URL(p, import.meta.url)), b64 = p => readFileSync(at(p)).toString('base64');
 const wordsOnly = process.argv.includes('--words'), only = process.argv.slice(2).filter(x => x !== '--words'), esc = s => s.replace(/&/g, '&amp;');
@@ -32,6 +32,6 @@ const shoot = async (scene, title, file, clip) => {
   if (wordsOnly) { await p.evaluate(() => { document.images[0].remove(); }); return p.screenshot({ path: at(`films/${file}.png`), omitBackground: true }); }
   await p.screenshot({ path: at(`../assets/thumbs/${file}.jpg`), type: 'jpeg', quality: 84, ...(clip ? { clip } : {}) });
 };
-for (const [id, [scene, title]] of Object.entries(titled)) if (!only.length || only.includes(id)) await shoot(scene, title, id);
+for (const [id, [scene, title]] of Object.entries(titled)) if (!cinematic.has(id) && (!only.length || only.includes(id))) await shoot(scene, title, id);
 if (!only.length) for (const f of readdirSync(at('scenes'))) await shoot(f.replace('.jpg', ''), '', 'scene/' + f.replace('.jpg', ''), { x: 380, y: 0, width: 740, height: 630 });
 await br.close();
