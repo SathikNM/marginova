@@ -1,0 +1,33 @@
+# Builds the workbook for Board Papers with AI. Run: python aiboard.py OUTDIR
+import sys, os
+from datetime import date
+from openpyxl.formatting.rule import FormulaRule
+from book import *
+RED = dict(font=Font(color='B3261E', bold=True), fill=fill('FBE3E1')); GRN = dict(font=Font(color='1E6B3A', bold=True), fill=fill('DDF3E4'))
+NUM = [('Sales, July to September, thousands', 4180, 4300, None, None, N), ('EBITDA, thousands', 610, 610, None, None, N), ('Dentists', None, 31, 29, None, '0'), ('A new clinic costs, thousands', 690, 640, None, None, N), ('A new clinic opens in, month of 2027', None, 5, None, 3, '0'), ('Patients like us, out of 5', None, 4.4, None, 4.6, '0.0'), ('Clinics today', 5, 5, 5, 5, '0')]
+TR = [('Sales were 4,180', 4180, "='Numbers'!B5", 'Ledger, September closed'), ('Our EBITDA was 610', 610, "='Numbers'!B6", 'Ledger, September closed'), ('Four chairs cost 240', 240, '=Options!C5', 'Offer from 21 October'), ('They pay back in 1.9 years', 1.9, '=ROUND(Options!C19,1)', 'Sheet Options'), ('A new clinic costs 640', 640, '=Options!B5', 'Offer, plus 50 for computers'), ('It pays back in 5.4 years', 5.4, '=ROUND(Options!B19,1)', 'Sheet Options'), ('In a weak case, the chairs need 3.5 years', 3.5, '=ROUND(Options!C22,1)', 'Sheet Options'), ('212 people wait longer than 3 weeks', 212, 187, 'Booking system, 31 October')]
+PM = [('May', 'New prices for private patients', 'Hanna', date(2026, 6, 30), date(2026, 6, 24)), ('May', 'One system for bookings in all clinics', 'Victor', date(2026, 9, 30), None), ('May', 'Two offers for insurance', 'Hanna', date(2026, 7, 31), date(2026, 8, 6)), ('August', 'Why do assistants leave? Short report', 'Iris', date(2026, 10, 15), None), ('August', 'Test online payments in one clinic', 'Victor', date(2026, 10, 31), date(2026, 10, 28)), ('August', 'New loan terms from the bank', 'Hanna', date(2026, 10, 31), None), ('August', 'Plan for the clinic in Eastport', 'Victor', date(2026, 11, 5), date(2026, 11, 4)), ('August', 'Hygiene check in all clinics', 'Victor', date(2026, 12, 15), None)]
+def make(path, done):
+    b = Book('Brightwater Dental: papers for the board', 'A made-up company with five dental clinics, for the Marginova finance courses. No real company data.', [('Numbers', 'Lesson 1: what four teams say'), ('Options', 'Lesson 2 and 3: a new clinic, or four more chairs?'), ('Proof', 'Lesson 4: eight sentences from the paper, and where they come from'), ('Promises', 'Lesson 5: what the board asked for')])
+    ans = lambda w, c, v: w.__setitem__(c, v) if done else None
+    w = b.sheet('Numbers', 'What four teams say about the same thing', 'From the file team-papers.docx. Fill in the last two columns', [40, 12, 12, 12, 12, 13, 13], 'B5'); head(w, 4, ['', 'Finance', 'Operations', 'People', 'Marketing', 'Difference', 'Same?'])
+    for i, (t, a, o_, p, m, z) in enumerate(NUM): r = 5 + i; put(w, r, [t, a, o_, p, m]); fmt(w, f'B{r}:E{r}', z); ans(w, f'F{r}', f'=MAX(B{r}:E{r})-MIN(B{r}:E{r})'); ans(w, f'G{r}', f'=IF(F{r}=0,"Yes","No")'); todo(w, f'F{r}:F{r}', z.replace(';-', ';0') if z == N else z); todo(w, f'G{r}:G{r}', 'General'); w[f'G{r}'].alignment = Alignment(horizontal='center')
+    for t, k in (('No', RED), ('Yes', GRN)): w.conditional_formatting.add('G5:G11', FormulaRule(formula=[f'G5="{t}"'], **k))
+    w = b.sheet('Options', 'A new clinic, or four more chairs?', 'Thousands of US dollars. A minus is money that goes out', [46, 14, 14, 14], 'B5'); head(w, 4, ['', 'New clinic in Eastport', 'Four chairs in Harbor', 'Wait a year'])
+    for r, t, *v in ((5, 'It costs, once', 690, 240, 0), (6, 'Sales in a full year', 1150, 400, 0), (7, 'Of each dollar, what’s left after material and pay', .58, .58, .58), (8, 'Other costs in a year', 460, 70, 0), (9, 'Sales in the first year', .55, .7, 0), (10, 'Sales in the second year', .8, 1, 0)): put(w, r, [t, *v])
+    fmt(w, 'B5:D8', '#,##0;-#,##0;0'); fmt(w, 'B7:D7', '0%'); fmt(w, 'B9:D10', '0%')
+    for r, t in ((12, 'Result in the first year'), (13, 'Result in the second year'), (14, 'Result in each year after that'), (16, 'Money back after year 1'), (17, 'Money back after year 2'), (19, 'Years until we have our money back'), (21, 'Weak case: only 75% of the sales'), (22, 'Years until we have our money back')): w[f'A{r}'] = t
+    for c in 'BC':
+        for r, v in ((12, f'={c}6*{c}9*{c}7-{c}8'), (13, f'={c}6*{c}10*{c}7-{c}8'), (14, f'={c}6*{c}7-{c}8'), (16, f'={c}12-{c}5'), (17, f'={c}16+{c}13'), (19, f'=IF({c}17>=0,1-{c}16/{c}13,2-{c}17/{c}14)'), (21, f'={c}6*75%*{c}7-{c}8')): ans(w, f'{c}{r}', v)
+        ans(w, f'{c}22', f'={c}5/{c}21')
+    todo(w, 'B12:C14', '#,##0;-#,##0;0'); todo(w, 'B16:C17', '#,##0;-#,##0;0'); todo(w, 'B19:C19', '0.0'); todo(w, 'B21:C21', '#,##0;-#,##0;0'); todo(w, 'B22:C22', '0.0'); w['A24'] = 'The weak case has 75% from the first year on, so it’s a rough test.'
+    w = b.sheet('Proof', 'Eight sentences, and where they come from', 'Thousands of US dollars. The paper was written on 30 October', [44, 13, 15, 32, 11], 'B5'); head(w, 4, ['The paper says', 'Number', 'The source says', 'Source', 'Same?'])
+    for i, (t, v, s, n) in enumerate(TR): r = 5 + i; put(w, r, [t, v, None, n]); (ans(w, f'C{r}', s) if isinstance(s, str) else w.__setitem__(f'C{r}', s)); ans(w, f'E{r}', f'=IF(ROUND(B{r}-C{r},1)=0,"Yes","No")'); z = '0.0' if v < 10 else N; fmt(w, f'B{r}:B{r}', z); todo(w, f'C{r}:C{r}', z); todo(w, f'E{r}:E{r}', 'General'); w[f'E{r}'].alignment = Alignment(horizontal='center')
+    for t, k in (('No', RED), ('Yes', GRN)): w.conditional_formatting.add('E5:E12', FormulaRule(formula=[f'E5="{t}"'], **k))
+    w = b.sheet('Promises', 'What did we promise the board?', 'From the minutes of May and August. Today is 12 November 2026', [11, 42, 11, 14, 14, 13, 12], 'B5'); head(w, 4, ['Meeting', 'What', 'Who', 'Until', 'Done on', 'Status', 'Days late'])
+    for i, (m, t, p, u, d) in enumerate(PM): r = 5 + i; put(w, r, [m, t, p, u, d]); fmt(w, f'D{r}:E{r}', DT); ans(w, f'F{r}', f'=IF(E{r}<>"","Done",IF(D{r}<$B$14,"Late","Open"))'); ans(w, f'G{r}', f'=IF(F{r}="Late",$B$14-D{r},"")')
+    todo(w, 'F5:F12', 'General'); todo(w, 'G5:G12', '0'); w['A14'] = 'Today'; w['B14'] = date(2026, 11, 12); w['B14'].number_format = DT; w['B14'].alignment = Alignment(horizontal='left')
+    for t, k in (('Late', RED), ('Done', GRN)): w.conditional_formatting.add('F5:F12', FormulaRule(formula=[f'F5="{t}"'], **k))
+    b.save(path)
+if __name__ == '__main__':
+    o = sys.argv[1]; os.makedirs(o, exist_ok=True); make(f'{o}/brightwater.xlsx', False); make(f'{o}/brightwater-finished.xlsx', True); show(f'{o}/brightwater-finished.xlsx')

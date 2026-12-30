@@ -13,7 +13,7 @@ export const titled = {
   'claude-fpa': ['claude', 'Claude for FP&A'],
   aivariance: ['clipboard', 'Variance|Commentary|with AI'], aipack: ['onepage', 'Monthly Management Pack with AI'],
   aibudget: ['target', 'Build a Budget with AI'], aicash: ['hourglass', '13-Week|Cash|Forecast|with AI'],
-  aithree: ['puzzle', 'Three-|Statement|Model|with AI'], aiclose: ['checklist', 'Month-End Close with AI'], copilotxl: ['grid', 'Copilot|in Excel|for Finance'],
+  aithree: ['puzzle', 'Three-|Statement|Model|with AI'], aiclose: ['checklist', 'Month-End Close with AI'], copilotxl: ['grid', 'Copilot|in Excel|for Finance'], whichai: ['threeroads', 'Which AI|for Which|Task?'],
   firstweek: ['student', 'AI for Finance Beginners'], datasafe: ['umbrella', 'Keep Client Data Safe with AI'],
   prompting: ['bubbles', 'Prompt Writing for Finance'],
   // drawn for the next courses: use these ids, or rename the key
