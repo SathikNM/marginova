@@ -31,4 +31,5 @@ import * as interview from './interview.mjs';
 import * as prompting from './prompting.mjs';
 import * as firstweek from './firstweek.mjs';
 import * as datasafe from './datasafe.mjs';
-export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash, fundraise, merger, ecom, cfokit, interview, firstweek, prompting, datasafe].map(m => ({ ...m.course, lessons: m.lessons }));
+import * as aivariance from './aivariance.mjs';
+export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash, fundraise, merger, ecom, cfokit, interview, firstweek, prompting, datasafe, aivariance].map(m => ({ ...m.course, lessons: m.lessons }));
