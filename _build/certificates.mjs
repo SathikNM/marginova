@@ -26,6 +26,7 @@ export const skills = {
   aipack: 'Planning a five-page monthly pack, filling the profit page from the export, and checking every number before the owner reads it.',
   aibudget: 'Building a year from ten drivers, cleaning the history, sorting the wishes of the teams and preparing three bad cases.',
   aicash: 'Sorting a bank export, dating every open invoice from history, finding forgotten payments and planning for the lowest week.',
+  aithree: 'Planning a model, linking profit, balance sheet and cash, finding out why it does not balance, and testing a loan like a bank.',
   firstweek: 'Explaining cash with real numbers, reading a bank letter, writing a clear request, catching wrong answers and choosing tasks for AI.',
   prompting: 'Writing prompts with five parts, setting house rules, giving examples, working in steps, and testing prompts on known months.',
   python: 'Reading many files at once, building profit tables, comparing budget with actual and writing the Excel report.',
