@@ -74,3 +74,5 @@ export const recap = (h, items, task, beats) => page(h, cols(list(items, 0, { cl
 
 // four steps or ideas side by side: [title, text]
 export const four = (items, from = 0) => `<div class="flow4"${items.length < 4 ? ` style="grid-template-columns:repeat(${items.length},1fr)"` : ''}>${items.map(([a, b], i) => `<div${at(from + i)}><b>${a}</b><span>${b}</span></div>`).join('')}</div>`;
+// The same for a small web app (app-screens.mjs)
+export const app = (file, acts, beats, name) => ({ ...S(win(name || file, 'Screen recording', '<div class="shots"></div>'), beats, 'scr'), calc: { file, start: ['', ''], acts, tool: 'app' } });
