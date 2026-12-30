@@ -31,6 +31,8 @@ export const skills = {
   copilotxl: 'Cleaning an export with a plan, proving that nothing got lost, testing formulas, finding the right margin and writing a skill.',
   whichai: 'Sorting jobs by where the work is, testing AI tools without names, counting what they save after checking, and getting a second opinion.',
   aistudent: 'Writing entries with hints, finding a mistake with the difference, proving a profit with the balance sheet, and explaining it to an owner.',
+  aikpi: 'Finding out what is normal, testing which number moves first, writing alarms, finding the source of a problem and turning it into money.',
+  aislides: 'Writing titles with a message, choosing the picture, building a PowerPoint file, checking each number and preparing hard questions.',
   aiboard: 'Finding what teams say differently, writing a one-page decision, facing hard questions, checking every source and writing minutes.',
   firstweek: 'Explaining cash with real numbers, reading a bank letter, writing a clear request, catching wrong answers and choosing tasks for AI.',
   prompting: 'Writing prompts with five parts, setting house rules, giving examples, working in steps, and testing prompts on known months.',

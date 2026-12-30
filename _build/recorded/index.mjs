@@ -40,4 +40,5 @@ import * as aiclose from './aiclose.mjs';
 import * as copilotxl from './copilotxl.mjs';
 import * as whichai from './whichai.mjs';
 import * as aistudent from './aistudent.mjs';
-export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash, fundraise, merger, ecom, cfokit, interview, firstweek, prompting, datasafe, aivariance, aipack, aibudget, aicash, aithree, aiclose, copilotxl, whichai, aistudent].map(m => ({ ...m.course, lessons: m.lessons }));
+import * as aiboard from './aiboard.mjs';
+export const recorded = [foundations, excel, budgeting, variance, forecasting, threestatement, cash, saas, board, ratios, kpi, reporting, headcount, revenue, aiagents, partner, costs, sql, excelai, python, dcf, capex, dash, fundraise, merger, ecom, cfokit, interview, firstweek, prompting, datasafe, aivariance, aipack, aibudget, aicash, aithree, aiclose, copilotxl, whichai, aistudent, aiboard].map(m => ({ ...m.course, lessons: m.lessons }));
