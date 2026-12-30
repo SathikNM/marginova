@@ -6,7 +6,7 @@
 | On the left | Bars: change against last year, for each shop | Where’s the problem? |
 | On the right | Station: bikes, parts, repairs | What’s the reason? |
 
-**Take these out:** the pie, the gauge, the map with four points, and the table with 48 rows. Put the table on a second page.
+**Take these out:** the pie, the gauge, the map with two points, and the table with 48 rows. Put the table on a second page.
 
 **Give the page a title that says something:**
 
