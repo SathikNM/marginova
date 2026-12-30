@@ -45,7 +45,7 @@ def make(path, done):
     for i, t in enumerate(lab): w[f'A{6+i}'] = t
     for k in range(13):
         c = L(2 + k); w[f'{c}5'] = f'=DATE(2027,1,4)+7*({c}4-1)'; w[f'{c}5'].number_format = 'd mmm'; w[f'{c}4'].number_format = '0'
-        P1 = lambda r: f"-IF({c}$4<Payments!$C{r},0,IF(MOD({c}$4-Payments!$C{r},Payments!$D{r})=0,Payments!$B{r},0))"
+        P1 = lambda r: f"-IF(OR(Payments!$D{r}=0,{c}$4<Payments!$C{r}),0,IF(MOD({c}$4-Payments!$C{r},Payments!$D{r})=0,Payments!$B{r},0))"
         fs = {6: 58400 if not k else f'={L(1+k)}17', 7: f"=SUMIF('Open invoices'!$G$5:$G$13,{c}$4,'Open invoices'!$C$5:$C$13)", 8: 13000, 15: "=" + ''.join(P1(r).replace('IF(', 'IF(', 1) for r in (13, 14, 15)), 16: f"=SUMPRODUCT((Actions!$D$5:$D$8={c}$4)*(Actions!$H$5:$H$8=\"Yes\")*Actions!$C$5:$C$8)-SUMPRODUCT((Actions!$F$5:$F$8={c}$4)*(Actions!$H$5:$H$8=\"Yes\")*Actions!$E$5:$E$8)", 17: f'=SUM({c}6:{c}16)', 18: f'=IF({c}17>=20000,"Yes","No")'}
         for j in range(6): fs[9 + j] = '=' + P1(5 + j)
         for r, v in fs.items(): w[f'{c}{r}'] = v
