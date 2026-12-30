@@ -47,6 +47,7 @@ export const skills = {
   aigst: 'Checking GST invoices, sales, GSTR-2B and input tax credit in India with AI and Excel.',
   aitally: 'Exporting, cleaning and analysing Tally data with AI and Excel.',
   aipbi: 'Building data models, DAX measures and reports in Power BI with AI, and checking them in Excel.',
+  aipq: 'Cleaning and combining finance data in Power Query with AI: messy exports, folders, budgets, steps and a monthly refresh.',
   aiifrs: 'Researching IFRS and US GAAP with AI, checking the source, comparing results and writing a memo.',
   aiexpense: 'Checking expense claims with Excel and AI, finding double payments, and asking for money back.',
   ailate: 'Sorting late invoices, finding the reasons, writing reminders, agreeing on payment deals and forecasting when money arrives.',
