@@ -1,0 +1,233 @@
+# Marginova
+
+> Marginova (marginovaai.com) teaches finance and does finance work. It has 87 free online finance courses, 105 free finance tools, and two paid services for companies: a part-time finance analyst and short-term projects.
+
+- All courses are free today and need no account. Finishing one gives a certificate of completion, which is not an accredited qualification.
+- The free finance tools run on built-in rules in the visitor's browser. They are not a live AI service, and the figures typed into them are not sent to Marginova.
+- Fees for company work are agreed in writing after a conversation. There is no public price list.
+- Marginova does not give investment advice.
+- Contact: https://marginovaai.com/contact.html
+
+## Services for companies
+- [Part-time analyst](https://marginovaai.com/part-time-analyst.html): A finance analyst for part of every month, for one agreed monthly fee.
+- [Short-term projects](https://marginovaai.com/short-projects.html): One finance problem, one agreed fee, usually three to seven working days.
+- [Team training](https://marginovaai.com/training.html): Finance and AI training built around the reports a team already uses.
+- [Management reporting](https://marginovaai.com/service-management-reporting.html): A monthly report that opens with the result, explains it, and ends with what to decide.
+- [Budgeting and forecasting](https://marginovaai.com/service-budgeting-forecasting.html): An annual budget built from real drivers, then a rolling forecast that keeps it honest.
+- [Financial modelling](https://marginovaai.com/service-financial-modelling.html): Three-statement models and scenarios for funding, pricing, expansion and investment.
+- [Cash flow planning](https://marginovaai.com/service-cash-flow-planning.html): A 13-week view of cash that shows the tight week early enough to act on it.
+- [Variance and KPI analysis](https://marginovaai.com/service-variance-analysis.html): Profit bridges and a short set of measures that explain why results moved.
+- [Board and investor reporting](https://marginovaai.com/service-board-investor-reporting.html): Packs that a board, a bank or an investor can read in ten minutes and trust.
+- [AI agents for finance](https://marginovaai.com/service-ai-finance.html): Agents that draft, match and flag, with a person who approves every result.
+- [Pricing and profitability](https://marginovaai.com/service-pricing-profitability.html): Which products, customers and discounts make money, and what to change first.
+- [Strategy and growth planning](https://marginovaai.com/service-strategic-planning.html): Turn a goal into a plan with numbers, milestones and a price for each choice.
+
+## Free courses
+- [All courses](https://marginovaai.com/courses.html): 87 courses by topic.
+- [Claude for FP&A](https://marginovaai.com/course-claude-fpa.html): Ten recorded lessons. Watch every job done on screen, for one company and one month end, from the raw file to the board page.
+- [FP&A Foundations](https://marginovaai.com/foundations.html): Beginner, 5 lessons. Think like a finance partner. Read three statements together, plan a month end, and turn one number into a decision.
+- [Excel for FP&A](https://marginovaai.com/excel.html): Beginner, 5 lessons. Build a P&L report that updates itself. Change one cell, and the whole report moves to the next month.
+- [Budgeting That Works](https://marginovaai.com/budgeting.html): Beginner, 5 lessons. Build a 12-month budget from units, prices, people and contracts, so every number has a reason and an owner.
+- [Variance Analysis](https://marginovaai.com/variance.html): Intermediate, 5 lessons. Explain why the numbers moved, what happens next, and which decision somebody has to make.
+- [Rolling Forecasts and Scenarios](https://marginovaai.com/forecasting.html): Intermediate, 5 lessons. Replace a budget that went out of date with a forecast that always looks twelve months ahead, in three versions.
+- [Three-Statement Modelling](https://marginovaai.com/threestatement.html): Intermediate, 5 lessons. Link the P&L, balance sheet and cash flow into one model, so one changed assumption moves all three.
+- [Cash Flow and Runway](https://marginovaai.com/cash.html): Intermediate, 5 lessons. Find the week when cash runs short, while there is still time to do something about it.
+- [SaaS Metrics and Unit Economics](https://marginovaai.com/saas.html): Intermediate, 5 lessons. The numbers investors ask for, built customer by customer, so they survive the second question.
+- [Board Reporting](https://marginovaai.com/board.html): Advanced, 5 lessons. Turn 22 pages that nobody reads into five that end with a decision.
+- [Financial Ratios for Decision Making](https://marginovaai.com/ratios.html): Beginner, 5 lessons. Read the ratio, then make the call. Five lessons, five real decisions, and one page for the owners.
+- [KPI Design: Choose the Numbers That Matter](https://marginovaai.com/kpi.html): Beginner, 5 lessons. Most companies track too many numbers. Find the few that move profit, and give each one an owner.
+- [Management Reporting Packs That Get Read](https://marginovaai.com/reporting.html): Beginner, 5 lessons. Turn a 42-page monthly pack into a short one. Better pages, honest charts, and comments that say why.
+- [Headcount and Payroll Planning](https://marginovaai.com/headcount.html): Intermediate, 5 lessons. People are the biggest cost in most companies. Plan who joins, when, and what they really cost.
+- [Revenue Forecasting: Price, Volume and Mix](https://marginovaai.com/revenue.html): Intermediate, 5 lessons. Forecast revenue from units and prices, explain what changed, and test a price before you change it.
+- [AI Agents for Finance: Automate the Monthly Cycle](https://marginovaai.com/aiagents.html): Intermediate, 5 lessons. Give an agent one real job, write its instructions, check its work, and keep the decisions for yourself.
+- [Finance Business Partnering: Influence Decisions with Numbers](https://marginovaai.com/partner.html): Intermediate, 5 lessons. Get invited before the decision, not after it. One deal, from the first talk to the result.
+- [Cost Control: Find and Fix Profit Leaks](https://marginovaai.com/costs.html): Beginner, 5 lessons. Sales up 10%, profit down 8%. Find out where the money goes, and stop it without hurting customers.
+- [SQL for Finance Analysts](https://marginovaai.com/sql.html): Beginner, 5 lessons. Get your own numbers out of the database, and stop waiting for an export.
+- [Excel with AI: Build Reports Faster](https://marginovaai.com/excelai.html): Beginner, 5 lessons. Let AI write the formula, clean the list and explain the old file. Then prove that it’s right.
+- [Python for FP&A](https://marginovaai.com/python.html): Beginner, 5 lessons. Put 12 files together in one line, and build the monthly report with one click.
+- [Business Valuation and DCF Modelling](https://marginovaai.com/dcf.html): Intermediate, 5 lessons. Work out what a company is worth, and know which three guesses the number stands on.
+- [Capital Budgeting: NPV, IRR and Payback](https://marginovaai.com/capex.html): Beginner, 5 lessons. Decide which investment is worth it, and explain why in one sentence.
+- [Excel Dashboards for Finance](https://marginovaai.com/dash.html): Beginner, 5 lessons. One page, five numbers and two charts, and it changes when you pick another shop.
+- [Startup Fundraising Model: From Seed to Series A](https://marginovaai.com/fundraise.html): Intermediate, 5 lessons. Work out how much to raise, what it costs the founders, and who gets what in the end.
+- [M&A Modelling: Is the Deal Worth It?](https://marginovaai.com/merger.html): Advanced, 5 lessons. Find the highest price you should pay, before everybody falls in love with the deal.
+- [FP&A for E-commerce and Retail](https://marginovaai.com/ecom.html): Intermediate, 5 lessons. Record sales, and no money in the bank. Learn the numbers that an online shop really lives on.
+- [Fractional CFO Toolkit: Run Many Clients Well](https://marginovaai.com/cfokit.html): Intermediate, 5 lessons. Seven clients, one desk. Keep every deadline, spot trouble early, and get paid for the work you do.
+- [FP&A Interview Prep: Case Studies and Excel Tests](https://marginovaai.com/interview.html): Beginner, 5 lessons. The Excel test, the depreciation question, the case. Practise each one before it counts.
+- [AI for Finance Beginners: Your First Week](https://marginovaai.com/firstweek.html): Beginner, 5 lessons. Five days, five real jobs. Start with one question, and finish with a plan for your own work.
+- [Prompt Writing for Finance](https://marginovaai.com/prompting.html): Beginner, 5 lessons. Write prompts that give you finance work you can send, and test them before you trust them.
+- [Keep Client Data Safe When You Use AI](https://marginovaai.com/datasafe.html): Beginner, 5 lessons. Use AI for real client work without giving away names, salaries or secrets.
+- [Variance Commentary with AI](https://marginovaai.com/aivariance.html): Intermediate, 5 lessons. From a table of numbers to a comment that your CEO believes, with a proof behind every sentence.
+- [Monthly Management Pack with AI](https://marginovaai.com/aipack.html): Intermediate, 5 lessons. From the raw export to five pages with one decision, and a routine that stops when something’s wrong.
+- [Build a Budget with AI](https://marginovaai.com/aibudget.html): Intermediate, 5 lessons. Ten numbers, twelve months, and an answer for every hard question.
+- [13-Week Cash Forecast with AI](https://marginovaai.com/aicash.html): Intermediate, 5 lessons. See the week when the money runs out, four weeks before it happens.
+- [Build a Three-Statement Model with AI](https://marginovaai.com/aithree.html): Advanced, 5 lessons. Profit, balance sheet and cash in one model, and a machine that you can’t pay for.
+- [Month-End Close with AI](https://marginovaai.com/aiclose.html): Intermediate, 5 lessons. From nine days to five, with a profit that you can explain.
+- [Copilot in Excel for Finance](https://marginovaai.com/copilotxl.html): Beginner, 5 lessons. It works inside your file. So decide what it may touch.
+- [ChatGPT, Claude, Copilot or Gemini: Which for Which Task](https://marginovaai.com/whichai.html): Beginner, 5 lessons. Don’t ask which one is best. Ask where your work is.
+- [AI for Accounting Students](https://marginovaai.com/aistudent.html): Beginner, 5 lessons. Don’t let it do your homework. Let it make you good.
+- [Board Papers with AI](https://marginovaai.com/aiboard.html): Intermediate, 5 lessons. Four teams, four papers, and five numbers that don’t agree.
+- [KPI Analysis and Early Warnings with AI](https://marginovaai.com/aikpi.html): Intermediate, 5 lessons. The number knew it five weeks earlier. Nobody asked.
+- [Finance Slides with AI](https://marginovaai.com/aislides.html): Beginner, 5 lessons. One crowded slide goes in. Five clear ones come out, with real charts.
+- [Turn Numbers into a Story with AI](https://marginovaai.com/aistory.html): Beginner, 5 lessons. Nobody remembers 4.4%. Everybody remembers eleven people in a dark room.
+- [Read Annual Reports with AI](https://marginovaai.com/aiannual.html): Intermediate, 5 lessons. The CEO’s letter is on page two. The truth’s on page eleven.
+- [AI Forecasting: Methods and Limits](https://marginovaai.com/aiforecast.html): Intermediate, 5 lessons. The simplest method was off by 9%. The clever one was off by 46%.
+- [Scenario Planning with AI](https://marginovaai.com/aiscenario.html): Intermediate, 5 lessons. Plus and minus 10% isn’t a scenario. It’s the same story, only louder.
+- [Revenue Forecasting with AI](https://marginovaai.com/airevenue.html): Intermediate, 5 lessons. The sales team says 667. Our own history says 279.
+- [Headcount Planning with AI](https://marginovaai.com/aihead.html): Intermediate, 5 lessons. The managers want eleven new people. The work needs four. Or two, and a chatbot.
+- [Audit a Financial Model with AI](https://marginovaai.com/aiaudit.html): Advanced, 5 lessons. The check at the bottom says “OK”. Somebody typed it.
+- [DCF Valuation with AI](https://marginovaai.com/aidcf.html): Advanced, 5 lessons. The sellers’ plan says 30 million. The books say 13. They want 18.
+- [M&A Due Diligence with AI](https://marginovaai.com/aidd.html): Advanced, 5 lessons. 28 files, one week, and a price that’s three million too high.
+- [Investment Cases with AI](https://marginovaai.com/aicase.html): Intermediate, 5 lessons. “It pays for itself in less than two years!” Does it?
+- [Fundraising Model and Pitch Deck with AI](https://marginovaai.com/aipitch.html): Intermediate, 5 lessons. “We only need 1% of the market” is how you lose an investor.
+- [Bank Reconciliation with AI](https://marginovaai.com/aibankrec.html): Beginner, 5 lessons. Two lists, 78 lines, and a difference that has to be zero.
+- [Invoice Processing with AI](https://marginovaai.com/aiinvoice.html): Beginner, 5 lessons. Ten invoices, 15,609.55 dollars. And 4,993 of them were wrong.
+- [Collect Late Payments with AI](https://marginovaai.com/ailate.html): Beginner, 5 lessons. 20,670 dollars are late. A quarter of it is waiting for us.
+- [Expense Review and Duplicate Payments with AI](https://marginovaai.com/aiexpense.html): Beginner, 5 lessons. An expensive dinner: 146 dollars too much. Four invoices, paid twice: 7,485.
+- [Lease and Contract Reading with AI](https://marginovaai.com/ailease.html): Beginner, 5 lessons. The advert says 4,000 a month. The contract says 4,764.
+- [IFRS and GAAP Research with AI](https://marginovaai.com/aiifrs.html): Intermediate, 5 lessons. One company, one year. Profit of 320,000 with IFRS, and 160,000 with US GAAP.
+- [GST Checks with AI](https://marginovaai.com/aigst.html): Beginner, 5 lessons. The portal said 69,000. The right number was 47,340.
+- [Tally Data Analysis with AI](https://marginovaai.com/aitally.html): Beginner, 5 lessons. Tally has known the answer for weeks. Nobody has asked.
+- [Power BI with AI](https://marginovaai.com/aipbi.html): Intermediate, 5 lessons. The report said minus 48%. The shop was up by 3%.
+- [Power Query with AI](https://marginovaai.com/aipq.html): Intermediate, 5 lessons. Clean it once. Then only press Refresh.
+- [SQL with AI for Finance](https://marginovaai.com/aisql.html): Beginner, 5 lessons. Ask in English, get SQL, and know if it’s right.
+- [Python with AI for Finance, No Coding Background](https://marginovaai.com/aipython.html): Beginner, 5 lessons. You don’t write the code. You run it, and you check it.
+- [Google Sheets with Gemini for Finance](https://marginovaai.com/aisheets.html): Beginner, 5 lessons. Ask Gemini for the formula, and not for the number.
+- [Automate Finance Work with Power Automate and AI](https://marginovaai.com/aiflow.html): Intermediate, 5 lessons. Let the flow do the boring part, and never the decision.
+- [Build a Finance Chatbot on Your Own Documents](https://marginovaai.com/aibot.html): Intermediate, 5 lessons. It answers from your rules, or it says that it doesn’t know.
+- [Build a Finance App without Code](https://marginovaai.com/aiapp.html): Beginner, 5 lessons. Describe it, test it, and don’t fall in love with version one.
+- [Internal Audit with AI](https://marginovaai.com/aiinternal.html): Intermediate, 5 lessons. Test everything, blame nobody, and ask who was on holiday.
+- [Fraud and Anomaly Detection with AI](https://marginovaai.com/aifraud.html): Intermediate, 5 lessons. One strange sign means nothing. Four together are a reason to look.
+- [AI Policy and Controls for Finance Teams](https://marginovaai.com/aipolicy.html): Intermediate, 5 lessons. One page that people read, and a control that really works.
+- [AI for CFOs: Where to Start and What to Pay For](https://marginovaai.com/aicfo.html): Intermediate, 5 lessons. Three boring jobs, one honest number, and a tool that you stop.
+- [Pricing and Margin Decisions with AI](https://marginovaai.com/aiprice.html): Intermediate, 5 lessons. Six percent more on paper. How much of it arrives?
+- [AI for Small Business Owners: Know Your Numbers](https://marginovaai.com/aismall.html): Beginner, 5 lessons. 9,400 dollars in the bank. And 516 of them are yours.
+- [AI for Fractional CFOs: Serve More Clients](https://marginovaai.com/aifcfo.html): Advanced, 5 lessons. From six clients to eight, with fewer hours. And without mixing them up.
+- [Finance Job Search and Interviews with AI](https://marginovaai.com/aijob.html): Beginner, 5 lessons. 40 applications, six calls. And only one of them came from the button.
+- [Read a monthly report](https://marginovaai.com/course-monthly-report.html): Beginner starter course. Find the headline in a set of accounts and say it in two sentences.
+- [Pricing and margin](https://marginovaai.com/course-pricing-margin.html): Beginner starter course. Set a price from a target margin and see what a discount really costs.
+- [Variance analysis](https://marginovaai.com/course-variance-analysis.html): Intermediate starter course. Split a gap into volume, price and cost, and name who can act on each.
+- [Cash forecasting](https://marginovaai.com/course-cash-forecasting.html): Intermediate starter course. Turn invoices and payment dates into a 13-week view of the bank balance.
+- [Budgeting from drivers](https://marginovaai.com/course-driver-budget.html): Intermediate starter course. Build a budget from people, volumes and prices, with an owner for each assumption.
+- [Financial modelling](https://marginovaai.com/course-financial-modelling.html): Advanced starter course. Link profit, balance sheet and cash, then test the model until it fails.
+- [Check what AI tells you](https://marginovaai.com/course-checking-ai.html): Beginner starter course. Trace the numbers in an AI draft and catch the claim that is not true.
+- [Strategy and payback](https://marginovaai.com/course-strategy-payback.html): Advanced starter course. Compare choices by cash needed, payback and the point where you would stop.
+
+## Articles and references
+- [Sales beat budget. Why did profit stay flat?](https://marginovaai.com/article-sales-up-profit-flat.html): Split one month into volume, discounts and supplier costs, and the answer appears.
+- [Markup is not margin, and mixing them up is expensive](https://marginovaai.com/article-markup-vs-margin.html): The same 25% gives two different prices. On 10,000 units the gap is 66,667.
+- [How to build a 13-week cash forecast people keep using](https://marginovaai.com/article-13-week-cash.html): Work from invoices and payment dates, not from the profit and loss account.
+- [Build a driver-based budget in five steps](https://marginovaai.com/article-driver-budget.html): Replace “last year plus 8%” with the handful of things that really move the result.
+- [What belongs in a board pack, and what to cut](https://marginovaai.com/article-board-pack.html): Seven sections, one page of summary, and a test for every page after that.
+- [Seven checks before you trust a financial model](https://marginovaai.com/article-model-checks.html): Most serious model errors show up in under an hour if you know where to look.
+- [Let AI write the first draft, never the last number](https://marginovaai.com/article-ai-first-draft.html): What to hand over first, what to keep, and four rules that catch most mistakes.
+- [Put your strategy on one page, with numbers](https://marginovaai.com/article-strategy-one-page.html): Compare each choice by cost, payback and the point where you would stop.
+- [Glossary](https://marginovaai.com/glossary.html): 51 finance terms in plain words.
+- [Checklists](https://marginovaai.com/checklists.html): Month-end close, tight cash, budgets, board packs and funding.
+- [Sample reports](https://marginovaai.com/reports.html): Sample financial reports and Excel files.
+
+## Free finance tools
+- [Bank matcher](https://marginovaai.com/agent-bank-matcher.html): Matches bank lines to the ledger and lists what is left on each side.
+- [Supplier statement matcher](https://marginovaai.com/agent-statement-matcher.html): Compares a supplier's statement with your ledger, invoice by invoice.
+- [Journal tester](https://marginovaai.com/agent-journal-tester.html): Checks that journals balance and points at entries worth a second look.
+- [Accrual finder](https://marginovaai.com/agent-accrual-finder.html): Spots regular costs that are missing this month and suggests an accrual.
+- [Prepayment scheduler](https://marginovaai.com/agent-prepayment-scheduler.html): Spreads costs paid in advance over the months they cover.
+- [Depreciation scheduler](https://marginovaai.com/agent-depreciation-scheduler.html): Works out the monthly charge and the value left for each asset.
+- [Trial balance checker](https://marginovaai.com/agent-trial-balance-checker.html): Finds out why a trial balance does not balance.
+- [Group balance matcher](https://marginovaai.com/agent-group-matcher.html): Compares what group companies say they owe each other.
+- [Deferred income agent](https://marginovaai.com/agent-deferred-income.html): Splits contracts into income you have earned and income still to earn.
+- [Close planner](https://marginovaai.com/agent-close-planner.html): Orders your close tasks and shows which ones hold up the finish.
+- [Duplicate bill finder](https://marginovaai.com/agent-duplicate-finder.html): Finds bills that may have been entered or paid twice.
+- [Bank detail guard](https://marginovaai.com/agent-bank-change-guard.html): Stops a payment when a supplier's bank details have changed.
+- [Three-way matcher](https://marginovaai.com/agent-three-way-match.html): Compares what you ordered, received and were billed for.
+- [Payment run planner](https://marginovaai.com/agent-payment-run-planner.html): Chooses which bills to pay when cash cannot cover them all.
+- [Early payment agent](https://marginovaai.com/agent-early-payment.html): Tells you whether an early payment discount is worth taking.
+- [Supplier dependence agent](https://marginovaai.com/agent-supplier-dependence.html): Shows how much you rely on a few suppliers.
+- [Supplier price tracker](https://marginovaai.com/agent-supplier-price-tracker.html): Adds up what supplier price rises cost you in a year.
+- [Expense claim checker](https://marginovaai.com/agent-expense-checker.html): Checks claims against your limits and finds missing receipts.
+- [Subscription auditor](https://marginovaai.com/agent-subscription-auditor.html): Finds software seats you pay for and nobody uses.
+- [Order size agent](https://marginovaai.com/agent-order-size.html): Works out how much stock to order and when to order again.
+- [Overdue ranker](https://marginovaai.com/agent-overdue-ranker.html): Puts today's collection calls in the right order.
+- [Reminder writer](https://marginovaai.com/agent-reminder-writer.html): Writes a payment reminder that fits the customer and the delay.
+- [Ageing builder](https://marginovaai.com/agent-ageing-builder.html): Sorts unpaid invoices by how late they are.
+- [Bad debt agent](https://marginovaai.com/agent-bad-debt-agent.html): Estimates how much of what customers owe may never arrive.
+- [Collection days coach](https://marginovaai.com/agent-collection-days.html): Shows the cash you would free by collecting faster.
+- [Credit limit agent](https://marginovaai.com/agent-credit-limit.html): Suggests how much credit to give a customer.
+- [Customer dependence agent](https://marginovaai.com/agent-customer-dependence.html): Shows what happens to profit if a large customer leaves.
+- [Payment plan agent](https://marginovaai.com/agent-payment-plan.html): Turns an overdue balance into a plan both sides can sign.
+- [Late payment cost agent](https://marginovaai.com/agent-late-payment-cost.html): Prices what slow customers cost you each year.
+- [Invoice checker](https://marginovaai.com/agent-invoice-checker.html): Checks the sums on an invoice before you send it.
+- [13-week cash forecaster](https://marginovaai.com/agent-cash-forecaster.html): Builds a 13-week cash view and points at the lowest week.
+- [Runway agent](https://marginovaai.com/agent-runway-agent.html): Tells you how many months your cash will last.
+- [Cash gap closer](https://marginovaai.com/agent-cash-gap-closer.html): Combines small actions until they close a cash gap.
+- [Loan repayment agent](https://marginovaai.com/agent-loan-agent.html): Works out payments, interest and what happens if the rate rises.
+- [Covenant checker](https://marginovaai.com/agent-covenant-checker.html): Checks your loan promises and how far profit could fall first.
+- [Cash cycle agent](https://marginovaai.com/agent-cash-cycle.html): Counts the days between paying suppliers and getting paid.
+- [Working capital agent](https://marginovaai.com/agent-working-capital.html): Prices what faster collection, less stock and better terms would free.
+- [Lease or buy agent](https://marginovaai.com/agent-lease-or-buy.html): Compares leasing with buying in today's money.
+- [Funding round agent](https://marginovaai.com/agent-funding-round.html): Shows what founders own after a new investment.
+- [Cash accuracy agent](https://marginovaai.com/agent-cash-accuracy.html): Measures how good your cash forecasts are and which way they lean.
+- [Commentary writer](https://marginovaai.com/agent-commentary-writer.html): Turns actual and budget figures into a first draft of the month.
+- [Price, volume and mix agent](https://marginovaai.com/agent-price-volume-mix.html): Splits a sales change into price, volume and mix.
+- [Year-end landing agent](https://marginovaai.com/agent-year-landing.html): Estimates where the year will finish and what it takes to hit budget.
+- [KPI status agent](https://marginovaai.com/agent-kpi-status.html): Marks each measure red, amber or green, and says where to look.
+- [Margin change agent](https://marginovaai.com/agent-margin-bridge.html): Explains why gross margin moved between two periods.
+- [Overhead tracker](https://marginovaai.com/agent-overhead-tracker.html): Finds overheads that grow faster than sales.
+- [Currency effect agent](https://marginovaai.com/agent-currency-effect.html): Separates real growth from exchange rate movement.
+- [Branch profit agent](https://marginovaai.com/agent-branch-report.html): Shows which branches pay their way before and after shared costs.
+- [Odd number spotter](https://marginovaai.com/agent-odd-number-spotter.html): Finds months that do not fit the pattern.
+- [Flash report agent](https://marginovaai.com/agent-flash-report.html): Gives an early result before the month is fully closed.
+- [Driver budget agent](https://marginovaai.com/agent-driver-budget.html): Builds a yearly sales budget from customers, orders and price.
+- [Rolling forecast agent](https://marginovaai.com/agent-rolling-forecast.html): Extends your last 12 months using the season and the trend.
+- [Hiring cost agent](https://marginovaai.com/agent-hiring-cost.html): Works out what new people really cost this year and next.
+- [Scenario builder](https://marginovaai.com/agent-scenario-builder.html): Builds a low, base and high case that hang together.
+- [Sensitivity ranker](https://marginovaai.com/agent-sensitivity-ranker.html): Ranks which assumption hurts profit most if it is wrong.
+- [Budget phasing agent](https://marginovaai.com/agent-budget-phasing.html): Spreads a yearly budget over months using last year's pattern.
+- [Forecast bias agent](https://marginovaai.com/agent-forecast-bias.html): Shows who forecasts too high, too low or about right.
+- [Cost review agent](https://marginovaai.com/agent-cost-review.html): Sorts costs into keep, reduce and stop before budget season.
+- [Capacity planner](https://marginovaai.com/agent-capacity-planner.html): Checks whether your team has the hours to deliver the plan.
+- [Pipeline forecaster](https://marginovaai.com/agent-pipeline-forecast.html): Turns open deals into a sales forecast you can defend.
+- [Price setter](https://marginovaai.com/agent-price-setter.html): Sets a price that leaves the margin you want after discounts.
+- [Discount tester](https://marginovaai.com/agent-discount-tester.html): Shows how much more you must sell to pay for a discount.
+- [Price rise tester](https://marginovaai.com/agent-price-rise-tester.html): Shows how many customers you could lose and still earn the same.
+- [Break-even agent](https://marginovaai.com/agent-break-even-agent.html): Finds the sales that cover your costs, and your safety margin.
+- [Product profit ranker](https://marginovaai.com/agent-product-ranker.html): Ranks products by the money they bring in, not by sales.
+- [Customer profit agent](https://marginovaai.com/agent-customer-profit.html): Counts the service time that makes some customers unprofitable.
+- [Quote builder](https://marginovaai.com/agent-quote-builder.html): Prices a job from hours and materials, with room for surprises.
+- [Bundle pricer](https://marginovaai.com/agent-bundle-pricer.html): Prices a package so it sells more without giving profit away.
+- [Range planner](https://marginovaai.com/agent-menu-engineer.html): Sorts a menu or range into promote, reprice, rework and drop.
+- [Scarce hour agent](https://marginovaai.com/agent-scarce-hour.html): Puts your busiest machine or person on the most valuable work.
+- [Project appraiser](https://marginovaai.com/agent-project-appraiser.html): Tests an investment with net present value, IRR and payback.
+- [Growth option ranker](https://marginovaai.com/agent-option-ranker.html): Ranks ways to grow by payback, size and risk.
+- [Decision scorer](https://marginovaai.com/agent-decision-scorer.html): Scores choices against what matters and tests how firm the winner is.
+- [New branch agent](https://marginovaai.com/agent-new-branch.html): Tests a new location month by month until it pays back.
+- [Sales hire agent](https://marginovaai.com/agent-sales-hire.html): Shows when a new salesperson pays for themselves.
+- [Make or buy agent](https://marginovaai.com/agent-make-or-buy.html): Compares doing it yourself with paying a supplier.
+- [Valuation range agent](https://marginovaai.com/agent-valuation-range.html): Gives a range for what a business might be worth.
+- [Risk ranker](https://marginovaai.com/agent-risk-ranker.html): Ranks risks by expected cost and shows which fixes are worth it.
+- [Goal gap agent](https://marginovaai.com/agent-goal-gap.html): Turns a big goal into quarterly steps.
+- [Stop or continue agent](https://marginovaai.com/agent-stop-or-continue.html): Judges a struggling project by the future, not by money already spent.
+- [Board question finder](https://marginovaai.com/agent-board-questions.html): Lists the questions a director is likely to ask about your results.
+- [Board update writer](https://marginovaai.com/agent-board-update-writer.html): Drafts a one-page board summary that ends with a decision.
+- [Investor update writer](https://marginovaai.com/agent-investor-update.html): Drafts a short monthly note to investors, good news and bad.
+- [Subscription metrics agent](https://marginovaai.com/agent-saas-metrics.html): Works out ARR, net retention and churn from one month's movement.
+- [Customer value agent](https://marginovaai.com/agent-unit-economics.html): Compares what a customer brings in with what it costs to win them.
+- [Growth efficiency agent](https://marginovaai.com/agent-growth-efficiency.html): Measures burn multiple and the Rule of 40.
+- [Cohort reader](https://marginovaai.com/agent-cohort-reader.html): Shows whether newer customers stay longer than older ones.
+- [Operating leverage agent](https://marginovaai.com/agent-operating-leverage.html): Shows how strongly profit reacts when sales move.
+- [Decision paper writer](https://marginovaai.com/agent-decision-paper.html): Drafts a one-page case for a decision, with the other choices.
+- [AI text checker](https://marginovaai.com/agent-ai-output-checker.html): Traces every number in a piece of text back to your table.
+- [AI task ranker](https://marginovaai.com/agent-ai-task-ranker.html): Ranks which finance tasks to give to AI first.
+- [AI saving agent](https://marginovaai.com/agent-ai-saving.html): Counts what an AI tool really saves after checking time.
+- [AI policy writer](https://marginovaai.com/agent-ai-policy-writer.html): Drafts a one-page AI policy for your finance team.
+- [Separation of duties checker](https://marginovaai.com/agent-duty-checker.html): Finds people who could make a mistake or a fraud and hide it.
+- [Test sample picker](https://marginovaai.com/agent-sample-picker.html): Chooses which entries to test, starting with the largest.
+- [Ratio explainer](https://marginovaai.com/agent-ratio-explainer.html): Calculates the main ratios and says what each one means.
+- [Journal entry coach](https://marginovaai.com/agent-journal-coach.html): Shows the debit and credit for common transactions, and why.
+- [Three statements linker](https://marginovaai.com/agent-statement-linker.html): Shows how one event moves through all three financial statements.
+- [Cash flow builder](https://marginovaai.com/agent-cash-flow-builder.html): Turns profit into cash flow, the indirect way.
+- [Time value tutor](https://marginovaai.com/agent-time-value.html): Shows what money today is worth later, and the other way round.
+- [Practice question maker](https://marginovaai.com/agent-practice-maker.html): Makes a new question each time and checks your answer.
+- [Interview coach](https://marginovaai.com/agent-interview-coach.html): Asks a finance interview question and marks your answer.
+- [CV line builder](https://marginovaai.com/agent-cv-bullet.html): Turns a task into a CV line with proof.
+- [Study planner](https://marginovaai.com/agent-study-planner.html): Builds a week-by-week plan around your weakest topics.
+- [Plain words agent](https://marginovaai.com/agent-finance-translator.html): Replaces finance jargon with words anyone can follow.

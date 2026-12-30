@@ -196,13 +196,13 @@
   })();
 
   var load = function () {
-    var id = decodeURIComponent(location.hash.slice(1)), a = A.list.filter(function (x) { return x.id === id; })[0]; if (id === "main" && cur) return; a = a || cur || A.list.filter(function (x) { return x.id === "commentary-writer"; })[0];
+    var own = ws.getAttribute("data-id"), id = decodeURIComponent(location.hash.slice(1)), a = A.list.filter(function (x) { return x.id === id; })[0]; if (id === "main" && cur) return; if (a && a.id !== own) { location.replace("agent-" + a.id + ".html" + location.search); return; } a = a || cur || A.list.filter(function (x) { return x.id === own; })[0] || A.list.filter(function (x) { return x.id === "commentary-writer"; })[0];
     cur = a; last = null; var team = A.teams.filter(function (t) { return t.id === a.team; })[0];
-    document.title = a.name + " | Marginova"; $("#ws-name-h").textContent = a.name; $("#ws-line").textContent = a.line; $("#ws-team").textContent = team.name;
+    if (!own) document.title = a.name + " | Marginova"; $("#ws-name-h").textContent = a.name; $("#ws-line").textContent = a.line; $("#ws-team").textContent = team.name;
     build(); chat.name(a.name);
     $("#ws-hint").hidden = !a.inputs.some(function (i) { return i.type === "g"; });
     var near = A.list.filter(function (x) { return x.team === a.team; }), k = near.indexOf(a), more = $("#ws-more"); more.textContent = "";
-    [1, 2, 3].forEach(function (j) { var x = near[(k + j) % near.length]; if (x !== a) more.appendChild(el("a", { href: "#" + x.id }, [el("h3", { text: x.name }), el("p", { text: x.line })])); });
+    [1, 2, 3].forEach(function (j) { var x = near[(k + j) % near.length]; if (x !== a) more.appendChild(el("a", { href: "agent-" + x.id + ".html" }, [el("h3", { text: x.name }), el("p", { text: x.line })])); });
     run(true);
   };
   form.addEventListener("submit", function (e) { e.preventDefault(); run(false); });

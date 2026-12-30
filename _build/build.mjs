@@ -4,7 +4,7 @@ import { visuals, lesson } from './visuals.mjs';
 import { titled, wordless, byTopic } from './thumbs.mjs';
 import { createHash } from 'node:crypto';
 // a stamp made from the file's content, so a browser fetches a changed file at once instead of showing its old copy
-const stamps = {}, fresh = html => html.replace(/((?:src|href|poster)=")(assets\/(?:css|js|thumbs|films|img)\/[^"?#]+)"/g, (m, a, f) => { const u = new URL('../' + f, import.meta.url); if (!(f in stamps)) stamps[f] = existsSync(u) ? createHash('sha1').update(readFileSync(u)).digest('hex').slice(0, 8) : ''; return stamps[f] ? `${a}${f}?v=${stamps[f]}"` : m; });
+const stamps = {}, fresh = html => html.replace(/agent\.html#([a-z0-9-]+)/g, 'agent-$1.html').replace(/((?:src|href|poster)=")(assets\/(?:css|js|thumbs|films|img)\/[^"?#]+)"/g, (m, a, f) => { const u = new URL('../' + f, import.meta.url); if (!(f in stamps)) stamps[f] = existsSync(u) ? createHash('sha1').update(readFileSync(u)).digest('hex').slice(0, 8) : ''; return stamps[f] ? `${a}${f}?v=${stamps[f]}"` : m; });
 import { services, posts, reports, topics, classes } from './content.mjs';
 import { videos } from './videos.mjs';
 import { checklists, glossary } from './resources.mjs';
@@ -16,13 +16,14 @@ import { subjects, byGroup, place, art } from './catalogue.mjs';
 import { skills } from './certificates.mjs';
 import { labs, cohorts, competitions, winners } from './student.mjs';
 import { studentPages, dated, current } from './student-pages.mjs';
+import { seo, toolName } from './seo.mjs';
 
 const root = new URL('../', import.meta.url);
 const win = {}; new Function('window', readFileSync(new URL('assets/js/config.js', root), 'utf8'))(win);
 const site = String(win.MARGINOVA.siteUrl || '').replace(/\/$/, '');
 new Function('window', readFileSync(new URL('assets/js/agents.js', root), 'utf8'))(win);
 const live = win.MNV_AGENTS;
-const made = [];
+const made = [], hidden = ['404.html', 'agent.html']; // hidden pages stay out of search results
 const f = (n, d = 0) => (n < 0 ? '−' : '') + Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
 const sg = (n, d = 0) => (n > 0 ? '+' : '') + f(n, d);
 
@@ -45,7 +46,9 @@ const plainMenu = l => `<div>${l.map(([u, n, d]) => `<a href="${u}">${n}<small>$
 const bar = `<aside class="strip" data-comp="${current.id}" data-opens="${current.opens}" data-closes="${current.closes}" data-results="${current.results}" aria-label="News"><div class="in"><a href="${current.id}.html"><b data-comp-say>${current.opens ? '' : 'Opens soon'}</b><span><strong>${current.name}</strong>, our first student competition</span></a><p><a href="agents.html">AI agents</a><a href="about.html">About</a><a href="contact.html">Talk to us</a></p></div></aside>`;
 const cta = (h, p, sample = true) => `<section class="band on-blue close"><div class="in"><div><h2>${h}</h2><p class="lead" style="margin-top:16px">${p}</p></div><div class="btns"><a class="btn" href="contact.html">Talk to us</a>${sample ? '<a class="btn line" href="reports.html">See sample reports</a>' : ''}</div></div></section>`;
 
+let search; // what Google and AI assistants read (seo.mjs), set once the courses are loaded
 function page(file, title, desc, body, active = '', js = []) {
+  const s = site ? search.head(file, title, desc, body) : { title, desc, tags: '' };
   const cur = u => u === active ? ' aria-current="page"' : '';
   const url = site && `${site}/${file === 'index.html' ? '' : file}`;
   const html = `<!DOCTYPE html>
@@ -53,12 +56,11 @@ function page(file, title, desc, body, active = '', js = []) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${title}</title>
-<meta name="description" content="${desc}">
+<title>${s.title}</title>
+<meta name="description" content="${s.desc}">
 <meta name="theme-color" content="#FFFFFF">
 ${site ? `<link rel="canonical" href="${url}">
-<meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:url" content="${url}"><meta property="og:image" content="${site}/assets/img/share.png"><meta name="twitter:card" content="summary_large_image">
-` : ''}${file === '404.html' ? '<meta name="robots" content="noindex">\n' : ''}<link rel="icon" href="assets/img/symbol-small-sizes.svg" type="image/svg+xml">
+${s.tags}` : ''}${hidden.includes(file) ? '<meta name="robots" content="noindex">\n' : ''}<link rel="icon" href="assets/img/symbol-small-sizes.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/app-icon.png">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
@@ -228,6 +230,7 @@ const offers = list => `<div class="cgrid${list.length === 2 ? ' two' : ''}">${l
 const also = { close: 'month end closing accounts reconcile reconciliation', bills: 'suppliers payables invoices purchase buying vendor', collect: 'late customers overdue debtors receivables unpaid invoices debt collection', cash: 'bank loan funding money', report: 'reports variance monthly management results', budget: 'budgets forecasts plan planning', price: 'prices margin markup discount sell', strategy: 'invest investment grow growth business plan', board: 'directors investors startup subscription saas', ai: 'fraud audit artificial intelligence risk', learn: 'student course class exam job career interview study' };
 const byId = id => { const a = live.list.find(x => x.id === id); if (!a) throw new Error('No agent called ' + id); return a; };
 const aiCourses = recorded.filter(isAi);
+if (site) search = seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starters, sfile, course, lessons, times, media, lfile, total, services, posts, live, labs, projects: cases.length, terms, aiCount: aiCourses.length + 1 });
 const railOf = ['aiagents', 'aivariance', 'aicash', 'aiboard', 'aithree', 'aipython', 'aiclose', 'aifraud', 'aidcf', 'aibot', 'aiscenario', 'aicfo'].map(id => aiCourses.find(c => c.id === id) || (() => { throw new Error('No AI course: ' + id); })());
 // "AI wrote this": [line, why, is it the wrong one]. The figures come from the sample company, so they always match the table.
 const mk = pl(M), mistake = [
@@ -563,13 +566,24 @@ ${live.teams.map(t => `<div class="teamrow" data-group="${t.id}" id="team-${t.id
 <section class="band goldband"><div class="in split"><div><h2>Want one inside your company?</h2><p class="lead" style="margin-top:14px">We connect agents to your own systems, test them on closed months and train the person who signs.</p></div><div class="btns" style="margin:0"><a class="btn" href="ai.html">See how that works</a><a class="btn line" href="ai-check.html" style="color:var(--ink)">Check if you are ready</a></div></div></section>
 ${cta('Is an agent missing?', 'Describe the task in two sentences. Good ideas join the list.', false)}`, 'agents.html', ['agent-run.js']);
 
-page('agent.html', 'Agent workspace | Marginova', 'Run a free finance agent on your own figures. The work happens in your browser.', `
-<section class="band on-blue wstop"><div class="in"><p class="noprint"><a href="agents.html">All agents</a> <span aria-hidden="true">/</span> <span id="ws-team"></span></p><h1 id="ws-name-h">Agent workspace</h1><p class="lead" id="ws-line" style="margin-top:14px">Choose an agent from the list and run it on your own figures.</p><div class="btns noprint"><button class="btn" type="button" id="chat-top">Ask this agent a question</button></div><noscript><p>The agents need JavaScript. Turn it on in your browser and reload the page.</p></noscript></div></section>
-<section class="band pale wsband"><div class="in ws" id="ws"><form class="paper noprint" id="ws-form" novalidate><h2>Your figures</h2><p class="tag">These are examples. Type over them.<span id="ws-hint"> You can paste rows straight from Excel.</span> Everything stays in this browser.</p><div id="ws-fields"></div><p class="err" id="ws-err" role="alert"></p><div class="btns"><button class="btn" type="submit" id="ws-go">Run the agent</button><button class="btn line" type="button" id="ws-reset">Bring back the example</button></div></form><article class="paper" id="ws-out" aria-label="Result"></article></div></section>
-<section class="band noprint"><div class="in"><h2>What to run next</h2><div class="starts" id="ws-more" style="margin-top:28px"></div><p style="margin-top:26px"><a class="more" href="agents.html">See all ${live.list.length} agents</a></p></div></section>
+// the worked example of an agent, written into its page. The browser replaces it with the live version.
+const h = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const bare = c => h(c.replace(/#$/, '').replace(/ \(yes\/no\)$/, ''));
+const worked = a => a.run(Object.fromEntries(a.inputs.map(i => [i.k, i.type === 'g' ? i.v.map(r => r.slice()) : i.type === 'n' ? (i.v === '' || i.v == null ? null : +i.v) : i.v])));
+const example = a => { const r = worked(a), l = (t, x) => x && x.length ? `<section><h3>${t}</h3><ul>${x.map(y => `<li>${h(y)}</li>`).join('')}</ul></section>` : ''; return `<p class="tag">Example result. Put your own figures in and run it again.</p><h2>${h(r.h)}</h2>${(r.t || []).map(t => `<div class="scroll"><table class="${t.cols.length > 3 ? 'stack' : 'plain'}"><caption>${h(t.cap)}</caption><thead><tr>${t.cols.map(c => `<th scope="col">${h(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(x => `<tr>${x.map((c, i) => i ? `<td data-l="${h(t.cols[i]).replace(/"/g, '&quot;')}">${h(c)}</td>` : `<th scope="row">${h(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`).join('')}${l('What I noticed', r.f)}${r.d ? `<section class="draft"><h3>Draft</h3><p style="white-space:pre-line">${h(r.d)}</p></section>` : ''}${l('What I need you to answer', r.q)}`; };
+// a course on the same subject, for each team of agents
+const learnMore = { close: 'aiclose', bills: 'aiinvoice', collect: 'ailate', cash: 'cash', report: 'variance', budget: 'budgeting', price: 'costs', strategy: 'capex', board: 'board', ai: 'aipolicy', learn: 'foundations' };
+const aboutAgent = a => { const r = worked(a), c = recorded.find(x => x.id === learnMore[a.team]); if (!c) throw new Error('No course for the agents in ' + a.team); return `<section class="band noprint"><div class="in"><div class="headrow"><h2>${h(toolName(a))}: how it works</h2><p class="lead">Free, online and with no account. The same figures always give the same answer.</p></div><div class="split even top-al"><div><h3>What to put in</h3><div style="margin-top:22px">${ticks(a.inputs.map(i => i.type === 'g' ? `${h(i.label)}: ${i.cols.map(bare).join(', ')}` : h(i.label)))}</div></div><div><h3>What you get</h3><div style="margin-top:22px">${ticks([...(r.t || []).map(t => `A table: ${h(t.cap)}`), ...(r.f && r.f.length ? ['Notes on what stands out in your figures'] : []), ...(r.d ? ['A draft you can edit and copy'] : []), ...(r.q && r.q.length ? ['Questions to settle before you rely on the result'] : [])])}</div><p style="margin-top:22px">Want to learn the method? Take the free course <a href="${c.id}.html">${esc(c.name)}</a>.</p></div></div></div></section>
+`; };
+// one page for each agent, so people can find it in a search. agent.html stays for old links and sends them on.
+const workspace = a => { const team = a && live.teams.find(t => t.id === a.team), near = a ? live.list.filter(x => x.team === a.team) : [], k = near.indexOf(a); page(a ? `agent-${a.id}.html` : 'agent.html', a ? a.name : 'Agent workspace | Marginova', a ? a.line : 'Run a free finance agent on your own figures. The work happens in your browser.', `
+<section class="band on-blue wstop"><div class="in"><p class="noprint"><a href="agents.html">All agents</a> <span aria-hidden="true">/</span> <span id="ws-team">${a ? team.name : ''}</span></p><h1 id="ws-name-h">${a ? a.name : 'Agent workspace'}</h1><p class="lead" id="ws-line" style="margin-top:14px">${a ? a.line : 'Choose an agent from the list and run it on your own figures.'}</p><div class="btns noprint"><button class="btn" type="button" id="chat-top">Ask this agent a question</button></div><noscript><p>The agents need JavaScript. Turn it on in your browser and reload the page.</p></noscript></div></section>
+<section class="band pale wsband"><div class="in ws" id="ws"${a ? ` data-id="${a.id}"` : ''}><form class="paper noprint" id="ws-form" novalidate><h2>Your figures</h2><p class="tag">These are examples. Type over them.<span id="ws-hint"> You can paste rows straight from Excel.</span> Everything stays in this browser.</p><div id="ws-fields"></div><p class="err" id="ws-err" role="alert"></p><div class="btns"><button class="btn" type="submit" id="ws-go">Run the agent</button><button class="btn line" type="button" id="ws-reset">Bring back the example</button></div></form><article class="paper" id="ws-out" aria-label="Result">${a ? example(a) : ''}</article></div></section>
+${a ? aboutAgent(a) : ''}<section class="band noprint"><div class="in"><h2>What to run next</h2><div class="starts" id="ws-more" style="margin-top:28px">${a ? [1, 2, 3].map(j => near[(k + j) % near.length]).filter(x => x !== a).map(x => `<a href="agent-${x.id}.html"><h3>${x.name}</h3><p>${x.line}</p></a>`).join('') : ''}</div><p style="margin-top:26px"><a class="more" href="agents.html">See all ${live.list.length} agents</a></p></div></section>
 <button class="chatbtn noprint" type="button" id="chat-open" aria-expanded="false" aria-controls="chat">Ask this agent</button>
 <section class="chat noprint" id="chat" role="dialog" aria-labelledby="chat-name" hidden><header><div><h2 id="chat-name">Agent</h2><p>Free built-in answers, not a live AI. The chat stays in your browser.</p></div><button type="button" id="chat-new">New chat</button><button type="button" id="chat-close">Close</button></header><div class="chat-log" id="chat-log" role="log" aria-live="polite" tabindex="0" aria-label="Conversation"></div><form id="chat-form"><label class="sr" for="chat-q">Your question</label><textarea id="chat-q" rows="1" maxlength="600" placeholder="Type your question" enterkeyhint="send"></textarea><button class="btn" type="submit">Ask</button></form></section>
-${cta('Would you like a second pair of eyes?', 'An agent checks the sums. We can check the thinking.', false)}`, 'agents.html', ['agents.js', 'ask-index.js', 'chat-know.js', 'chat.js', 'agent-run.js']);
+${cta('Would you like a second pair of eyes?', 'An agent checks the sums. We can check the thinking.', false)}`, 'agents.html', ['agents.js', 'ask-index.js', 'chat-know.js', 'chat.js', 'agent-run.js']); };
+workspace(); live.list.forEach(workspace);
 
 page('ai-check.html', 'AI readiness check for finance teams | Marginova', 'Ten questions that show whether your finance data, routine, controls and people are ready for AI agents, and what to fix first.', `
 <section class="band on-blue noprint"><div class="in"><h1>Is your finance team ready for AI?</h1><p class="lead" style="margin-top:20px">Ten questions, about two minutes. Your answers stay in your browser, and you see the result straight away.</p></div></section>
@@ -656,10 +670,9 @@ const ask = [
   ...recorded.flatMap(c => [['Course', c.name, c.line, `${c.id}.html`], ...c.lessons.map(l => ['Lesson', l.name, l.line, rfile(c, l)])]),
   ['Tool', 'Calculate a price, cash runway, break-even or profit bridge', 'Four calculators that run in your browser.', 'tools.html']
 ];
-writeFileSync(new URL('assets/js/ask-index.js', root), `window.MNV_INDEX=${JSON.stringify(ask)};\n`);
+writeFileSync(new URL('assets/js/ask-index.js', root), `window.MNV_INDEX=${JSON.stringify(ask).replace(/agent\.html#([a-z0-9-]+)/g, 'agent-$1.html')};\n`);
 
 if (site) {
-  writeFileSync(new URL('sitemap.xml', root), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${made.filter(x => x !== '404.html').map(x => `<url><loc>${site}/${x === 'index.html' ? '' : x}</loc></url>`).join('\n')}\n</urlset>\n`);
-  writeFileSync(new URL('robots.txt', root), `User-agent: *\nAllow: /\nSitemap: ${site}/sitemap.xml\n`);
+  search.finish(made, hidden);
 }
 console.log(`Built ${made.length} pages${site ? ' for ' + site : ''}.`);

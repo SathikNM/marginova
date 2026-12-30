@@ -10,7 +10,7 @@ A plain HTML site. It needs no server and no installation. Open `index.html` to 
 
 The profit check-up (`checkup.html`) and the company challenge (`challenge.html`) run in the visitor's browser and send nothing. The "Ask Marginova" button searches the site's own text in the browser. It is not connected to an AI service and costs nothing to run.
 
-The free agents (`agents.html`, `agent.html`) also run in the browser, on formulas and rules. They send nothing, need no account and cost nothing. The page says so. A live AI service can be added later, but it needs a paid account and a small server to keep its key private.
+The free agents (`agents.html`, and one `agent-ID.html` page for each) also run in the browser, on formulas and rules. They send nothing, need no account and cost nothing. The page says so. A live AI service can be added later, but it needs a paid account and a small server to keep its key private.
 
 ## Competitions, winners, build labs and live cohorts
 The words and data are in `_build/student.mjs`, and the pages are built by `_build/student-pages.mjs`.
@@ -27,7 +27,7 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 ## Change the content
 - `_build/content.mjs`: services, articles, the report library, practice questions and course dates
 - `_build/ai.mjs`: the AI agents, readiness questions, prompts and short projects
-- `assets/js/agents.js`: the free agents that visitors use on `agent.html`. Copy an `add(...)` block to add one, then run the build so it joins the list and the search
+- `assets/js/agents.js`: the free agents that visitors use. Copy an `add(...)` block to add one, then run the build so it joins the list and the search
 - `assets/js/home.js`: the AI course row and "find the mistake" on the home page (its lines are in `_build/build.mjs`)
 - `_build/robot/robot.js`: the 3D robot on the home page. After a change, run `npm install` and `npm run build` in `_build/robot`. That writes `assets/js/robot.js`. Open `index.html?poster=9.2` to see one still moment, which is how `assets/img/robot.webp` was made. It is drawn with three.js (MIT licence)
 - `assets/js/agent-run.js`: the page that runs them, with the chat window
@@ -42,6 +42,7 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 - `_build/learn.mjs`: the starter courses, learning paths and practice projects
 - `_build/covers.mjs`: draws the light cover pictures for the recorded lessons
 - `assets/js/learn.js`: remembers finished steps and filters the course cards
+- `_build/seo.mjs`: what search engines and AI assistants read: page titles and descriptions, structured data, the sitemap and `llms.txt`. New courses, lessons, agents and articles are covered on their own. `_build/dates.json` records when each page first appeared and last changed; the build updates it, so commit it with the pages
 - `_build/build.mjs`: all other pages, the header, the footer and the sample report figures
 - `_build/visuals.mjs`: the small illustrations and the home page bridge
 - `assets/css/site.css`: colours, type and layout
