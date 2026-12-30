@@ -102,7 +102,7 @@ function start() {
     /* arm by the bridge */
     L.sh.rotation.z = mix(mix(-0.2, -1.5, point), -2.45, lift); L.sh.rotation.x = mix(0.05, -0.25, lift); L.el.rotation.z = mix(mix(-0.18, -0.1, point), 0.25, lift) + joy * (1 - lift) * -0.2;
     /* waving arm */
-    const up = Math.max(wave, joy * 0.95); R.sh.rotation.z = mix(0.2, 2.35, up); R.el.rotation.z = mix(0.18, 0.55 + Math.sin(t * 8.4) * 0.38, up); R.sh.rotation.x = -0.12 * up;
+    const up = Math.max(wave, joy * 0.95); R.sh.rotation.z = mix(0.2, 2.35, up); R.el.rotation.z = mix(0.18, 0.82 + Math.sin(t * 8.4) * 0.32, up); R.sh.rotation.x = -0.12 * up; R.sh.rotation.y = -1.15 * Math.sin(Math.PI * up); /* swings up in front, so the hand stays in the picture */
     /* the gold piece: floats by the raised hand, then goes home */
     L.hand.getWorldPosition(hold); bridge.worldToLocal(hold); v.set(HOME.x + 0.42, HOME.y + 0.42, HOME.z + 1.0); v.y += Math.sin(now * 1.7) * 0.07; v.lerp(hold.add(new Vector3(-0.3, 0.62, 0.1)), lift * 0.35 * (1 - put));
     gold.position.lerpVectors(v, HOME, put); gold.rotation.set(0, mix(Math.sin(now * 0.9) * 0.3 - 0.25, 0, put), mix(-0.3, 0, put)); gold.scale.setScalar(mix(0.82, 1, put));
@@ -114,13 +114,14 @@ function start() {
   };
 
   /* ---------- camera, size, input, loop ---------- */
-  const view = (now) => { cam.position.set(1.42 + aim.x * 0.5, 3.1 + aim.y * 0.25, 14.1); cam.lookAt(0.22, 2.56, 0); };
+  const view = (now) => { cam.position.set(1.42 + aim.x * 0.25, 3.1 + aim.y * 0.2, 14.7); cam.lookAt(0.3, 2.56, 0); };
   const size = () => { const w = box.clientWidth, h = box.clientHeight; if (!w) return; gl.setPixelRatio(Math.min(shoot ? 2 : innerWidth < 760 ? 1.75 : 2, devicePixelRatio || 1)); gl.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
   let raf = 0, seen = true, rest = false, prev = 0, clock = 0, off = 0;
   const frame = ms => { raf = 0; if (!seen || rest || document.hidden) { prev = 0; return; } const s = ms / 1000; clock += prev ? Math.min(0.05, s - prev) : 0; prev = s; pose((clock + off) % T, clock); view(clock); gl.render(scene, cam); raf = requestAnimationFrame(frame); };
   const wake = () => { if (!raf) raf = requestAnimationFrame(frame); };
   const begin = () => {
-    size(); if (shoot) { const at = +new URLSearchParams(location.search).get('poster') || 9.2; for (let i = 0; i < 2; i++) pose(at, 1); view(); gl.render(scene, cam); box.prepend(canvas); box.classList.add('live'); window.robotReady = true; return; }
+    size(); if (shoot) { const at = +new URLSearchParams(location.search).get('poster') || 9.2; for (let i = 0; i < 2; i++) pose(at, 1); view(); gl.render(scene, cam); box.prepend(canvas); box.classList.add('live'); window.robotReady = true;
+      window.robotAt = (t, now, c) => { pose(t, now); view(); if (c) { cam.position.set(c[0], c[1], c[2]); cam.lookAt(c[3], c[4], 0); } gl.render(scene, cam); }; window.robotSize = size; return; } /* for stills and films */
     pose(0, 0); view(); gl.render(scene, cam); box.prepend(canvas); requestAnimationFrame(() => box.classList.add('live')); wake();
     addEventListener('resize', size); document.addEventListener('visibilitychange', wake); new IntersectionObserver(e => { seen = e[0].isIntersecting; if (seen) wake(); }).observe(box);
     addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; const r = box.getBoundingClientRect(); look.set(Math.max(-1, Math.min(1, (e.clientX - r.left - r.width * 0.68) / 520)), Math.max(-1, Math.min(1, (r.top + r.height * 0.42 - e.clientY) / 380))); }, { passive: true });
