@@ -234,7 +234,7 @@ svc: financial-modelling
 title: IFRS 16 leases: a three-year example you can rebuild in Excel
 line: Rent of 10,000 a year becomes 10,514 of cost in year one and 9,476 in year three.
 seo: IFRS 16 Lease Example: Liability and Entries | Marginova || IFRS 16 lease accounting with a full three-year example: lease liability, right-of-use asset, interest and depreciation, and what happens to EBITDA.
-sum: 10000/1.06+10000/1.06**2+10000/1.06**3=26,730; 26730/3=8,910; 26730.12*.06=1,604; 26730.12*1.06-10000=18,334; 18333.93*.06=1,100; 18333.93*1.06-10000=9,434; 9433.96*.06=566; 8910+1604=10,514; 8910+1100=10,010; 8910+566=9,476; 10514+10010+9476=30,000
+sum: 10000/1.06+10000/1.06**2+10000/1.06**3=26,730; 26730/3=8,910; 26730.12*.06=1,604; 26730.12*1.06-10000=18,334; 18333.93*.06=1,100; 18333.93*1.06-10000=9,434; 9433.96*.06=566; 8910+1604=10,514; 8910+1100=10,010; 8910+566=9,476; 10514+10010+9476=30,000; 10000-1604=8,396; 26730-8396=18,334
 
 Under [IFRS 16](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases.html), a company that rents an asset for more than 12 months normally shows it on the balance sheet. There is an asset, the right to use the thing, and a liability, the payments still to come.
 
@@ -255,6 +255,15 @@ You rent a shop for three years, at 10,000 a year paid at the end of each year. 
 |3|9,434|566|−10,000|0|8,910|9,476
 
 The total is 30,000 either way. The cost simply arrives earlier than the rent does.
+
+## The entries in year one
+
+- **On the first day:** debit right-of-use asset 26,730, credit lease liability 26,730.
+- **Depreciation:** debit depreciation 8,910, credit accumulated depreciation 8,910.
+- **Interest:** debit interest expense 1,604, credit lease liability 1,604.
+- **Payment:** debit lease liability 10,000, credit cash 10,000.
+
+The liability falls by 10,000 − 1,604 = 8,396, which takes it from 26,730 to 18,334.
 
 ## What it does to your ratios
 
