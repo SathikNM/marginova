@@ -35,7 +35,7 @@
       '<label for="su-stage"><span>Year of study or job <i>(optional)</i></span><select id="su-stage" name="stage">' + opts(STAGES, "Skip this") + "</select></label>" +
       '<label for="su-heard"><span>How did you hear about us? <i>(optional)</i></span><select id="su-heard" name="heard">' + opts(SOURCES, "Skip this") + "</select></label>" +
       '<label class="tick" for="su-news"><input id="su-news" name="updates" type="checkbox" value="yes">Tell me about new courses</label><input name="_gotcha" tabindex="-1" autocomplete="off" hidden>' +
-      '<p class="tag">Marginova receives these details and sees the lessons you finish. If you are under 18, ask a parent first. See <a href="privacy.html">privacy</a>.</p>' +
+      '<p class="tag">Marginova receives these details and sees the lessons you finish. We email you a reminder if you stop halfway, and our best wishes when you finish. You can stop these emails at any time. If you are under 18, ask a parent first. See <a href="privacy.html">privacy</a>.</p>' +
       '<button class="btn" type="submit">Start learning</button><div class="status" role="status"></div></form>';
     document.body.appendChild(box);
     var form = box.querySelector("form"), fac = box.querySelector("#su-fac"), other = box.querySelector("#su-other"), say = box.querySelector(".status"), go = form.querySelector("[type=submit]");

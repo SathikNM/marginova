@@ -9,6 +9,7 @@ var TABS = {
   Learners: ['When', 'Key', 'Name', 'Email', 'First course', 'Wants news', 'Country', 'University', 'Faculty', 'Year or job', 'Heard from'],
   Downloads: ['When', 'Name', 'Email', 'Report', 'File', 'Wants news'],
   Activity: ['When', 'What', 'Page', 'Course', 'Course name', 'Detail', 'Came from', 'Device', 'Time zone', 'Learner key'],
+  Emails: ['When', 'Id', 'Email', 'What', 'Course', 'Course name', 'Result'], // every email sent to a learner, and who asked us to stop
   Universities: ['Name as typed', 'Show it as (empty hides it)'] // optional: join two spellings on the public leaderboard
 };
 var KINDS = ['visit', 'view', 'start', 'lesson', 'finish', 'certificate'];
@@ -31,7 +32,8 @@ function receive_(d) {
     var key = key_(d.key);
     return add_('Activity', list.map(function (x) { return [now, x.t, text_(x.p, 80), text_(x.c, 60), text_(x.n, 120), text_(x.d, 40), text_(d.from, 80), d.device === 'Phone' ? 'Phone' : 'Computer', text_(d.zone, 50), key]; }));
   }
-  if (d.form === 'leave') return key_(d.key) ? forget_(key_(d.key)) : false;
+  if (d.form === 'leave') return key_(d.key) ? leave_(key_(d.key)) : false;
+  if (d.form === 'stop') return room_('s', 60, 1) && stop_(d.id);
   var email = String(d.email || '').trim().slice(0, 150), name = text_(d.name, 100);
   if (!/^[^\s@<>"',;]+@[^\s@<>"',;]+\.[^\s@<>"',;]+$/.test(email) || !(d.form === 'learner' ? room_('l', 200, 1) : room_('m', 20, 1))) return false; // a whole class may sign up at once
   if (d.form === 'enquiry') {
@@ -83,6 +85,226 @@ function tell_(subject, lines, reply) {
     c.put('mail', String(n + 1), 21600);
     MailApp.sendEmail({ to: Session.getEffectiveUser().getEmail(), subject: '[Marginova] ' + subject, body: lines.join('\n'), replyTo: reply, name: 'Marginova website' });
   } catch (err) { console.error(err); } // the row is already saved
+}
+
+/* ---------- emails to learners: a reminder when a course stands still, best wishes when it is finished ----------
+   A time trigger runs courseEmails every hour (Triggers > Add trigger). Run emailSamples to send both emails to yourself.
+   Names of courses come from the list below, never from what a browser sent, so nobody can put their own text in our emails. */
+var SITE = 'https://marginovaai.com/';
+var MAIL = {
+  quiet: [3, 10],    // days without a visit before the first and the second reminder. A learner who comes back starts again
+  gap: 7,            // days between two reminders, at least
+  perCourse: 2,      // reminders for one course, ever
+  forgetAfter: 30,   // days without a visit after which we leave the learner alone
+  lateWish: 7,       // a finish older than this gets no email
+  wishesADay: 3,     // congratulation emails to one address in 24 hours
+  hours: [16, 20],   // reminders go out between these hours in Riyadh. Best wishes go out at any hour
+  keepBack: 20       // Google allows 100 emails a day on a free account. This many stay free for the owner's own alerts
+};
+/* courses:start (written by _build/build.mjs) */
+var COURSES = {
+  "course-claude-fpa": ["Claude for FP&A",10],
+  "foundations": ["FP&A Foundations",5],
+  "excel": ["Excel for FP&A",5],
+  "budgeting": ["Budgeting That Works",5],
+  "variance": ["Variance Analysis",5],
+  "forecasting": ["Rolling Forecasts and Scenarios",5],
+  "threestatement": ["Three-Statement Modelling",5],
+  "cash": ["Cash Flow and Runway",5],
+  "saas": ["SaaS Metrics and Unit Economics",5],
+  "board": ["Board Reporting",5],
+  "ratios": ["Financial Ratios for Decision Making",5],
+  "kpi": ["KPI Design: Choose the Numbers That Matter",5],
+  "reporting": ["Management Reporting Packs That Get Read",5],
+  "headcount": ["Headcount and Payroll Planning",5],
+  "revenue": ["Revenue Forecasting: Price, Volume and Mix",5],
+  "aiagents": ["AI Agents for Finance: Automate the Monthly Cycle",5],
+  "partner": ["Finance Business Partnering: Influence Decisions with Numbers",5],
+  "costs": ["Cost Control: Find and Fix Profit Leaks",5],
+  "sql": ["SQL for Finance Analysts",5],
+  "excelai": ["Excel with AI: Build Reports Faster",5],
+  "python": ["Python for FP&A",5],
+  "dcf": ["Business Valuation and DCF Modelling",5],
+  "capex": ["Capital Budgeting: NPV, IRR and Payback",5],
+  "dash": ["Excel Dashboards for Finance",5],
+  "fundraise": ["Startup Fundraising Model: From Seed to Series A",5],
+  "merger": ["M&A Modelling: Is the Deal Worth It?",5],
+  "ecom": ["FP&A for E-commerce and Retail",5],
+  "cfokit": ["Fractional CFO Toolkit: Run Many Clients Well",5],
+  "interview": ["FP&A Interview Prep: Case Studies and Excel Tests",5],
+  "firstweek": ["AI for Finance Beginners: Your First Week",5],
+  "prompting": ["Prompt Writing for Finance",5],
+  "datasafe": ["Keep Client Data Safe When You Use AI",5],
+  "aivariance": ["Variance Commentary with AI",5],
+  "aipack": ["Monthly Management Pack with AI",5],
+  "aibudget": ["Build a Budget with AI",5],
+  "aicash": ["13-Week Cash Forecast with AI",5],
+  "aithree": ["Build a Three-Statement Model with AI",5],
+  "aiclose": ["Month-End Close with AI",5],
+  "copilotxl": ["Copilot in Excel for Finance",5],
+  "whichai": ["ChatGPT, Claude, Copilot or Gemini: Which for Which Task",5],
+  "aistudent": ["AI for Accounting Students",5],
+  "aiboard": ["Board Papers with AI",5],
+  "aikpi": ["KPI Analysis and Early Warnings with AI",5],
+  "aislides": ["Finance Slides with AI",5],
+  "aistory": ["Turn Numbers into a Story with AI",5],
+  "aiannual": ["Read Annual Reports with AI",5],
+  "aiforecast": ["AI Forecasting: Methods and Limits",5],
+  "aiscenario": ["Scenario Planning with AI",5],
+  "airevenue": ["Revenue Forecasting with AI",5],
+  "aihead": ["Headcount Planning with AI",5],
+  "aiaudit": ["Audit a Financial Model with AI",5],
+  "aidcf": ["DCF Valuation with AI",5],
+  "aidd": ["M&A Due Diligence with AI",5],
+  "aicase": ["Investment Cases with AI",5],
+  "aipitch": ["Fundraising Model and Pitch Deck with AI",5],
+  "aibankrec": ["Bank Reconciliation with AI",5],
+  "aiinvoice": ["Invoice Processing with AI",5],
+  "ailate": ["Collect Late Payments with AI",5],
+  "aiexpense": ["Expense Review and Duplicate Payments with AI",5],
+  "ailease": ["Lease and Contract Reading with AI",5],
+  "aiifrs": ["IFRS and GAAP Research with AI",5],
+  "aigst": ["GST Checks with AI",5],
+  "aitally": ["Tally Data Analysis with AI",5],
+  "aipbi": ["Power BI with AI",5],
+  "aipq": ["Power Query with AI",5],
+  "aisql": ["SQL with AI for Finance",5],
+  "aipython": ["Python with AI for Finance, No Coding Background",5],
+  "aisheets": ["Google Sheets with Gemini for Finance",5],
+  "aiflow": ["Automate Finance Work with Power Automate and AI",5],
+  "aibot": ["Build a Finance Chatbot on Your Own Documents",5],
+  "aiapp": ["Build a Finance App without Code",5],
+  "aiinternal": ["Internal Audit with AI",5],
+  "aifraud": ["Fraud and Anomaly Detection with AI",5],
+  "aipolicy": ["AI Policy and Controls for Finance Teams",5],
+  "aicfo": ["AI for CFOs: Where to Start and What to Pay For",5],
+  "aiprice": ["Pricing and Margin Decisions with AI",5],
+  "aismall": ["AI for Small Business Owners: Know Your Numbers",5],
+  "aifcfo": ["AI for Fractional CFOs: Serve More Clients",5],
+  "aijob": ["Finance Job Search and Interviews with AI",5],
+  "monthly-report": ["Read a monthly report",4,"course-monthly-report.html#steps"],
+  "pricing-margin": ["Pricing and margin",5,"course-pricing-margin.html#steps"],
+  "variance-analysis": ["Variance analysis",5,"course-variance-analysis.html#steps"],
+  "cash-forecasting": ["Cash forecasting",5,"course-cash-forecasting.html#steps"],
+  "driver-budget": ["Budgeting from drivers",4,"course-driver-budget.html#steps"],
+  "financial-modelling": ["Financial modelling",4,"course-financial-modelling.html#steps"],
+  "checking-ai": ["Check what AI tells you",4,"course-checking-ai.html#steps"],
+  "strategy-payback": ["Strategy and payback",4,"course-strategy-payback.html#steps"]
+};
+/* courses:end */
+
+function courseEmails() {
+  var lock = LockService.getUserLock(); if (!lock.tryLock(1000)) return; // not the script lock: sending takes time, and the inbox needs that one
+  try {
+    var read = function (n) { return tab_(n).getDataRange().getValues().slice(1); }, now = new Date();
+    var hour = Number(Utilities.formatDate(now, Session.getScriptTimeZone(), 'H')), room = MailApp.getRemainingDailyQuota() - MAIL.keepBack;
+    plan_(read('Learners'), read('Activity'), read('Emails'), now.getTime(), hour >= MAIL.hours[0] && hour < MAIL.hours[1]).slice(0, Math.max(0, room)).forEach(function (m) {
+      var id = Utilities.getUuid(), letter = letter_(m, id);
+      // written down first: if something breaks, a learner misses one email and never gets it twice
+      add_('Emails', m.courses.map(function (c) { return [new Date(), id, text_(m.email, 150), m.what, text_(c.id, 60), text_(c.name, 120), 'Sent']; }));
+      try { MailApp.sendEmail(letter); } catch (err) { console.error(err); failed_(id); }
+    });
+  } finally { lock.releaseLock(); }
+}
+
+// Decides who gets what. It only reads, so it can be tested without sending anything.
+function plan_(learners, activity, emails, now, remind) {
+  var DAY = 864e5, ms = function (x) { return new Date(x).getTime(); }, low = function (x) { return String(x || '').trim().toLowerCase(); };
+  var people = {}, byKey = {}, out = [];
+  learners.forEach(function (r) { // two browsers with one email are one learner
+    var id = low(r[3]); if (!r[1] || !id) return;
+    var p = people[id] = people[id] || { email: String(r[3]).trim(), courses: {}, last: 0, stopped: false, wished: {}, wishes: {}, reminders: [], per: {} };
+    p.name = String(r[2] || ''); p.last = Math.max(p.last, ms(r[0])); byKey[r[1]] = p;
+  });
+  activity.forEach(function (r) {
+    var p = byKey[r[9]]; if (!p) return;
+    var t = ms(r[0]), id = String(r[3] || ''); p.last = Math.max(p.last, t);
+    if (['start', 'lesson', 'finish'].indexOf(r[1]) < 0 || !/^[a-z0-9-]{2,60}$/.test(id) || id.indexOf('lab-') === 0) return;
+    var c = p.courses[id] = p.courses[id] || { last: 0, done: {}, finish: 0 };
+    c.last = Math.max(c.last, t); if (r[1] === 'lesson') c.done[r[5]] = 1; if (r[1] === 'finish') c.finish = c.finish || t;
+  });
+  emails.forEach(function (r) {
+    var p = people[low(r[2])], t = ms(r[0]); if (!p) return;
+    if (r[3] === 'Stopped') p.stopped = true;
+    if (r[3] === 'Best wishes') { p.wished[r[4]] = 1; if (now - t < DAY) p.wishes[r[1]] = 1; }
+    if (r[3] === 'Reminder') { p.reminders.push(t); p.per[r[4]] = (p.per[r[4]] || 0) + 1; }
+  });
+  var all = Object.keys(people).map(function (k) { return people[k]; }).filter(function (p) { return !p.stopped; });
+  all.forEach(function (p) {
+    var fresh = Object.keys(p.courses).filter(function (id) { var c = p.courses[id]; return c.finish && now - c.finish <= MAIL.lateWish * DAY && !p.wished[id]; });
+    if (fresh.length && Object.keys(p.wishes).length < MAIL.wishesADay) out.push({ what: 'Best wishes', email: p.email, name: p.name, courses: fresh.slice(0, 10).map(course_) });
+  });
+  if (remind) all.forEach(function (p) {
+    var since = p.reminders.filter(function (t) { return t > p.last; }).length, quiet = now - p.last, lastOne = Math.max.apply(null, [0].concat(p.reminders));
+    if (since >= MAIL.quiet.length || quiet < MAIL.quiet[since] * DAY || quiet > MAIL.forgetAfter * DAY || now - lastOne < MAIL.gap * DAY) return;
+    var id = Object.keys(p.courses).filter(function (id) {
+      var c = p.courses[id]; return !c.finish && now - c.last <= MAIL.forgetAfter * DAY && (p.per[id] || 0) < MAIL.perCourse && Object.keys(c.done).length < (course_(id).count || 1e9);
+    }).sort(function (a, b) { return p.courses[b].last - p.courses[a].last; })[0];
+    if (id) out.push({ what: 'Reminder', email: p.email, name: p.name, courses: [course_(id)], done: Object.keys(p.courses[id].done).length });
+  });
+  return out;
+}
+function course_(id) {
+  var c = COURSES.hasOwnProperty(id) ? COURSES[id] : null; // a course that is newer than this script gets a general text
+  return c ? { id: id, name: c[0], count: c[1], url: SITE + (c[2] || id + '.html'), unit: c[2] ? 'step' : 'lesson' } : { id: id, name: '', count: 0, url: SITE + 'courses.html', unit: 'lesson' };
+}
+function first_(name) { // letters only, so a web address typed as a name never reaches an email
+  var w = String(name || '').trim().split(/\s+/).filter(function (x) { return /^[\p{L}\p{M}'\u2019-]{2,30}$/u.test(x); });
+  return w.filter(function (x) { return x.length > 2; })[0] || w[0] || '';
+}
+function letter_(m, id) {
+  var hi = first_(m.name), c = m.courses[0], named = m.courses.filter(function (x) { return x.name; }), what = c.name || 'your Marginova course', subject, title, text, button, link, more;
+  if (m.what === 'Reminder') {
+    var left = c.count ? c.count - m.done : 0, unit = function (n) { return n + ' ' + c.unit + (n === 1 ? '' : 's'); };
+    subject = c.name ? 'Your course is waiting: ' + c.name : 'Your Marginova course is waiting';
+    title = 'Ready for the next ' + c.unit + '?';
+    text = [m.done && left ? 'You have finished ' + m.done + ' of ' + unit(c.count) + ' in ' + what + '. Only ' + unit(left) + ' to go.' : 'You started ' + what + ' and have not finished it yet.',
+      'Finish the course to get your free badge and certificate.'];
+    button = 'Continue the course'; link = c.url; more = 'Open it in the browser you used before, because your progress is saved there.';
+  } else {
+    var several = m.courses.length > 1;
+    subject = !several && c.name ? 'Congratulations on finishing ' + c.name : several ? 'Congratulations on finishing ' + m.courses.length + ' courses' : 'Congratulations on finishing your course';
+    title = 'Congratulations' + (hi ? ', ' + hi : '') + '!';
+    text = [several ? 'You finished ' + m.courses.length + ' courses' + (named.length === m.courses.length ? ': ' + named.map(function (x) { return x.name; }).join(', ') : '') + '. Well done.' : 'You finished ' + what + '. Well done.',
+      'We wish you the very best in your studies and your career. Put what you learned to work, and add the certificate to your CV or LinkedIn.'];
+    button = several ? 'Get your certificates' : 'Get your certificate'; link = SITE + 'certificate.html' + (several || !c.name ? '' : '?course=' + c.id); more = 'Open it in the browser you used for the course, because your progress is saved there.';
+  }
+  var stop = SITE + 'emails.html#' + id, hello = m.what === 'Reminder' ? 'Hello' + (hi ? ' ' + hi : '') + ',' : '';
+  var why = 'You get this email because this address was used to sign up for the free courses on marginovaai.com.';
+  var h = function (x) { return String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+  var para = function (x) { return '<p style="margin:0 0 16px">' + h(x) + '</p>'; };
+  return {
+    to: m.email, name: 'Marginova', subject: subject,
+    body: [title, '', hello, hello ? '' : null].filter(function (x) { return x !== null; }).concat(text.join('\n\n'), '', button + ': ' + link, more, '', 'Best wishes,', 'Marginova', '', why, 'Stop course emails: ' + stop).join('\n').replace(/\n{3,}/g, '\n\n'),
+    htmlBody: '<div style="background:#eef2fa;padding:24px 12px"><div style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:12px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;color:#1b2540">' +
+      '<div style="background:#12398F;border-bottom:4px solid #F0AE1B;padding:18px 28px;color:#ffffff;font-size:20px;font-weight:bold">Marginova</div><div style="padding:28px">' +
+      '<h1 style="margin:0 0 16px;font-size:24px;line-height:1.25;color:#12398F">' + h(title) + '</h1>' + (hello ? para(hello) : '') + text.map(para).join('') +
+      '<p style="margin:24px 0 12px"><a href="' + h(link) + '" style="display:inline-block;background:#12398F;color:#ffffff;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:8px">' + h(button) + '</a></p>' +
+      '<p style="margin:0 0 24px;font-size:14px;color:#55607a">' + h(more) + '</p><p style="margin:0">Best wishes,<br>Marginova</p></div>' +
+      '<div style="padding:16px 28px;background:#f6f8fc;font-size:13px;color:#55607a">' + h(why) + ' <a href="' + h(stop) + '" style="color:#12398F">Stop course emails</a></div></div></div>'
+  };
+}
+function failed_(id) {
+  locked_(function () { var s = tab_('Emails'), v = s.getDataRange().getValues(); for (var i = 1; i < v.length; i++) if (v[i][1] === id) s.getRange(i + 1, 7).setValue('Failed'); });
+}
+// The link in each email carries that email's own id, so it can stop emails to that address and do nothing else.
+function stop_(id) {
+  if (!/^[0-9a-f-]{36}$/.test(String(id || ''))) return false;
+  var v = tab_('Emails').getDataRange().getValues().slice(1), hit = v.filter(function (r) { return r[1] === id; })[0]; if (!hit) return false;
+  if (v.some(function (r) { return r[3] === 'Stopped' && String(r[2]).toLowerCase() === String(hit[2]).toLowerCase(); })) return true;
+  return add_('Emails', [[new Date(), '', text_(hit[2], 150), 'Stopped', '', '', '']]);
+}
+// "Delete my details" also clears the emails we sent to that address, unless another browser still uses it. A request to stop stays.
+function leave_(key) {
+  var low = function (x) { return String(x || '').toLowerCase(); }, rows = tab_('Learners').getDataRange().getValues().slice(1), me = rows.filter(function (r) { return r[1] === key; })[0];
+  forget_(key); if (!me || rows.some(function (r) { return r[1] !== key && low(r[3]) === low(me[3]); })) return true;
+  return locked_(function () { var s = tab_('Emails'), v = s.getDataRange().getValues(); for (var i = v.length - 1; i > 0; i--) if (low(v[i][2]) === low(me[3]) && v[i][3] !== 'Stopped') s.deleteRow(i + 1); return true; });
+}
+function emailSamples() { // to the owner only
+  var to = Session.getEffectiveUser().getEmail(), c = [course_('foundations')];
+  [{ what: 'Reminder', email: to, name: 'Sathik', courses: c, done: 2 }, { what: 'Best wishes', email: to, name: 'Sathik', courses: c }].forEach(function (m) {
+    var x = letter_(m, 'sample'); x.subject = '[Sample] ' + x.subject; MailApp.sendEmail(x);
+  });
 }
 
 /* ---------- the public leaderboard: university totals only, never a name, an email or a key ---------- */
