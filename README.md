@@ -97,3 +97,5 @@ The Board Reporting course also has `board-pack.py`, which builds the PowerPoint
 The `group` in `KEY.mjs` puts the course on the Courses page: `skills`, `tools`, `modelling` or `career`. Shared workbook styles are in `book.py`. The Claude answers that a lesson replays are in `_build/answers/`.
 
 Copy the videos to `videos/KEY/`, add the course to `index.mjs`, then run `node _build/build.mjs`.
+
+Most course videos are in the second repository, `marginova-videos`, in `KEY/`, so that this site stays under GitHub's 1 GB limit. `_build/recorded/second.json` lists those courses. Put new videos there and add the key to that list. `second-tamil.json` lists the ones that also have Tamil videos there (`KEY-01-ta.mp4` and so on).
