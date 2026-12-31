@@ -1,0 +1,71 @@
+Welcome to Marginova. இது lesson three, எனக்கு ரொம்ப பிடிச்சது. ஏன்னா ஒருத்தர் சொன்ன explanation இப்போ உடையப் போகுது.
+
+Lumora-ஓட subscription revenue, budget-ஐ விட eight thousand four ten dollars கம்மி. அதுக்கு discounts-தான் காரணம்னு sales head சொல்றாங்க. கண்டுபிடிக்கலாம்.
+
+File-ல Plans sheet இதோ. கீழ right side-ல, நம்ம miss. eight thousand four ten dollars.
+
+ஆனா customers-ஐ பாருங்க. Lumora-கிட்ட eight forty four இருந்தாங்க, budget seven seventy two. அப்போ plan-ஐ விட அதிக customers, ஆனா கம்மியான பணம். அது எப்படி?
+
+Starter ரொம்ப முன்னாடி இருக்கு. Plan-ஐ விட ninety customers அதிகம். ஆனா Starter customers, month-க்கு eighty five dollars-தான் pay பண்றாங்க.
+
+Enterprise-ல நாலு கம்மி. நாலுன்னா பெருசா தெரியாது. ஆனா ஒவ்வொருத்தரும் two thousand seven hundred pay பண்றாங்க.
+
+ஒரு revenue variance-ங்கிறது, உண்மையில ஒண்ணுக்குள்ள மூணு questions. Volume. அதிக customers இருந்தாங்களா, கம்மியா இருந்தாங்களா?
+
+Mix. Plan பண்ண மாதிரி customers-ஆ, இல்ல சின்ன customers-ஆல நிறைஞ்சிடுச்சா?
+
+அப்புறம் price. எதிர்பாத்த அளவுக்கு pay பண்ணாங்களா? Volume-ஆலயும் price-ஆலயும் revenue குறைஞ்சுதுன்னு மட்டும் சொன்னா, நடுவுல இருக்கிறதை miss பண்ணிடுவீங்க. பல நேரம், கதையே அந்த நடுவுலதான் இருக்கும்.
+
+Request இதோ. ஒவ்வொரு effect-ஐயும் நாம define பண்றோம், பாருங்க. Mix-ஐயும் volume-ஐயும் split பண்ண, ஒண்ணுக்கு மேல வழி இருக்கு. ஒவ்வொரு month-உம், உங்க team use பண்ற அதே வழி வேணும்.
+
+மூணும் சேர்ந்து match ஆகுதுன்னு proof கேக்கிறோம். அப்புறம் sales head note-ஐ, அந்த result-ஓட test பண்ண சொல்றோம். கடைசியில, CFO-க்கு நாலு sentences.
+
+அனுப்புறேன், பதில் first வருது. இது mix problem, price problem இல்ல. அப்புறம் plan plan-ஆ, working-ஐ காட்டுது.
+
+நான் கேட்ட proof இதோ. ஒவ்வொரு plan-க்கும், volume, mix, price மூணையும் add பண்ணியிருக்கு. கடைசி column, Plans sheet-ல இருக்கிற variance. ரெண்டும் match ஆகுது.
+
+Result, ஒரு bridge-ஆ இதோ. Budget-ல start பண்றோம், two seventy seven thousand two hundred.
+
+அதிகமா வந்த customers, கிட்டத்தட்ட twenty six thousand கொண்டு வந்தாங்க. அது மட்டும்னா, super month.
+
+அப்புறம் mix thirty four thousand-ஐ எடுத்துடுது. சின்ன customers ரொம்ப அதிகம், பெரிய customers போதாது.
+
+Price? two thirty dollars. Chart-ல அது தெரியவே மாட்டேங்குது.
+
+கடைசியில two sixty eight thousand seven ninety, P&L-ல இருக்கிற அதே number.
+
+Mix-ஐ open பண்ணிப் பாக்கலாம். Starter, customers-ல fifty four percent-ஆ இருக்கணும். இப்போ sixty.
+
+Enterprise, five point four percent-ல இருந்து four point five-க்கு இறங்கிடுச்சு. ஒரு point கூட இல்ல. ஆனா அது மட்டுமே, ஒரே month-ல twenty thousand dollars-க்கு மேல loss. Mix-க்கு தனி line வேணும்னு சொல்றது அதனாலதான்.
+
+அதே பதில்ல இன்னும் கீழ, sales-ல இருந்து வந்த note. அதுல ரெண்டு விஷயம் சொல்லியிருக்காங்க, ரெண்டையும் Claude test பண்ணுச்சு.
+
+புது customers-க்கு record month? எத்தனை பேர்னு count பண்ணா, உண்மைதான். fifty eight, இந்த இயர்லயே அதிகம். ஆனா March-ல சேர்ந்த forty one customers-ஐ விட, இவங்க கம்மியான பணம்தான் கொண்டு வந்தாங்க.
+
+Discounts-தான் காரணமா? இல்ல. ரெண்டு சின்ன plans-ல price கம்மியானதால, கிட்டத்தட்ட four thousand போச்சு. Enterprise price ஏறினதால, அது கிட்டத்தட்ட எல்லாமே திரும்ப வந்துடுச்சு.
+
+அப்புறம் எனக்கு பிடிச்ச ஒண்ணை பண்ணுது. எதை prove பண்ண முடியாதுன்னு சொல்லுது. Discounts, customers-ஐ சின்ன plan-க்கு இழுத்திருக்கலாம். File-ஆல அதை சொல்ல முடியாது. அதனால நீங்க போய் கேளுங்க.
+
+கீழ, CFO-க்கு அந்த நாலு sentences. அதை இப்போ சரியா பாக்கலாம்.
+
+Commentary இதோ, word word-ஆ. Result-ஓடயும், surprise-ஓடயும் start ஆகுது.
+
+அப்புறம் காரணம், numbers-ஓட.
+
+அப்புறம் எது காரணம் இல்லைன்னு. அந்த sentence மரியாதையா இருக்கு, discounts பத்தின பேச்சையும் முடிச்சிடுது.
+
+கடைசியில, யாரோ பதில் சொல்ல வேண்டிய ஒரு question. Result, காரணம், எது இல்ல, அடுத்த question. எந்த variance-க்கும் இதே shape-ஐ use பண்ணலாம்.
+
+அனுப்புறதுக்கு முன்னாடி, ஒரு number-ஐ நீங்களே check பண்ணுங்க. Volume effect-ஐ எடுங்க. அது அதிகமான customers, times average budget price, அது இங்கயே இருக்கு. three fifty nine dollars seven cents.
+
+அப்போ eight forty four customers, minus plan பண்ண seven seventy two, times அந்த price.
+
+twenty five thousand eight fifty three. Claude சொன்ன அதே number, ஒரு dollar கூட மாறல. ஒரு minute கூட ஆகல, இப்போ அதை நீங்க தைரியமா சொல்லலாம்.
+
+ஒரு recap. Effects-ஐ define பண்ணுங்க, அப்போ method மாறாது.
+
+ஒவ்வொரு note-ஐயும், numbers-ஓட test பண்ணுங்க.
+
+Commentary-ஐ நாலு sentences-ல வைங்க.
+
+இப்போ நீங்க பண்ணுங்க. Prompt-ஐ run பண்ணி, ஒரு effect-ஐ கையால build பண்ணுங்க. Next, பின்னாடி பாக்கிறதை நிறுத்தி, ஒரு forecast build பண்ணலாம்.

@@ -1,0 +1,63 @@
+Welcome to Marginova. இது lesson four. November-ல என்ன நடந்துச்சுன்னு தெரியும். இப்போ, அடுத்து என்ன நடக்கும்?
+
+Excel-ல ஒரு சரியான forecast-ஐ, Claude-ஐ build பண்ண வைக்கலாம். லைவ் formulas, மூணு scenarios, ஒரே switch.
+
+Drivers-ஐ ஏன் use பண்றோம்னு ஒரு quick reminder. Last இயரை எடுத்து, eight percent add பண்ணலாம், ரெண்டு minutes-தான் ஆகும். ஆனா அது தப்பா போனா, ஏன்னு சொல்ல முடியாது.
+
+Drivers இருந்தா, காரணங்களை forecast பண்றீங்க. உள்ள வர்ற customers, வெளிய போற customers, அவங்க pay பண்ற price, அதனால வர்ற costs. Forecast miss ஆனா, எந்த assumption-ஐ பத்தி பேசணும்னு சரியா தெரியும்.
+
+இந்த request நீளமா இருக்கு, ஏன்னா model-ஓட rules-ஐ நாமதான் வைக்கிறோம். எல்லா assumptions-உம் ஒரே sheet-ல. Forecast-ல type பண்ண number இருக்கக் கூடாது. மூணு scenarios, ஒரே switch. Scenarios மூணு விஷயத்தை மட்டும்தான் மாத்தலாம், அப்போ difference-ஐ explain பண்ண முடியும்.
+
+ரொம்ப முக்கியமான line, கடைசி பக்கத்துல இருக்கு. Build பண்றதுக்கு முன்னாடி, file-ல இல்லாததால நீயா எடுத்துக்கிட்ட assumptions-ஐ list பண்ணு. Forecasts தப்பா போறது அங்கதான். Formulas-ல இல்ல. யாரும் சொல்லாம விட்ட guesses-ல.
+
+ஒரு சின்ன விஷயம். Excel files உருவாக்க, Claude-ல file creation on-ல இருக்கணும். Settings-ல, capabilities-ல அது இருக்கும்.
+
+அனுப்புறேன். ஒரு workbook build பண்ண, Claude-க்கு சில minutes ஆகும், அந்த wait-ஐ குறைச்சிருக்கோம். அப்புறம் result வருது, உடனே guesses-உம் வருது. பத்து guesses, ஒவ்வொண்ணுக்கும் ஒரு reason-ஓட.
+
+Month-க்கு fifty three புது customers, ஏன்னா கடைசி மூணு months average அதுதான். சரிதான்.
+
+அப்புறம் புது customers-ஓட mix. ஒரு percent-தான் Enterprise. அதை ஞாபகம் வச்சுக்கோங்க, அதுக்கு திரும்ப வருவோம்.
+
+Engineer-ஐ பாருங்க. Month-க்கு four thousand five hundred எடுத்துக்கிட்டு, ஒரு engineer-க்கு இது கம்மியா தெரியுதேன்னு அதுவே சொல்லுது. அது சந்தேகப்படுறது சரிதான். யாரும் இதை பாக்கிறதுக்கு முன்னாடி, உண்மையான salary-ஐ வாங்கிடுவீங்க.
+
+அது பண்ண file இதுதான். உண்மையான workbook, உண்மையான formulas. Drivers sheet இதோ, switch இதோ. இப்போ Base-ல இருக்கு.
+
+Forecast sheet-ல, ஒவ்வொரு number-உம், drivers-ஐ பாக்குற ஒரு formula. மேல, bank minimum-க்கு கீழ போற முதல் month. Twenty twenty seven April.
+
+இப்போ switch-ஐ use பண்ணலாம். Drivers-க்கு திரும்ப போய், Base-ஐ Downside-ஆ மாத்துறேன்.
+
+முழு forecast-உம் மறுபடியும் calculate ஆகுது, date March-க்கு போகுது.
+
+ஒரு Compare sheet-உம் இருக்கு, மூணும் பக்கத்துல பக்கத்துல. April, March, June.
+
+Result இதோ. Bank-ஓட Lumora ஒத்துக்கிட்ட two fifty thousand minimum-தான், அந்த red line.
+
+Base case-ல, April-ல cash அதுக்கு கீழ போகுது.
+
+Downside-ல, March. Upside-லயும், June. அப்போ இது நடக்குமாங்கிற question இல்ல. எப்போங்கிற question. ஒரு founder-ஓட, அது முழுக்க வேற conversation.
+
+இப்போ அந்த ஒரு percent-க்கு வரலாம். Claude அதோட சொந்த guess-ஐயே test பண்ணி, ரொம்ப முக்கியமானது இதுதான்னு சொல்லுச்சு. புது customers, இன்னைக்கு இருக்கிற customers மாதிரி இருந்தா, cash எப்பவும் minimum-க்கு கீழ போகாது.
+
+அப்புறம் சரியான question-ஐ கேட்டுச்சு. September-ல இருந்து வந்த customers-ல, எத்தனை பேர் Enterprise-ல இருக்காங்க? ஒரு percent-னா, April. மூணு percent-னா, June. Sales team-கிட்ட ஒரு quick question, பதிலை ரெண்டு months நகர்த்துது.
+
+அது சொல்றதை அப்படியே நம்பாதீங்க. Model நம்மகிட்ட இருக்கு, try பண்ணலாம். Drivers sheet-ல, புது customers-ஓட mix இதோ.
+
+Enterprise-ஐ ஒரு percent-ல இருந்து மூணுக்கு மாத்துறேன், அந்த ரெண்டு points-ஐ Starter-ல இருந்து எடுக்கிறேன். அப்போ total இன்னும் one hundred-தான்.
+
+Date, April-ல இருந்து June-க்கு போகுது. அதே model, அதே company. ஒரே ஒரு guess, இன்னும் ரெண்டு months.
+
+இப்போதைக்கு எபிட்டா-உம் cash-உம் ஒண்ணுன்னு எடுத்துக்க, Claude-கிட்ட சொன்னோம். பண்ணிட்டு, அது எதை மறைக்குதுன்னு warning-உம் குடுத்துச்சு. எபிட்டாவை தொடாத seventy four thousand five hundred payments வரப் போகுது.
+
+அதை மட்டும் போட்டா, மூணு scenarios-உம் February-ல minimum-ஐ தொட்டுடும்.
+
+ஆனா customers, Lumora-க்கு two sixty one thousand தர வேண்டி இருக்கு, அது help பண்ணும். அப்போ ரெண்டு பக்கமும் வேணும். அதைத்தான் lesson seven-ல build பண்ணுவோம்.
+
+இந்த மாதிரி ஒரு model-ஐ use பண்றதுக்கு முன்னாடி, அஞ்சு minutes செலவு பண்ணுங்க. Switch-ஐ மாத்திப் பாருங்க. ஒரு line-ஐ கடைசி வரைக்கும் follow பண்ணுங்க. முதல் month-ஐ November-ஓட compare பண்ணுங்க. Formula இருக்க வேண்டிய இடத்துல, type பண்ண numbers இருக்கான்னு பாருங்க.
+
+சரி. Build பண்றதுக்கு முன்னாடி, rules-ஐ வைங்க.
+
+Claude-ஐ அதோட guesses-ஐ list பண்ண சொல்லுங்க.
+
+பதிலை மாத்துற ஒண்ணை கண்டுபிடிங்க.
+
+Claude பண்ண உண்மையான file, lesson page-ல இருக்கு. அதை open பண்ணி, customer mix-ஐ மாத்தி, date நகர்றதை பாருங்க. Next, வேற ஒருத்தர் model-ல mistakes-ஐ தேடலாம்.

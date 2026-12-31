@@ -1,0 +1,55 @@
+Welcome to Marginova. இது lesson seven. Cash. ஒரு மோசமான profit number-ஐ explain பண்ணிடலாம். Salary குடுக்க முடியலைன்னா, explain பண்ண முடியாது.
+
+Thirteen weeks-னா ஒரு quarter. ஏதாவது செய்ய time இருக்கும், numbers-உம் கிட்டத்தட்ட சரியா இருக்கும்.
+
+Cash forecast-ல எல்லாரும் பண்ற mistake, due dates-ஐ use பண்றது. Customers, due date-ல pay பண்றது இல்ல. பொதுவா எப்போ pay பண்ணுவாங்களோ, அப்போதான் pay பண்ணுவாங்க. File அதை இங்கயே சொல்லுது.
+
+Corvane Logistics-ஐ எடுங்க. Invoice December fifteen-ல due, ஆனா பொதுவா twenty one days late.
+
+அதனால ரெண்டையும் add பண்றேன், பணம் January five-ல வருது. அது week six, week three இல்ல. fifty eight thousand five hundred-ஐ week three-ல போட்டிருந்தா, December நல்லா தெரியும், ஆனா அது உண்மை இல்ல.
+
+அதனால request அதை தெளிவா சொல்லுது. Due date, plus பொதுவா எத்தனை days late. அப்புறம் bank minimum-ஓட compare பண்ண சொல்லுது, ஏன்னா முக்கியமான line அதுதான்.
+
+அப்புறம் ஒரு stress test கேக்குது. ஒவ்வொரு open invoice-உம், எதிர்பாக்கிறதை விட ரெண்டு weeks late-ஆ வந்தா என்ன ஆகும்? அது disaster scenario இல்ல. January-ல அப்படித்தான் நடக்கும்.
+
+அனுப்பலாம். பதில் மேலயே இருக்கு. ரெண்டு case-லயும் cash minimum-க்கு மேல இருக்கு, ஆனா கொஞ்சம்தான்.
+
+அதுக்கு கீழ, thirteen weeks-உம். Opening, receipts, payments, closing. ஒரு பக்கம் எதிர்பாக்கிறது, இன்னொரு பக்கம் stress. ரொம்ப கம்மியான week இதோ. Week thirteen.
+
+Week thirteen-ஐ file-ல இருந்து மறுபடியும் build பண்ணலாம். அது payroll week, அதனால அதுதான் பெருசு.
+
+four forty thousand seven hundred-ல open பண்றோம். Card receipts-ஐ add பண்ணுங்க, payroll-ஐ கழிங்க, weekly suppliers-ஐ கழிங்க.
+
+two sixty thousand one hundred. Claude table-ல இருக்கிற அதேதான். ஒரு week match ஆனா, மீதியை நம்ப ஆரம்பிக்கலாம். அப்புறம் இன்னொரு week-ஐ எடுத்து, அதையும் try பண்ணுங்க.
+
+எதிர்பாக்கிற case இதோ. ஒவ்வொரு week முடிவுலயும் closing cash. Week four, nine, thirteen-ல payroll வர்றதை பாக்கலாம்.
+
+two fifty thousand line இதோ. Week thirteen-ல, cash two sixty thousand one hundred. அப்போ ஒரு முழு quarter-க்கு அப்புறம், இடம் ten thousand dollars-தான். ரொம்ப சின்ன open invoice-ஏ twenty seven thousand. ஒரே ஒரு customer pay பண்ணலைன்னாலும், line-க்கு கீழ போயிடுவீங்க.
+
+இப்போ stress. எல்லாரும் ரெண்டு weeks late-ஆ pay பண்ணா, lowest point, January கடைசியில, week nine-க்கு போகுது. two fifty five thousand eight hundred. அது இன்னும் line-க்கு மேலதான், ஆனா கொஞ்சம்தான்.
+
+அப்போ ஆபத்து நாலு weeks முன்னாடியே வருது. ரொம்ப தேவைப்படும்போது, உங்களுக்கு கிடைக்கிற time கம்மியாகுது.
+
+Claude பதிலுக்கு திரும்ப வரலாம். முதல் action என்னன்னு கேட்டோம், ஒண்ணு கிடைச்சுது. January-க்கு plan பண்ண marketing செலவை நிறுத்தி வைங்க. அது உங்க control-ல இருக்கு. Customers-ஐ pay பண்ண வைக்கிறது அப்படி இல்ல.
+
+அப்புறம் நம்ம stress test எதை miss பண்ணுச்சுன்னு சொல்லுச்சு. Open invoices-ஐ மட்டும்தான் late ஆக்கினோம். Enterprise payments ஒரு தடவை தள்ளிப் போனா, cash one seventy two thousand-க்கு விழும். அது minimum-ஐ விட ரொம்ப கீழ.
+
+January-ல start பண்ற engineer, payroll-ல இல்லாத மாதிரி இருக்குன்னும் கவனிச்சுது.
+
+ஒரு week-க்குள்ள இருக்கிற timing-ஐயும் கவனிச்சுது. Salaries Monday போய், card payments Friday வந்தா, நடுவுல minimum-க்கு கீழ இருப்பீங்க. அதனால bank அதை எப்படி check பண்ணுதுன்னு கேளுங்க. தினமுமா, இல்ல month end-லயா?
+
+Cash forecast புதுசா இருந்தாதான் useful. ஒவ்வொரு Monday-உம், உண்மையான bank balance-ஐ போடுங்க.
+
+Last week forecast-ஓட compare பண்ணி, எந்த receipts தள்ளிப் போச்சுன்னு சொல்ல, Claude-கிட்ட கேளுங்க.
+
+அப்புறம் அதை முன்னாடி நகர்த்துங்க. ஒரு week-ஐ எடுங்க, ஒரு week-ஐ add பண்ணுங்க.
+
+Founder-க்கு ஒரே ஒரு line அனுப்புங்க. ரொம்ப கம்மியான week, எவ்வளவு இடம் இருக்கு, அதுக்கு என்ன பண்றீங்க. அதை படிப்பாங்க. Thirteen columns-ஐ படிக்க மாட்டாங்க.
+
+சரி, customers உண்மையிலயே pay பண்ற date-ஐ use பண்ணுங்க.
+
+Balance-ஐ இல்ல, line-க்கு மேல எவ்வளவு இடம் இருக்குன்னு பாருங்க.
+
+Stress test-க்கு அப்புறம், அது எதை விட்டுச்சுன்னு கேளுங்க.
+
+இப்போ நீங்க பண்ணுங்க. அந்த enterprise receipt-ஐ late ஆக்கி, என்ன உடையுதுன்னு பாருங்க. அப்புறம் இது எல்லாத்தையும், board-க்கு ஒரே page-ஆ மாத்தலாம்.

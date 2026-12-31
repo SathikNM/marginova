@@ -1,0 +1,57 @@
+Welcome to Marginova. இது lesson five. வேற ஒருத்தர் பண்ண forecast model உங்ககிட்ட வந்திருக்கு. இன்னைக்கு மதியம் CFO-க்கு அனுப்பணும். அதை நம்புறீங்களா?
+
+நான் நம்ப மாட்டேன், ஏன்னா இதுல ஆறு mistakes-ஐ நாங்களே மறைச்சு வச்சிருக்கோம். Claude எத்தனை கண்டுபிடிக்குதுன்னு பாக்கலாம்.
+
+Model இதோ. கீழ checks-க்கு ஒரு row இருக்கு, எல்லாமே OK-னு சொல்லுது. Super.
+
+ஆனா March-ல Lumora-கிட்ட cash காலியாகும்னும் சொல்லுது. அது உண்மைன்னா, founders-க்கு இன்னைக்கே தெரியணும். அது தப்புன்னா, அதை அனுப்பினது நீங்களா இருக்கக் கூடாது.
+
+தெளிவில்லாம கேட்டா, தெளிவில்லாத audit-தான் கிடைக்கும். அதனால formulas-ஐ படி, values-ஐ மட்டும் இல்லன்னு சொல்றோம். அப்புறம் பொதுவா தப்பாகுறதை list பண்றோம். Type பண்ண numbers. ஒரு row-ஐ விட்ட totals. மாறிப் போன signs. Monthly column-ல annual numbers. எனக்கு ரொம்ப பிடிச்சது, fail ஆகவே முடியாத checks.
+
+ஒவ்வொரு error-ஓட effect-ஐயும் கேக்கிறோம், அப்போ எதை first fix பண்ணணும்னு தெரியும். என் file-ஐ மாத்தாதன்னும் சொல்றோம். உங்களுக்கு வேண்டியது report, surprise இல்ல.
+
+வேலையை ஆரம்பிச்சுடுச்சு. முதல் line, இதை இன்னும் அனுப்பாதீங்க. ஆறையும் கண்டுபிடிச்சுடுச்சு, size வாரியா rank பண்ணி.
+
+பெரிய error இதுதான். ஒரு புது engineer-க்கு இயருக்கு one thirty two thousand ஆகும், யாரோ அந்த முழு salary-ஐயும் ஒவ்வொரு month-உம் போட்டிருக்காங்க. இல்லவே இல்லாத one point three million cost அது.
+
+June-ல இருந்து, payment fees, hosting rate-ஐ பாக்குது. மூணுக்கு பதிலா thirteen percent. Formula நல்லாதான் வேலை செய்யுது. ஆனா தப்பான இடத்தை பாக்குது.
+
+Operating cost total, ஒரு row முன்னாடியே நின்னுடுது, அதனால rent அதுல இல்ல. Real life-ல இதை நீங்க பாத்திருப்பீங்க.
+
+May-ல, போன customers-ஐ கழிக்கிறதுக்கு பதிலா, add பண்ணியிருக்கு. March-ல, யாரோ formula மேல ஒரு number-ஐ type பண்ணியிருக்காங்க.
+
+அப்புறம் அந்த நிம்மதி குடுத்த checks? அது checks-ஏ இல்ல. யாரோ OK-னு twelve தடவை type பண்ணியிருக்காங்க.
+
+Model-ஐ open பண்ணி, அந்த பெரிய error-ஐ பாக்கலாம். Engineering payroll, January. Formula bar-ஐ பாருங்க. Cell B twenty-ஐ முழுசா add பண்ணுது.
+
+Drivers sheet-ல, B twenty-ல one thirty two thousand இருக்கு. Label, annual-னு சொல்லுது. அப்போ அதுதான் விஷயம்.
+
+ஒரு copy-லதான் வேலை செய்யுறேன், அதனால fix பண்ணலாம். அதே formula, ஆனா salary-ஐ twelve-ஆல divide பண்றேன்.
+
+அப்புறம் year கடைசி வரைக்கும் copy பண்றேன். two eleven thousand five hundred, ninety thousand five hundred ஆயிடுது.
+
+March closing cash-ஐ பாருங்க. முன்னாடி minus sixty five thousand. இப்போ two ninety seven thousand. ஒரே ஒரு formula.
+
+அப்போ பதில்ல அது என்ன பண்ணுது? Lumora, இயர்ல one point seven million loss ஆகும்னு model சொல்லுச்சு.
+
+ஆறையும் fix பண்ணா, loss three fifty one thousand.
+
+March-ல cash காலியாகவும் இல்ல. sixty thousand மீதியோட, இயரை தாண்டிடும். அது இன்னும் tight-ஆதான் இருக்கு, ஆனா அது முழுக்க வேற meeting.
+
+இப்போ, இந்த part ரொம்ப clever. அந்த check-ஐ repair பண்ண, cash மாறினதை எபிட்டா-ஓட compare பண்ணலாம்னு தோணும். ஆனா cash-ஏ எபிட்டா-ல இருந்துதான் calculate ஆகுது. அப்போ ஒரு number-ஐ அதோடயே compare பண்றீங்க. Rent missing-ஆ இருந்தாலும், அது pass ஆயிடும்.
+
+Claude அதை சொல்லி, அதுக்கு பதிலா, ஒவ்வொரு line-ஐயும் தனியா add பண்ற ஒரு check-ஐ build பண்ணுச்சு. Fail ஆக வேண்டிய நேரத்துல, அது fail ஆகும். ஒரு நல்ல check, அது check பண்ற விஷயத்தை நம்பி இருக்கக் கூடாது.
+
+எல்லாமே தெரியும்னும் அது காட்டிக்கல. one thirty two thousand, கண்டிப்பா ஒரு engineer-ஓட annual cost-தானான்னு கேட்டுச்சு. அது ஒரு team-ஓட monthly cost-ஆ இருந்தா, அந்த பெரிய error, error-ஏ இல்ல.
+
+March-ல type பண்ண அந்த number, வேணும்னே பண்ணதான்னு கேட்டுச்சு. சில நேரம் அப்படித்தான் இருக்கும். Sign ஆன ஒரு deal மாதிரி.
+
+அதனால fixes-ஐ கண்ணை மூடிக்கிட்டு ஒத்துக்காதீங்க. அந்த log-ஐ எடுத்துட்டு, model-ஐ build பண்ணவங்ககிட்ட பேசுங்க, அப்புறம் நீங்களே மாத்துங்க. Paid plan-ல இருந்தா, Claude add-in வச்சு, Excel-க்குள்ளயே இந்த மாதிரி audit பண்ணலாம், file-ஓட ஒரு copy-ல.
+
+சரி, ஒரு recap. Formulas-ஐ படிங்க, values-ஐ இல்ல.
+
+Errors-ஐ, effect வச்சு rank பண்ணுங்க.
+
+எப்பவுமே fail ஆகாத ஒரு check-ஐ, சந்தேகப்படுங்க.
+
+உடைஞ்ச model, lesson page-ல இருக்கு, சரி பண்ண version-ஓட. Claude-கிட்ட கேக்கிறதுக்கு முன்னாடி, நீங்களே பத்து minutes try பண்ணுங்க. Next lesson-ல, ஒரு board-ஐ ஏமாத்தக் கூடிய metrics.
