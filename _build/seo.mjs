@@ -48,6 +48,11 @@ const head = {
   'contact.html': ['Contact Marginova: Finance Help and Courses', 'Contact Marginova about a part-time finance analyst, a short project, team training, sample reports or free finance courses.'],
   'privacy.html': ['Privacy Policy | Marginova', 'What the Marginova website does and does not collect when you take a course, use a tool or download a report.'],
   'stories.html': ['Student Success Stories in Finance | Marginova'],
+  'quiz.html': ['Finance Career Path Quiz: Which Course First? | Marginova', 'Answer five questions and get the right free FP&A and finance courses in the right order, for students, analysts, managers and business owners.'],
+  'weekly.html': ['Weekly Finance Challenge for Students, Free | Marginova', 'One short Excel or FP&A problem each week. Check your number at once, then send your explanation for a place on the winners page.'],
+  'leaderboard.html': ['University Finance Leaderboard | Marginova', 'See which universities have the most learners and finished finance courses on Marginova, and help yours climb.'],
+  'job-kit.html': ['Finance CV Template and Interview Questions | Marginova', 'Free finance job kit: a one-page CV template in Word, FP&A interview questions with answers, and your certificates on LinkedIn.'],
+  'ambassadors.html': ['Student Ambassador Programme for Finance | Marginova', 'Become the Marginova student ambassador at your university: share free finance courses, help classmates and earn a special badge.'],
   'winners.html': ['Student Finance Competition Winners | Marginova'],
   'article-sales-up-profit-flat.html': ['Why Profit Stays Flat When Sales Beat Budget | Marginova', 'A worked price, volume and cost variance example. Split one month into volume, discounts and supplier costs, and see why profit stayed flat.'],
   'article-markup-vs-margin.html': ['Markup vs Margin: the Difference, with Examples | Marginova', 'Markup vs margin explained with a worked example. The same 25% gives two different prices, and on 10,000 units the gap is 66,667.'],
@@ -156,6 +161,9 @@ ${[li('Part-time analyst', 'part-time-analyst.html', 'A finance analyst for part
 
 ## Free courses
 ${[li('All courses', 'courses.html', `${nCourses} courses by topic.`), li(course.name, `${course.id}.html`, course.line), ...recorded.map(c => li(c.name, `${c.id}.html`, `${c.level}, ${c.lessons.length} lessons. ${plain(c.line)}`)), ...starters.map(c => li(c.name, sfile(c), `${c.level} starter course. ${plain(c.line)}`))].join('\n')}
+
+## For students
+${[li('Find your finance path', 'quiz.html', 'Five questions that give the right courses in the right order.'), li('Weekly challenge', 'weekly.html', 'One short finance problem each week.'), li('University leaderboard', 'leaderboard.html', 'Universities by courses finished and learners, as totals only.'), li('Job-ready kit', 'job-kit.html', 'CV template, interview questions with answers and certificates on LinkedIn.'), li('Student ambassadors', 'ambassadors.html', 'A volunteer role for one student at each university.')].join('\n')}
 
 ## Articles and references
 ${[...posts.map(p => li(p.title, `article-${p.id}.html`, p.line)), li('Glossary', 'glossary.html', `${terms} finance terms in plain words.`), li('Checklists', 'checklists.html', 'Month-end close, tight cash, budgets, board packs and funding.'), li('Sample reports', 'reports.html', 'Sample financial reports and Excel files.')].join('\n')}

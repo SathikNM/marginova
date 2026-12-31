@@ -112,6 +112,13 @@
 - [Check what AI tells you](https://marginovaai.com/course-checking-ai.html): Beginner starter course. Trace the numbers in an AI draft and catch the claim that is not true.
 - [Strategy and payback](https://marginovaai.com/course-strategy-payback.html): Advanced starter course. Compare choices by cash needed, payback and the point where you would stop.
 
+## For students
+- [Find your finance path](https://marginovaai.com/quiz.html): Five questions that give the right courses in the right order.
+- [Weekly challenge](https://marginovaai.com/weekly.html): One short finance problem each week.
+- [University leaderboard](https://marginovaai.com/leaderboard.html): Universities by courses finished and learners, as totals only.
+- [Job-ready kit](https://marginovaai.com/job-kit.html): CV template, interview questions with answers and certificates on LinkedIn.
+- [Student ambassadors](https://marginovaai.com/ambassadors.html): A volunteer role for one student at each university.
+
 ## Articles and references
 - [Sales beat budget. Why did profit stay flat?](https://marginovaai.com/article-sales-up-profit-flat.html): Split one month into volume, discounts and supplier costs, and the answer appears.
 - [Markup is not margin, and mixing them up is expensive](https://marginovaai.com/article-markup-vs-margin.html): The same 25% gives two different prices. On 10,000 units the gap is 66,667.

@@ -159,6 +159,9 @@
     return;
   }
   part("make").hidden = false;
+  // LinkedIn opens its own form with these details filled in. The learner checks and saves them there.
+  var when = got.date.split("-"), site = C.siteUrl || location.origin;
+  document.getElementById("aw-linkedin").href = "https://www.linkedin.com/profile/add?startTask=CERTIFICATION_NAME&name=" + encodeURIComponent(c.name) + "&organizationName=Marginova&issueYear=" + when[0] + "&issueMonth=" + +when[1] + "&certId=" + encodeURIComponent(got.no) + "&certUrl=" + encodeURIComponent(site + "/" + c.url.split("#")[0]);
   part("make").querySelector("h1 span").textContent = c.name;
   var form = part("make").querySelector("form"), input = document.getElementById("aw-name"), say = form.querySelector(".status"), view = document.getElementById("aw-cert"), small = document.getElementById("aw-badge");
   var tidy = function () { return input.value.replace(/\s+/g, " ").trim(); };

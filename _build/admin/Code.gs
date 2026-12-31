@@ -1,6 +1,6 @@
 /* Marginova admin. This script lives inside the "Marginova admin data" sheet.
    Two web addresses run the same code:
-   - the inbox (access: Anyone): the website posts to it. It can only add rows. It never shows data.
+   - the inbox (access: Anyone): the website posts to it. It can add rows, and it can show the university totals of the public leaderboard. It shows nothing else.
    - the admin page (access: Only myself): Google asks for the owner's sign-in before it opens.
    Every function that reads data also checks the signed-in person, so the inbox address cannot show it. */
 
@@ -8,7 +8,8 @@ var TABS = {
   Enquiries: ['When', 'Id', 'Name', 'Email', 'Company', 'Needs', 'Message', 'Status'],
   Learners: ['When', 'Key', 'Name', 'Email', 'First course', 'Wants news', 'Country', 'University', 'Faculty', 'Year or job', 'Heard from'],
   Downloads: ['When', 'Name', 'Email', 'Report', 'File', 'Wants news'],
-  Activity: ['When', 'What', 'Page', 'Course', 'Course name', 'Detail', 'Came from', 'Device', 'Time zone', 'Learner key']
+  Activity: ['When', 'What', 'Page', 'Course', 'Course name', 'Detail', 'Came from', 'Device', 'Time zone', 'Learner key'],
+  Universities: ['Name as typed', 'Show it as (empty hides it)'] // optional: join two spellings on the public leaderboard
 };
 var KINDS = ['visit', 'view', 'start', 'lesson', 'finish', 'certificate'];
 var KEEP_DAYS = 425; // activity older than about 14 months is deleted
@@ -84,11 +85,41 @@ function tell_(subject, lines, reply) {
   } catch (err) { console.error(err); } // the row is already saved
 }
 
+/* ---------- the public leaderboard: university totals only, never a name, an email or a key ---------- */
+var LEAST = 3; // a university appears when it has this many learners, so nobody can be picked out
+function board_() {
+  var c = CacheService.getScriptCache(), hit = c.get('board'); if (hit) return JSON.parse(hit);
+  var read = function (n) { return tab_(n).getDataRange().getValues().slice(1); };
+  var out = rank_(read('Learners'), read('Activity'), read('Universities'));
+  c.put('board', JSON.stringify(out), 900); return out;
+}
+// "The Univ. of  Madras" and "university of madras" are one university
+function uni_(v) {
+  return String(v || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, ' and ').replace(/[.'\u2019]/g, '').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').replace(/\b(univ|uni)\b/g, 'university').replace(/^\s*the /, '').trim();
+}
+function rank_(learners, activity, fixes) {
+  var skip = ['', 'none', 'no', 'na', 'n a', 'nil', 'not applicable', 'not studying', 'self', 'university', 'college', 'test'], alias = {}, of = {}, all = {}, seen = {};
+  fixes.forEach(function (r) { if (uni_(r[0])) alias[uni_(r[0])] = String(r[1] || '').trim(); }); // an empty second column hides the name
+  learners.forEach(function (r) {
+    var old = String(r[4] || '').split(' | '), late = !r[7] && old.length >= 3, name = String(late ? old[1] : r[7] || '').trim(), faculty = String(late ? old[2] : r[8] || ''); // sign-ups from before the columns existed
+    var id = uni_(name); if (!r[1] || skip.indexOf(id) >= 0 || faculty === 'I am not a student') return;
+    if (alias.hasOwnProperty(id)) { name = alias[id]; id = uni_(name); if (!id) return; }
+    var u = all[id] = all[id] || { names: {}, people: {}, done: {} }, person = String(r[3] || r[1]).toLowerCase(); // two browsers with one email are one learner
+    u.names[name] = (u.names[name] || 0) + 1; u.people[person] = 1; of[r[1]] = [id, person];
+  });
+  activity.forEach(function (r) { var o = of[r[9]]; if (o && r[1] === 'finish' && String(r[3]).indexOf('lab-') !== 0) all[o[0]].done[o[1] + '|' + r[3]] = 1; });
+  return Object.keys(all).map(function (id) {
+    var u = all[id], name = Object.keys(u.names).sort(function (a, b) { return u.names[b] - u.names[a] || b.length - a.length; })[0];
+    return { name: name.slice(0, 90), learners: Object.keys(u.people).length, finished: Object.keys(u.done).length };
+  }).filter(function (u) { return u.learners >= LEAST; }).sort(function (a, b) { return b.finished - a.finished || b.learners - a.learners || (a.name < b.name ? -1 : 1); }).slice(0, 100);
+}
+
 /* ---------- the private page ---------- */
 function isOwner_() { var a = Session.getActiveUser().getEmail(); return !!a && a === Session.getEffectiveUser().getEmail(); }
 function owner_() { if (!isOwner_()) throw new Error('This page is private.'); }
 
-function doGet() {
+function doGet(e) {
+  if (e && e.parameter && e.parameter.show === 'universities') return ContentService.createTextOutput(JSON.stringify({ universities: board_() })).setMimeType(ContentService.MimeType.JSON);
   if (!isOwner_()) return ContentService.createTextOutput('This page is private.');
   return HtmlService.createHtmlOutputFromFile('Admin').setTitle('Marginova admin').addMetaTag('viewport', 'width=device-width,initial-scale=1');
 }

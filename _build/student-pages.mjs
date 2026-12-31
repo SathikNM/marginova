@@ -1,4 +1,5 @@
 // Pages for live cohorts, build labs, competitions, winners, student stories and AI Pro. The words and data are in student.mjs.
+import { weeklyWinners } from './learner-pages.mjs';
 import { criteria, competitions, winners, stories, cohorts, labs, sampleRows, sampleMarks } from './student.mjs';
 const f = n => (n < 0 ? '−' : '') + Math.abs(Math.round(n)).toLocaleString('en-US');
 export const dated = cohorts.filter(c => c.start);
@@ -47,7 +48,8 @@ ${cta('Rather work on a full problem today?', 'Take a practice project. Each one
 <section class="band on-blue${winners.length ? '' : ' winhead'}"><div class="in"><div class="headrow"><h1>${winners.length ? 'The winners' : 'The first winner could be you'}</h1><p class="lead">${winners.length ? 'Students who solved the case, explained it clearly and gave advice that works.' : `Nobody has won yet, because the first competition has not started. The top three names of ${current.name} go here.`}</p></div>${winners.length ? '' : podium([], 'Open')}</div></section>
 ${rounds.map(([c, y, list], i) => `<section class="band${i % 2 ? ' pale' : ''}"><div class="in"><div class="headrow"><h2>${c.name}, ${y}</h2><p class="lead">${c.line}</p></div>${podium(list, '')}<ul class="rows" style="margin-top:44px">${list.sort((a, b) => a.place - b.place).map(w => `<li><h3>${w.place}. ${w.name}</h3><div><p>${w.line || ''}</p>${w.work ? `<p class="links"><a href="${w.work}">See the work</a></p>` : ''}</div></li>`).join('')}</ul></div></section>`).join('')}
 <section class="band"><div class="in split even"><div><h2>What a strong entry looks like</h2><p class="lead" style="margin:18px 0 0">We wrote one ourselves and marked it with the judges’ five points, so you can see the standard before you start.</p><div class="btns"><a class="btn" href="sample-entry.html">See the sample entry</a><a class="btn line" href="${current.id}.html">Prepare for ${current.name}</a></div></div><figure class="shot">${view('onepage')}</figure></div></section>
-<section class="band pale"><div class="in split even top-al"><h2>What each winner gets here</h2>${ticks(['Their name and college, if they agree', 'One sentence from the judges on what stood out', 'A link to the work, so other students can learn from it', 'A page address they can share with an employer'])}</div></section>`, 'winners.html', js);
+${weeklyWinners()}
+<section class="band"><div class="in split even top-al"><h2>What each competition winner gets here</h2>${ticks(['Their name and college, if they agree', 'One sentence from the judges on what stood out', 'A link to the work, so other students can learn from it', 'A page address they can share with an employer'])}</div></section>`, 'winners.html', js);
 
   /* ---------- sample entry ---------- */
   const calc = sampleRows.map(([n, u, p, k, r, a]) => [n, u * (p - k - 5.2 - p * .025) - r * (p - k + 6.4) - a, a]).sort((a, b) => b[1] - a[1]), total = calc.reduce((s, x) => s + x[1], 0), lose = calc.filter(x => x[1] < 0), ads = lose.reduce((s, x) => s + x[2], 0), low = total - lose.reduce((s, x) => s + x[1], 0), top = calc[0][1];

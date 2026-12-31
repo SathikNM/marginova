@@ -19,6 +19,14 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 - **Set a live cohort date:** fill in `start`, `time` and `join` for that cohort. The menu then shows how many are open.
 - **Add a build lab:** copy an entry in `labs`. `_build/practice.py` makes the Excel files for labs and newer projects, and prints the numbers that the pages must show.
 
+## Path quiz, weekly challenge, leaderboard, job kit and ambassadors
+The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pages.mjs` and the browser part in `assets/js/community.js`.
+- **WhatsApp group:** paste the invite link into `community` in `assets/js/config.js`. Every group button appears then. Without a link they stay hidden.
+- **Weekly challenge:** a new problem opens each Monday from `weeklyStart`, without a build. Add more to the end of `weekly`. Answers arrive in the admin inbox as enquiries.
+- **Best weekly answers and ambassadors:** add one line to `weeklyBest` or `ambassadors`, after the student agrees to be named.
+- **Leaderboard:** the inbox script sends university totals only (`board_` in `_build/admin/Code.gs`), for universities with three or more learners. To join two spellings, add a row to the Universities tab of the sheet: the name as typed, then the name to show. An empty second cell hides the name.
+- **CV template:** `_build/cv-template.py` makes it.
+
 ## Publish with GitHub Pages
 1. Create a repository on GitHub and push this folder to the `main` branch.
 2. In the repository, open Settings, then Pages.
