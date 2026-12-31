@@ -21,12 +21,12 @@ def cut(t0, t1, P, sizes, like):   # the cheapest way to split t0..t1 into parts
             for j in range(i + 1, len(S)):
                 if S[j][0] - S[i][1] > 3 * z * rate + 4 and j < len(S) - 1: break
                 if (j == len(S) - 1) != (k == n - 1): continue
-                d = S[j][0] - S[i][1]; e = z * rate; v = c + ((d - e) / (.12 * e + .25)) ** 2 - (like * min(S[j][1] - S[j][0], .9) if k < n - 1 else 0)
+                d = S[j][0] - S[i][1]; e = z * rate; v = c + ((d - e) / (.12 * e + .25)) ** 2 - ((like[k] if isinstance(like, list) else like) * min(S[j][1] - S[j][0], .9) if k < n - 1 else 0)
                 if j not in new or v < new[j][0]: new[j] = (v, w + [(S[i][1], S[j][0])])
         best = new
     return best[len(S) - 1][1]
 # Words Sarvam's voice spells out letter by letter or misreads when they are in English letters, written the way they sound.
-SOUND = [(r'\bBudgeting That Works\b', 'பட்ஜெட்டிங் தட் வொர்க்ஸ்'), (r'\bEBITDA-ஐ', 'எபிட்டாவை'), (r'\bEBITDA-ஆ\b', 'எபிட்டாவா'), (r'\bEBITDA\b', 'எபிட்டா'), (r'\bEBIT\b', 'எபிட்'), (r'\bWORKDAY\b', 'வொர்க்டே'), (r'\bEDATE\b', 'ஈடேட்'), (r'\bTRIM\b', 'ட்ரிம்'), (r'\bSUMIFS\b', 'சம் இஃப்ஸ்'), (r'\bWACC\b', 'வாக்'), (r'\byear-க்கான', 'இயருக்கான'), (r'\byear-ஐ', 'இயரை'), (r'\byear-உம்', 'இயரும்'), (r'\byear-க்கு', 'இயருக்கு'), (r'\byear-ஓட', 'இயரோட'), (r'\byear-ல', 'இயர்ல'), (r'\bLive\b', 'லைவ்'), (r'\bSUMPRODUCT\b', 'சம் ப்ராடக்ட்'), (r'\b(LEFT|VALUE|FILTER|INDEX|MATCH|IF|MAX|MIN|RANK|ABS|SUMPRODUCT|CORREL)\b', lambda m: m[0].lower())]
+SOUND = [(r'\bCOUNTIFS\b', 'கவுண்ட் இஃப்ஸ்'), (r'\bBudgeting That Works\b', 'பட்ஜெட்டிங் தட் வொர்க்ஸ்'), (r'\bEBITDA-ஐ', 'எபிட்டாவை'), (r'\bEBITDA-ஆ\b', 'எபிட்டாவா'), (r'\bEBITDA\b', 'எபிட்டா'), (r'\bEBIT\b', 'எபிட்'), (r'\bWORKDAY\b', 'வொர்க்டே'), (r'\bEDATE\b', 'ஈடேட்'), (r'\bTRIM\b', 'ட்ரிம்'), (r'\bSUMIFS\b', 'சம் இஃப்ஸ்'), (r'\bWACC\b', 'வாக்'), (r'\byear-க்கான', 'இயருக்கான'), (r'\byear-ஐ', 'இயரை'), (r'\byear-உம்', 'இயரும்'), (r'\byear-க்கு', 'இயருக்கு'), (r'\byear-ஓட', 'இயரோட'), (r'\byear-ல', 'இயர்ல'), (r'\bLive\b', 'லைவ்'), (r'\bSUMPRODUCT\b', 'சம் ப்ராடக்ட்'), (r'\b(LEFT|VALUE|FILTER|INDEX|MATCH|IF|MAX|MIN|RANK|ABS|SUMPRODUCT|CORREL)\b', lambda m: m[0].lower())]
 def words(t):   # numbers as English words, so the voice never says them in Tamil
     for a, b in SOUND: t = re.sub(a, b, t)
     def one(m):
@@ -51,5 +51,9 @@ if __name__ == '__main__':
     en = {l['id']: l['slides'] for l in json.load(open(sys.argv[3]))}
     for n in ns: en[n][0][0] = 'Welcome to Marginova. ' + en[n][0][0]
     x, sr = sf.read(sys.argv[4], dtype='float32'); g = np.gcd(sr, SR); x = resample_poly(x, SR // g, sr // g).astype('float32'); i = np.flatnonzero(np.abs(x) > .01); x = x[max(0, i[0] - 500):i[-1] + 1500]
-    P = pauses(x); B = [[b for s in S[n] for b in s] for n in ns]; T = cut(0, len(x) / SR, P, [size(b) for l in B for b in l], 8); i = 0
+    P = pauses(x); B = [[b for s in S[n] for b in s] for n in ns]; i = 0
+    G = [sent(b) for l in B for b in l]; U = [u for g in G for u in g]; W = [w for g in G for w in [5] * (len(g) - 1) + [8]]   # cut into sentences first, a paragraph end prefers a longer pause
+    C = cut(0, len(x) / SR, P, [size(u) for u in U], W); T = []
+    for g in G: T.append((C[i][0], C[i + len(g) - 1][1])); i += len(g)
+    i = 0
     for n, b in zip(ns, B): fit(x, b, [e for s in en[n] for e in s], S[n], P, T[i:i + len(b)], sys.argv[5], n); i += len(b)

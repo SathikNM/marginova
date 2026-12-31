@@ -1,0 +1,29 @@
+Welcome to Marginova. இது lesson two. Norden-தான் நம்ம best customer-னு Sam சொல்றாங்க. ஒவ்வொரு sales report-லயும், அது உண்மைதான்.
+
+ஆனா sales report, revenue-லயே நின்னுடும். அதனால இன்னும் கொஞ்சம் கீழ போகலாம்.
+
+Customers இதோ. Norden, revenue one point two million, gross margin four twenty two thousand. Number one, ரொம்ப தூரத்துல.
+
+ஆனா அடுத்த columns-ஐ பாருங்க. ஒரு இயர்ல three ten orders, four twenty deliveries. தினமும் ஏதாவது order பண்றாங்கன்னு சொன்னது அதுதான். City of Lorne, sixty four orders.
+
+அதுக்கு என்ன cost-னு operations-கிட்ட கேட்டோம். Office-ல ஒரு order-க்கு, one forty dollars. ரெண்டு பேரும் ஒரு truck-உம் போற ஒரு delivery-க்கு, three ten. அது exact இல்ல. ஆனா operations ஒத்துக்கிட்டாங்க, அதுதான் இன்னும் முக்கியம்.
+
+அப்போ, ஒவ்வொரு customer-க்கும் service பண்ண என்ன cost? Orders, times one forty. Deliveries, times three ten. அப்புறம் returns.
+
+Gross margin, minus அது. உண்மையிலயே மீதி இருக்கிறது அதுதான். அப்புறம் revenue-ல ஒரு share-ஆ.
+
+Norden, two hundred two thousand. City of Lorne, two twenty eight. அவங்க மூணுல ஒரு பங்கு கம்மியா வாங்குறாங்க, ஆனா நமக்கு அதிகமா கொண்டு வர்றாங்க. Bank-உம் அப்படித்தான்.
+
+Small shops? two fourteen பேர். Minus one thirty six thousand. ஒரே ஒரு chair order பண்ணாலும், ரெண்டு பேரையும் ஒரு truck-ஐயும் அனுப்புறோம்.
+
+இப்போ கவனமா இருங்க. நீங்க சொல்றது சரிதான். Sales meeting-ல போய், உங்க best customer, best customer இல்லன்னு சொல்லலாம். Meeting-ல ஜெயிச்சிடுவீங்க, ஆனா Sam-ஐ இழந்துடுவீங்க.
+
+அதனால first Sam-கிட்ட தனியா காட்டுங்க. Norden பத்தி interesting-ஆ ஒண்ணு கண்டுபிடிச்சேன், காட்டட்டுமா? மத்தவங்க முன்னாடி surprise வந்தா, யாருக்கும் பிடிக்காது. இந்த course-லயே ரொம்ப முக்கியமான sentence அதுவா இருக்கலாம்.
+
+சரி, ஒரு recap. Gross margin-க்கு கீழ போங்க. அவங்களுக்கு service பண்ண என்ன cost?
+
+வேலை செய்யுறவங்ககிட்ட இருந்தே costs-ஐ வாங்குங்க. அப்போதான் result-ஐ நம்புவாங்க.
+
+எல்லார் முன்னாடியும் surprises வேண்டாம்.
+
+Try பண்ணுங்க. அப்புறம், அந்த twelve percent-ல வேலை செய்யலாம்.

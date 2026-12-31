@@ -1,0 +1,35 @@
+Welcome to Marginova. இது lesson three. Pack-ல page three, ஒரே ஒரு problem. இந்த month, அது transport.
+
+இங்க ஒரு chart நல்லா இருக்கும், ஏன்னா problem September-ல ஆரம்பிக்கல.
+
+Transport இதோ, month month-ஆ. Actual, budget. ஏதோ தப்பா இருக்குன்னு தெரியுது. ஆனா அதை நான் தேடணும்.
+
+பெரும்பாலான packs, அதை இப்படித்தான் காட்டும். eighteen bars, title வெறும் Transport. நாம என்ன சொல்ல வர்றோம்னு, படிக்கிறவங்களே கண்டுபிடிக்கணும். அதை பண்ண மாட்டாங்க. அடுத்த page-க்கு போயிடுவாங்க.
+
+அதனால fix பண்ணலாம். Time பத்தினதா இருந்தா, ஒரு line use பண்ணுங்க.
+
+ரெண்டு colors போதும். நமக்கு ஒண்ணு, plan-க்கு ஒண்ணு.
+
+Title ஒரு sentence-ஆ இருக்கணும். அந்த sentence-ஐ எழுத முடியலைன்னா, அந்த chart உங்களுக்கு தேவையே இல்ல.
+
+மத்த எல்லாத்தையும் எடுத்துடுங்க.
+
+அதே numbers. June-ல இருந்து, ஒவ்வொரு month-உம் transport cost ஏறுது. இப்போ ஒரே second-ல தெரியுது. May வரைக்கும் plan-ல இருக்கோம். அப்புறம் ரெண்டு lines-உம், விலகிக்கிட்டே போகுது.
+
+Scale பத்தி ஒண்ணு. இது zero-ல இல்ல, ninety-ல start ஆகுது. Line-க்கு அது OK, எல்லாருக்கும் தெரியுற மாதிரி இருந்தா. Bars-க்கு, எப்பவுமே அப்படி பண்ணாதீங்க. Zero-ல start ஆகாத bar, ஒரு பொய்.
+
+ஆனா chart, என்ன நடந்துச்சுன்னு மட்டும்தான் சொல்லும். ஏன்னு இன்னும் தெரியணும். அதனால அதே formula-வை எடுத்து, இன்னும் ஒரு condition add பண்றோம். Division. September-ல crisps, nuts, bars-க்கு அது கிடைக்கும்.
+
+Budget-உம் அதே மாதிரிதான். அப்புறம் difference. அது எந்த division-ல இருந்து வருதுன்னு இப்போ தெரியும்.
+
+Crisps, zero. Nuts, zero. எல்லாமே Bars-ல. forty five thousand. இன்னும் ஒரு step ஆழமா, deliveries-க்கு போகலாம். அங்க forty five cost ஆகுற ஒரு line இருக்கு.
+
+thirty four urgent deliveries. எல்லாமே ஒரே customer-க்கு, Marlow Stores. அப்போ நமக்கு transport problem இல்ல. ஒரு customer-ஓட problem, இல்ல நம்ம factory-ஓட problem. யாருக்கு phone பண்ணணும்னு இப்போ தெரியும்.
+
+ஒரு quick recap. Time-க்கு lines, compare பண்ண bars.
+
+Title-தான் message. ஒரு sentence எழுதுங்க.
+
+அப்புறம் ஏன்னு கேளுங்க, குறைஞ்சது ரெண்டு தடவை.
+
+இப்போ நீங்க பண்ணுங்க. அப்புறம் அதை words-ல எழுதலாம்.

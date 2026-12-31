@@ -1,0 +1,31 @@
+Welcome to Marginova. இது lesson two. Software-ல ரொம்ப முக்கியமான number இதுதான்னு நான் நினைக்கிறேன்.
+
+முழு sales team-உம், ஒரு year holiday போயிட்டாங்கன்னு நினைச்சுக்கோங்க. New customers யாருமே இல்ல. Company வளருமா, சின்னதாகுமா?
+
+Gross retention, கெட்ட news-ஐ மட்டும் பாக்கும். யார் போனாங்க, யார் கம்மியா pay பண்றாங்க. அதனால maximum one hundred percent-தான் வரும். Bucket எவ்வளவு full-ஆ இருக்குன்னு அது சொல்லும்.
+
+Net retention, வளர்ந்த customers-ஐயும் add பண்ணும். அது one hundred-க்கு மேல இருந்தா, உங்க பழைய customers மட்டுமே உங்களை பெருசாக்குறாங்க. New customers அதுல எப்பவும் கிடையாது. எல்லாரும் பண்ற mistake அதுதான். அவங்களை இதுல போட்டா, one forty percent வரும், அது தப்பு.
+
+சரி, Lumora-க்கு பண்ணலாம். Gross retention-னா, start-ல இருந்தது, plus shrank, plus lost. அது ஏற்கனவே minus-ல இருக்கு. அதை start-ஆல divide பண்ணுங்க. eighty nine percent.
+
+Net retention-க்கு, grew-ஐயும் add பண்றேன். one hundred three. அப்போ sales team-ஏ இல்லாம, இன்னும் three percent வளருவோம். மோசம் இல்ல. நிறைய பேர் இங்கயே நிறுத்திடுவாங்க.
+
+ஆனா இதை split பண்ணலாம். அதே சம் இஃப்ஸ், இன்னும் ஒரு condition-ஓட. Customer-ஓட size. Large, small.
+
+ரெண்டு retention formulas-ஐயும் பக்கத்துல copy பண்ணுங்க.
+
+Large customers-ஐ பாருங்க. ninety five percent நம்மகிட்டயே இருக்கு, growth-ஓட சேர்த்தா, one thirteen. அது உண்மையிலயே நல்ல business.
+
+Small ones? seventy four, அப்புறம் seventy eight. ஒவ்வொரு இயரும், அந்த பணத்துல கால் பங்கு போகுது. அப்போ one hundred three உண்மையே இல்ல. அது ஒரு super business-உம், ஒழுகுற ஒரு business-உம் சேர்ந்த average.
+
+இந்த மாதிரி ஒண்ணை கண்டுபிடிச்சா, number-லயே நிக்காதீங்க. யாருக்காவது phone பண்ணுங்க. போறதுக்கு முன்னாடியே use பண்றதை நிறுத்திட்டாங்களா? Clinic-ஐ மூடிட்டாங்களா, இல்ல வேற company-க்கு போயிட்டாங்களா?
+
+பெரிய discount-ல வந்தாங்களா? அவங்ககிட்ட கடைசியா யார் பேசினது? சில நேரம் பதில், யாருமே இல்ல. நாலு customers போயிருக்காங்க. Lunch-க்கு முன்னாடி நாலு பேரை பத்தியும் கண்டுபிடிக்கலாம்.
+
+ஒரு recap. Bucket எவ்வளவு full-ஆ இருக்குன்னு, gross retention காட்டும்.
+
+Net retention, growth-ஐ add பண்ணும், ஆனா new customers-ஐ எப்பவும் இல்ல.
+
+எப்பவும் split பண்ணுங்க, ஏன்னா average ஒரு leak-ஐ மறைச்சிடும்.
+
+Try பண்ணுங்க. Next, அந்த customers-ஐ பிடிக்க எவ்வளவு cost ஆகுது, அவங்க அதை திரும்ப குடுக்கிறாங்களா?

@@ -17,7 +17,7 @@
 - ஒவ்வொரு customer-க்கும் ஒரு word. அவ்வளவுதான் trick. இங்க இருந்து, எல்லாமே வெறும் கூட்டல்தான்.
 #
 - அப்போ Bridge sheet-ல, New-னு mark பண்ண எல்லா customers-ஓட change-ஐயும் add பண்றேன். அது SUMIFS, word-ஐ column A-ல இருந்து எடுக்கும்.
-- கீழ copy பண்ணுங்க. New customers, 1.48 million. Grew, 560 thousand. Shrank, minus 134. Lost, minus 306.
+- கீழ copy பண்ணுங்க. New customers, 1.48 million. Grew, 560 thousand. Shrank, minus 134 thousand. Lost, minus 306 thousand.
 - 4 million, plus அது எல்லாம் சேர்த்தா, 5.6. Customer list-ஓட அது match ஆகுது. இந்த page-ல இருக்கிற ஒவ்வொரு dollar-க்கும் பின்னாடி, ஒரு customer name இருக்கு.
 #
 - Investors கேக்கிற chart இதுதான். நாம 40 percent வளர்ந்திருக்கோம், பெரும்பாலும் new customers-ல இருந்து வந்துச்சு.

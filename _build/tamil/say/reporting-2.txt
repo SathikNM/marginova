@@ -1,0 +1,33 @@
+Welcome to Marginova. இது lesson two. நிறைய பேர், accounting system-ல இருந்து numbers-ஐ copy பண்ணிதான் இந்த page-ஐ build பண்ணுவாங்க. ஒவ்வொரு month-உம். கையால.
+
+நாம அதை ஒரே தடவை பண்ணப் போறோம், அப்புறம் எப்பவுமே இல்ல.
+
+Accounting system-ல இருந்து நீங்க download பண்றது இதுதான். ஒரு நீளமான list. Month, division, line, actual, budget, last year. பாக்க அழகா இல்ல, ஆனா நமக்கு perfect. ஒவ்வொரு month-உம், புது list-ஐ அது மேல paste பண்ணுவீங்க.
+
+Page இதுதான். Bthree-ல, month-ஓட number இருக்கு. September-க்கு nine. இந்த page-ல இருக்கிற ஒவ்வொரு formula-வும், அந்த cell-ஐதான் பாக்கும்.
+
+ஒரே ஒரு சம் இஃப்ஸ். Month Bthree-ல இருக்கிறதா இருந்து, line-உம் left side-ல இருக்கிற அதே பேரா இருந்தா, actual column-ஐ அது add பண்ணும்.
+
+அதை கீழ copy பண்றோம். Dollar signs அதை சரியான இடத்துல வச்சிருக்கும். அப்புறம் budget-க்கும் அதேதான். ஒரே ஒரு letter-தான் மாறும்.
+
+எபிட்டா-னா, revenue minus எல்லா costs-உம். three fifty six, plan three forty five. அப்போ eleven thousand better. பழைய pack-ல, கதை அங்கயே முடிஞ்சிடும்.
+
+இப்போ difference. Revenue-க்கு, actual minus budget. ஆனா costs-க்கு, அதை திருப்புறேன். Budget minus actual.
+
+அப்போ plus-னா எப்பவும் better, brackets-னா எப்பவும் மோசம். முழு report-லயும். யாரும் நின்னு யோசிக்க வேண்டியதே இல்ல.
+
+அப்புறம் percent-ல. Transport-ஐ பாருங்க. forty five thousand மோசம், அது thirty eight percent.
+
+ஒவ்வொரு line-ஐ பத்தியும் பேச முடியாது. அதனால ஒரு rule. Difference twenty thousand இல்ல அதுக்கு மேல இருந்து, five percent இல்ல அதுக்கு மேலயும் இருந்தா, அந்த line-ஐ பாப்போம். ரெண்டுமே வேணும்.
+
+Packaging five percent அதிகம், ஆனா அது nine thousand dollars-தான். அதனால அதை விட்டுடலாம். மூணு lines மீதி இருக்கு. அப்புறம் revenue, ஏன்னா அதை எப்படியும் எல்லாரும் கேப்பாங்க.
+
+மூணுல ஒண்ணு நல்ல news. Marketing, budget-ஐ விட twenty seven thousand கம்மி. அது உண்மையிலயே நல்ல news-ஆ? அந்த number-ஐ ஞாபகம் வச்சுக்கோங்க. அதுக்கு திரும்ப வருவோம்.
+
+OK, ஒரு recap. ஒரு list, ஒரு formula. அப்புறம் data-வை paste பண்ணி, month-ஐ மாத்துங்க.
+
+Plus-னா better, brackets-னா மோசம். எல்லா இடத்துலயும்.
+
+Lines-ஐ எடுக்க, ஒரு rule வைங்க. Dollars-உம் percent-உம், ரெண்டும் சேர்த்து.
+
+இப்போ நீங்க பண்ணுங்க. அப்புறம், transport-ல என்ன தப்புன்னு கண்டுபிடிக்கலாம்.

@@ -1,0 +1,31 @@
+Welcome to Marginova. இது lesson two. Payroll plan, ஒரு list-ல start ஆகும். Last year total-ல இல்ல.
+
+ஏன்னா June-ல யார் போறாங்கன்னு, ஒரு total சொல்ல முடியாது.
+
+ஒவ்வொருத்தருக்கும் நாலு விஷயம். ஒரு number. பேரு வேண்டவே வேண்டாம். Salary files சுத்திக்கிட்டே இருக்கும், தப்பா போன ஒரே ஒரு email போதும். அதனால பேரு list, HR-கிட்டயே இருக்கட்டும்.
+
+Team. Salary. அப்புறம் dates. எப்போ start பண்ணாங்க, எப்போ போறாங்க? End date இல்லைன்னா, அவங்க இருக்காங்க.
+
+நம்ம list இதுதான். thirty three பேர். Number அஞ்சை பாருங்க. இந்த technician, June கடைசியில போறாங்க.
+
+Formula இதுதான். அது ரெண்டு questions கேக்கும். இந்த month முடியுறதுக்கு முன்னாடி start பண்ணாங்களா? இன்னும் இருக்காங்களா? அதாவது end date காலியா இருக்கணும், இல்ல அதுக்கு அப்புறம் வரணும்.
+
+ரெண்டுமே உண்மைன்னா, salary-ல twelve-ல ஒரு பங்கு pay பண்றோம். இல்லைன்னா, zero. இங்க dollar signs முக்கியம். Salary-க்கு column நிக்கும், month-க்கு row நிக்கும்.
+
+ஒரே formula, thirty three பேருக்கும், twelve months-க்கும். Number அஞ்சை பாருங்க. July-ல இருந்து, எதுவும் இல்ல. அதை பத்தி நாம யோசிக்கவே வேண்டியதில்ல.
+
+இப்போ அதை plan-க்கு கொண்டு வரலாம். Row one, இன்னைக்கு இங்க இருக்கிற எல்லாரும். Month-க்கு one fifty five thousand.
+
+அப்புறம் raise. three percent, ஆனா April-ல இருந்துதான். அதனால month April இல்ல அதுக்கு அப்புறம்னா, three percent எடு. நிறைய plans, raise-ஐ January-ல போட்டுடும், அப்போ மூணு months தப்பா இருக்கும்.
+
+Taxes, pension, health எல்லாம் சேர்த்து, மேல twenty percent. எல்லாருக்கும் ஒரே percent use பண்ணியிருக்கேன். அது perfect இல்ல, ஆனா ஒரு plan-க்கு போதும்.
+
+Year-க்கு two point four million. புதுசா வர்றவங்களுக்கு, இங்க ஏற்கனவே ஒரு row இருக்கு. அதுதான் next lesson.
+
+ஒரு recap. ஒவ்வொருத்தருக்கும் ஒரு row. Dates-ஓட, பேரு இல்லாம.
+
+முழு table-க்கும் ஒரே formula.
+
+Raise-க்கு ஒரு month இருக்கு. அதை ஒரு cell-ல போடுங்க, அப்போ நகர்த்தலாம்.
+
+Try பண்ணுங்க. Next, இன்னும் வராத people.

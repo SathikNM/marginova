@@ -1,0 +1,39 @@
+Welcome to Marginova. இது last lesson. Customers-ஐ பாத்தோம். இப்போ முழு company-ஐயும் பாக்கலாம்.
+
+ரெண்டு numbers, அப்புறம் ஒரு investor-க்கு அனுப்பக் கூடிய ஒரே ஒரு page.
+
+Rule of forty, ரெண்டு விஷயத்தை add பண்ணும். எவ்வளவு fast-ஆ வளர்றீங்க, ஒவ்வொரு revenue dollar-லயும் எவ்வளவு cash வருது. சேர்த்து forty இல்ல அதுக்கு மேல வந்தா, good. போதுமான அளவு fast-ஆ வளர்ந்தா, loss-ல இருக்கலாம்.
+
+Burn multiple என்ன கேக்கும்னா, ஒரு புது ARR dollar-க்கு, எவ்வளவு cash burn பண்ணீங்க? one பக்கத்துல இருந்தா good-னும், two-க்கு மேல போனா கவலைப்படணும்னும் பொதுவா சொல்லுவாங்க. ஒரு புது company-க்கு, நான் first இதைத்தான் பாப்பேன்.
+
+Page-ஐ fill பண்ணலாம். ARR, lesson one-ல வந்த five thousand six hundred. Last இயரை விட forty percent அதிகம்.
+
+Burn பண்ண cash one point six million, add பண்ண ARR-உம் one point six million. அப்போ burn multiple சரியா one. ஒரு dollar வெளிய, ஒரு dollar உள்ள. Last year one point three, அதனால இது better.
+
+Rule of forty. Growth forty, ஆனா revenue-ல மூணுல ஒரு பங்கை burn பண்ணிட்டோம். அதனால வெறும் six-தான். கேக்க மோசமா இருக்கு. ஆனா last year அது minus three. இவ்வளவு புது company-க்கு, எந்த பக்கம் போகுதுங்கிறதுதான் முக்கியம்.
+
+அப்புறம் runway. Bank-ல three point two million, இயருக்கு one point six burn பண்றோம். அப்போ twenty four months.
+
+முடிஞ்ச page இதுதான். இப்போ இதை ஒரு investor மாதிரி படிங்க. Growth good, burn better. ஆனா net retention, one hundred eight-ல இருந்து one hundred three-க்கு போயிடுச்சு. Gross, ninety two-ல இருந்து eighty nine.
+
+Payback, nineteen months-ல இருந்து twenty three ஆயிடுச்சு. அப்போ customers-ஐ பிடிக்கிறதும் கஷ்டமாகுது, வச்சுக்கிறதும் கஷ்டமாகுது. இந்த page சொல்ற கதை அதுதான். அது எங்க இருந்து வருதுன்னு நமக்கு தெரியும். Small clinics.
+
+ஆனா எனக்கு ரொம்ப பிடிச்ச part, right side-ல இருக்கு. ஒவ்வொரு number-க்கும், அதை எப்படி count பண்றோம்னு ஒரு sentence இருக்கு. Investors, net retention-ஓட நூறு versions-ஐ பாத்திருக்காங்க. உங்க rule-ஐ காட்டிட்டா, trick எங்கன்னு தேடுறதை நிறுத்திடுவாங்க.
+
+அப்புறம் அவங்க உங்களுக்கு phone பண்ணுவாங்க. இந்த ARR-ல, இன்னும் live ஆகாதது இருக்கா? இல்ல. eighty thousand sign ஆயிருக்கு, அது தனி line-ல இருக்கு.
+
+Retention ஏன் குறைஞ்சுது? Small clinics. அங்க seventy four percent-தான் நிக்குது, large-ல ninety five. இன்னும் மோசமாகுதா? ஆமா, இந்த year சேர்ந்த customers-ல. Chart இதோ.
+
+அப்புறம், இதுக்கு நீங்க என்ன செய்யப் போறீங்க? அந்த பதில், உங்களோடது.
+
+உங்க final project இதுதான். Small clinics-க்கு போற marketing பணத்துல பாதி, three ninety thousand-ஐ எடுத்து, large-க்கு மாத்துங்க. எத்தனை customers கிடைப்பாங்க, எத்தனை பேர் கிடைக்க மாட்டாங்க? முதல்ல அதே CAC-ல, அப்புறம் twenty five percent அதிகமான CAC-ல. ஏன்னா அடுத்த customer-ஐ பிடிக்கிறது எப்பவும் இன்னும் கஷ்டம்.
+
+அப்புறம் investors-க்கு மூணு sentences எழுதுங்க. என்ன பாத்தோம், என்ன மாத்தினோம், என்ன எதிர்பாக்கிறோம். அதை cohort chart-ஓட ஒரு software company-கிட்ட காட்டினா, ரொம்ப நல்ல conversation நடக்கும்.
+
+SaaS Metrics and Unit Economics அவ்வளவுதான். Customer list-ல இருந்து ARR build பண்ண உங்களுக்கு தெரியும்.
+
+Retention number-ல வர்றதுக்கு முன்னாடியே, leak-ஐ கண்டுபிடிக்க தெரியும்.
+
+எல்லாத்தையும் ஒரே page-ல போடத் தெரியும்.
+
+பாத்ததுக்கு thank you. Next, இந்த மாதிரி numbers-ஐ boardroom-க்கு கொண்டு போகலாம்.

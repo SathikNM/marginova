@@ -1,0 +1,33 @@
+Welcome to Marginova. இது lesson four. Retention, ஒரு year முன்னாடி இருந்தவங்களை பாக்கும். அதனால last spring-ல சேர்ந்தவங்களை அதால பாக்க முடியாது.
+
+பொதுவா problem அங்கதான் ஆரம்பிக்கும். அதனால நமக்கு cohorts வேணும்.
+
+Cohort-னா, ஒண்ணா start பண்ண ஒரு group. School-ல ஒரு class மாதிரி.
+
+அந்த class-ஐ follow பண்ணி, ஒவ்வொரு quarter-க்கும் அப்புறம் கேப்பீங்க, அவங்க ARR-ல இன்னும் எவ்வளவு இருக்கு?
+
+அப்புறம் compare பண்ணுவீங்க. இந்த year class, last year class-ஐ விட better-ஆ இருக்கா, அதே age-ல? அதே date-ல இல்ல. அதே age-ல.
+
+இதோ எட்டு cohorts. முதல் row, twenty twenty six start-ல சேர்ந்தவங்க, two sixty thousand ARR-ஓட. Right side போனா, ஒவ்வொரு quarter-க்கு அப்புறமும் எவ்வளவு மீதி இருந்துச்சுன்னு தெரியும்.
+
+two sixty-ஐயும் three eighty-ஐயும் compare பண்ண முடியாது. அதனால அதை share-ஆ மாத்துறோம். ஒவ்வொரு number-ஐயும், அந்த row-ல first இருக்கிறதால divide பண்ணுங்க. Dollar sign, column B-ஐ lock பண்ணும்.
+
+இப்போ colours வேலை செய்யும். Last year classes எல்லாம் green. மூணு quarters-க்கு அப்புறம் ninety seven percent. இந்த year? ninety six, ninety, eighty four. ரொம்ப fast-ஆ yellow ஆகி, அப்புறம் red ஆகுது.
+
+இதை இன்னும் simple-ஆ பண்ணலாம். Twenty twenty six-ல சேர்ந்த எல்லாருக்கும் ஒரு line, twenty twenty seven-க்கு ஒரு line. மீதி இருக்கிறதை add பண்ணி, அதே groups start பண்ணதால divide பண்றேன்.
+
+அப்புறம் ஒரு chart. ரெண்டு lines. மூணு quarters-க்கு அப்புறம், last year customers ninety seven percent-ல இருந்தாங்க. இந்த year eighty four.
+
+இதையும் பாருங்க. இந்த year customers, one point six one million-ல start பண்ணாங்க, one point four eight மீதி இருக்கு. அப்போ one thirty four thousand, ஒரே இயருக்குள்ள வந்துட்டு போயிடுச்சு. அது bridge-லயும் இல்ல, retention-லயும் இல்ல. List, December-ஐ மட்டும்தான் பாக்குது, December-க்குள்ள அவங்க போயிட்டாங்க.
+
+Cohort chart உங்களுக்கு ஒரு date குடுக்கும். அது உண்மையிலயே useful. Twenty twenty seven January பக்கத்துல ஏதோ மாறியிருக்கு, முதல் quarter-ல இருந்தே அது வலிக்குது.
+
+அதனால போய் கேளுங்க. ஏதாவது discount start பண்ணோமா? Sales team வேற மாதிரி customers-ஐ தேடினாங்களா? அவங்களுக்கு start பண்ண help பண்ற விதத்தை மாத்தினோமா? பதில் spreadsheet-ல தெரியாது. ஆனா என்ன கேக்கணும், அது எப்போ நடந்துச்சுன்னு, இப்போ சரியா தெரியும்.
+
+சரி, ஒரு recap. Customers-ஐ அதே age-ல compare பண்ணுங்க.
+
+ஒவ்வொரு column-ஐயும் கீழ பாருங்க. ஒவ்வொரு class-உம், முன்னாடி இருந்ததை விட better-ஆ?
+
+Cohorts உங்களுக்கு முன்னாடியே warning குடுக்கும். Retention-உம் அதையேதான் சொல்லும், ஆனா ஒரு year late-ஆ.
+
+Chart-ஐ build பண்ணுங்க. அப்புறம் எல்லாத்தையும் ஒரே page-ல போடலாம்.

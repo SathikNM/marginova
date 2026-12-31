@@ -1,0 +1,41 @@
+Welcome to Marginova. இந்த course-ல tents-ஐ விட்டுட்டு வர்றோம். இப்போ Lumora-ங்கிற ஒரு software company-ல இருக்கோம். அது clinics-க்கு booking software விக்குது.
+
+Investors, software companies-ஐ வேற மாதிரி பாப்பாங்க. எப்பவும் கேக்கிற numbers ஒரு பத்து இருக்கு. Customer list-ல இருந்து start பண்ணி, ஒவ்வொண்ணையும் build பண்ணப் போறோம்.
+
+ARR-னா annual recurring revenue. இன்னைக்கு இருக்கிற customers-ஐ எடுங்க, இன்னைக்கு prices-ல. புதுசா யாரும் வராம, யாரும் போகாம இருந்தா, ஒரு இயர்ல எவ்வளவு pay பண்ணுவாங்க? MRR அதேதான், ஒரு month-க்கு.
+
+அது revenue இல்ல. Revenue, கடைசி twelve months-ஐ பத்தி சொல்லும். அது cash-உம் இல்ல, invoices-உம் இல்ல. Sales team excited-ஆ இருக்கிற எல்லாமே ARR இல்ல.
+
+Problem இதுதான். Sales report, five point nine eight million-னு சொல்லுது. அதுல என்ன இருக்குன்னு பாக்கலாம்.
+
+லைவ் subscriptions. ஆமா, அது ARR. Set-up fees, training fees? அதை ஒரு தடவைதான் pay பண்ணுவாங்க. அதனால இல்ல.
+
+மூணு months trials. இருப்போம்னு அவங்க promise பண்ணல. அதனால இல்ல. இந்த customers sign பண்ணிட்டாங்க, ஆனா March-லதான் start பண்றாங்க. அது super news, அதை தனி line-ல காட்டலாம். ஆனா அது இன்னும் ARR இல்ல.
+
+அப்போ ARR five point six million, five point nine eight இல்ல. three eighty thousand கம்மி. அதை நீங்களே first சொல்லிட்டா ரொம்ப நல்லது. Investor கண்டுபிடிச்சா, நீங்க சொன்ன எல்லாத்தையும் check பண்ணுவாங்க.
+
+அங்க எப்படி வந்தோம்? ஒரு year முன்னாடி four million இருந்துச்சு. இதோ எல்லா customers-உம், ஒரு year முன்னாடி எவ்வளவு pay பண்ணாங்க, இப்போ எவ்வளவு pay பண்றாங்கன்னு.
+
+முதல்ல, change.
+
+அப்புறம் ஒவ்வொரு customer-க்கும் ஒரு word குடுக்கிறேன். முன்னாடி எதுவும் pay பண்ணலைன்னா, new. இப்போ எதுவும் pay பண்ணலைன்னா, lost. அதிகமா pay பண்ணா, grew. கம்மியா pay பண்ணா, shrank.
+
+ஒவ்வொரு customer-க்கும் ஒரு word. அவ்வளவுதான் trick. இங்க இருந்து, எல்லாமே வெறும் கூட்டல்தான்.
+
+அப்போ Bridge sheet-ல, New-னு mark பண்ண எல்லா customers-ஓட change-ஐயும் add பண்றேன். அது சம் இஃப்ஸ், word-ஐ column A-ல இருந்து எடுக்கும்.
+
+கீழ copy பண்ணுங்க. New customers, one point four eight million. Grew, five sixty thousand. Shrank, minus one thirty four thousand. Lost, minus three hundred six thousand.
+
+four million, plus அது எல்லாம் சேர்த்தா, five point six. Customer list-ஓட அது match ஆகுது. இந்த page-ல இருக்கிற ஒவ்வொரு dollar-க்கும் பின்னாடி, ஒரு customer name இருக்கு.
+
+Investors கேக்கிற chart இதுதான். நாம forty percent வளர்ந்திருக்கோம், பெரும்பாலும் new customers-ல இருந்து வந்துச்சு.
+
+ஏற்கனவே இருந்தவங்ககிட்ட இருந்து, four forty thousand இழந்துட்டோம். அது அதிகமா? இங்க இருந்து சொல்ல முடியாது. அதுதான் next lesson.
+
+சரி, ஒரு quick recap. ARR-னா live subscriptions, வேற எதுவும் இல்ல.
+
+ஒவ்வொரு customer-க்கும் ஒரு word குடுங்க.
+
+Total-ஐ மட்டும் இல்ல, bridge-ஐயும் காட்டுங்க.
+
+நீங்களே build பண்ணுங்க. அப்புறம், அந்த ARR-ல எவ்வளவு நம்மகிட்டயே இருக்கும்னு கண்டுபிடிக்கலாம்.

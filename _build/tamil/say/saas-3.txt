@@ -1,0 +1,43 @@
+Welcome to Marginova. இது lesson three. Unit economics. கேக்க பெருசா இருக்கும், ஆனா அது ஒரு simple question.
+
+ஒரு customer-ஐ பிடிக்க பணம் செலவு பண்றோம். அது திரும்ப வருதா? அதுக்கு எவ்வளவு நாள் wait பண்ணணும்?
+
+CAC-னா customer acquisition cost. Sales, marketing எல்லாத்தையும், new customers-ஆல divide பண்ணது. எல்லாத்தையும். Salaries, bonuses, tools, trade shows. Ads மட்டும் இல்ல.
+
+Payback-னா, அதை திரும்ப சம்பாதிக்க எவ்வளவு நாள் ஆகும்னு. அதுக்கு full price இல்ல, gross margin-ஐ use பண்ணணும். ஏன்னா software-ஐ run பண்ணவும் cost ஆகும்.
+
+அப்புறம் LTV, lifetime value. ஒரு customer போறதுக்கு முன்னாடி எவ்வளவு குடுக்கிறாங்க. எவ்வளவு நாள் இருப்பாங்க? ஒவ்வொரு இயரும் இழக்கிற share-ஆல, ஒண்ணை divide பண்ணுங்க. பத்துல ஒண்ணை இழந்தா, பத்து years இருப்பாங்க. Paper-ல மட்டும்.
+
+சரி, பண்ணலாம். fourteen customers-க்கு two point two million dollars. அப்போ ஒருத்தரை பிடிக்க one fifty nine thousand.
+
+Year-க்கு one hundred six thousand pay பண்றாங்க, அதுல seventy eight percent நம்மகிட்ட இருக்கும். அதனால திரும்ப சம்பாதிக்க twenty three months ஆகுது.
+
+ஒவ்வொரு இயரும் ARR-ல eleven percent இழக்கிறோம். அப்போ paper-ல, ஒரு customer ஒன்பது years இருப்பாங்க. seven fifty thousand கொண்டு வருவாங்க.
+
+அதை அவங்க cost-ஆல divide பண்ணுங்க. four point seven. three-க்கு மேல எதுவும் good-னு சொல்லுவாங்க. அதனால இது slide-ல போகும், எல்லாரும் கை தட்டுவாங்க.
+
+ஒரே ஒரு problem. Lumora ஆரம்பிச்சு நாலு years-தான் ஆகுது. அப்போ ஒன்பது years இருந்த அந்த customers யாரு?
+
+அதனால ஒரு limit வைக்கிறோம். Maximum அஞ்சு years. அது ஒரு choice-தான், ஆனா honest-ஆன choice.
+
+அந்த limit-ஐ, number-க்கு பக்கத்துலயே எழுதுங்க. அப்போ யாரும் கேக்க வேண்டியதே இல்ல.
+
+அப்போ அஞ்சு, ஒன்பது, இதுல எது சின்னதோ அது. இப்போ four point seven இல்ல, two point six. அதே company, அதே customers.
+
+இப்போ split. Large-க்கும் small-க்கும், எல்லாத்தையும் பக்கத்துல copy பண்றேன்.
+
+Large customers. ஒருத்தரை பிடிக்க two forty thousand, nineteen months-ல திரும்ப வருது. நம்ம limit வச்சும், three point two. Good.
+
+Small customers. திரும்ப சம்பாதிக்க forty one months. forty six months-ல அவங்க போயிடுறாங்க. அப்போ நம்ம பணத்தை திரும்ப எடுக்க, மூணரை years வேலை செய்யுறோம், அப்புறம் அவங்க இல்ல. one point one. அது இயருக்கு seven eighty thousand dollars, கிட்டத்தட்ட எதுக்குமே இல்லாம.
+
+பெரும்பாலான companies இதுல பொய் சொல்றது இல்ல. சின்ன சின்ன choices பண்ணுவாங்க, எல்லாமே ஒரே பக்கம் போகும். CAC-ல ads மட்டும். Margin இல்ல, full price.
+
+Years-க்கு limit இல்ல. எல்லாருக்கும் ஒரே number. Meeting-க்கு முன்னாடி அதை fix பண்றது நீங்களா இருந்தா, உங்க CEO-ஐ ஒரு மோசமான நேரத்துல இருந்து காப்பாத்திட்டீங்க.
+
+முடிக்கலாம். எல்லா cost-ஐயும் CAC-ல போடுங்க.
+
+LTV-ஐ விட payback-ஐ மாத்தி காட்டுறது கஷ்டம், அதனால அதை first பாருங்க.
+
+Lifetime-க்கு ஒரு limit வைங்க.
+
+இப்போ நீங்க try பண்ணுங்க. Next lesson-ல, இந்த numbers எதுலயும் இன்னும் தெரியாத ஒரு problem-ஐ கண்டுபிடிக்கலாம்.

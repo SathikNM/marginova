@@ -1,0 +1,29 @@
+Welcome to Marginova. வாங்க. பெரும்பாலான companies revenue-ஐ இப்படித்தான் forecast பண்ணுவாங்க. Last இயரை எடுத்து, ten percent add பண்ணுவாங்க.
+
+ஏன் பத்து? கேக்க நல்லா இருக்கு, அதனால. நம்மால பதில் சொல்லக் கூடிய ஒண்ணை build பண்ணலாம்.
+
+மேல இருந்து பாத்தா, அது ஒரே ஒரு number. ஒரு minute-தான் ஆகும். ஆனா அங்க எப்படி போவோம்னு யாராவது கேட்டா, பதில் இருக்காது.
+
+கீழ இருந்து பாத்தா, ஒவ்வொரு product-க்கும் ரெண்டு questions கேக்கிறோம். எத்தனை விப்போம்? என்ன price-ல? அதுக்கு அதிக time ஆகும். ஆனா ஒவ்வொரு number-ஐயும் check பண்ணலாம், மாத்தலாம்.
+
+இது Ashgrove. அவங்க மூணு வகையான bikes விக்கிறாங்க. City bikes, e-bikes, kids bikes. Last year வித்தது இதுதான், prices-ஓடயும் costs-ஓடயும்.
+
+நம்ம assumptions இதுதான். City bikes, four percent கம்மி, ஆனா price-ஐ ஏத்துறோம். E-bikes, eighteen percent அதிகம், ஆனா owner price-ஐ five percent குறைக்க விரும்புறதால மட்டும்தான். Kids bikes, கொஞ்சம் அதிகம்.
+
+அப்போ புது units, புது prices. கீழ copy பண்ணுங்க.
+
+Units times price. nine point three million. அதுல பாதி e-bikes.
+
+Owner சொன்ன ten percent-ஓட, nine point seven million வரும். நமக்கு nine point three வருது. அப்போ four hundred thousand கம்மி, அஞ்சரை percent வளருது.
+
+ஆனா கொஞ்சம் பொறுங்க. Bikes-க்கு pay பண்ணதுக்கு அப்புறம் என்ன மீதின்னும் பாக்கலாம். Units, times price minus cost. அதுதான் margin. அது one point three percent வளருது.
+
+அப்போ revenue five point five ஏறுது, margin one point three-தான். நிறைய அதிகமா விக்கிறோம், ஆனா கிட்டத்தட்ட எதுவும் மீதி இல்ல. இங்க ஏதோ வித்தியாசமா இருக்கு. அதை கண்டுபிடிப்போம்.
+
+ஒரு recap. ஒவ்வொரு product-க்கும், units times price.
+
+ஒவ்வொரு number-க்கும் ஒரு reason இருக்கணும்.
+
+பக்கத்துல margin-ஐயும் எப்பவும் காட்டுங்க, ஏன்னா revenue மட்டும் உங்களை ஏமாத்திடும்.
+
+Try பண்ணுங்க. அப்புறம், இயரை twelve months-க்கு பிரிக்கலாம்.

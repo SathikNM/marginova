@@ -1,0 +1,33 @@
+Welcome to Marginova. இது lesson three. ஒரு easy question. Harbour gym-ல எத்தனை active members இருக்காங்க?
+
+Sales, four hundred-னு சொல்லுது. Finance, three seventy three-னு சொல்லுது. Gym manager, two fifty one-னு சொல்றாங்க. மூணு பேரும் சரிதான்.
+
+List இதுதான். ஒவ்வொரு contract-க்கும் ஒரு row. எப்போ join பண்ணாங்க, last payment, membership-ஐ freeze பண்ணியிருக்காங்களா, last visit எப்போ.
+
+Sales team மாதிரி count பண்ணலாம். Contract இருக்கிற எல்லாரும். four hundred. Sales-க்கு அது சரி, ஏன்னா அவங்க விக்கிறது contracts.
+
+இப்போ finance. September-ல pay பண்ணவங்களை மட்டும்தான் count பண்ணுவாங்க. அதனால கவுண்ட் இஃப்ஸ், payment date September first, இல்லன்னா அதுக்கு அப்புறம் இருக்கணும். three seventy three.
+
+Gym manager, உண்மையிலயே வர்ற people-ஐ பாக்க விரும்புறாங்க. அதனால pay பண்ணியிருக்கணும், freeze ஆகியிருக்கக் கூடாது, அந்த month ஒரு தடவையாவது வந்திருக்கணும். அதே formula, இன்னும் ரெண்டு conditions-ஓட. two fifty one.
+
+அப்போ difference-ஐ பாருங்க. one twenty two பேர் pay பண்றாங்க, ஆனா வர்றது இல்ல. அடுத்து அவங்களுக்கு என்ன ஆகும்னு, lesson two-ல இருந்து நமக்கு தெரியும்.
+
+அப்போ யார் சரி? நீங்க என்ன முடிவு பண்ணப் போறீங்கங்கிறதை பொறுத்தது. Sales-ஐ count பண்ண, contract number நல்லது. ஆனா pay பண்றதை நிறுத்தினவங்களும் அதுல இருக்காங்க.
+
+Cash-க்கு, finance-ஓட number நல்லது. ஆனா போகப் போறவங்களை அது மறைச்சிடும்.
+
+Pay பண்ணி, வரவும் செஞ்சவங்க. நமக்கு அதுதான் best. Members சந்தோஷமா இருக்காங்களான்னு அது சொல்லும். அப்போ இனிமே active-னா அதுதான். எல்லாருக்கும். எல்லா meeting-லயும்.
+
+அதை எழுதி வைங்க. இது ஒரு KPI card. என்ன count பண்றோம்? அது எங்க இருந்து வருது? ஒவ்வொண்ணுக்கும் ஒரு sentence. ஒரு முழு page வேணும்னா, அது ரொம்ப complicated.
+
+அதுக்கு owner யாரு? ஒரு person, ஒரு department இல்ல. அதை எப்போ பாப்போம்?
+
+கடைசி line-ஐதான் நிறைய companies விட்டுடும். அது red ஆனா என்ன செய்வோம்? அதுக்கு பதில் சொல்ல முடியலைன்னா, இந்த KPI உங்களுக்கு தேவையே இல்ல.
+
+OK, ஒரு quick recap. ஒரு word மூணு numbers குடுத்தா, first அந்த word-ஐ fix பண்ணுங்க.
+
+முடிவு எடுக்க help பண்ற definition-ஐ choose பண்ணி, எல்லா இடத்துலயும் அதையே use பண்ணுங்க.
+
+அப்புறம் card-ஐ எழுதுங்க. என்ன, எங்க, யாரு, எப்போ, red ஆனா என்ன.
+
+இப்போ நீங்க try பண்ணுங்க. இதுக்கு அப்புறம், ஒரு number எப்போ நல்லது, எப்போ கெட்டதுன்னு முடிவு பண்ணலாம்.

@@ -1,0 +1,39 @@
+Welcome to Marginova. இது lesson two. Monthly report-ல இருக்கிற ஒவ்வொரு number-க்கும் ஒரு problem இருக்கு. அது ஏற்கனவே நடந்து முடிஞ்சது.
+
+ஆனா சிலது, மத்ததை விட முன்னாடியே நடக்கும். நமக்கு வேண்டியது அதுதான்.
+
+Gym-ஐ விட்டு போற ஒருத்தரை நினைச்சுப் பாருங்க. யாரும் காலையில எழுந்து உடனே cancel பண்ண மாட்டாங்க. முதல்ல, வர்றது குறையும்.
+
+அப்புறம் வர்றதையே நிறுத்திடுவாங்க.
+
+சில weeks கழிச்சு, cancel பண்ணுவாங்க.
+
+அதுக்கு அப்புறம்தான், revenue-ல நமக்கு அது தெரியும். அப்போ revenue, கதையோட கடைசி. நமக்கு வேண்டியது முதல் page.
+
+இதோ eighteen months. First revenue-ஐ பாருங்க. one point one five million, one point one six, one point one seven. Last February வரைக்கும் ஏறிக்கிட்டே இருக்கு. அப்போ கிட்டத்தட்ட ஒரு year, report நல்லாதான் தெரிஞ்சுது.
+
+இப்போ, ஒரு member எத்தனை தடவை வர்றாங்கன்னு பாருங்க. Month-க்கு six point one visits. Last October-ல five point six. இன்னைக்கு four point five.
+
+அதை வரைஞ்சு பாக்கலாம். Visits குறையுது. கொஞ்சம் கழிச்சு, cancellations ஏறுது. உங்க கண்ணாலயே பாக்கலாம். ஆனா ஒரு number வச்சும் check பண்ணலாம்.
+
+அந்த function பேரு correl. ரெண்டு columns எவ்வளவு சேர்ந்து நகருதுன்னு அது சொல்லும். Zero-னா, சேர்ந்து நகரல. One, இல்லன்னா minus one-னா, twins மாதிரி நகருது. இங்க, minus zero point nine three.
+
+இப்போ interesting-ஆன part. Visits-ஐ, ரெண்டு months கழிச்சு வர்ற cancellations-ஓட compare பண்றேன். அதனால ரெண்டாவது column, ரெண்டு rows கீழ start ஆகுது. Minus zero point nine nine. அது இன்னும் close.
+
+அதே month-ல, visits against revenue. வெறும் minus zero point four three. அப்போ revenue-ஐ மட்டும் பாத்தா, இதை miss பண்ணிடுவீங்க.
+
+நம்ம early sign அதுதான். இன்னைக்கு visits விழுந்தா, ரெண்டு months-ல cancellations ஏறும். ஏதாவது செய்ய, நமக்கு ரெண்டு months கிடைக்குது.
+
+ஆனா ஒரு warning. ரெண்டு விஷயம் சேர்ந்து நகருதுன்னு மட்டும்தான் இந்த number காட்டும். ஒண்ணுக்கு இன்னொண்ணு காரணம்னு அது prove பண்ணாது. Ice cream-உம் sunburn-உம் கூட சேர்ந்துதான் நகரும்.
+
+அதனால போன பத்து பேருக்கு phone பண்ணி, ஏன்னு கேளுங்க. வர்றதுக்கு time இல்லன்னு சொன்னா, visits-தான் சரியான number-னு தெரிஞ்சிடும்.
+
+ஆறு months-ல மறுபடியும் check பண்ணுங்க, ஏன்னா எல்லாமே மாறும்.
+
+முடிக்கலாம். Revenue, கதையோட கடைசி page. முதல் page-ஐ தேடுங்க.
+
+Months-ஐ நகர்த்தி, எது முன்னாடி மாறுதுன்னு பாருங்க.
+
+அப்புறம் போய், people-கிட்ட கேளுங்க.
+
+File-ல try பண்ணுங்க. Next, மூணு teams-கிட்ட ரொம்ப easy-ஆன ஒரு question கேட்டு, மூணு வேற வேற பதில் வாங்கலாம்.
