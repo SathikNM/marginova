@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://marginovaai.com/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://marginovaai.com/services.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://marginovaai.com/services.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://marginovaai.com/part-time-analyst.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://marginovaai.com/service-management-reporting.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://marginovaai.com/service-budgeting-forecasting.html</loc><lastmod>2026-12-31</lastmod></url>
@@ -13,8 +13,8 @@
 <url><loc>https://marginovaai.com/service-pricing-profitability.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://marginovaai.com/service-strategic-planning.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://marginovaai.com/sample-report.html</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://marginovaai.com/checkup.html</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://marginovaai.com/tools.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://marginovaai.com/checkup.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://marginovaai.com/tools.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://marginovaai.com/reports.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://marginovaai.com/course-claude-fpa.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://marginovaai.com/claude-fpa-1.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -686,9 +686,9 @@
 <url><loc>https://marginovaai.com/checklists.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://marginovaai.com/glossary.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://marginovaai.com/how-we-work.html</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://marginovaai.com/challenge.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://marginovaai.com/challenge.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://marginovaai.com/ai.html</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://marginovaai.com/agents.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://marginovaai.com/agents.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://marginovaai.com/agent-bank-matcher.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://marginovaai.com/agent-statement-matcher.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://marginovaai.com/agent-journal-tester.html</loc><lastmod>2026-12-30</lastmod></url>
@@ -798,6 +798,6 @@
 <url><loc>https://marginovaai.com/ai-prompts.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://marginovaai.com/short-projects.html</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://marginovaai.com/about.html</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://marginovaai.com/contact.html</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://marginovaai.com/contact.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://marginovaai.com/privacy.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
