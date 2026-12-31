@@ -25,6 +25,13 @@ class Burst:
         for o, d, r, ph, z in s.p:
             if not 0 < u < 1: sc3(o, 0); continue
             e = 1 - (1 - u) ** 3; o.location = at + d * r * s.R * e + V((0, 0, -.75 * s.R * u * u)); o.rotation_euler = (ph + 7 * u, ph * 2 + 5 * u, ph); sc3(o, z * min(1, u * 9) * min(1, 3.2 * (1 - u)))
+def combed(o):
+    """melts the separate strands at the sides and back into one soft shape; the fringe keeps its detail"""
+    g = o.vertex_groups.new(name='c')
+    for v in o.data.vertices: g.add([v.index], ease((v.co.y + .24) / .2), 'REPLACE')
+    d = o.modifiers.new('s', 'SMOOTH'); d.factor = .7; d.iterations = 70; d.vertex_group = 'c'; bpy.context.view_layer.update()
+    n = bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get())); o.modifiers.clear(); o.data = n
+    for p in n.polygons: p.use_smooth = True
 class Head2(Head):
     def __init__(s, par, loc, size=1.2, **k):
         had = set(bpy.data.objects); super().__init__(par, loc, **k); s.g.scale = (size,) * 3; new = [o for o in bpy.data.objects if o not in had]; s.skull = max((o for o in new if o.type == 'MESH' and o.parent == s.g and o.data.materials[0] == skin(k.get('tone', 'a'))), key=lambda o: len(o.data.vertices))
@@ -38,7 +45,7 @@ class Head2(Head):
             for l, x, j, y in s.locks:
                 l.set([(x * .3, y * .85, .2), (x * .455, y + .01, -.08), (x * (.475 - j * .012), y, -.38), (x * (.4 - j * .02), y - .06, -.62)])
                 for bp, rr in zip(l.sp.bezier_points, (.08, .12, .12, .05)): bp.radius = rr
-            bpy.context.view_layer.update(); s.hair = melt([hair] + [l[0].o for l in s.locks], H, s.g, .015); s.h0 = [v.co.copy() for v in s.hair.data.vertices]; s.locks = []
+            bpy.context.view_layer.update(); s.hair = melt([hair] + [l[0].o for l in s.locks], H, s.g, .015); combed(s.hair); s.h0 = [v.co.copy() for v in s.hair.data.vertices]; s.locks = []
         for e, x in zip(s.eyes, (-1, 1)): e.location = (x * .163, -.35, .05)
         s.b0 = [b.o for b in s.brows]
     def sway(s, sw):
@@ -247,7 +254,7 @@ def student():
     def up(t):
         cam.up(t); hi = hold(t, .4, .5, .56, .66); joy = hold(t, .42, .5, .76, .88); wind = hold(t, .34, .41, .43, .48); hop = .05 * abs(math.sin(TAU * 1.5 * (t - .52) / .24)) * hold(t, .52, .55, .7, .76)
         br = wave(t, 2) * .01; T.location.z = br + hop; T.rotation_euler = (math.radians(3 - 4 * joy), math.radians(-6 * hi), math.radians(-10 * hi)); see = hold(t, .3, .4, .64, .78)
-        H.g.rotation_euler = (math.radians(9 - 13 * joy + 1.5 * wave(t, 5) * (1 - joy)), math.radians(4 * wave(t, 2, .2) + 6 * joy), math.radians(-4 + 5 * wave(t, 1, .4) - 14 * see)); H.face(blinkat(t, .15, .33, .86), (-.5 * see + .3 * wave(t, 2) * (1 - see), -.5 * (1 - see) + .15 * see), .38 + .62 * joy, .2 + .8 * joy, .06 * wave(t, 4) * joy)
+        H.g.rotation_euler = (math.radians(9 - 13 * joy + 1.5 * wave(t, 5) * (1 - joy)), math.radians(4 * wave(t, 2, .2) + 6 * joy), math.radians(-4 + 5 * wave(t, 1, .4) - 14 * see)); H.face(blinkat(t, .15, .33, .86), (-.5 * see + .3 * wave(t, 2) * (1 - see), -.5 * (1 - see) + .15 * see), .38 + .62 * joy, .75 + .25 * joy, .06 * wave(t, 4) * joy)
         sw = .05 * wave(t, 1, .1) + .07 * math.sin(TAU * 4 * (t - .5)) * hold(t, .48, .54, .6, .85)
         H.sway(sw)
         tas.set([(0, 0, .21), (.3, -.28, .215), (.55, -.51, .12), (.57 + sw * 1.6, -.53, -.08)]); tb.location = (.57 + sw * 2, -.53, -.18); tb.rotation_euler = (0, -sw * 2, 0)
@@ -257,8 +264,8 @@ def student():
             f = hi if i == 0 else joy; ty = max(0, wave(t, 11, i * .5)) * .045 * (1 - f); wr = V((x * .25 + .04 * wave(t, 3, i * .3) * (1 - f), -.58, .42 + ty)); sh = V((x * .36, .01, .75 + br + hop)); a = [sh, V((x * .53, -.1, .5)), V((x * .49, -.36, .4)), wr + V((0, .1, 0))]
             if i == 0: h_ = Pi @ (tgt + V((.12 + .22 * wind, -.0, -.1 - .1 * wind))); b = [sh, sh.lerp(h_, .3) + V((-.05, -.05, -.08)), sh.lerp(h_, .6) + V((-.05, -.05, -.07)), h_]
             else: b = [sh, sh + V((.2, -.08, -.02)), sh + V((.34, -.16, .16)), sh + V((.27, -.2, .5 + .06 * wave(t, 6)))]
-            p = mix(a, b, f); arms[i].set(p); d = (p[3] - p[2]).normalized(); hands[i].location = p[3] + d * .01
-            e1 = V((-1.36, 0, -x * .17)); e2 = V((-math.pi + .1, -.25, .3)) if i == 0 else V((-math.pi + .1, .2, 0)); hands[i].rotation_euler = e1.lerp(e2, f)
+            p = mix(a, b, f); w0, w1 = V(a[3]), V(b[3]); sf = math.sin(math.pi * f); p[3] = V((w0.x + (w1.x - w0.x) * f + x * .2 * sf, w0.y + (w1.y - w0.y) * f ** 3 + .1 * sf, w0.z + (w1.z - w0.z) * f ** .55)); p[2] += V((x * .1, .06, 0)) * sf; arms[i].set(p); d = (p[3] - p[2]).normalized(); hands[i].location = p[3] + d * .01
+            e1 = V((-1.36, 0, -x * .17)); e2 = V((-math.pi + .1, -.25, .3)) if i == 0 else V((-math.pi + .1, .2, 0)); hands[i].rotation_euler = e1.lerp(e2, f ** .25)
         g = bot.g; g.location = (-.78 + .06 * hi - .06 * wind, -.25, 1.82 + .07 * wave(t, 2, .3) * (1 - hi) + .1 * joy); g.rotation_euler = (0, math.radians(3 * wave(t, 2, .1) + 4 * hi - 5 * wind), math.radians(14 + 5 * wave(t, 1, .5) + 14 * see)); bot.h.rotation_euler = (math.radians(3 * wave(t, 2, .2) - 5 * joy), math.radians(6 * wave(t, 2, .4) * (1 - hi) + 3 * hi), math.radians(12 * wave(t, 1, .1) * (1 - see) + 12 * see))
         bpy.context.view_layer.update(); Gi = g.matrix_world.inverted(); point = V((.72, -.22, .42 + .06 * wave(t, 4))); five = Gi @ (tgt + V((-.1 - .24 * wind, 0, -.06 * wind))); hr = point.lerp(five, hi); bot.pose(1, hr, V((.06, -.02, -.16)))
         wv = .12 * wave(t, 5); cheer = V((-.72 + wv * .5, -.15, .52)); rest = V((-.66, -.22, -.3 + .05 * wave(t, 2))); bot.pose(0, rest.lerp(cheer, max(joy, 1 - span(t, .1, .2) if t < .5 else span(t, .94, 1)) if False else joy), V((-.12, .02, -.06))); bot.face(joy, blinkat(t, .1, .27, .9))
