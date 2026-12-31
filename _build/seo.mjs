@@ -43,7 +43,7 @@ const head = {
   'challenge.html': ['Business Simulation Game for Students, Free | Marginova', 'A free business simulation for finance students: set price, stock, sales team and credit terms for four quarters, and watch profit and cash.'],
   'training.html': ['Finance and AI Training for Teams | Marginova', 'Finance and AI training for company teams, built around the reports your team already uses. Variance analysis, forecasting, modelling and safe AI.'],
   'certificate.html': ['Free Finance Course Certificate and Badge | Marginova', 'Finish a free Marginova finance course, type your name and download your certificate and badge. It shows completion and is not an accredited qualification.'],
-  'about.html': ['About Marginova: AI Finance for All'],
+  'about.html': ['About Marginova (Marginova AI): AI Finance for All', 'Marginova, also called Marginova AI, is an online finance company with free finance courses and tools, part-time analysts and short projects for companies.'],
   'how-we-work.html': ['How We Work: Your First 90 Days | Marginova'],
   'contact.html': ['Contact Marginova: Finance Help and Courses', 'Contact Marginova about a part-time finance analyst, a short project, team training, sample reports or free finance courses.'],
   'privacy.html': ['Privacy Policy | Marginova', 'What the Marginova website does and does not collect when you take a course, use a tool or download a report.'],
@@ -126,7 +126,7 @@ export function seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starte
     put(f, { title: [`Free ${t} Online | Marginova`, `Free ${t} | Marginova`].find(x => x.length <= 62) || `${t} | Marginova`, desc: join(plain(a.line), 'Free online tool with no account.', 'Use your own figures and see the working.', 'Your data stays in your browser.'), graph: () => [{ '@type': 'WebApplication', name: plain(a.name), alternateName: t, description: plain(a.line), url: abs(f), applicationCategory: 'FinanceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' }, publisher: org }, crumbs([['Free finance tools', 'agents.html'], [a.name, f]])] });
   }
   put('index.html', { graph: () => [
-    { ...org, alternateName: 'Marginova AI', logo: `${site}/assets/img/app-icon.png`, slogan: 'Light up your margins.', description: `Marginova offers part-time finance analysts, short-term finance projects and ${nCourses} free finance courses, many of them about using AI.` },
+    { ...org, alternateName: 'Marginova AI', logo: `${site}/assets/img/app-icon.png`, slogan: 'Light up your margins.', disambiguatingDescription: 'Online finance education and FP&A services company at marginovaai.com.', description: `Marginova offers part-time finance analysts, short-term finance projects and ${nCourses} free finance courses, many of them about using AI.` },
     { '@type': 'WebSite', '@id': `${site}/#website`, name: 'Marginova', alternateName: ['Marginova AI', 'marginovaai.com'], url: `${site}/`, inLanguage: 'en', publisher: org }] });
 
   // when each page first appeared and last changed. The build keeps this file up to date.

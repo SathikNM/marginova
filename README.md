@@ -52,6 +52,7 @@ The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pag
 - `_build/learn.mjs`: the starter courses, learning paths and practice projects
 - `_build/covers.mjs`: draws the light cover pictures for the recorded lessons
 - `assets/js/learn.js`: remembers finished steps and filters the course cards
+- `favicon.png` and `favicon.ico`: the logo in browser tabs and Google results. Google does not list SVG among the formats it accepts. Keep these file names, because Google wants an address that does not change
 - `_build/seo.mjs`: what search engines and AI assistants read: page titles and descriptions, structured data, the sitemap and `llms.txt`. New courses, lessons, agents and articles are covered on their own. `_build/dates.json` records when each page first appeared and last changed; the build updates it, so commit it with the pages. Keep `googleda29511838085f38.html` (it proves to Google that you own the site) and the `.txt` file with the long name (the same for Bing)
 - `_build/build.mjs`: all other pages, the header, the footer and the sample report figures
 - `_build/visuals.mjs`: the small illustrations and the home page bridge
