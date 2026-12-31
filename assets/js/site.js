@@ -390,7 +390,18 @@
     var open = document.createElement("button"); open.type = "button"; open.className = "askbtn noprint"; open.textContent = "Ask Marginova";
     document.body.appendChild(open);
     /* step aside when the page already shows a contact button or the footer */
-    if (window.IntersectionObserver) { var near = [], io = new IntersectionObserver(function (es) { es.forEach(function (e) { near = near.filter(function (x) { return x !== e.target; }); if (e.isIntersecting) near.push(e.target); }); open.classList.toggle("away", near.length > 0); }); $$(".close, footer").forEach(function (e) { io.observe(e); }); }
+    /* and when it would cover a button, a field or a card's call to action */
+    var covers = function () {
+      var r = open.getBoundingClientRect(), x0 = innerWidth - r.width - parseFloat(getComputedStyle(open).right), y0 = innerHeight - r.height - parseFloat(getComputedStyle(open).bottom);
+      for (var i = 0; i < 5; i++) for (var k = 0; k < 3; k++) {
+        var hit = document.elementsFromPoint(x0 + r.width * i / 4 - (i === 4 ? 1 : 0), y0 + r.height * k / 2 - (k === 2 ? 1 : 0));
+        for (var n = 0; n < hit.length; n++) if (hit[n] !== open && hit[n].closest("main .ccard b, main .btn, main button, main input, main select, main textarea, main summary")) return true;
+      }
+      return false;
+    };
+    var near = [], tick = 0, step = function () { if (!tick) tick = requestAnimationFrame(function () { tick = 0; open.classList.toggle("away", near.length > 0 || covers()); }); };
+    addEventListener("scroll", step, { passive: true }); addEventListener("resize", step); step();
+    if (window.IntersectionObserver) { var io = new IntersectionObserver(function (es) { es.forEach(function (e) { near = near.filter(function (x) { return x !== e.target; }); if (e.isIntersecting) near.push(e.target); }); step(); }); $$(".close, footer").forEach(function (e) { io.observe(e); }); }
     var box, data, input, out;
     var make = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
     var search = function (q) {

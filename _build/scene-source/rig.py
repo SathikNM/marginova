@@ -112,7 +112,7 @@ class Head:
                 for j in range(6): y = -.13 + j * .09; s.locks.append((lock([(x * .38, y, .2), (x * .47, y + .02, -.1), (x * (.47 - j * .015), y, -.4), (x * (.38 - j * .02), y - .08, -.66)], .085, H, g), x, j, y))
             for j in range(7): x = -.33 + j * .11; lock([(x, .3, .25), (x * 1.15, .42, -.1), (x * 1.1, .4, -.45), (x, .33, -.75)], .1, H, g)
         if style == 'curly':
-            headshape(H, g, 1.04, lambda c: c.z > (.18 if c.y < -.2 else 0 if c.y < .02 else -.26)); rr = random.Random(3)
+            headshape(H, g, 1.04, lambda c: c.z > (.27 if c.y < -.2 else 0 if c.y < .02 else -.26)); rr = random.Random(3)
             for i in range(95):
                 a = rr.uniform(0, 6.283); u = rr.uniform(-.2, 1); q = math.sqrt(max(0, 1 - u * u)); p = V((q * math.cos(a) * .47, q * math.sin(a) * .47, u * .52))
                 if p.y < -.15 and p.z < .27: continue

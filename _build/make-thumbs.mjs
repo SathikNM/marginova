@@ -7,7 +7,7 @@ const at = p => fileURLToPath(new URL(p, import.meta.url)), b64 = p => readFileS
 const wordsOnly = process.argv.includes('--words'), only = process.argv.slice(2).filter(x => x !== '--words'), esc = s => s.replace(/&/g, '&amp;');
 mkdirSync(at('../assets/thumbs/scene'), { recursive: true });
 const br = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
-const p = await br.newPage({ viewport: { width: 1120, height: 630 } });
+const p = await br.newPage({ viewport: { width: 1120, height: 630 }, deviceScaleFactor: wordsOnly ? 2 : 1 });
 const mark = readFileSync(at('../assets/img/symbol.svg'), 'utf8').replace(/<\?xml[^>]*>/, '');
 const css = `@font-face{font-family:O;src:url(data:font/woff2;base64,${b64('../assets/fonts/outfit.woff2')});font-weight:100 900}
 *{margin:0;box-sizing:border-box}body{width:1120px;height:630px;overflow:hidden;position:relative;font-family:O}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}

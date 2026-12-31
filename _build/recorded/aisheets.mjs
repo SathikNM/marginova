@@ -75,7 +75,7 @@ export const lessons = [
   ] },
 { id: 4, name: 'The month that won’t stay closed', line: 'If it changes on its own, it doesn’t belong in a closed month.',
   prompts: [['Freeze the rate', ratePrompt]],
-  task: 'Fill in both columns in the sheet Rates. Then type 1.05 as the rate of today. What does November say now?',
+  task: 'Fill in both columns in the sheet Rates. Then type 1.05 as the rate of today. What does November say now? One rule for real books: sales in another currency take the rate of the day of the sale, or a fair monthly average. The rate at month end is for what customers still owe you (IAS 21).',
   q: { q: 'Two invoices are 30,000 euros together. The rate goes from 1.10 to 1.14. By how many dollars does the revenue change?', answer: 1200, why: '30,000 × 0.04 = 1,200 dollars.' },
   slides: [
     title(4, 'The month that won’t stay closed', T, ['Lesson four. November’s closed. The owner has the report, 79,000 dollars of revenue. And two weeks later, they open the sheet, and it says 80,200. “Who’s changed my numbers?” Everybody looks at you.']),

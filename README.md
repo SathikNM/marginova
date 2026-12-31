@@ -4,7 +4,7 @@ A plain HTML site. It needs no server and no installation. Open `index.html` to 
 
 ## Before you publish
 1. Open `assets/js/config.js` and add your email, phone, WhatsApp, location and LinkedIn. Every page updates. Until an email address is set, the contact form tells visitors it is not connected.
-2. `inbox` in the same file is the address of the private admin inbox, a Google Apps Script in the owner's Google account. Contact messages, report downloads, course sign-ups and visit counts go there, and only the owner can open the admin page. The script's source is in `_build/admin`. `admin/` is the owner's installable phone app: it holds no data and only opens that page. The build does not touch it. `assets/js/signal.js` sends the counts. `assets/js/signup.js` keeps each course closed until the learner has sent their name, email, country, university and faculty; its lists of countries and faculties are at the top of the file. Without an inbox, courses stay open. If you clear it, all of these stop. Without an inbox you can use a form service: create a form at a form service such as Formspree and paste its address into `formEndpoint`. It receives the emails visitors leave before they download a report, and contact messages too. **On the published site, report downloads stay closed until this is set.** When you open the site from your own computer, they work without it so you can preview them. Name the service in the privacy page.
+2. `inbox` in the same file is the address of the private admin inbox, a Google Apps Script in the owner's Google account. Contact messages, report downloads, course sign-ups and visit counts go there, and only the owner can open the admin page. The script's source is in `_build/admin`. It also emails learners (`courseEmails`, on an hourly trigger in the live script): up to two reminders when a course stands still, and best wishes when it is finished. The timing is in `MAIL` at the top of that part. `emails.html` stops them. The build writes the course names into `Code.gs`, so paste that file into the live script after you add or rename a course; until then, a new course gets a general text. `admin/` is the owner's installable phone app: it holds no data and only opens that page. The build does not touch it. `assets/js/signal.js` sends the counts. `assets/js/signup.js` keeps each course closed until the learner has sent their name, email, country, university and faculty; its lists of countries and faculties are at the top of the file. Without an inbox, courses stay open. If you clear it, all of these stop. Without an inbox you can use a form service: create a form at a form service such as Formspree and paste its address into `formEndpoint`. It receives the emails visitors leave before they download a report, and contact messages too. **On the published site, report downloads stay closed until this is set.** When you open the site from your own computer, they work without it so you can preview them. Name the service in the privacy page.
    The email step is a polite request, not a lock. On a plain website, anyone who is sent the direct address of a file can open it.
 3. Once you have a domain, set `siteUrl` and run `node _build/build.mjs`. This adds the sitemap and the search and sharing tags.
 
@@ -17,7 +17,15 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 - **Open a competition:** put the case file in `downloads/competitions`, fill in `file`, `opens`, `closes` and `results`, and paste your entry form address into `entryForm` in `assets/js/config.js`. The page then opens and closes by its dates. The build stops if a part is missing. The answer key and the case stay out of this public repository until the opening day.
 - **Add a winner:** add one line to `winners`, after the student agrees to be named.
 - **Set a live cohort date:** fill in `start`, `time` and `join` for that cohort. The menu then shows how many are open.
-- **Add a build lab:** copy an entry in `labs`. `_build/practice.py` makes the Excel files for labs and newer projects, and prints the numbers that the pages must show.
+- **Build labs are off the site.** Set `showLabs` to `true` in `_build/student.mjs` to bring the pages back, then add links to them in `_build/build.mjs`. To add a lab, copy an entry in `labs`. `_build/practice.py` makes the Excel files for labs and newer projects, and prints the numbers that the pages must show.
+
+## Path quiz, weekly challenge, leaderboard, job kit and ambassadors
+The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pages.mjs` and the browser part in `assets/js/community.js`.
+- **WhatsApp group:** paste the invite link into `community` in `assets/js/config.js`. Every group button appears then. Without a link they stay hidden.
+- **Weekly challenge:** a new problem opens each Monday from `weeklyStart`, without a build. Add more to the end of `weekly`. Answers arrive in the admin inbox as enquiries.
+- **Best weekly answers and ambassadors:** add one line to `weeklyBest` or `ambassadors`, after the student agrees to be named.
+- **Leaderboard:** the inbox script sends university totals only (`board_` in `_build/admin/Code.gs`), for universities with three or more learners. To join two spellings, add a row to the Universities tab of the sheet: the name as typed, then the name to show. An empty second cell hides the name.
+- **CV template:** `_build/cv-template.py` makes it.
 
 ## Publish with GitHub Pages
 1. Create a repository on GitHub and push this folder to the `main` branch.
@@ -26,10 +34,13 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 
 ## Change the content
 - `_build/content.mjs`: services, articles, the report library, practice questions and course dates
+- `_build/articles/`: the other 92 articles, one text file per topic. To add one, copy a block that starts with `===` and change it. Each `sum` line is a calculation that the build checks against the text, and the build stops if a figure is wrong. Then run `node _build/make-thumbs.mjs` for its picture and the build again. The first 8 articles are in `_build/content.mjs`
 - `_build/ai.mjs`: the AI agents, readiness questions, prompts and short projects
 - `assets/js/agents.js`: the free agents that visitors use. Copy an `add(...)` block to add one, then run the build so it joins the list and the search
 - `assets/js/home.js`: the AI course row and "find the mistake" on the home page (its lines are in `_build/build.mjs`)
-- `_build/robot/robot.js`: the 3D robot on the home page. After a change, run `npm install` and `npm run build` in `_build/robot`. That writes `assets/js/robot.js`. Open `index.html?poster=9.2` to see one still moment, which is how `assets/img/robot.webp` was made. It is drawn with three.js (MIT licence)
+- `assets/js/talker.js`: the speaking robot at the top of the home page: its words on screen, their timing, and when it speaks or pauses. The film is `assets/films/robot-speaks.mp4` (and `-small` for phones). It is made from `_build/robot/speaking`: `hero.js` holds the scenes, `rig.js` the robot, `music.py` the music and sounds (it needs `voice.wav` from the promo source files)
+- **To bring back the silent robot with the profit bridge:** change `heroRobot` from `'speaking'` to `'bridge'` in `_build/build.mjs`, then run the build
+- `_build/robot/robot.js`: that silent 3D robot. After a change, run `npm install` and `npm run build` in `_build/robot`. That writes `assets/js/robot.js`. Open `index.html?poster=9.2` to see one still moment, which is how `assets/img/robot.webp` was made. It is drawn with three.js (MIT licence)
 - `assets/js/agent-run.js`: the page that runs them, with the chat window
 - `assets/js/chat.js`: works out the chat answers from the result, the visitor's figures and the site's pages
 - `assets/js/chat-know.js`: finance questions and answers for the chat. Copy a line to teach it a new one
@@ -39,9 +50,12 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 - `_build/course-claude.mjs`: the Claude for FP&A course: slides, narration, tasks and questions. `_build/course-prompts.mjs` holds its prompts and `_build/answers` the answers Claude gave. `live(...)` replays a prompt and its answer, and `calc(...)` lists what to do in the spreadsheet recording. The files are in `downloads/claude-fpa` (made by `_build/course-files.py`) and are open to everyone, without the email step
 - `downloads/`: the report files. To add one, put it here and add an entry to `reports` in `_build/content.mjs`
 - `_build/workbooks.py` and `_build/board-pack.html`: the sources of the Excel files and the board pack
-- `_build/learn.mjs`: the starter courses, learning paths and practice projects
+- `_build/learn.mjs`: the starter courses, learning paths and the first ten practice projects
+- `_build/projects/`: the other practice projects, in Python. Run `python3 _build/projects/make.py [ids]` to rebuild the working and completed files. It needs openpyxl and LibreOffice, checks each main number a second way and writes `made.json`
+- `_build/project-pages.mjs`: the projects page, the page of each project, and the guidance for the older projects
 - `_build/covers.mjs`: draws the light cover pictures for the recorded lessons
 - `assets/js/learn.js`: remembers finished steps and filters the course cards
+- `favicon.png` and `favicon.ico`: the logo in browser tabs and Google results. Google does not list SVG among the formats it accepts. Keep these file names, because Google wants an address that does not change
 - `_build/seo.mjs`: what search engines and AI assistants read: page titles and descriptions, structured data, the sitemap and `llms.txt`. New courses, lessons, agents and articles are covered on their own. `_build/dates.json` records when each page first appeared and last changed; the build updates it, so commit it with the pages. Keep `googleda29511838085f38.html` (it proves to Google that you own the site) and the `.txt` file with the long name (the same for Bing)
 - `_build/build.mjs`: all other pages, the header, the footer and the sample report figures
 - `_build/visuals.mjs`: the small illustrations and the home page bridge

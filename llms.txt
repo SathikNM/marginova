@@ -112,6 +112,75 @@
 - [Check what AI tells you](https://marginovaai.com/course-checking-ai.html): Beginner starter course. Trace the numbers in an AI draft and catch the claim that is not true.
 - [Strategy and payback](https://marginovaai.com/course-strategy-payback.html): Advanced starter course. Compare choices by cash needed, payback and the point where you would stop.
 
+## For students
+- [Find your finance path](https://marginovaai.com/quiz.html): Five questions that give the right courses in the right order.
+- [Weekly challenge](https://marginovaai.com/weekly.html): One short finance problem each week.
+- [University leaderboard](https://marginovaai.com/leaderboard.html): Universities by courses finished and learners, as totals only.
+- [Job-ready kit](https://marginovaai.com/job-kit.html): CV template, interview questions with answers and certificates on LinkedIn.
+- [Student ambassadors](https://marginovaai.com/ambassadors.html): A volunteer role for one student at each university.
+
+## Practice projects
+- [Explain a bad month](https://marginovaai.com/project-bad-month.html): Variance analysis, intermediate. Revenue missed budget by half a percent, yet the loss more than doubled. The CFO wants to know why before lunch.
+- [Audit a broken model](https://marginovaai.com/project-broken-model.html): Model review, advanced. A forecast model goes to investors tomorrow. Its own checks all say OK. It has six mistakes in it.
+- [Forecast 13 weeks of cash](https://marginovaai.com/project-thirteen-weeks.html): Cash flow, intermediate. The bank wants at least 250,000 in the account. Customers pay late, and each one is late in its own way.
+- [Forecast three futures](https://marginovaai.com/project-three-futures.html): Forecasting, advanced. The founders want to know when cash becomes a problem, and which assumption decides it.
+- [Write one page for the board](https://marginovaai.com/project-board-page.html): Board reporting, beginner. Five directors, ten minutes and one page. Two of them do not work in finance.
+- [Which products lose money?](https://marginovaai.com/project-shop-products.html): Profit, beginner. An online shop sells 14 products and every one has a healthy gross margin. Two of them lose money. The owner does not know which.
+- [Make it or buy it?](https://marginovaai.com/project-make-or-buy.html): Costing, intermediate. A workshop makes a bracket for 5.50. A supplier offers it for 4.60, and the owner wants to sign today.
+- [Budget the people in a clinic](https://marginovaai.com/project-clinic-budget.html): Budgeting, intermediate. Ten people, three start dates, one pay rise and an agency nurse. The manager needs the 2027 cost by month.
+- [Who should we call first?](https://marginovaai.com/project-late-payers.html): Cash flow, beginner. A supplier has 110 unpaid invoices and one person to chase them. It is Monday morning. Who gets the first call?
+- [Which site should open?](https://marginovaai.com/project-two-sites.html): Investment, advanced. A café company has money for one new site. One pays back sooner, the other earns more. The owner wants one answer.
+- [Turn a trial balance into a report](https://marginovaai.com/project-trial-balance.html): Reporting, beginner. The bookkeeper sends 29 accounts in code order. The owner wants eight lines, the budget beside them and one sentence on what happened in November.
+- [Sales went up. Why did profit fall?](https://marginovaai.com/project-price-volume-mix.html): Variance analysis, advanced. A coffee roaster sold more bags than last year and raised its prices. Gross profit still fell. The founder thinks the figures must be wrong.
+- [Did the kitchen really overspend?](https://marginovaai.com/project-flexible-budget.html): Variance analysis, intermediate. A caterer budgeted 4,000 meals and served 4,600. The report shows every cost over budget, and the head chef has been asked to explain.
+- [What does this business really earn?](https://marginovaai.com/project-clean-ebitda.html): Deal analysis, advanced. The owner of a tool maker wants to sell at six times EBITDA and has added back everything that felt unusual. The buyer asks you to check the list.
+- [Growing, or just opening shops?](https://marginovaai.com/project-like-for-like.html): Reporting, beginner. A bakery chain reports strong growth in total sales. An investor asks for like-for-like growth, and the room goes quiet.
+- [Should we close this division?](https://marginovaai.com/project-division-profit.html): Reporting, intermediate. After head office costs are shared out, one of four divisions makes a loss. A director wants to close it by the summer.
+- [Budget a business with seasons](https://marginovaai.com/project-seasonal-budget.html): Budgeting, beginner. The owner divides the yearly target by 12 and then worries every February. Three years of sales show a better way.
+- [Where will the year end?](https://marginovaai.com/project-six-plus-six.html): Forecasting, intermediate. Half the year is done. The partners double the first six months and call it a forecast. You know four things that will change after June.
+- [More guests or higher prices?](https://marginovaai.com/project-hotel-budget.html): Budgeting, intermediate. An 80-room hotel must add profit in 2027. Sales wants to fill more rooms. The manager would rather raise the rate. The budget can answer.
+- [Whose forecast should we trust?](https://marginovaai.com/project-forecast-score.html): Forecasting, intermediate. Sales, finance and a simple rule each forecast the same 12 months. Everyone remembers their good months. Score all three.
+- [Track four grants to the last coin](https://marginovaai.com/project-grant-tracker.html): Budgeting, intermediate. A charity runs four grants. Money not spent by the end date goes back to the donor, and one donor visits next month.
+- [Profit is up. Where did the cash go?](https://marginovaai.com/project-cash-statement.html): Cash flow, intermediate. A bike maker reports its best profit ever. Cash fell in the same year. The bank manager wants a cash flow statement by Friday.
+- [Free the cash inside the business](https://marginovaai.com/project-cash-cycle.html): Working capital, beginner. A distributor grows every year and is always short of cash. The answer is not a bigger loan. It sits in stock and in unpaid invoices.
+- [Will we break the bank’s rules?](https://marginovaai.com/project-loan-covenant.html): Cash flow, advanced. A quarry has a loan with two promises attached. Trading is slowing. The finance director wants to know which quarter breaks a promise, before the bank finds it.
+- [Take the discount or keep the cash?](https://marginovaai.com/project-early-discount.html): Working capital, beginner. Eight suppliers offer a small discount for paying early. The overdraft costs 11% a year. Someone has to decide, one supplier at a time.
+- [When must this startup raise money?](https://marginovaai.com/project-startup-runway.html): Cash flow, intermediate. A startup divides cash by last month’s burn and sees a comfortable runway. Three hires are about to start. The founders want one date.
+- [What does a 10% currency move cost?](https://marginovaai.com/project-currency-risk.html): Risk, intermediate. An importer in Singapore buys in dollars, euros and pounds and also sells in euros. The board asks how much it loses if the Singapore dollar weakens by 10%.
+- [How many customers does this café need?](https://marginovaai.com/project-cafe-breakeven.html): Pricing, beginner. A café sells six things at six prices. The owner asks a simple question: how many people must walk in each day before the café makes money?
+- [The best seller that loses money](https://marginovaai.com/project-activity-costing.html): Costing, advanced. A lamp maker spreads factory overhead by labour hours. On that basis every lamp makes money. The factory manager doubts it, because the small batches cause most of the work.
+- [Which jobs made money?](https://marginovaai.com/project-job-profit.html): Costing, intermediate. A joinery firm quoted 12 kitchens and won them all. The year was busy, but the bank account does not show it. The timesheets know why.
+- [Can we raise the price by 6%?](https://marginovaai.com/project-price-rise.html): Pricing, beginner. Costs are up and the owner wants to raise five prices by 6%. The sales manager says customers will leave. How many can leave before it hurts?
+- [Which customers cost more than they pay?](https://marginovaai.com/project-customer-cost.html): Profit, intermediate. The largest customer gets the best price, daily deliveries and most of the support team’s time. The owner calls it the best customer in the book.
+- [One machine, five products](https://marginovaai.com/project-scarce-hours.html): Costing, intermediate. Demand is higher than the kiln can handle. The sales team pushes the product with the highest margin. That is the wrong product to push.
+- [Where does the list price go?](https://marginovaai.com/project-price-waterfall.html): Pricing, advanced. The price list says one thing and the bank account says another. Between them sit discounts, bonuses, free freight and slow payment, and nobody has added them up.
+- [The table that cost too much](https://marginovaai.com/project-standard-cost.html): Costing, advanced. The factory made 2,150 tables in November for more than the standard cost. The buyer blames the workshop and the workshop blames the buyer. Both have a point.
+- [Build three statements that balance](https://marginovaai.com/project-three-statements.html): Modelling, advanced. A bakery wants a loan for new ovens. The bank asks for three years of profit, balance sheet and cash flow. If the balance sheet does not balance, the bank stops reading.
+- [What is this company worth?](https://marginovaai.com/project-value-company.html): Valuation, advanced. A buyer offers 7 million for a software firm. The founder feels it is low. You have a five-year forecast and one afternoon.
+- [Value a company from its peers](https://marginovaai.com/project-peer-multiples.html): Valuation, intermediate. Eight similar companies trade on the stock market. Your client is private and wants a price range by tomorrow. One of the eight will mislead you.
+- [Lease the van or buy it?](https://marginovaai.com/project-lease-or-buy.html): Investment, intermediate. The dealer says that leasing is cheaper because nothing is paid up front. The owner has cash for one van. Compare both over five years, in today’s money.
+- [Replace the machine or keep it?](https://marginovaai.com/project-new-machine.html): Investment, advanced. A new packing machine promises to save 118,000 a year. The old one still works and is worth something on the books. The board wants to know what really changes.
+- [Who owns what after the round?](https://marginovaai.com/project-cap-table.html): Fundraising, advanced. An investor offers 4 million at a value of 12 million before the money. The founders think they give away a quarter. The option pool says otherwise.
+- [Does this buyout pay?](https://marginovaai.com/project-buyout-returns.html): Investment, advanced. A fund can buy a label maker for 6.5 times EBITDA, with more than half of it borrowed. The partners want 20% a year. Where would the return come from?
+- [Will the deal help our shareholders?](https://marginovaai.com/project-merger-eps.html): Deal analysis, advanced. Orion wants to buy Vesper with cash, new debt and new shares. The chief executive says that earnings per share will rise in the first year. Check it.
+- [Is this rental building a good buy?](https://marginovaai.com/project-rental-property.html): Investment, intermediate. Eight flats are for sale and the agent quotes a yield of 9%. The agent forgot empty flats, repairs and the bank.
+- [Build the ARR bridge an investor trusts](https://marginovaai.com/project-arr-bridge.html): SaaS metrics, intermediate. The sales team reports net revenue retention of 128%. The investor has the customer list and gets a lower number. Find out who is right.
+- [How long do subscribers stay?](https://marginovaai.com/project-cohort-triangle.html): SaaS metrics, advanced. Total subscribers grow every month, so the team is happy. A list of 420 people with start and end dates shows what total growth hides.
+- [Which marketing channel pays back?](https://marginovaai.com/project-channel-payback.html): SaaS metrics, intermediate. The average cost to win a customer looks healthy. The average hides one channel that needs almost two years to earn its money back.
+- [How much of the pipeline is real?](https://marginovaai.com/project-sales-pipeline.html): Forecasting, intermediate. The sales director promises 1.2 million next quarter from 45 open deals. Some have not moved for months. Finance needs a number it can plan with.
+- [Clean a messy sales export](https://marginovaai.com/project-messy-sales.html): Data, beginner. The export has 160 lines, nine ways to write four regions, amounts stored as text and orders that appear twice. The sales meeting is in an hour.
+- [Which stock deserves your time?](https://marginovaai.com/project-stock-abc.html): Working capital, beginner. A hardware shop counts all 40 items every month. A few of them matter a lot, and some will sit on the shelf for more than a year.
+- [Is the power bill fixed or variable?](https://marginovaai.com/project-power-bill.html): Forecasting, intermediate. The electricity bill moves every month. The budget holds it flat. Two years of bills and machine hours can split it into a fixed part and a part for each hour.
+- [Match the bank to the books](https://marginovaai.com/project-bank-rec.html): Month end, beginner. The bank says one number and the ledger says another. The difference is 8 items hidden in more than 40 lines. Close the month only when each one has a name.
+- [Put costs in the right month](https://marginovaai.com/project-accruals.html): Month end, beginner. The bookkeeper records a cost on the day it is paid. So a full year of insurance sits in one month, and the yearly bonus is nowhere. Fix ten items before the report goes out.
+- [Rebuild a fixed asset register](https://marginovaai.com/project-asset-register.html): Month end, intermediate. The auditor asks for the asset register and the file has only purchase dates and prices. Rebuild 18 assets, with three sold in the year.
+- [Cash received is not revenue yet](https://marginovaai.com/project-deferred-revenue.html): Month end, intermediate. A training platform invoices whole contracts on the first day. The founder reports the invoices as revenue. The auditor will not.
+- [Bring a lease onto the balance sheet](https://marginovaai.com/project-lease-schedule.html): Accounting, advanced. A freight firm signs a five-year warehouse lease and calls it rent. Under IFRS 16 it is a liability and an asset, and EBITDA changes too.
+- [What is the stock worth?](https://marginovaai.com/project-stock-value.html): Accounting, intermediate. Tea prices rose all year, so the same warehouse has two honest values. Six slow blends may also be worth less than they cost.
+- [How much will customers never pay?](https://marginovaai.com/project-bad-debt.html): Accounting, intermediate. The finance manager uses 2% of all unpaid invoices every year. The auditor asks for a method based on real losses and on what may come next.
+- [Two companies, one report](https://marginovaai.com/project-group-accounts.html): Accounting, advanced. Elder bought 80% of Rowe on 1 January. The owner adds the two profits together and tells the bank. Part of that profit was made by selling to itself.
+- [Audit 160 expense claims](https://marginovaai.com/project-expense-audit.html): Month end, intermediate. Managers approved every claim in the file. The policy has four rules. Write four tests, and let the file tell you which claims need a conversation.
+
 ## Articles and references
 - [Sales beat budget. Why did profit stay flat?](https://marginovaai.com/article-sales-up-profit-flat.html): Split one month into volume, discounts and supplier costs, and the answer appears.
 - [Markup is not margin, and mixing them up is expensive](https://marginovaai.com/article-markup-vs-margin.html): The same 25% gives two different prices. On 10,000 units the gap is 66,667.
@@ -121,6 +190,98 @@
 - [Seven checks before you trust a financial model](https://marginovaai.com/article-model-checks.html): Most serious model errors show up in under an hour if you know where to look.
 - [Let AI write the first draft, never the last number](https://marginovaai.com/article-ai-first-draft.html): What to hand over first, what to keep, and four rules that catch most mistakes.
 - [Put your strategy on one page, with numbers](https://marginovaai.com/article-strategy-one-page.html): Compare each choice by cost, payback and the point where you would stop.
+- [Price, volume and mix: explain a margin change in three steps](https://marginovaai.com/article-price-volume-mix.html): Revenue rose by 2,000 and gross profit fell by 800. Three small sums show why.
+- [Flexible budgets: compare like with like before you judge](https://marginovaai.com/article-flexible-budget.html): Profit beat budget by 1,700. Once you allow for volume, the team was 2,800 short.
+- [How to write variance commentary people act on](https://marginovaai.com/article-variance-commentary.html): Five weak sentences from real life, rewritten, and the pattern behind them.
+- [How to build a profit bridge in Excel](https://marginovaai.com/article-profit-bridge.html): One chart that walks from last year to this year. The trick is an invisible bar.
+- [Gross margin is falling. Check these five causes in this order](https://marginovaai.com/article-gross-margin-falling.html): Start with the ones you can test in an hour, and leave the hard conversations for last.
+- [Operating leverage: why a 10% drop in sales can cut profit by 70%](https://marginovaai.com/article-operating-leverage.html): Two companies with the same sales and the same profit, and very different risk.
+- [EBITDA is not cash: what it leaves out](https://marginovaai.com/article-ebitda-and-cash.html): A company with EBITDA of 500 can finish the year with 50. Here is where the rest goes.
+- [Which variances deserve an explanation? Set a rule and keep it](https://marginovaai.com/article-variance-thresholds.html): Use an amount and a percentage together, then add a short list of exceptions.
+- [Overhead allocation can make a good product look bad](https://marginovaai.com/article-overhead-allocation.html): The same 120,000 of overhead, shared two ways, tells two opposite stories.
+- [Contribution margin: the number behind most pricing decisions](https://marginovaai.com/article-contribution-margin.html): It tells you what one more sale is worth, and when a low price still helps.
+- [Break-even analysis for real companies, not textbook ones](https://marginovaai.com/article-break-even.html): From one product to a whole café, plus the question that makes the number useful.
+- [What a discount really costs, in one table](https://marginovaai.com/article-true-cost-of-discount.html): At a 30% margin, a 10% discount needs half as many sales again to break even.
+- [How to raise prices, and how many customers you can afford to lose](https://marginovaai.com/article-price-increase.html): A 4% rise can add 21,440 of gross profit even when 3% of the volume leaves.
+- [Your biggest customer may not be your best one](https://marginovaai.com/article-customer-profitability.html): One buys 300,000 a year and leaves 25,800. Another buys 120,000 and leaves 35,600.
+- [Should you drop a loss-making product?](https://marginovaai.com/article-drop-a-product.html): Product C loses 12 a year on paper. Dropping it would cost the company 18.
+- [Make or buy: the comparison that most quotes get wrong](https://marginovaai.com/article-make-or-buy.html): Making costs 34, a supplier offers 29, and making it is still cheaper.
+- [How to set an hourly rate that covers the hours you cannot bill](https://marginovaai.com/article-hourly-rate.html): A person who costs 90,000 a year needs about 97 an hour, not 43.
+- [When capacity is full, rank products by profit per hour](https://marginovaai.com/article-scarce-capacity.html): The product with the highest margin can be the worst use of your machine.
+- [Why profit and cash disagree, and how to explain it in five lines](https://marginovaai.com/article-profit-vs-cash.html): The company earned 90 and the bank balance fell by 40. Nothing is wrong with either number.
+- [The cash conversion cycle, and what one day is worth to you](https://marginovaai.com/article-cash-conversion-cycle.html): Improving three habits by five days each would release about 169 in this example.
+- [DSO: three versions, and which one tells you who pays late](https://marginovaai.com/article-dso.html): The same company has a DSO of 47.5, 43 or 35.7 days, depending on the question.
+- [How to free cash from stock without empty shelves](https://marginovaai.com/article-stock-days.html): Average stock days hide the problem. Age the stock and set a reorder point.
+- [Is a 2% early payment discount worth taking?](https://marginovaai.com/article-early-payment-discount.html): Turning down “2/10 net 30” is like borrowing at 37% a year.
+- [Runway: how to calculate it honestly](https://marginovaai.com/article-runway-and-burn.html): 7.5 months on paper can be five in practice. Three adjustments show which.
+- [Why fast growth runs out of cash, and how much you need](https://marginovaai.com/article-growth-eats-cash.html): Growing sales by half needs 115 of extra funding here, and profit covers only 90.
+- [How much cash should a business keep? Three ways to set the floor](https://marginovaai.com/article-minimum-cash-balance.html): “Three months of costs” is a slogan. Build the number from your own risks.
+- [A collection routine that gets invoices paid without losing customers](https://marginovaai.com/article-late-payers.html): Most late payment is settled before the due date, with one friendly call.
+- [How to run a rolling forecast in one day a month](https://marginovaai.com/article-rolling-forecast.html): Always look 12 months ahead, update only what moved, and compare it with your last view.
+- [Budget, forecast and target are three different numbers](https://marginovaai.com/article-budget-forecast-target.html): Use one figure for all three jobs and you will get a bad version of each.
+- [Zero-based budgeting without the pain: use it on three cost lines](https://marginovaai.com/article-zero-based-budgeting.html): One review of software subscriptions cut 27,000 from a bill of 96,000.
+- [How to measure forecast accuracy, and spot the habit behind the misses](https://marginovaai.com/article-forecast-accuracy.html): An error of 5.7% looks fine. The fact that every miss was in the same direction does not.
+- [How to budget headcount, the largest cost most companies have](https://marginovaai.com/article-headcount-budget.html): A salary of 4,000 a month costs 55,200 a year, and the start date matters as much as the pay.
+- [Budget phasing: stop dividing the year by twelve](https://marginovaai.com/article-budget-phasing.html): With a flat budget, June looks 110 behind. With a seasonal one, it is 34 ahead.
+- [Scenario planning that ends in decisions](https://marginovaai.com/article-scenario-planning.html): Three cases, the trigger for each one, and what you will do on the day it happens.
+- [A budget calendar that finishes on time](https://marginovaai.com/article-budget-calendar.html): Ten weeks, three meetings and one version of the file.
+- [How to budget capital spending so that cash and profit both make sense](https://marginovaai.com/article-capex-budget.html): A machine for 120,000 costs 12,000 in this year’s profit and all of it in cash.
+- [How to choose KPIs: five questions and a shortlist by business type](https://marginovaai.com/article-choose-kpis.html): If a number goes red and nobody does anything, it is not a KPI.
+- [The one-page management report: what goes where](https://marginovaai.com/article-management-report.html): Headline, five numbers, three reasons, one forecast and the decisions you need.
+- [How to design a finance dashboard people open twice](https://marginovaai.com/article-finance-dashboard.html): One screen, one question for each chart, and titles that say what happened.
+- [The monthly investor update: a format that takes one hour](https://marginovaai.com/article-investor-update.html): Six short sections, the same numbers every month, and bad news near the top.
+- [The flash report: your result two days after month end](https://marginovaai.com/article-flash-report.html): Estimate five lines, say how sure you are, and check yourself when the books close.
+- [Leading indicators: see next quarter’s problem this month](https://marginovaai.com/article-leading-indicators.html): Revenue tells you what happened. Quotes, orders and cancellations tell you what will.
+- [How to write a decision paper that gets an answer](https://marginovaai.com/article-decision-paper.html): Ask for the decision in the first line, compare real options, and stay under two pages.
+- [How to explain finance to people who do not work in finance](https://marginovaai.com/article-explain-finance-to-managers.html): Translate every ratio into customers, days or people. Then stop talking.
+- [How the three financial statements link, using one change of 10](https://marginovaai.com/article-three-statements-link.html): Raise depreciation by 10 and cash goes up by 2.5. If you can explain why, you understand the links.
+- [How to structure a financial model so other people can use it](https://marginovaai.com/article-model-structure.html): Inputs, calculations and results, on separate sheets, in that order.
+- [The 12 Excel formulas that do most FP&A work](https://marginovaai.com/article-excel-formulas-fpa.html): What each one is for, a line to copy, and the mistake that catches people.
+- [Circular interest in a model: why it happens and three ways to fix it](https://marginovaai.com/article-circular-interest.html): Interest depends on debt, debt depends on cash, and cash depends on interest.
+- [Sensitivity analysis: find the two inputs that matter](https://marginovaai.com/article-sensitivity-analysis.html): A 5% change in price moves this profit by half. A 5% change in rent barely shows.
+- [How to build a debt schedule, with the first two months worked out](https://marginovaai.com/article-debt-schedule.html): Every payment is part interest, part loan. Only one of them is a cost.
+- [How to build a revenue model for five kinds of business](https://marginovaai.com/article-revenue-model.html): Replace “sales grow by 10%” with the things that really produce a sale.
+- [XLOOKUP, VLOOKUP or INDEX MATCH: which one to use](https://marginovaai.com/article-lookup-formulas.html): XLOOKUP if everyone has it, INDEX MATCH if they do not, and VLOOKUP only with care.
+- [How to hand over a spreadsheet so it survives without you](https://marginovaai.com/article-hand-over-a-model.html): A cover sheet, a change log and one recorded walk-through.
+- [How to close the books in five days: fix the queue, not the people](https://marginovaai.com/article-faster-month-end-close.html): Most of a ten-day close is waiting. Map the waiting first.
+- [Accruals and prepayments: put each cost in the month that used it](https://marginovaai.com/article-accruals-and-prepayments.html): One rule, four worked entries, and the reversal people forget.
+- [Deferred revenue: why money in the bank is not yet yours](https://marginovaai.com/article-deferred-revenue.html): A customer pays 12,000 for a year. Three months later, you have earned 3,000.
+- [IFRS 18 starts in 2027: what changes in your profit and loss account](https://marginovaai.com/article-ifrs-18.html): New categories, two required subtotals, and rules for “adjusted” profit.
+- [IFRS 16 leases: a three-year example you can rebuild in Excel](https://marginovaai.com/article-ifrs-16-leases.html): Rent of 10,000 a year becomes 10,514 of cost in year one and 9,476 in year three.
+- [IFRS and US GAAP: the differences that change your numbers](https://marginovaai.com/article-ifrs-vs-gaap.html): Six areas where the same business reports a different profit.
+- [Bank reconciliation: a method that finds the difference](https://marginovaai.com/article-bank-reconciliation.html): Work on both sides until they meet at 43,950, and keep a list of what is left.
+- [How to review a balance sheet in 30 minutes](https://marginovaai.com/article-balance-sheet-review.html): Mistakes in profit leave a footprint here. Eight lines, one question for each.
+- [How to calculate a bad debt provision with an ageing table](https://marginovaai.com/article-bad-debt-provision.html): Receivables of 600,000 need a provision of 15,400, and a third of it comes from 10,000.
+- [Depreciation methods compared on one machine](https://marginovaai.com/article-depreciation-methods.html): The first year costs 9,000, 20,000 or 13,500, depending on the method.
+- [ARR and MRR: what to include, what to leave out](https://marginovaai.com/article-arr-and-mrr.html): This company billed 65,600 in the month. Its MRR is 24,800.
+- [NRR and GRR: read them together or be misled](https://marginovaai.com/article-nrr-and-grr.html): NRR of 102% looks healthy. GRR of 87% says the bucket is leaking.
+- [LTV to CAC: why 3 to 1 can be wrong](https://marginovaai.com/article-ltv-to-cac.html): Move churn from 3% to 4% and a ratio of 2.7 becomes 2.0.
+- [CAC payback: the metric that tells you how much cash growth needs](https://marginovaai.com/article-cac-payback.html): At 12.5 months, winning 200 customers ties up 300,000.
+- [The Rule of 40: what it tells you and when to ignore it](https://marginovaai.com/article-rule-of-40.html): Growth of 30% and a margin of 12% score 42. So do 60% and −18%.
+- [Burn multiple: how much you spend to add one of ARR](https://marginovaai.com/article-burn-multiple.html): Burning 240 to add 160 gives 1.5. Five quarters of it tell a better story than one.
+- [How to read a cohort table, and build one in Excel](https://marginovaai.com/article-cohort-analysis.html): Average churn stayed flat. The cohorts show that new customers got better.
+- [Founder dilution: what two rounds and an option pool really cost](https://marginovaai.com/article-founder-dilution.html): You sell 20% and end up with 70%, because the option pool came first.
+- [Loan covenants: how to forecast your headroom before the bank asks](https://marginovaai.com/article-loan-covenants.html): Profit can fall by 21.5% before this company breaks its promise to the bank.
+- [How much money should a startup raise? Work back from the milestone](https://marginovaai.com/article-how-much-to-raise.html): 18 months of burn, a delay and a safety margin come to 1,382, not 1,000.
+- [NPV, IRR and payback: when they disagree, which one wins?](https://marginovaai.com/article-npv-irr-payback.html): Project B pays back first. Project A is worth three times as much.
+- [WACC without the mystery: where each number comes from](https://marginovaai.com/article-wacc.html): One point on the discount rate takes 10.4% off this company’s value.
+- [Six DCF mistakes that change the value more than the discount rate](https://marginovaai.com/article-dcf-mistakes.html): Forgetting working capital alone adds 30% to the value in this example.
+- [Terminal value: 70% of the answer comes from one line](https://marginovaai.com/article-terminal-value.html): Two ways to calculate it, and how each one checks the other.
+- [Lease or buy: compare them in today’s money](https://marginovaai.com/article-lease-or-buy.html): Leasing wins by 703 here, until the van sells for about 1,000 more than expected.
+- [Eight financial ratios on one company, and what they say together](https://marginovaai.com/article-financial-ratios.html): Each ratio asks a question. The answers only make sense as a group.
+- [ROCE: why a shop with a 4% margin can beat one with 10%](https://marginovaai.com/article-roce.html): Return depends on margin and on speed. Most managers watch only the first.
+- [Sunk costs: how to decide whether to stop a project](https://marginovaai.com/article-sunk-costs.html): You have spent 180. That number should not appear in the decision.
+- [Should you open a second branch? The two costs most plans miss](https://marginovaai.com/article-new-branch.html): Payback is 6.4 years. Count the sales it takes from your first shop, and it is 16.
+- [Quality of earnings: is the profit you are buying real?](https://marginovaai.com/article-quality-of-earnings.html): Reported EBITDA of 520 becomes 430, and the price falls by 540.
+- [How to write AI prompts for finance work: a pattern with four examples](https://marginovaai.com/article-ai-prompts-that-work.html): Role, data, task, rules and format. The rules are the part people skip.
+- [How to check AI output in finance: a ten-minute routine](https://marginovaai.com/article-check-ai-output.html): Five kinds of mistake, one example of each, and the fastest way to catch it.
+- [What finance data can you put into an AI tool?](https://marginovaai.com/article-ai-and-confidential-data.html): Sort it into green, amber and red before anybody pastes a ledger.
+- [Which finance task should you give to AI first?](https://marginovaai.com/article-first-ai-task.html): Score each task on five points. Payment approval loses, bank matching wins.
+- [An AI policy for the finance team that fits on one page](https://marginovaai.com/article-ai-policy-for-finance.html): Eight rules in plain words, ready to copy, and the reason behind each one.
+- [Segregation of duties in a team of three](https://marginovaai.com/article-segregation-of-duties.html): You need to separate four jobs. Here is how to do it with an owner and two people.
+- [Payment fraud: the changed bank details email, and the call that stops it](https://marginovaai.com/article-payment-fraud.html): One rule prevents most of it: call the supplier on a number you already had.
+- [What does an FP&A analyst do? A month, week by week](https://marginovaai.com/article-what-fpa-analysts-do.html): Closing, explaining, forecasting and helping people decide, in that order.
+- [FP&A interview questions with answers that show how you think](https://marginovaai.com/article-fpa-interview-questions.html): Seven questions, a strong answer to each, and what the interviewer is testing.
 - [Glossary](https://marginovaai.com/glossary.html): 51 finance terms in plain words.
 - [Checklists](https://marginovaai.com/checklists.html): Month-end close, tight cash, budgets, board packs and funding.
 - [Sample reports](https://marginovaai.com/reports.html): Sample financial reports and Excel files.

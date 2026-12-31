@@ -1,6 +1,8 @@
 // Which picture goes on which card. The scenes are our own 3D drawings in _build/scenes.
 // titled: [scene, words on the picture]. A | sets a line break by hand. After adding or changing one, run: node _build/make-thumbs.mjs [id]
 // It needs Chrome or Chromium: CHROME=/path/to/chrome node _build/make-thumbs.mjs
+import { readFileSync } from 'node:fs';
+import { articles } from './articles/index.mjs';
 export const titled = {
   // recorded courses: the key is the course id
   foundations: ['stairs', 'FP&A Foundations'], excel: ['grid', 'Excel|for FP&A'], budgeting: ['calendar', 'Budgets That Work'],
@@ -42,6 +44,8 @@ export const titled = {
   // short videos: the key is the file name in /videos
   'v-profit-bridge': ['variance', 'Read a|Profit|Bridge'], 'v-markup-and-margin': ['tag', 'Markup Is Not Margin'], 'v-profit-without-cash': ['hourglass', 'Profit, but No Cash']
 };
+for (const [id, k] of Object.entries(JSON.parse(readFileSync(new URL('projects/made.json', import.meta.url), 'utf8')))) if (k.pic) titled[id] = k.pic; // pic=... of each project in _build/projects
+for (const a of articles) titled['a-' + a.id] = a.pic; // the "pic" line of each article in _build/articles
 // Pictures without words, for places that already have a large heading.
 export const wordless = {
   'management-reporting': 'clipboard', 'budgeting-forecasting': 'calendar', 'financial-modelling': 'gears', 'cash-flow-planning': 'umbrella', 'variance-analysis': 'variance',

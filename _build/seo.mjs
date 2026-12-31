@@ -8,7 +8,7 @@ import { createHash } from 'node:crypto';
 const head = {
   'index.html': ['Marginova: Free AI and FP&A Courses, Part-Time Analysts', 'AI Finance for all. Marginova offers {courses} free FP&A and AI finance courses with certificates, {agents} free finance tools, and part-time analysts for companies.'],
   'courses.html': ['Free FP&A and Finance Courses with Certificates | Marginova', '{courses} free online finance courses with certificates: FP&A, Excel, budgeting, forecasting, financial modelling, Power BI and AI for finance.'],
-  'ai-pro.html': ['Free AI for Finance Courses, in Three Levels | Marginova', 'Learn AI for finance free: {ai} courses on ChatGPT, Claude, Copilot and Gemini for FP&A and accounting, plus {agents} finance tools, prompts and a build lab.'],
+  'ai-pro.html': ['Free AI for Finance Courses, in Three Levels | Marginova', 'Learn AI for finance free: {ai} courses on ChatGPT, Claude, Copilot and Gemini for FP&A and accounting, plus {agents} finance tools and ready prompts.'],
   'course-claude-fpa.html': ['Claude for FP&A: Free Course with 10 Lessons | Marginova', 'Free Claude for FP&A course: ten recorded lessons on variance analysis, forecasting, model audits, SaaS metrics, cash and board reporting, with working files.'],
   'services.html': ['FP&A and Finance Services for Companies | Marginova', 'Outsourced FP&A support: a part-time analyst on a monthly retainer, or a short-term project with one agreed fee. Reporting, budgets, models and cash.'],
   'part-time-analyst.html': ['Part-Time Finance Analyst, Outsourced FP&A | Marginova', 'Hire a part-time finance analyst on a monthly retainer. Management reports, forecasts, cash flow and board packs for one agreed fee.'],
@@ -32,10 +32,10 @@ const head = {
   'ai-check.html': ['AI Readiness Check for Finance Teams | Marginova'],
   'glossary.html': ['Finance Glossary: {terms} Terms in Plain Words | Marginova', '{terms} finance and FP&A terms explained in plain words, with formulas and worked numbers: EBITDA, gross margin, NRR, runway, working capital and more.'],
   'checklists.html': ['Month-End Close and Finance Checklists | Marginova', 'Free finance checklists for month-end close, tight cash, budget season, board packs and meetings with lenders or investors.'],
-  'insights.html': ['FP&A and Finance Articles with Examples | Marginova'],
+  'insights.html': ['100 FP&A and Finance Articles with Examples | Marginova'],
   'videos.html': ['Short Finance Videos: Margin, Cash, Profit | Marginova'],
   'resources.html': ['Free Finance Resources and Templates | Marginova', 'Free finance resources: articles, videos, checklists, calculators, a glossary, Excel templates and a company challenge for students.'],
-  'projects.html': ['FP&A Practice Projects with Excel Files | Marginova', '{projects} free FP&A practice projects with Excel files and answers: loss-making products, a broken model, late payers, a people budget and 13 weeks of cash.'],
+  'projects.html': ['FP&A Practice Projects with Excel Files | Marginova', '{projects} free finance practice projects in Excel. Each has step-by-step guidance, a working file and a completed file, from month end to DCF valuation.'],
   'labs.html': ['Hands-On Excel and AI Finance Labs, Free | Marginova'],
   'paths.html': ['FP&A Learning Paths: Student to CFO | Marginova', 'Free finance learning paths in order: student or graduate, FP&A analyst, finance manager or CFO, and founder or business owner.'],
   'cohorts.html': ['Live Finance and FP&A Cohorts, 4 Weeks | Marginova'],
@@ -43,11 +43,16 @@ const head = {
   'challenge.html': ['Business Simulation Game for Students, Free | Marginova', 'A free business simulation for finance students: set price, stock, sales team and credit terms for four quarters, and watch profit and cash.'],
   'training.html': ['Finance and AI Training for Teams | Marginova', 'Finance and AI training for company teams, built around the reports your team already uses. Variance analysis, forecasting, modelling and safe AI.'],
   'certificate.html': ['Free Finance Course Certificate and Badge | Marginova', 'Finish a free Marginova finance course, type your name and download your certificate and badge. It shows completion and is not an accredited qualification.'],
-  'about.html': ['About Marginova: AI Finance for All'],
+  'about.html': ['About Marginova (Marginova AI): AI Finance for All', 'Marginova, also called Marginova AI, is an online finance company with free finance courses and tools, part-time analysts and short projects for companies.'],
   'how-we-work.html': ['How We Work: Your First 90 Days | Marginova'],
   'contact.html': ['Contact Marginova: Finance Help and Courses', 'Contact Marginova about a part-time finance analyst, a short project, team training, sample reports or free finance courses.'],
   'privacy.html': ['Privacy Policy | Marginova', 'What the Marginova website does and does not collect when you take a course, use a tool or download a report.'],
   'stories.html': ['Student Success Stories in Finance | Marginova'],
+  'quiz.html': ['Finance Career Path Quiz: Which Course First? | Marginova', 'Answer five questions and get the right free FP&A and finance courses in the right order, for students, analysts, managers and business owners.'],
+  'weekly.html': ['Weekly Finance Challenge for Students, Free | Marginova', 'One short Excel or FP&A problem each week. Check your number at once, then send your explanation for a place on the winners page.'],
+  'leaderboard.html': ['University Finance Leaderboard | Marginova', 'See which universities have the most learners and finished finance courses on Marginova, and help yours climb.'],
+  'job-kit.html': ['Finance CV Template and Interview Questions | Marginova', 'Free finance job kit: a one-page CV template in Word, FP&A interview questions with answers, and your certificates on LinkedIn.'],
+  'ambassadors.html': ['Student Ambassador Programme for Finance | Marginova', 'Become the Marginova student ambassador at your university: share free finance courses, help classmates and earn a special badge.'],
   'winners.html': ['Student Finance Competition Winners | Marginova'],
   'article-sales-up-profit-flat.html': ['Why Profit Stays Flat When Sales Beat Budget | Marginova', 'A worked price, volume and cost variance example. Split one month into volume, discounts and supplier costs, and see why profit stayed flat.'],
   'article-markup-vs-margin.html': ['Markup vs Margin: the Difference, with Examples | Marginova', 'Markup vs margin explained with a worked example. The same 25% gives two different prices, and on 10,000 units the gap is 66,667.'],
@@ -90,7 +95,7 @@ export function seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starte
   const img = id => existsSync(new URL(`assets/thumbs/${id}.jpg`, root)) ? `${site}/assets/thumbs/${id}.jpg` : null;
   const far = p => /^https?:/.test(p) ? p : `${site}/${p}`;
   const nCourses = recorded.length + starters.length + 1;
-  const fill = t => t && t.replace('{courses}', nCourses).replace('{agents}', live.list.length).replace('{ai}', aiCount).replace('{terms}', terms).replace('{projects}', projects);
+  const fill = t => t && t.replace('{courses}', nCourses).replace('{agents}', live.list.length).replace('{ai}', aiCount).replace('{terms}', terms).replace('{projects}', projects.length);
   const crumbs = l => ({ '@type': 'BreadcrumbList', itemListElement: [['Marginova', 'index.html'], ...l].map(([name, f], i) => ({ '@type': 'ListItem', position: i + 1, name: plain(name), item: abs(f) })) });
   const about = {}; // file -> { title, desc, image, graph: published => [...] }
   const put = (file, x) => { about[file] = { ...about[file], ...x }; };
@@ -114,14 +119,15 @@ export function seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starte
 
   // services, articles, labs, free tools
   for (const s of services) put(`service-${s.id}.html`, { graph: () => [{ '@type': 'Service', name: plain(s.name), description: plain(s.line), url: abs(`service-${s.id}.html`), provider: org }, crumbs([['Services', 'services.html'], [s.name, `service-${s.id}.html`]])] });
-  for (const p of posts) put(`article-${p.id}.html`, { image: img('a-' + p.id), type: 'article', graph: (when, changed) => [{ '@type': 'Article', headline: plain(p.title), description: plain(p.line), url: abs(`article-${p.id}.html`), datePublished: '2026-12-24', dateModified: changed.slice(0, 10), author: org, publisher: org, ...(img('a-' + p.id) ? { image: img('a-' + p.id) } : {}) }, crumbs([['Articles', 'insights.html'], [p.title, `article-${p.id}.html`]])] });
+  for (const p of posts) put(`article-${p.id}.html`, { ...(p.seo ? { title: p.seo[0], desc: p.seo[1] } : {}), image: img('a-' + p.id), type: 'article', graph: (when, changed) => [{ '@type': 'Article', headline: plain(p.title), description: plain(p.line), url: abs(`article-${p.id}.html`), datePublished: p.date || '2026-12-24', dateModified: changed.slice(0, 10), author: org, publisher: org, ...(img('a-' + p.id) ? { image: img('a-' + p.id) } : {}) }, crumbs([['Articles', 'insights.html'], [p.title, `article-${p.id}.html`]])] });
+  for (const k of projects) { const f = `project-${k.id}.html`, n = plain(k.name); put(f, { title: [`${n} | ${k.cat} Project in Excel`, `${n} | Practice Project`, `${n} | Marginova`].find(t => t.length <= 62) || n, desc: join(`${k.cat} practice project with an Excel working file, guidance and a completed file.`, plain(k.brief), `Level: ${k.level.toLowerCase()}.`), image: img(k.id), graph: (when, changed) => [{ '@type': 'LearningResource', name: n, description: plain(k.brief), url: abs(f), learningResourceType: 'Practice project', educationalLevel: k.level, teaches: plain(k.skills), inLanguage: 'en', isAccessibleForFree: true, datePublished: when.slice(0, 10), dateModified: changed.slice(0, 10), provider: org }, crumbs([['Practice projects', 'projects.html'], [k.name, f]])] }); }
   for (const l of labs) put(`${l.id}.html`, { image: img(l.id) });
   for (const a of live.list) {
     const t = tool[a.id] || a.name, f = `agent-${a.id}.html`;
     put(f, { title: [`Free ${t} Online | Marginova`, `Free ${t} | Marginova`].find(x => x.length <= 62) || `${t} | Marginova`, desc: join(plain(a.line), 'Free online tool with no account.', 'Use your own figures and see the working.', 'Your data stays in your browser.'), graph: () => [{ '@type': 'WebApplication', name: plain(a.name), alternateName: t, description: plain(a.line), url: abs(f), applicationCategory: 'FinanceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' }, publisher: org }, crumbs([['Free finance tools', 'agents.html'], [a.name, f]])] });
   }
   put('index.html', { graph: () => [
-    { ...org, alternateName: 'Marginova AI', logo: `${site}/assets/img/app-icon.png`, slogan: 'Light up your margins.', description: `Marginova offers part-time finance analysts, short-term finance projects and ${nCourses} free finance courses, many of them about using AI.` },
+    { ...org, alternateName: 'Marginova AI', logo: `${site}/assets/img/app-icon.png`, slogan: 'Light up your margins.', disambiguatingDescription: 'Online finance education and FP&A services company at marginovaai.com.', description: `Marginova offers part-time finance analysts, short-term finance projects and ${nCourses} free finance courses, many of them about using AI.` },
     { '@type': 'WebSite', '@id': `${site}/#website`, name: 'Marginova', alternateName: ['Marginova AI', 'marginovaai.com'], url: `${site}/`, inLanguage: 'en', publisher: org }] });
 
   // when each page first appeared and last changed. The build keeps this file up to date.
@@ -156,6 +162,12 @@ ${[li('Part-time analyst', 'part-time-analyst.html', 'A finance analyst for part
 
 ## Free courses
 ${[li('All courses', 'courses.html', `${nCourses} courses by topic.`), li(course.name, `${course.id}.html`, course.line), ...recorded.map(c => li(c.name, `${c.id}.html`, `${c.level}, ${c.lessons.length} lessons. ${plain(c.line)}`)), ...starters.map(c => li(c.name, sfile(c), `${c.level} starter course. ${plain(c.line)}`))].join('\n')}
+
+## For students
+${[li('Find your finance path', 'quiz.html', 'Five questions that give the right courses in the right order.'), li('Weekly challenge', 'weekly.html', 'One short finance problem each week.'), li('University leaderboard', 'leaderboard.html', 'Universities by courses finished and learners, as totals only.'), li('Job-ready kit', 'job-kit.html', 'CV template, interview questions with answers and certificates on LinkedIn.'), li('Student ambassadors', 'ambassadors.html', 'A volunteer role for one student at each university.')].join('\n')}
+
+## Practice projects
+${projects.map(k => li(k.name, `project-${k.id}.html`, `${k.cat}, ${k.level.toLowerCase()}. ${plain(k.brief)}`)).join('\n')}
 
 ## Articles and references
 ${[...posts.map(p => li(p.title, `article-${p.id}.html`, p.line)), li('Glossary', 'glossary.html', `${terms} finance terms in plain words.`), li('Checklists', 'checklists.html', 'Month-end close, tight cash, budgets, board packs and funding.'), li('Sample reports', 'reports.html', 'Sample financial reports and Excel files.')].join('\n')}

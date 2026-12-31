@@ -29,9 +29,9 @@ export const stories = [];
 // weeks: [title, [course or lab ids, or [link, name]], what you finish]. Add start: 'YYYY-MM-DD', time and join (a link) when a date is fixed.
 export const cohorts = [
   { id: 'first-job', name: 'Ready for a finance job', level: 'Beginner', who: 'Students and new graduates', line: 'Four weeks from reading a report to talking about your own project in an interview.', start: '', time: '', join: '',
-    weeks: [['Read the numbers', ['foundations', 'monthly-report'], 'A two-sentence headline for a set of accounts'], ['Work in Excel', ['excel', 'lab-price'], 'A price and break-even tool'], ['Explain what moved', ['variance', ['projects.html#bad-month', 'Explain a bad month']], 'Four sentences for a CFO'], ['Show your work', ['interview', ['agent.html#interview-coach', 'Interview coach']], 'One project you can talk about for five minutes']] },
+    weeks: [['Read the numbers', ['foundations', 'monthly-report'], 'A two-sentence headline for a set of accounts'], ['Work in Excel', ['excel', 'pricing-margin'], 'A price you can explain, with the margin worked out'], ['Explain what moved', ['variance', ['projects.html#bad-month', 'Explain a bad month']], 'Four sentences for a CFO'], ['Show your work', ['interview', ['agent.html#interview-coach', 'Interview coach']], 'One project you can talk about for five minutes']] },
   { id: 'ai-month-end', name: 'AI for month end', level: 'Beginner', who: 'Analysts and accountants', line: 'Let AI do the first draft, and learn to catch what it gets wrong.', start: '', time: '', join: '',
-    weeks: [['Start safely', ['datasafe', 'prompting'], 'A list of what never goes into a public AI tool'], ['Write the comments', ['aivariance', 'lab-ai'], 'A checked page of month-end comments'], ['Build the pack', ['aipack'], 'A monthly pack from one file'], ['Close faster', ['aiclose', 'checking-ai'], 'A sign-off list for your own team']] },
+    weeks: [['Start safely', ['datasafe', 'prompting'], 'A list of what never goes into a public AI tool'], ['Write the comments', ['aivariance', ['agent-ai-output-checker.html', 'AI output checker']], 'A checked page of month-end comments'], ['Build the pack', ['aipack'], 'A monthly pack from one file'], ['Close faster', ['aiclose', 'checking-ai'], 'A sign-off list for your own team']] },
   { id: 'plan-the-year', name: 'Budgets and forecasts', level: 'Intermediate', who: 'FP&amp;A analysts and managers', line: 'Build a budget from drivers, then keep it honest when things change.', start: '', time: '', join: '',
     weeks: [['Build the budget', ['budgeting', 'driver-budget'], 'A 12-month budget from units and prices'], ['Plan the people', ['headcount', ['projects.html#clinic-budget', 'Budget the people in a clinic']], 'A people budget by month'], ['Forecast as you go', ['forecasting'], 'Three cases from one set of formulas'], ['Plan the cash', ['cash', ['projects.html#thirteen-weeks', 'Forecast 13 weeks of cash']], 'A 13-week cash view']] },
   { id: 'model-builder', name: 'Build a model that ties', level: 'Advanced', who: 'Analysts who build models', line: 'Link three statements, test them, and use the model to choose.', start: '', time: '', join: '',
@@ -39,6 +39,9 @@ export const cohorts = [
 ];
 
 // Each checkpoint is a number the page can check. The files and the numbers come from practice.py.
+// The build labs are off the site for now. Set showLabs to true to bring back their pages. Certificates that learners
+// already earned keep working. While it is false, the old addresses lead to the practice projects.
+export const showLabs = false;
 export const labs = [
   { id: 'lab-price', name: 'Build a price and break-even tool', scene: 'tag', level: 'Beginner', time: '30 minutes', file: ['Starter file', 'labs/price-and-break-even-starter.xlsx'], skills: 'Building a price and break-even tool: contribution, break-even units, the cost of a discount and pricing for a profit target.',
     line: 'Help a coffee cart see how many cups it must sell, and what a discount really costs.', made: 'A small tool with six inputs. Change one, and the answers follow.',
