@@ -44,7 +44,8 @@ export const paths = [
 ];
 
 const M = ['Month-end file', 'lumora-month-end.xlsx'];
-export const cases = [
+// the first ten projects. The rest are in projects/, and project-pages.mjs joins them
+export const firstCases = [
   { id: 'bad-month', name: 'Explain a bad month', cat: 'Variance analysis', level: 'Intermediate', vis: 'variance', brief: 'Revenue missed budget by half a percent, yet the loss more than doubled. The CFO wants to know why before lunch.',
     make: ['A profit bridge from budget to actual EBITDA', 'The subscription gap split into volume, mix and price', 'Four sentences for the CFO'], files: [M],
     check: ['EBITDA is −64,770 against −30,500, so the gap is −34,270', 'Gross profit explains −18,170 of it and operating costs explain −16,100', 'Subscription revenue is short by 8,410: volume +25,853, mix −34,033, price −230', 'The marketing note explains 9,500 of a 14,400 overspend. Did you ask about the other 4,900?'] },

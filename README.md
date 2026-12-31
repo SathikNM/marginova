@@ -50,7 +50,9 @@ The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pag
 - `_build/course-claude.mjs`: the Claude for FP&A course: slides, narration, tasks and questions. `_build/course-prompts.mjs` holds its prompts and `_build/answers` the answers Claude gave. `live(...)` replays a prompt and its answer, and `calc(...)` lists what to do in the spreadsheet recording. The files are in `downloads/claude-fpa` (made by `_build/course-files.py`) and are open to everyone, without the email step
 - `downloads/`: the report files. To add one, put it here and add an entry to `reports` in `_build/content.mjs`
 - `_build/workbooks.py` and `_build/board-pack.html`: the sources of the Excel files and the board pack
-- `_build/learn.mjs`: the starter courses, learning paths and practice projects
+- `_build/learn.mjs`: the starter courses, learning paths and the first ten practice projects
+- `_build/projects/`: the other practice projects, in Python. Run `python3 _build/projects/make.py [ids]` to rebuild the working and completed files. It needs openpyxl and LibreOffice, checks each main number a second way and writes `made.json`
+- `_build/project-pages.mjs`: the projects page, the page of each project, and the guidance for the older projects
 - `_build/covers.mjs`: draws the light cover pictures for the recorded lessons
 - `assets/js/learn.js`: remembers finished steps and filters the course cards
 - `favicon.png` and `favicon.ico`: the logo in browser tabs and Google results. Google does not list SVG among the formats it accepts. Keep these file names, because Google wants an address that does not change

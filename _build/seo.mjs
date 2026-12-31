@@ -35,7 +35,7 @@ const head = {
   'insights.html': ['100 FP&A and Finance Articles with Examples | Marginova'],
   'videos.html': ['Short Finance Videos: Margin, Cash, Profit | Marginova'],
   'resources.html': ['Free Finance Resources and Templates | Marginova', 'Free finance resources: articles, videos, checklists, calculators, a glossary, Excel templates and a company challenge for students.'],
-  'projects.html': ['FP&A Practice Projects with Excel Files | Marginova', '{projects} free FP&A practice projects with Excel files and answers: loss-making products, a broken model, late payers, a people budget and 13 weeks of cash.'],
+  'projects.html': ['FP&A Practice Projects with Excel Files | Marginova', '{projects} free finance practice projects in Excel. Each has step-by-step guidance, a working file and a completed file, from month end to DCF valuation.'],
   'labs.html': ['Hands-On Excel and AI Finance Labs, Free | Marginova'],
   'paths.html': ['FP&A Learning Paths: Student to CFO | Marginova', 'Free finance learning paths in order: student or graduate, FP&A analyst, finance manager or CFO, and founder or business owner.'],
   'cohorts.html': ['Live Finance and FP&A Cohorts, 4 Weeks | Marginova'],
@@ -95,7 +95,7 @@ export function seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starte
   const img = id => existsSync(new URL(`assets/thumbs/${id}.jpg`, root)) ? `${site}/assets/thumbs/${id}.jpg` : null;
   const far = p => /^https?:/.test(p) ? p : `${site}/${p}`;
   const nCourses = recorded.length + starters.length + 1;
-  const fill = t => t && t.replace('{courses}', nCourses).replace('{agents}', live.list.length).replace('{ai}', aiCount).replace('{terms}', terms).replace('{projects}', projects);
+  const fill = t => t && t.replace('{courses}', nCourses).replace('{agents}', live.list.length).replace('{ai}', aiCount).replace('{terms}', terms).replace('{projects}', projects.length);
   const crumbs = l => ({ '@type': 'BreadcrumbList', itemListElement: [['Marginova', 'index.html'], ...l].map(([name, f], i) => ({ '@type': 'ListItem', position: i + 1, name: plain(name), item: abs(f) })) });
   const about = {}; // file -> { title, desc, image, graph: published => [...] }
   const put = (file, x) => { about[file] = { ...about[file], ...x }; };
@@ -120,6 +120,7 @@ export function seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starte
   // services, articles, labs, free tools
   for (const s of services) put(`service-${s.id}.html`, { graph: () => [{ '@type': 'Service', name: plain(s.name), description: plain(s.line), url: abs(`service-${s.id}.html`), provider: org }, crumbs([['Services', 'services.html'], [s.name, `service-${s.id}.html`]])] });
   for (const p of posts) put(`article-${p.id}.html`, { ...(p.seo ? { title: p.seo[0], desc: p.seo[1] } : {}), image: img('a-' + p.id), type: 'article', graph: (when, changed) => [{ '@type': 'Article', headline: plain(p.title), description: plain(p.line), url: abs(`article-${p.id}.html`), datePublished: p.date || '2026-12-24', dateModified: changed.slice(0, 10), author: org, publisher: org, ...(img('a-' + p.id) ? { image: img('a-' + p.id) } : {}) }, crumbs([['Articles', 'insights.html'], [p.title, `article-${p.id}.html`]])] });
+  for (const k of projects) { const f = `project-${k.id}.html`, n = plain(k.name); put(f, { title: [`${n} | ${k.cat} Project in Excel`, `${n} | Practice Project`, `${n} | Marginova`].find(t => t.length <= 62) || n, desc: join(`${k.cat} practice project with an Excel working file, guidance and a completed file.`, plain(k.brief), `Level: ${k.level.toLowerCase()}.`), image: img(k.id), graph: (when, changed) => [{ '@type': 'LearningResource', name: n, description: plain(k.brief), url: abs(f), learningResourceType: 'Practice project', educationalLevel: k.level, teaches: plain(k.skills), inLanguage: 'en', isAccessibleForFree: true, datePublished: when.slice(0, 10), dateModified: changed.slice(0, 10), provider: org }, crumbs([['Practice projects', 'projects.html'], [k.name, f]])] }); }
   for (const l of labs) put(`${l.id}.html`, { image: img(l.id) });
   for (const a of live.list) {
     const t = tool[a.id] || a.name, f = `agent-${a.id}.html`;
@@ -164,6 +165,9 @@ ${[li('All courses', 'courses.html', `${nCourses} courses by topic.`), li(course
 
 ## For students
 ${[li('Find your finance path', 'quiz.html', 'Five questions that give the right courses in the right order.'), li('Weekly challenge', 'weekly.html', 'One short finance problem each week.'), li('University leaderboard', 'leaderboard.html', 'Universities by courses finished and learners, as totals only.'), li('Job-ready kit', 'job-kit.html', 'CV template, interview questions with answers and certificates on LinkedIn.'), li('Student ambassadors', 'ambassadors.html', 'A volunteer role for one student at each university.')].join('\n')}
+
+## Practice projects
+${projects.map(k => li(k.name, `project-${k.id}.html`, `${k.cat}, ${k.level.toLowerCase()}. ${plain(k.brief)}`)).join('\n')}
 
 ## Articles and references
 ${[...posts.map(p => li(p.title, `article-${p.id}.html`, p.line)), li('Glossary', 'glossary.html', `${terms} finance terms in plain words.`), li('Checklists', 'checklists.html', 'Month-end close, tight cash, budgets, board packs and funding.'), li('Sample reports', 'reports.html', 'Sample financial reports and Excel files.')].join('\n')}

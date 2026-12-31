@@ -4,14 +4,15 @@ import { visuals, lesson } from './visuals.mjs';
 import { titled, wordless, byTopic } from './thumbs.mjs';
 import { createHash } from 'node:crypto';
 // a stamp made from the file's content, so a browser fetches a changed file at once instead of showing its old copy
-const stamps = {}, fresh = html => html.replace(/agent\.html#([a-z0-9-]+)/g, 'agent-$1.html').replace(/((?:src|href|poster)=")(assets\/(?:css|js|thumbs|films|img)\/[^"?#]+)"/g, (m, a, f) => { const u = new URL('../' + f, import.meta.url); if (!(f in stamps)) stamps[f] = existsSync(u) ? createHash('sha1').update(readFileSync(u)).digest('hex').slice(0, 8) : ''; return stamps[f] ? `${a}${f}?v=${stamps[f]}"` : m; });
+const stamps = {}, fresh = html => relink(html).replace(/agent\.html#([a-z0-9-]+)/g, 'agent-$1.html').replace(/((?:src|href|poster)=")(assets\/(?:css|js|thumbs|films|img)\/[^"?#]+)"/g, (m, a, f) => { const u = new URL('../' + f, import.meta.url); if (!(f in stamps)) stamps[f] = existsSync(u) ? createHash('sha1').update(readFileSync(u)).digest('hex').slice(0, 8) : ''; return stamps[f] ? `${a}${f}?v=${stamps[f]}"` : m; });
 import { services, posts as firstPosts, reports, topics, classes } from './content.mjs';
 import { articles, topicsOf, topicOf as artTopic } from './articles/index.mjs';
 import { videos } from './videos.mjs';
 import { checklists, glossary } from './resources.mjs';
 import { agents, readiness, prompts, projects } from './ai.mjs';
 import { course, lessons } from './course-claude.mjs';
-import { starters, paths, cases } from './learn.mjs';
+import { starters, paths } from './learn.mjs';
+import { cases, projectPages, projectFile, relink } from './project-pages.mjs';
 import { recorded } from './recorded/index.mjs';
 import { subjects, byGroup, place, art } from './catalogue.mjs';
 import { skills } from './certificates.mjs';
@@ -158,7 +159,7 @@ const shelf = [
   ['insights.html', 'Articles', `${posts.length} guides with worked examples you can copy.`, 'variance', 'g'],
   ['videos.html', 'Videos', 'One idea at a time, each in under a minute.', 'price', 'b'],
   ['course-claude-fpa.html', 'Claude for FP&amp;A course', 'Ten recorded lessons: watch the work on screen, with files and prompts.', 'agent', 'g'],
-  ['projects.html', 'Practice projects', `${cases.length} problems at made-up companies, with files and answers to compare.`, 'variance', ''],
+  ['projects.html', 'Practice projects', `${cases.length} problems at made-up companies, each with guidance, a working file and a completed file.`, 'variance', ''],
   ['competitions.html', 'Student competitions', 'Solve a case, send one page and win a place on the winners page.', 'plan', 'g'],
   ['paths.html', 'Learning paths', 'Six steps in order, for four different roles.', 'model', 'i'],
   ['checklists.html', 'Checklists', 'Month end, budgets, board packs, tight cash, funding and safe use of AI.', 'checks', 'i'],
@@ -208,7 +209,7 @@ const award = id => `<section class="band goldband award" data-award="${id}"><di
 const joinBox = lab => `<section class="band pale" id="join" hidden><div class="in split even top-al"><div><h2>${lab ? 'Tell us you are here' : 'Your sign-up'}</h2><p class="lead" style="margin-top:14px">${lab ? 'Build labs are open to everyone. Sign up if you want us to see your progress. The same sign-up opens every course.' : 'Every course is free. Tell us your name, email, country, university and faculty once, and all of them open in this browser.'}</p></div><div class="paper"><div data-out><p style="margin-bottom:16px">It takes about a minute. There is no password.</p><button class="btn" type="button">Sign up free</button></div><div data-in hidden><p></p><button class="mini" type="button" style="margin-top:14px">Delete my details${lab ? '' : ' and close the courses'}</button></div><div class="status" role="status"></div></div></div></section>`;
 const awardGo = id => `<a class="btn gold" data-award-go="${id}" href="certificate.html?course=${id}" hidden>Get your badge and certificate</a>`;
 const ccard = c => `<a class="ccard" href="${sfile(c)}" data-topic="${subjectOf(c)}" data-level="${c.level}" data-type="starter" data-course="${c.id}" data-of="${stepsOf(c).length}" data-text="${esc([c.name, c.line, c.cat, ...c.outcomes].join(' ')).replace(/"/g, '&quot;')}"><figure>${shot(c.id, subjectOf(c))}</figure><div>${chips(['Starter course', c.level])}<h3>${c.name}</h3><p>${c.line}</p><small data-say>Free, ${stepsOf(c).length} steps with practice</small><b>Open course</b></div></a>`;
-const caseCard = k => `<a class="ccard" href="projects.html#${k.id}"><figure>${shot(k.id)}</figure><div>${chips([k.cat, k.level])}<h3>${k.name}</h3><p>${k.brief}</p><b>Open project</b></div></a>`;
+const caseCard = k => `<a class="ccard" href="${projectFile(k.id)}"><figure>${shot(k.id)}</figure><div>${chips([k.cat, k.level])}<h3>${k.name}</h3><p>${k.brief}</p><b>Open project</b></div></a>`;
 const feature = `<div class="feature"><figure>${view('claude')}</figure><div>${chips(['AI in finance', 'Recorded course', 'Free'])}<h3>${cname}</h3><p>Follow one made-up company from a confusing loss to a page its board can act on. You see the work done on screen, with real answers from Claude.</p><ul class="facts"><li><b>${lessons.length}</b> lessons</li><li><b>${total}</b> minutes</li><li><b>${course.files.length}</b> working files</li></ul><div class="btns"><a class="btn" href="${course.id}.html">See the course</a><a class="btn line" href="${lfile(lessons[0])}">Start lesson 1</a></div></div></div>`;
 
 // recorded FP&A courses (recorded/index.mjs)
@@ -233,7 +234,7 @@ const offers = list => `<div class="cgrid${list.length === 2 ? ' two' : ''}">${l
 const also = { close: 'month end closing accounts reconcile reconciliation', bills: 'suppliers payables invoices purchase buying vendor', collect: 'late customers overdue debtors receivables unpaid invoices debt collection', cash: 'bank loan funding money', report: 'reports variance monthly management results', budget: 'budgets forecasts plan planning', price: 'prices margin markup discount sell', strategy: 'invest investment grow growth business plan', board: 'directors investors startup subscription saas', ai: 'fraud audit artificial intelligence risk', learn: 'student course class exam job career interview study' };
 const byId = id => { const a = live.list.find(x => x.id === id); if (!a) throw new Error('No agent called ' + id); return a; };
 const aiCourses = recorded.filter(isAi);
-if (site) search = seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starters, sfile, course, lessons, times, media, lfile, total, services, posts, live, labs: showLabs ? labs : [], projects: cases.length, terms, aiCount: aiCourses.length + 1 });
+if (site) search = seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starters, sfile, course, lessons, times, media, lfile, total, services, posts, live, labs: showLabs ? labs : [], projects: cases, terms, aiCount: aiCourses.length + 1 });
 const railOf = ['aiagents', 'aivariance', 'aicash', 'aiboard', 'aithree', 'aipython', 'aiclose', 'aifraud', 'aidcf', 'aibot', 'aiscenario', 'aicfo'].map(id => aiCourses.find(c => c.id === id) || (() => { throw new Error('No AI course: ' + id); })());
 // "AI wrote this": [line, why, is it the wrong one]. The figures come from the sample company, so they always match the table.
 const mk = pl(M), mistake = [
@@ -451,13 +452,8 @@ ${paths.map((p, i) => `<section class="band${i % 2 ? ' pale' : ''}" id="${p.id}"
 <section class="band on-blue" id="series"><div class="in path"><div><h2>The FP&amp;A series</h2><p class="lead" style="margin:14px 0 26px">${series.length} recorded courses in one order, from your first report to the boardroom. Each one ends with a file you can show an employer.</p><figure class="shot">${view('stairs')}</figure></div><ol class="lessons">${series.map((c, k) => pathStep(c.id, k)).join('')}</ol></div></section>
 ${cta('Does your role not fit any of these?', 'Tell us what you do and what you want to do next, and we will suggest an order.', false)}`, 'courses.html', ['learn.js']);
 
-/* ---------- practice projects ---------- */
-page('projects.html', 'Practice projects | Marginova', `${cases.length} finance practice projects with files and answers to compare: products that lose money, a broken model, late payers, a people budget, 13 weeks of cash and more.`, `
-<section class="band on-blue"><div class="in"><h1>Practice projects</h1><p class="lead" style="margin-top:20px">${cases.length} problems at six made-up companies. Take the brief, do the work in your own file, and only then open our answer.</p><div class="btns"><a class="btn line" href="sample-entry.html">See a finished one, marked</a></div></div></section>
-<section class="band"><div class="in"><div class="cgrid">${cases.map(caseCard).join('')}</div></div></section>
-${cases.map((k, i) => `<section class="band${i % 2 ? '' : ' pale'}" id="${k.id}"><div class="in split even top-al"><div>${chips([k.cat, k.level, 'Free'])}<h2>${k.name}</h2><p class="lead" style="margin:16px 0 24px">${k.brief}</p><figure class="shot">${view(sceneOf(k.id))}</figure></div><div><h3>What you hand in</h3>${ticks(k.make).replace('class="ticks"', 'class="ticks" style="margin:16px 0 26px"')}<h3>Files</h3><div class="btns" style="margin:14px 0 26px">${k.files.map(([n, f], j) => `<a class="btn${j ? ' line' : ''}" href="${f.includes('/') ? `downloads/${need(f)}` : cfile(f)}" download>${n}</a>`).join('')}</div><div class="faq"><details><summary>I have finished. Show me what to compare</summary><ul class="cmp">${k.check.map(x => `<li>${x}</li>`).join('')}</ul></details></div></div></div></section>`).join('\n')}
-<section class="band goldband"><div class="in split even"><div><h2>Add it to your portfolio</h2><p class="lead" style="margin-top:16px">Show the file and the page you wrote, and say plainly that the company is made up. An employer can see how you think, and nobody’s real data is at risk.</p></div><div class="btns" style="margin:0"><a class="btn" href="agent.html#cv-bullet">Turn it into a CV line</a><a class="btn line" href="agent.html#interview-coach">Practise the interview</a></div></div></section>
-${cta('Want a project from your own industry?', 'Tell us which one, and what the numbers usually hide.', false)}`, 'courses.html');
+/* ---------- practice projects (project-pages.mjs) ---------- */
+projectPages({ page, view, shot, sceneOf, chips, ticks, cta, exercise, need, cfile, nameOf: u => { const c = u === `${course.id}.html` ? course : recorded.find(x => `${x.id}.html` === u) || starters.find(x => sfile(x) === u); return c && esc(c.name); } });
 
 /* ---------- team training ---------- */
 page('training.html', 'Finance training for teams | Marginova', 'Finance and AI training for company teams, built around the reports your team already uses.', `
@@ -680,7 +676,7 @@ const ask = [
   ['About', 'What is your vision and mission? AI Finance for all', 'We want everyone who runs a company, works in finance or studies it to be able to use AI to understand the numbers. We teach it, and we do the work for companies.', 'about.html'],
   ['Courses', 'Do you teach finance courses for students?', `Yes. There are ${nCourses} courses: ${recorded.length + 1} with recorded lessons and ${starters.length} short starter courses. All of them are free today.`, 'courses.html'],
   ...starters.map(c => ['Course', c.name, c.line, sfile(c)]),
-  ...cases.map(k => ['Practice project', k.name, k.brief, `projects.html#${k.id}`]),
+  ...cases.map(k => ['Practice project', k.name, k.brief, projectFile(k.id)]),
   ['Courses', 'Do I get a certificate or a badge?', 'Yes, and it is free. Finish every lesson or step of a course, type your name, and download both. They show that you completed the course. They are not an accredited qualification.', 'certificate.html'],
   ['Courses', 'Which course should I start with?', 'Choose a learning path for your role: student, analyst, finance manager or business owner. Each one puts six steps in order.', 'paths.html'],
   ['Courses', 'Find your finance path: career quiz', 'Answer five questions and get the right courses in the right order. You do not need to sign up.', 'quiz.html'],

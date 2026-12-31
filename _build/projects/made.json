@@ -1,0 +1,2381 @@
+{
+ "trial-balance": {
+  "check": [
+   "The trial balance has 794,540 on each side",
+   "Revenue is 204,500 after credit notes of 4,200, which is 5,500 below budget",
+   "Profit before tax is 18,160 against a budget of 26,700, so it is 8,540 short",
+   "Revenue explains 5,500 of the gap and cost of sales another 3,300. The other lines together moved profit by only 260"
+  ],
+  "ask": [
+   "What is the profit before tax for November?",
+   18160,
+   1
+  ],
+  "files": [
+   "trial-balance-working.xlsx",
+   "trial-balance-completed.xlsx"
+  ],
+  "name": "Turn a trial balance into a report",
+  "cat": "Reporting",
+  "level": "Beginner",
+  "co": "Brightwell Printing",
+  "brief": "The bookkeeper sends 29 accounts in code order. The owner wants eight lines, the budget beside them and one sentence on what happened in November.",
+  "make": [
+   "A profit and loss report for November, with budget and effect on profit",
+   "A proof that the report ties to the trial balance",
+   "One sentence for the owner"
+  ],
+  "steps": [
+   "Check that total debits equal total credits. If they do not, stop there.",
+   "Open the Map sheet. It says which account codes belong to each report line.",
+   "Fill the Actual column with SUMIFS on the code range. Income has credit balances, so credits less debits gives a positive figure for income.",
+   "For cost lines, use debits less credits, so that a cost is positive too.",
+   "Work out the effect on profit. More income helps, more cost hurts.",
+   "Prove it: your profit must equal all credits less all debits on accounts 4000 to 7999."
+  ],
+  "traps": [
+   "Adding up income by name and missing the credit notes. They sit in account 4090 as a debit and reduce revenue.",
+   "Showing every variance as actual less budget. A reader then has to work out whether plus is good or bad."
+  ],
+  "skills": "SUMIFS, report design, variance signs",
+  "learn": "monthly-report",
+  "pic": [
+   "clipboard",
+   "Trial Balance to Report"
+  ]
+ },
+ "price-volume-mix": {
+  "check": [
+   "Units sold rose 8.9%, yet gross profit fell from 356,510 to 328,895",
+   "Volume added 31,902 and price added 19,110",
+   "Mix took away 21,287 and higher bean costs took away 57,340",
+   "The product that hurt the mix most: Cold brew can. Office blend 5 kg now earns 4.50 a bag, half of last year. Did you suggest pricing it again?"
+  ],
+  "ask": [
+   "What is the mix effect? Use a minus sign if it reduces profit",
+   -21286.73,
+   5
+  ],
+  "files": [
+   "price-volume-mix-working.xlsx",
+   "price-volume-mix-completed.xlsx"
+  ],
+  "name": "Sales went up. Why did profit fall?",
+  "cat": "Variance analysis",
+  "level": "Advanced",
+  "co": "Harbour Coffee Roasters",
+  "brief": "A coffee roaster sold more bags than last year and raised its prices. Gross profit still fell. The founder thinks the figures must be wrong.",
+  "make": [
+   "A bridge from 2025 to 2026 gross profit: volume, mix, price and cost",
+   "The product that hurt the mix most",
+   "Three sentences for the founder"
+  ],
+  "steps": [
+   "Work out gross profit per bag for each product in both years.",
+   "Find the average gross profit per bag for 2025, over all bags.",
+   "Volume: extra bags in total, times that 2025 average.",
+   "Mix: for each product, actual bags less the bags it would have at last year’s share, times how far its 2025 profit per bag is above or below the average.",
+   "Price: 2026 bags times the change in price. Cost: 2026 bags times the change in cost, with a minus sign.",
+   "Add the four effects. They must equal the change in gross profit exactly."
+  ],
+  "traps": [
+   "Calling the whole volume effect good news. The extra bags were the cheap ones.",
+   "Mixing years in the price step. Use 2026 bags for price and cost, and 2025 profit for volume and mix."
+  ],
+  "skills": "Price, volume, mix and cost analysis",
+  "learn": "revenue.html",
+  "pic": [
+   "tagbox",
+   "Sales Up.|Profit|Down?"
+  ]
+ },
+ "flexible-budget": {
+  "check": [
+   "The old report says food is 4,550 over budget. For 4,600 meals it is 1,150 under",
+   "Kitchen labour is the real problem: 2,760 more than 4,600 meals should cost",
+   "Serving 600 extra meals should have added 7,140 to profit",
+   "Lower prices and extra spending took back 7,080, so profit is 35,660 against a budget of 35,600"
+  ],
+  "ask": [
+   "What profit should 4,600 meals have made at budget rates?",
+   42740,
+   1
+  ],
+  "files": [
+   "flexible-budget-working.xlsx",
+   "flexible-budget-completed.xlsx"
+  ],
+  "name": "Did the kitchen really overspend?",
+  "cat": "Variance analysis",
+  "level": "Intermediate",
+  "co": "Saffron Catering",
+  "brief": "A caterer budgeted 4,000 meals and served 4,600. The report shows every cost over budget, and the head chef has been asked to explain.",
+  "make": [
+   "A budget reworked for 4,600 meals",
+   "Each gap split into volume and spending",
+   "A fair message for the head chef"
+  ],
+  "steps": [
+   "For each line, note what is paid per meal and what is fixed.",
+   "Rebuild the budget for the meals really served: rate times 4,600, plus the fixed part.",
+   "Volume effect: flexed budget less original budget.",
+   "Spending effect: actual less flexed budget.",
+   "Give every figure the sign of its effect on profit.",
+   "Look only at the spending effects to decide who needs to explain what."
+  ],
+  "traps": [
+   "Flexing the rent. It does not change when you serve more meals.",
+   "Praising the sales team for the whole revenue gain. Look at the price per meal."
+  ],
+  "skills": "Flexible budgets, spending and volume variances",
+  "learn": "variance.html",
+  "pic": [
+   "levers",
+   "Flex the Budget"
+  ]
+ },
+ "clean-ebitda": {
+  "check": [
+   "Reported EBITDA is 500,000",
+   "The owner claims 699,000. We accept 494,000",
+   "The largest cuts are the owner’s low salary, 50,000, and the cheap rent, 24,000",
+   "At six times EBITDA, the difference is worth 1,230,000 of the price"
+  ],
+  "ask": [
+   "What adjusted EBITDA do you accept?",
+   494000,
+   1
+  ],
+  "files": [
+   "clean-ebitda-working.xlsx",
+   "clean-ebitda-completed.xlsx"
+  ],
+  "name": "What does this business really earn?",
+  "cat": "Deal analysis",
+  "level": "Advanced",
+  "co": "Calder Tools",
+  "brief": "The owner of a tool maker wants to sell at six times EBITDA and has added back everything that felt unusual. The buyer asks you to check the list.",
+  "make": [
+   "A decision on each of the 12 adjustments, with a reason",
+   "Adjusted EBITDA, yours beside the owner’s",
+   "What the difference means for the price"
+  ],
+  "steps": [
+   "Start from operating profit and add back depreciation to reach reported EBITDA.",
+   "Read each item and ask one question: will the next owner have this cost or income too?",
+   "Accept an item only if it will not come back, or if it brings a cost to its market level.",
+   "Look for income that will not come back. Sellers rarely mention it.",
+   "Enter the amount you accept with its sign: plus raises EBITDA, minus lowers it.",
+   "Multiply the gap between your figure and the owner’s by the price multiple."
+  ],
+  "traps": [
+   "Accepting redundancy costs that appear every year. A cost that returns three years in a row is a normal cost.",
+   "Checking only the add-backs. The low salary and the cheap rent both flatter profit."
+  ],
+  "skills": "Quality of earnings, EBITDA adjustments, judgement",
+  "learn": "merger.html",
+  "pic": [
+   "read",
+   "Find the|True|Profit"
+  ]
+ },
+ "like-for-like": {
+  "check": [
+   "Total sales grew 17.8%",
+   "Like-for-like sales moved by −1.7%",
+   "9 of the 14 shops count",
+   "New shops brought all of the growth. The older shops are shrinking. Did your sentence say so?"
+  ],
+  "ask": [
+   "What is like-for-like growth, in percent? Use a minus sign for a fall",
+   -1.74,
+   0.11
+  ],
+  "files": [
+   "like-for-like-working.xlsx",
+   "like-for-like-completed.xlsx"
+  ],
+  "name": "Growing, or just opening shops?",
+  "cat": "Reporting",
+  "level": "Beginner",
+  "co": "Juniper Bakeries",
+  "brief": "A bakery chain reports strong growth in total sales. An investor asks for like-for-like growth, and the room goes quiet.",
+  "make": [
+   "Total growth and like-for-like growth",
+   "A list of the shops that count and why the others do not",
+   "One honest sentence for the investor"
+  ],
+  "steps": [
+   "Read the rule on the Facts sheet: a shop counts if it traded in the whole of both periods.",
+   "Give each shop a 1 if it counts and a 0 if it does not. Use a formula on the opening and closing dates.",
+   "Add the sales of the shops that count, for both years.",
+   "Compare the growth of all shops with the growth of the shops that count.",
+   "Rank the shops that count by growth and look at the bottom three."
+  ],
+  "traps": [
+   "Counting a shop that opened in March 2025. It has fewer weeks in the first period, so its growth looks high.",
+   "Forgetting shops that closed. They have sales in 2025 only."
+  ],
+  "skills": "Like-for-like sales, conditional sums",
+  "learn": "kpi.html",
+  "pic": [
+   "twoshops",
+   "Real Growth or New Shops?"
+  ]
+ },
+ "division-profit": {
+  "check": [
+   "Repairs loses 93,653 after shared costs",
+   "Before shared costs it contributes 90,000",
+   "Closing it saves only 77,900 of head office cost",
+   "Group profit would fall from 587,000 to 574,900. The loss on paper is not a reason to close"
+  ],
+  "ask": [
+   "What would group profit be without Repairs?",
+   574900,
+   2
+  ],
+  "files": [
+   "division-profit-working.xlsx",
+   "division-profit-completed.xlsx"
+  ],
+  "name": "Should we close this division?",
+  "cat": "Reporting",
+  "level": "Intermediate",
+  "co": "Fenwick Home Services",
+  "brief": "After head office costs are shared out, one of four divisions makes a loss. A director wants to close it by the summer.",
+  "make": [
+   "A profit and loss for each division after shared costs",
+   "Group profit with and without the weakest division",
+   "Your answer to the director, in three sentences"
+  ],
+  "steps": [
+   "Take each division’s direct costs from its revenue. That is its contribution.",
+   "Share each head office cost with its own driver: rent by floor space, IT by users, HR by people, management by revenue.",
+   "Work out profit after shared costs.",
+   "Now close the division on paper. Its revenue and direct costs go. Only the shared cost that really stops goes with it.",
+   "Compare group profit before and after.",
+   "Ask what else would have to be true for closing to make sense."
+  ],
+  "traps": [
+   "Assuming that shared costs disappear with the division. Most of them move to the other three.",
+   "Treating the shares as facts. A different driver gives a different answer, but contribution stays the same."
+  ],
+  "skills": "Cost allocation, contribution, closure decisions",
+  "learn": "costs.html",
+  "pic": [
+   "doors",
+   "Close It|or|Keep It?"
+  ]
+ },
+ "seasonal-budget": {
+  "check": [
+   "The 2027 target is 1,196,210",
+   "May is the biggest month, with 17.2% of the year",
+   "February brings only 3.9%, so its budget is 46,690",
+   "Dividing by 12 would ask February for 99,684. The owner would see a shortfall of 52,994 in a perfectly normal month"
+  ],
+  "ask": [
+   "What is the 2027 budget for February?",
+   46690.17,
+   5
+  ],
+  "files": [
+   "seasonal-budget-working.xlsx",
+   "seasonal-budget-completed.xlsx"
+  ],
+  "name": "Budget a business with seasons",
+  "cat": "Budgeting",
+  "level": "Beginner",
+  "co": "Willow Garden Centre",
+  "brief": "The owner divides the yearly target by 12 and then worries every February. Three years of sales show a better way.",
+  "make": [
+   "The share of the year that each month brings",
+   "A 2027 budget by month",
+   "The months where the old method misleads the owner most"
+  ],
+  "steps": [
+   "For each year, divide each month by the total of that year. That is its share.",
+   "Average the three shares for each month. The 12 averages must add up to 100%.",
+   "Set the 2027 target: 2026 sales plus the growth on the Facts sheet.",
+   "Multiply the target by each month’s share.",
+   "Compare with the target divided by 12, month by month."
+  ],
+  "traps": [
+   "Averaging the sales and not the shares. The biggest year would then count for more.",
+   "Forgetting to prove that the 12 months add up to the target."
+  ],
+  "skills": "Seasonal shares, monthly budgets",
+  "learn": "budgeting.html",
+  "pic": [
+   "plant",
+   "Budget|the|Seasons"
+  ]
+ },
+ "six-plus-six": {
+  "check": [
+   "Twice the first half gives a profit of 253,200",
+   "Our outlook is 297,863, against a budget of 361,000",
+   "The new dentist brings in revenue from September but is paid from August",
+   "The outlook misses the budget by 63,137. The partners have six months to act on it"
+  ],
+  "ask": [
+   "What profit does your outlook show for the full year?",
+   297863.0,
+   5
+  ],
+  "files": [
+   "six-plus-six-working.xlsx",
+   "six-plus-six-completed.xlsx"
+  ],
+  "name": "Where will the year end?",
+  "cat": "Forecasting",
+  "level": "Intermediate",
+  "co": "Merrow Dental Group",
+  "brief": "Half the year is done. The partners double the first six months and call it a forecast. You know four things that will change after June.",
+  "make": [
+   "A full-year outlook: six months of actuals and six of forecast",
+   "The outlook beside the budget and the doubled figure",
+   "The four changes, each with its effect on profit"
+  ],
+  "steps": [
+   "Work out the monthly run rate for each line from January to June. Leave the one-off legal bill out.",
+   "Fill July to December with the run rate.",
+   "Add the known changes in the month they start. Use a formula that looks at the month number.",
+   "Keep lab costs as a share of revenue, so they move with it.",
+   "Add actuals and forecast for each line.",
+   "Compare with the budget and with twice the first half."
+  ],
+  "traps": [
+   "Doubling a one-off cost. The legal bill of 18,000 will not happen again.",
+   "Adding a price rise to revenue but leaving lab costs unchanged when they are paid as a share of fees."
+  ],
+  "skills": "Rolling outlook, run rate, known changes",
+  "learn": "forecasting.html",
+  "pic": [
+   "threeroads",
+   "Where Will the|Year End?"
+  ]
+ },
+ "hotel-budget": {
+  "check": [
+   "The base budget makes a profit of 260,668 on room revenue of 2,281,246",
+   "RevPAR for the year is 78.12",
+   "Five points more occupancy adds 129,654. Five percent more rate adds 114,062",
+   "The two steps are not equal in size. Five percent more nights would add only 91,633, so for the same step the rate is worth more, as long as guests stay"
+  ],
+  "ask": [
+   "How much profit does five percent more rate add?",
+   114062.32,
+   5
+  ],
+  "files": [
+   "hotel-budget-working.xlsx",
+   "hotel-budget-completed.xlsx"
+  ],
+  "name": "More guests or higher prices?",
+  "cat": "Budgeting",
+  "level": "Intermediate",
+  "co": "The Larch Hotel",
+  "brief": "An 80-room hotel must add profit in 2027. Sales wants to fill more rooms. The manager would rather raise the rate. The budget can answer.",
+  "make": [
+   "A 12-month budget built from rooms, occupancy and rate",
+   "RevPAR for each month",
+   "The profit from five points more occupancy, beside five percent more rate"
+  ],
+  "steps": [
+   "Room nights sold: 80 rooms times days in the month times occupancy.",
+   "Room revenue: nights sold times the average rate. Add breakfast for every night sold.",
+   "RevPAR: room revenue divided by all the nights you could sell.",
+   "Take away the cost of each night sold and the fixed costs.",
+   "Use the two test cells at the top so that one budget runs all three cases.",
+   "Note the profit in each case, then put the test cells back to zero."
+  ],
+  "traps": [
+   "Treating five points and five percent as the same step. Going from 60% to 65% is about eight percent more nights.",
+   "Forgetting that each extra guest costs money, for cleaning and breakfast. A higher rate does not.",
+   "Averaging 12 monthly occupancy figures. Months have different numbers of days."
+  ],
+  "skills": "Driver budgets, RevPAR, sensitivity tests",
+  "learn": "budgeting.html",
+  "pic": [
+   "levers",
+   "More Guests or Higher Prices?"
+  ]
+ },
+ "forecast-score": {
+  "check": [
+   "Finance is closest, with an average error of 2.9%",
+   "The simple rule is off by 4.9% and sales by 11.4%, so the sales forecast loses to the rule",
+   "Sales was too high in 12 of the 12 months, by 11.4% overall",
+   "Multiplying the sales forecast by 0.90 would cut its average error to 1.2%"
+  ],
+  "ask": [
+   "What is the average error (MAPE) of the sales forecast, in percent?",
+   11.45,
+   0.11
+  ],
+  "files": [
+   "forecast-score-working.xlsx",
+   "forecast-score-completed.xlsx"
+  ],
+  "name": "Whose forecast should we trust?",
+  "cat": "Forecasting",
+  "level": "Intermediate",
+  "co": "Tarn Outdoor",
+  "brief": "Sales, finance and a simple rule each forecast the same 12 months. Everyone remembers their good months. Score all three.",
+  "make": [
+   "The average error of each forecast, in percent",
+   "The bias of each forecast: does it lean high or low?",
+   "A correction to use next year"
+  ],
+  "steps": [
+   "For each month, take the actual away from the forecast. Plus means that the forecast was too high.",
+   "For the size of the error, ignore the sign and divide by the actual.",
+   "Average the 12 sizes. That is MAPE, the mean absolute percentage error.",
+   "For bias, add the 12 errors with their signs and divide by total sales.",
+   "Compare each forecast with the simple rule, last year plus 4%. A forecast that loses to the rule adds nothing.",
+   "If one forecast always leans the same way, work out what to multiply it by."
+  ],
+  "traps": [
+   "Averaging the errors with their signs and calling that accuracy. High and low months cancel out.",
+   "Judging a forecast on one good month."
+  ],
+  "skills": "Forecast error, bias, MAPE",
+  "learn": "forecasting.html",
+  "pic": [
+   "target",
+   "Whose|Forecast|Wins?"
+  ]
+ },
+ "grant-tracker": {
+  "check": [
+   "3 transactions fall outside the dates. Together they cost 8,750",
+   "Water points has used 34% of its money in 61% of its time and would return 106,636",
+   "School meals is heading 14,880 over its budget",
+   "Which of the two is more urgent? The first needs a spending plan, the second needs a decision from the trustees"
+  ],
+  "ask": [
+   "How much would Water points return if spending goes on at the same speed?",
+   106636.36,
+   5
+  ],
+  "files": [
+   "grant-tracker-working.xlsx",
+   "grant-tracker-completed.xlsx"
+  ],
+  "name": "Track four grants to the last coin",
+  "cat": "Budgeting",
+  "level": "Intermediate",
+  "co": "Clearwater Trust",
+  "brief": "A charity runs four grants. Money not spent by the end date goes back to the donor, and one donor visits next month.",
+  "make": [
+   "Spending on each grant, taken from 72 transactions",
+   "Share of money used beside share of time used",
+   "A list of costs that the donor could refuse"
+  ],
+  "steps": [
+   "Mark each transaction that falls outside its grant’s dates. Those costs do not count.",
+   "Add the valid spending for each grant with SUMIFS.",
+   "Work out the share of the budget used and the share of the time used at 30 November.",
+   "Spending each month so far, times the months left, gives the likely total.",
+   "The difference from the budget is money to return, or money you do not have.",
+   "Decide which grant needs a plan this week."
+  ],
+  "traps": [
+   "Adding every transaction with the grant’s code. Three of them are dated outside the grant.",
+   "Being pleased with a low spend. For a charity it can mean money that goes back."
+  ],
+  "skills": "SUMIFS, burn rate, restricted funds",
+  "learn": "budgeting.html",
+  "pic": [
+   "checklist",
+   "Track|Every|Grant"
+  ]
+ },
+ "cash-statement": {
+  "check": [
+   "Operating cash flow is only 138,000, against a profit of 230,000",
+   "Stock and unpaid customer invoices together took 191,000",
+   "The company paid 162,000 for equipment, not the 78,000 that the balance sheet seems to show",
+   "Cash fell by 85,000, and the statement explains all of it"
+  ],
+  "ask": [
+   "What did the company pay for new equipment?",
+   162000,
+   1
+  ],
+  "files": [
+   "cash-statement-working.xlsx",
+   "cash-statement-completed.xlsx"
+  ],
+  "name": "Profit is up. Where did the cash go?",
+  "cat": "Cash flow",
+  "level": "Intermediate",
+  "co": "Osprey Bikes",
+  "brief": "A bike maker reports its best profit ever. Cash fell in the same year. The bank manager wants a cash flow statement by Friday.",
+  "make": [
+   "A cash flow statement built from two balance sheets and one profit and loss",
+   "A proof that it explains the whole change in cash",
+   "Three lines for the bank on where the cash went"
+  ],
+  "steps": [
+   "Work out the change in every balance sheet line.",
+   "Start with profit after tax. Add back depreciation, because no cash leaves for it.",
+   "Take out the profit on the van sale. The full sale price belongs under investing.",
+   "More stock and more unpaid customer invoices use cash. More unpaid supplier invoices keep cash in.",
+   "Find what was paid for equipment: closing net value, less opening, plus depreciation, plus the net value of the van sold.",
+   "Work out the dividend from the movement in retained profit.",
+   "Add the three sections and compare with the change in the bank balance."
+  ],
+  "traps": [
+   "Reading the change in equipment as the amount spent. Depreciation and the van sale also moved it.",
+   "Counting the van twice, once in profit and again in the sale price."
+  ],
+  "skills": "Indirect cash flow statement, working capital",
+  "learn": "threestatement.html",
+  "pic": [
+   "hourglass",
+   "Where Did the Cash Go?"
+  ]
+ },
+ "cash-cycle": {
+  "check": [
+   "The cash cycle went from 53.9 days to 100.0 days in two years",
+   "Going back to the 2024 days would free 582,489",
+   "Stock is the largest part, with 302,341",
+   "Paying suppliers earlier than in 2024 uses 78,648. Did you ask why anyone chose to do that?"
+  ],
+  "ask": [
+   "How much cash would the 2024 days free in total?",
+   582489.01,
+   10
+  ],
+  "files": [
+   "cash-cycle-working.xlsx",
+   "cash-cycle-completed.xlsx"
+  ],
+  "name": "Free the cash inside the business",
+  "cat": "Working capital",
+  "level": "Beginner",
+  "co": "Hazel Kitchenware",
+  "brief": "A distributor grows every year and is always short of cash. The answer is not a bigger loan. It sits in stock and in unpaid invoices.",
+  "make": [
+   "Days of stock, customers and suppliers for three years",
+   "The cash conversion cycle for each year",
+   "How much cash returns if the days go back to 2024"
+  ],
+  "steps": [
+   "Customer days: what customers owe, divided by revenue, times 365.",
+   "Stock days: stock divided by cost of sales, times 365.",
+   "Supplier days: what you owe, divided by cost of sales, times 365.",
+   "Cash cycle: stock days plus customer days less supplier days.",
+   "For each of the three, put the 2024 days into the 2026 revenue or cost and compare with the 2026 balance.",
+   "Add up the cash and choose the part you would start with."
+  ],
+  "traps": [
+   "Dividing stock by revenue. Stock is recorded at cost, so use cost of sales.",
+   "Blaming growth for everything. Growth raises the balances, but it does not raise the days."
+  ],
+  "skills": "DSO, DIO, DPO, cash conversion cycle",
+  "learn": "cash.html",
+  "pic": [
+   "leak",
+   "Free the|Trapped|Cash"
+  ]
+ },
+ "loan-covenant": {
+  "check": [
+   "Leverage passes in every quarter. It peaks at 1.79 times",
+   "Debt service cover first fails in quarter 2027 Q4, at 0.97 times",
+   "4 of the eight tests fail",
+   "In the weakest quarter the company is short of 73,850 of EBITDA. That is the figure to take to the bank"
+  ],
+  "ask": [
+   "What is the lowest debt service cover in the eight quarters?",
+   0.93,
+   0.011
+  ],
+  "files": [
+   "loan-covenant-working.xlsx",
+   "loan-covenant-completed.xlsx"
+  ],
+  "name": "Will we break the bank’s rules?",
+  "cat": "Cash flow",
+  "level": "Advanced",
+  "co": "Granite Peak Quarries",
+  "brief": "A quarry has a loan with two promises attached. Trading is slowing. The finance director wants to know which quarter breaks a promise, before the bank finds it.",
+  "make": [
+   "A loan schedule for eight quarters",
+   "Both covenant tests for every quarter, with headroom",
+   "The first quarter at risk, and what you would say to the bank"
+  ],
+  "steps": [
+   "Build the loan schedule: opening balance, interest on it, repayment, closing balance.",
+   "Add EBITDA for the last four quarters at each test date. The first tests need the 2026 quarters.",
+   "Leverage: net debt divided by EBITDA of the last four quarters. It must stay at or below the limit.",
+   "Debt service cover: EBITDA less tax and equipment spending for four quarters, divided by interest and repayments for the same four quarters. It must stay at or above the limit.",
+   "Mark each test as pass or fail.",
+   "For the weakest quarter, work out how much EBITDA is missing."
+  ],
+  "traps": [
+   "Testing one quarter times four. The bank uses the last four quarters, so a bad quarter hurts for a full year.",
+   "Waiting for the breach. A bank listens better before it happens."
+  ],
+  "skills": "Loan schedules, covenants, headroom",
+  "learn": "cash.html",
+  "pic": [
+   "scale",
+   "Will We Break the Rules?"
+  ]
+ },
+ "early-discount": {
+  "check": [
+   "The best offer, from Castor Supply, is worth 62% a year",
+   "6 of the eight offers are worth taking",
+   "The right choices gain 15,096 a year",
+   "Taking all eight would gain 10,336, which is less"
+  ],
+  "ask": [
+   "How much do the right choices gain in a year?",
+   15095.77,
+   5
+  ],
+  "files": [
+   "early-discount-working.xlsx",
+   "early-discount-completed.xlsx"
+  ],
+  "name": "Take the discount or keep the cash?",
+  "cat": "Working capital",
+  "level": "Beginner",
+  "co": "Bluebell Furnishings",
+  "brief": "Eight suppliers offer a small discount for paying early. The overdraft costs 11% a year. Someone has to decide, one supplier at a time.",
+  "make": [
+   "The yearly rate hidden in each discount",
+   "A yes or no for each supplier",
+   "What the right choices are worth in a year"
+  ],
+  "steps": [
+   "Work out how many days earlier you would pay.",
+   "The discount, divided by what is left to pay, is the return for those days.",
+   "Multiply by 365 and divide by the days. Now you can compare it with the overdraft.",
+   "Say yes if the yearly rate is above the overdraft rate.",
+   "Yearly gain: the discount on all purchases, less overdraft interest on the money you pay early.",
+   "Add the gains of the suppliers you said yes to."
+  ],
+  "traps": [
+   "Comparing 2% with 11%. The 2% is for a few days and the 11% is for a year.",
+   "Taking every discount. Two of these cost more than they give."
+  ],
+  "skills": "Trade credit, annual rates, working capital",
+  "learn": "cash.html",
+  "pic": [
+   "tag",
+   "Pay Early or Wait?"
+  ]
+ },
+ "startup-runway": {
+  "check": [
+   "The simple runway is 17.4 months",
+   "With the three hires, cash falls below the safety level in month 10",
+   "Fundraising must start by month 4",
+   "At 3% growth and not 5%, the answer is month 10, so the hires set the date and growth hardly moves it. Did you tell the founders that?"
+  ],
+  "ask": [
+   "In which month does cash first fall below the safety level?",
+   10,
+   0
+  ],
+  "files": [
+   "startup-runway-working.xlsx",
+   "startup-runway-completed.xlsx"
+  ],
+  "name": "When must this startup raise money?",
+  "cat": "Cash flow",
+  "level": "Intermediate",
+  "co": "Tidepool Health",
+  "brief": "A startup divides cash by last month’s burn and sees a comfortable runway. Three hires are about to start. The founders want one date.",
+  "make": [
+   "A 24-month cash forecast",
+   "The simple runway beside the forecast runway",
+   "The latest month to start raising"
+  ],
+  "steps": [
+   "Net burn for December: costs less gross profit from subscriptions. Simple runway is cash divided by that.",
+   "Grow monthly recurring revenue by the growth rate, month after month.",
+   "Gross profit is revenue times gross margin.",
+   "Costs: today’s level, plus each hire from the month they start.",
+   "Carry cash forward for 24 months and find the first month below the safety level.",
+   "Count back the months that a funding round takes."
+  ],
+  "traps": [
+   "Using gross burn for runway. Revenue pays part of the costs.",
+   "Forgetting that the simple runway counts down to zero and ignores the safety level.",
+   "Starting to raise when cash runs out. By then the company takes whatever it is offered."
+  ],
+  "skills": "Gross burn, net burn, runway, fundraising timing",
+  "learn": "fundraise.html",
+  "pic": [
+   "runway",
+   "When to|Raise|Money"
+  ]
+ },
+ "currency-risk": {
+  "check": [
+   "Payments alone come to 3,253,490 Singapore dollars. After receipts, the exposure is 2,324,040",
+   "A 10% move costs 232,404 without cover",
+   "Today’s forward contracts cut that to 132,804",
+   "USD carries most of the risk that is left"
+  ],
+  "ask": [
+   "What does a 10% move cost after the forward contracts?",
+   132804,
+   50
+  ],
+  "files": [
+   "currency-risk-working.xlsx",
+   "currency-risk-completed.xlsx"
+  ],
+  "name": "What does a 10% currency move cost?",
+  "cat": "Risk",
+  "level": "Intermediate",
+  "co": "Lantern Imports",
+  "brief": "An importer in Singapore buys in dollars, euros and pounds and also sells in euros. The board asks how much it loses if the Singapore dollar weakens by 10%.",
+  "make": [
+   "Net exposure in each currency for six months",
+   "The cost of a 10% move, before and after forward cover",
+   "A short note on where to buy more cover"
+  ],
+  "steps": [
+   "Add receipts and payments for each currency with SUMIFS. Payments are minus.",
+   "Net them. Euro receipts already cover part of the euro payments.",
+   "Turn each net figure into Singapore dollars at today’s rate.",
+   "A 10% weaker Singapore dollar makes each net payment 10% dearer.",
+   "Take the part covered by forward contracts out of the exposure and test again.",
+   "See which currency still carries most of the risk."
+  ],
+  "traps": [
+   "Adding up payments and ignoring receipts in the same currency. You would pay for cover you do not need.",
+   "Looking at foreign amounts side by side. Convert them first."
+  ],
+  "skills": "Net exposure, forward cover, sensitivity",
+  "learn": "cash.html",
+  "pic": [
+   "umbrella",
+   "Currency|Risk, in|Numbers"
+  ]
+ },
+ "cafe-breakeven": {
+  "check": [
+   "An average item leaves 2.85",
+   "Break-even is 134.1 customers a day",
+   "The café has 165 a day, so it has a margin of safety of 18.7%",
+   "With 1.6 items for each customer, break-even falls to 117.4"
+  ],
+  "ask": [
+   "How many customers a day does the café need to break even?",
+   134.14,
+   0.6
+  ],
+  "files": [
+   "cafe-breakeven-working.xlsx",
+   "cafe-breakeven-completed.xlsx"
+  ],
+  "name": "How many customers does this café need?",
+  "cat": "Pricing",
+  "level": "Beginner",
+  "co": "Corner Lane Café",
+  "brief": "A café sells six things at six prices. The owner asks a simple question: how many people must walk in each day before the café makes money?",
+  "make": [
+   "What an average item sold leaves after its own costs",
+   "Items and customers needed each day",
+   "The effect of selling more food with each coffee"
+  ],
+  "steps": [
+   "For each item, take ingredients, packaging and the card fee from the price.",
+   "Weight each result by the item’s share of sales. That gives the contribution of an average item.",
+   "Fixed costs divided by that figure gives the items to sell each month.",
+   "Divide by open days, then by items for each customer.",
+   "Compare with today’s customers. The distance is your margin of safety.",
+   "Change items per customer from 1.4 to 1.6 and see how far the target drops."
+  ],
+  "traps": [
+   "Using a plain average of the six items. Coffee sells far more than sandwiches.",
+   "Counting staff as a cost of each cup. Two people stand there whether ten or a hundred customers come."
+  ],
+  "skills": "Contribution, sales mix, break-even",
+  "learn": "pricing-margin",
+  "pic": [
+   "target",
+   "How Many Customers?"
+  ]
+ },
+ "activity-costing": {
+  "check": [
+   "Both methods share out the same 471,000",
+   "The old method shows the Designer lamp earning 42.96 a unit. By activity it loses 27.75",
+   "The Classic lamp earns 17.00 and not 12.29, so it paid for the other lamps",
+   "Setups cost 500 each. Doubling the Designer batch size would save 25.00 a unit"
+  ],
+  "ask": [
+   "What does the Designer lamp earn per unit by activity? Use a minus sign for a loss",
+   -27.75,
+   0.02
+  ],
+  "files": [
+   "activity-costing-working.xlsx",
+   "activity-costing-completed.xlsx"
+  ],
+  "name": "The best seller that loses money",
+  "cat": "Costing",
+  "level": "Advanced",
+  "co": "Redfern Lighting",
+  "brief": "A lamp maker spreads factory overhead by labour hours. On that basis every lamp makes money. The factory manager doubts it, because the small batches cause most of the work.",
+  "make": [
+   "Unit cost of three lamps by the old method",
+   "Unit cost by activity",
+   "What you would change first: price, batch size or product"
+  ],
+  "steps": [
+   "Old method: total overhead divided by total labour hours, then charged by the hours in each lamp.",
+   "Activity method: divide each cost pool by its own driver to get a rate.",
+   "Charge each lamp for the driver units it uses.",
+   "Divide by units made and add material and labour.",
+   "Compare profit per unit under both methods.",
+   "Check that both methods charge the same total overhead."
+  ],
+  "traps": [
+   "Expecting the total to change. Activity costing moves cost between products and does not create or remove any.",
+   "Raising the price at once. A larger batch may solve the problem without touching the customer."
+  ],
+  "skills": "Activity-based costing, overhead drivers",
+  "learn": "costs.html",
+  "pic": [
+   "factory",
+   "Which Lamp Really Pays?"
+  ]
+ },
+ "job-profit": {
+  "check": [
+   "The 12 jobs earned 14,506, against 40,428 in the quotes",
+   "4 jobs lost money",
+   "Curved kitchens took 56% more hours than quoted, and straight ones 2%",
+   "So the fix is in the quotes for curved kitchens. Did you find that, or only the total?"
+  ],
+  "ask": [
+   "How much did the 12 jobs earn in total?",
+   14506,
+   5
+  ],
+  "files": [
+   "job-profit-working.xlsx",
+   "job-profit-completed.xlsx"
+  ],
+  "name": "Which jobs made money?",
+  "cat": "Costing",
+  "level": "Intermediate",
+  "co": "Kestrel Joinery",
+  "brief": "A joinery firm quoted 12 kitchens and won them all. The year was busy, but the bank account does not show it. The timesheets know why.",
+  "make": [
+   "Quoted and actual hours for each job, from 144 timesheet lines",
+   "Profit for each job",
+   "The hours to add to the next quote"
+  ],
+  "steps": [
+   "Add the hours for each job from the timesheets with SUMIFS.",
+   "Cost the hours at the workshop rate. Add material and fitting.",
+   "Take the cost from the quoted price to get profit.",
+   "Compare actual hours with quoted hours. Work out the overrun.",
+   "Group the jobs by type and look for a pattern.",
+   "Suggest a rule for the next quote."
+  ],
+  "traps": [
+   "Looking only at the total. Good jobs hide the bad ones.",
+   "Adding the same allowance to every quote. Only one type of job overruns."
+  ],
+  "skills": "Job costing, SUMIFS, quoting",
+  "learn": "costs.html",
+  "pic": [
+   "toolbox",
+   "Which Jobs Made Money?"
+  ]
+ },
+ "price-rise": {
+  "check": [
+   "Dish soap refill can lose 21.4% of its units before profit falls. Gift set can lose only 9.1%",
+   "Raising all five prices changes profit by 4,855",
+   "Raising only the right ones adds 23,258",
+   "We would leave Gift set alone. Is that your answer too?"
+  ],
+  "ask": [
+   "How much profit do the right price rises add in a year?",
+   23258.2,
+   5
+  ],
+  "files": [
+   "price-rise-working.xlsx",
+   "price-rise-completed.xlsx"
+  ],
+  "name": "Can we raise the price by 6%?",
+  "cat": "Pricing",
+  "level": "Beginner",
+  "co": "Alder Soap Company",
+  "brief": "Costs are up and the owner wants to raise five prices by 6%. The sales manager says customers will leave. How many can leave before it hurts?",
+  "make": [
+   "The share of units each product can lose",
+   "Profit if the sales manager is right",
+   "The products where you would raise the price"
+  ],
+  "steps": [
+   "Contribution per unit today: price less variable cost.",
+   "Contribution after the rise: new price less the same cost.",
+   "Break-even loss: the price rise divided by the new contribution.",
+   "Compare it with the loss that the sales manager expects.",
+   "Work out the change in yearly profit for each product.",
+   "Raise the price only where the expected loss is smaller than the break-even loss."
+  ],
+  "traps": [
+   "Judging by revenue. Revenue can fall while profit rises.",
+   "Using one answer for all products. Thin margins and thick margins behave in opposite ways."
+  ],
+  "skills": "Break-even volume change, contribution",
+  "learn": "pricing-margin",
+  "pic": [
+   "tag",
+   "Raise the Price by 6%?"
+  ]
+ },
+ "customer-cost": {
+  "check": [
+   "All 14 customers together earn 345,248",
+   "3 customers lose money, 26,300 in total",
+   "The largest customer, Aster Council, brings 25% of revenue and loses 23,120",
+   "Half as many deliveries to that customer would save 27,740. Is that enough to make it profitable?"
+  ],
+  "ask": [
+   "How much profit do all 14 customers bring together?",
+   345248,
+   5
+  ],
+  "files": [
+   "customer-cost-working.xlsx",
+   "customer-cost-completed.xlsx"
+  ],
+  "name": "Which customers cost more than they pay?",
+  "cat": "Profit",
+  "level": "Intermediate",
+  "co": "Bramley Office Supplies",
+  "brief": "The largest customer gets the best price, daily deliveries and most of the support team’s time. The owner calls it the best customer in the book.",
+  "make": [
+   "Profit for each of 14 customers after the cost to serve them",
+   "A ranked table with a running total",
+   "One action for each customer that loses money"
+  ],
+  "steps": [
+   "Gross profit: revenue times the customer’s margin.",
+   "Cost to serve: orders, deliveries, support hours and returns, each times its rate.",
+   "Take one from the other.",
+   "Rank the customers with LARGE and bring the names with INDEX and MATCH.",
+   "Add a running total. Its highest point is what you would earn without the loss-makers.",
+   "For each customer below zero, choose: fewer deliveries, a minimum order, a fee or a new price."
+  ],
+  "traps": [
+   "Ending the relationship first. Change the way you serve the customer, then the price, and only then think about leaving.",
+   "Judging a customer by gross margin. The cost to serve is where they differ."
+  ],
+  "skills": "Cost to serve, ranking, cumulative profit",
+  "learn": "costs.html",
+  "pic": [
+   "magnet",
+   "Which|Customers|Pay?"
+  ]
+ },
+ "scarce-hours": {
+  "check": [
+   "Meeting all demand needs 3,800 hours, and there are only 2,600",
+   "Mug earns the most in one hour, 168.00",
+   "The best plan earns 344,300. Ranking by unit margin earns 268,100, so the wrong order costs 76,200",
+   "One more hour is worth 110.00. Would you pay overtime for it?"
+  ],
+  "ask": [
+   "What contribution does the best plan earn?",
+   344300,
+   5
+  ],
+  "files": [
+   "scarce-hours-working.xlsx",
+   "scarce-hours-completed.xlsx"
+  ],
+  "name": "One machine, five products",
+  "cat": "Costing",
+  "level": "Intermediate",
+  "co": "Foxglove Ceramics",
+  "brief": "Demand is higher than the kiln can handle. The sales team pushes the product with the highest margin. That is the wrong product to push.",
+  "make": [
+   "The five products ranked by what they earn in one kiln hour",
+   "A production plan that uses every hour",
+   "The most you would pay for one extra hour"
+  ],
+  "steps": [
+   "Work out the hours needed to meet all demand and compare with the hours you have.",
+   "Contribution per unit: price less variable cost.",
+   "Divide by kiln hours per unit. That is what one hour earns.",
+   "Rank by that figure. Fill the plan from the top until the hours run out.",
+   "Work out total contribution. Then make a second plan in order of contribution per unit.",
+   "The last product in the plan shows what one more hour is worth."
+  ],
+  "traps": [
+   "Ranking by margin per unit. The big vase earns the most each and blocks the kiln the longest.",
+   "Forgetting fixed costs do not change the ranking. They are the same in every plan."
+  ],
+  "skills": "Limiting factor, contribution per hour",
+  "learn": "costs.html",
+  "pic": [
+   "gears",
+   "One Machine, Five|Products"
+  ]
+ },
+ "price-waterfall": {
+  "check": [
+   "Only 72.1% of list sales reaches the pocket",
+   "Reductions that never appear on the invoice take 7.2% of list sales",
+   "Isle Cafés has the lowest pocket price, 51.6%, and it is one of the smallest customers",
+   "Lifting everyone to 70% adds 67,848 a year"
+  ],
+  "ask": [
+   "What would the 70% rule add in a year?",
+   67847.84,
+   5
+  ],
+  "files": [
+   "price-waterfall-working.xlsx",
+   "price-waterfall-completed.xlsx"
+  ],
+  "name": "Where does the list price go?",
+  "cat": "Pricing",
+  "level": "Advanced",
+  "co": "Northbeam Lighting Supply",
+  "brief": "The price list says one thing and the bank account says another. Between them sit discounts, bonuses, free freight and slow payment, and nobody has added them up.",
+  "make": [
+   "A waterfall from list price to pocket price",
+   "Pocket price as a share of list for ten customers",
+   "The gain from one rule: nobody below 70%"
+  ],
+  "steps": [
+   "For each customer, take each reduction from list sales, one at a time.",
+   "Slow payment has a cost too: invoiced sales times the interest rate times days to pay, divided by 365.",
+   "What is left is pocket sales. Divide it by list sales.",
+   "Add up the customers to draw the waterfall.",
+   "Compare size with pocket price. Do the big customers really get the big discounts?",
+   "Work out the gain if every customer below 70% moves up to 70%."
+  ],
+  "traps": [
+   "Stopping at the invoice. The year-end bonus and the freight never appear on it.",
+   "Assuming that volume explains the discounts. Check it customer by customer."
+  ],
+  "skills": "Price waterfall, pocket price, discount control",
+  "learn": "revenue.html",
+  "pic": [
+   "funnel",
+   "Where the|List|Price Goes"
+  ]
+ },
+ "standard-cost": {
+  "check": [
+   "Standard cost for 2,150 tables is 235,425. The actual cost is 253,598, so the overspend is 18,173",
+   "The cheaper wood saved 9,288",
+   "Extra wood cost 11,739 and extra hours 11,760",
+   "If the cheap wood caused both, the “saving” really cost 16,171. Did you connect the three figures?"
+  ],
+  "ask": [
+   "What is the material usage variance? Use a minus sign if it adds cost",
+   -11739,
+   5
+  ],
+  "files": [
+   "standard-cost-working.xlsx",
+   "standard-cost-completed.xlsx"
+  ],
+  "name": "The table that cost too much",
+  "cat": "Costing",
+  "level": "Advanced",
+  "co": "Rowan Tables",
+  "brief": "The factory made 2,150 tables in November for more than the standard cost. The buyer blames the workshop and the workshop blames the buyer. Both have a point.",
+  "make": [
+   "Six variances, each with a plus or a minus",
+   "A bridge from standard cost to actual cost",
+   "Who should explain what, in three lines"
+  ],
+  "steps": [
+   "Work out standard cost for the tables really made, not for the plan.",
+   "Material price: the difference in price times the wood bought.",
+   "Material usage: the difference in quantity times the standard price.",
+   "Labour rate and labour hours work in the same way.",
+   "Do the same for energy and glue: spending and hours.",
+   "Add the six. They must equal the whole gap.",
+   "Look for a link. Cheap wood can cause extra waste and extra hours."
+  ],
+  "traps": [
+   "Comparing with the budget for 2,000 tables. The factory made 2,150.",
+   "Congratulating the buyer before you read the usage and the hours."
+  ],
+  "skills": "Standard costing, price and usage variances",
+  "learn": "costs.html",
+  "pic": [
+   "blocks",
+   "The Table That Cost Too Much"
+  ]
+ },
+ "three-statements": {
+  "check": [
+   "The check is zero in all three years",
+   "Profit after tax grows from 100,845 to 165,908",
+   "Cash is lowest at the end of 2027, at 135,432, because the ovens are bought in that year",
+   "Revenue grows every year, yet customers and stock take 35,207 of cash over the three years"
+  ],
+  "ask": [
+   "What is closing cash at the end of 2029?",
+   231013.37,
+   5
+  ],
+  "files": [
+   "three-statements-working.xlsx",
+   "three-statements-completed.xlsx"
+  ],
+  "name": "Build three statements that balance",
+  "cat": "Modelling",
+  "level": "Advanced",
+  "co": "Poppy Lane Bakery",
+  "brief": "A bakery wants a loan for new ovens. The bank asks for three years of profit, balance sheet and cash flow. If the balance sheet does not balance, the bank stops reading.",
+  "make": [
+   "A linked profit and loss, balance sheet and cash flow for 2027 to 2029",
+   "A balance check that shows zero in each year",
+   "The year with the least cash, and why"
+  ],
+  "steps": [
+   "Build the profit and loss down to interest. Interest is the opening loan times the rate.",
+   "Work out customers, stock and suppliers from days: balance = days / 365 times revenue or cost of sales.",
+   "Equipment: opening plus spending less depreciation.",
+   "Cash flow: profit, plus depreciation, less the rise in customers and stock, plus the rise in suppliers, less equipment, plus or minus the loan and dividends.",
+   "Closing cash goes to the balance sheet. Never type it there.",
+   "Test the check: total assets less liabilities and equity must be zero. If it is not, compare the change in each line with the cash flow."
+  ],
+  "traps": [
+   "Forcing the balance with a typed number. The bank will find it.",
+   "Using closing loan for interest. It makes a loop that some files cannot solve."
+  ],
+  "skills": "Three-statement modelling, linking, checks",
+  "learn": "threestatement.html",
+  "pic": [
+   "gears",
+   "Three Statements That Balance"
+  ]
+ },
+ "value-company": {
+  "check": [
+   "Enterprise value is 8,066,793 and equity value is 7,816,793",
+   "70% of the enterprise value comes from after year five",
+   "In the table, equity value runs from 5,924,369 to 11,442,071",
+   "The offer of 7,000,000 is 10.4% below our middle value, yet it sits inside the table. Did you give the founder a range?"
+  ],
+  "ask": [
+   "What is the equity value?",
+   7816793.11,
+   500
+  ],
+  "files": [
+   "value-company-working.xlsx",
+   "value-company-completed.xlsx"
+  ],
+  "name": "What is this company worth?",
+  "cat": "Valuation",
+  "level": "Advanced",
+  "co": "Sable Analytics",
+  "brief": "A buyer offers 7 million for a software firm. The founder feels it is low. You have a five-year forecast and one afternoon.",
+  "make": [
+   "Enterprise value and equity value from a five-year forecast",
+   "A table of values for different discount and growth rates",
+   "A view on the offer, with the assumption that matters most"
+  ],
+  "steps": [
+   "Free cash flow: EBIT after tax, plus depreciation, less equipment, less the rise in working capital.",
+   "Discount each year at the cost of capital.",
+   "Terminal value: the cash flow of year five, grown once, divided by the discount rate less long-term growth. Discount it five years.",
+   "Add the parts for enterprise value. Take off debt and add cash for equity value.",
+   "Work out the share of the value that comes from after year five.",
+   "Fill the table with one formula, then read how far one point of discount rate moves the value."
+  ],
+  "traps": [
+   "Comparing an offer for the shares with enterprise value. Debt and cash sit between them.",
+   "Choosing long-term growth above the growth of the economy. The company would one day be larger than its country."
+  ],
+  "skills": "Discounted cash flow, terminal value, sensitivity",
+  "learn": "dcf.html",
+  "pic": [
+   "tower",
+   "What Is|It Worth?"
+  ]
+ },
+ "peer-multiples": {
+  "check": [
+   "The average EV/EBITDA is 17.5 times and the median is 14.3 times",
+   "Teamquill pulls the average up, with a multiple of 39.9 times",
+   "After the private company discount, EBITDA points to 29,721,429 and revenue to 40,848,113",
+   "The two methods differ because the client earns a lower margin than its peers: 20.7% against a median of 28.8%"
+  ],
+  "ask": [
+   "What equity value does the median EV/EBITDA give, after the discount?",
+   29721428.57,
+   1000
+  ],
+  "files": [
+   "peer-multiples-working.xlsx",
+   "peer-multiples-completed.xlsx"
+  ],
+  "name": "Value a company from its peers",
+  "cat": "Valuation",
+  "level": "Intermediate",
+  "co": "Thistle Payroll",
+  "brief": "Eight similar companies trade on the stock market. Your client is private and wants a price range by tomorrow. One of the eight will mislead you.",
+  "make": [
+   "Enterprise value and two multiples for each peer",
+   "The median, and the reason you did not use the average",
+   "A value range for the client’s shares"
+  ],
+  "steps": [
+   "Enterprise value: market value plus debt less cash.",
+   "Divide it by revenue and by EBITDA.",
+   "Leave out a multiple that means nothing, such as one with negative EBITDA.",
+   "Take the median of each multiple. Compare it with the average.",
+   "Apply both medians to the client, then go from enterprise value to equity value.",
+   "Take off the discount for a private company and state a range, not one number."
+  ],
+  "traps": [
+   "Using market value over EBITDA. A company with much debt then looks cheap.",
+   "Letting one fast-growing peer pull up the average."
+  ],
+  "skills": "Trading multiples, enterprise value, medians",
+  "learn": "dcf.html",
+  "pic": [
+   "podium",
+   "Value It|by Its|Peers"
+  ]
+ },
+ "lease-or-buy": {
+  "check": [
+   "Buying costs 32,992 in today’s money. Leasing costs 36,016",
+   "So buying is cheaper, by 3,024",
+   "The two are level at a lease payment of 10,443 a year",
+   "If the van sells for nothing in year five, buying costs 39,157. Does that change your advice?"
+  ],
+  "ask": [
+   "What does buying cost in today’s money, without the minus sign?",
+   32991.77,
+   5
+  ],
+  "files": [
+   "lease-or-buy-working.xlsx",
+   "lease-or-buy-completed.xlsx"
+  ],
+  "name": "Lease the van or buy it?",
+  "cat": "Investment",
+  "level": "Intermediate",
+  "co": "Pinecone Deliveries",
+  "brief": "The dealer says that leasing is cheaper because nothing is paid up front. The owner has cash for one van. Compare both over five years, in today’s money.",
+  "make": [
+   "Yearly cash flows after tax for both choices",
+   "The cost of each in today’s money",
+   "The lease payment at which both choices cost the same"
+  ],
+  "steps": [
+   "Buying: the price today, tax saved on depreciation each year, and the sale in year five.",
+   "If the sale price is above the book value, tax is due on the difference.",
+   "Leasing: the yearly payment less the tax it saves.",
+   "Service is included in the lease. If you buy, add service cost after tax.",
+   "Discount both at the after-tax borrowing rate.",
+   "Find the lease payment that makes the two costs equal."
+  ],
+  "traps": [
+   "Adding up the payments without discounting. Money in year five is worth less than money today.",
+   "Forgetting that the lease includes service."
+  ],
+  "skills": "Present value, tax effects, lease or buy",
+  "learn": "capex.html",
+  "pic": [
+   "runner",
+   "Lease It|or Buy It?"
+  ]
+ },
+ "new-machine": {
+  "check": [
+   "The project costs 408,250 at the start, after the sale of the old machine",
+   "NPV is 65,723 and IRR is 15.0%, against a required 10%",
+   "It breaks even with a saving of 97,879 a year, so the promise can fall short by 17.1%",
+   "The supplier promised the saving. Who checked it?"
+  ],
+  "ask": [
+   "What is the NPV?",
+   65722.92,
+   10
+  ],
+  "files": [
+   "new-machine-working.xlsx",
+   "new-machine-completed.xlsx"
+  ],
+  "name": "Replace the machine or keep it?",
+  "cat": "Investment",
+  "level": "Advanced",
+  "co": "Marlow Packaging",
+  "brief": "A new packing machine promises to save 118,000 a year. The old one still works and is worth something on the books. The board wants to know what really changes.",
+  "make": [
+   "The cash flows that change if the machine is replaced",
+   "NPV, IRR and payback",
+   "The yearly saving at which the project breaks even"
+  ],
+  "steps": [
+   "List only what changes. Money already spent does not change.",
+   "Year zero: the new machine, the sale of the old one, tax on that sale, and extra spare parts in stock.",
+   "Each year: the saving after tax, plus tax saved on the extra depreciation.",
+   "Extra depreciation is new depreciation less the depreciation you lose on the old machine.",
+   "Year six: sell the new machine and use up the spare parts.",
+   "Work out NPV and IRR, then the lowest saving that still gives an NPV of zero."
+  ],
+  "traps": [
+   "Including the consultant’s study of 15,000. It is paid whatever you decide.",
+   "Ignoring the depreciation of the old machine. You give up that tax saving."
+  ],
+  "skills": "Incremental cash flows, tax shield, NPV, IRR",
+  "learn": "capex.html",
+  "pic": [
+   "plant",
+   "Replace It or Keep It?"
+  ]
+ },
+ "cap-table": {
+  "check": [
+   "The founders go from 82.4% to 51.9%",
+   "Without the new pool they would have kept 61.8%, so the pool costs them 9.9 points",
+   "The share price is 1.19. Counted without the new pool, the value before the money is only 10,080,000",
+   "In a sale for 9 million the investor takes 4,000,000 and the founders get 4,117,647"
+  ],
+  "ask": [
+   "What share do the two founders own together after the round, in percent?",
+   51.88,
+   0.11
+  ],
+  "files": [
+   "cap-table-working.xlsx",
+   "cap-table-completed.xlsx"
+  ],
+  "name": "Who owns what after the round?",
+  "cat": "Fundraising",
+  "level": "Advanced",
+  "co": "Kindle Moss Robotics",
+  "brief": "An investor offers 4 million at a value of 12 million before the money. The founders think they give away a quarter. The option pool says otherwise.",
+  "make": [
+   "The cap table before and after the round",
+   "What the option pool costs the founders",
+   "Who gets what if the company is sold for 9 million"
+  ],
+  "steps": [
+   "Work out the value after the money: value before plus the new money. The investor’s share follows.",
+   "The offer says the new pool must be 12% after the round and must come out of the value before the money.",
+   "Existing shares are then whatever is left after the investor and the pool. Use that to find the total number of shares.",
+   "Share price: the new money divided by the new investor’s shares.",
+   "Compare the founders’ share with and without the pool.",
+   "For the sale, the investor may take the money back or convert to a share. It chooses the larger. Here the pool has not been given out, so it gets nothing."
+  ],
+  "traps": [
+   "Taking 25% off the founders and stopping there. The pool takes more, and only from the old owners.",
+   "Dividing sale money by the cap table without checking the investor’s right to be paid first."
+  ],
+  "skills": "Cap tables, dilution, option pools, preferences",
+  "learn": "fundraise.html",
+  "pic": [
+   "puzzle",
+   "Who Owns What Now?"
+  ]
+ },
+ "buyout-returns": {
+  "check": [
+   "The fund pays 10,100,000 and gets 27,380,890 after five years",
+   "That is 2.71 times the money and an IRR of 22.1%",
+   "Growth brings 8,373,076, debt repaid 9,407,814 and the multiple 0",
+   "If the exit multiple falls by one, IRR drops to 17.8%. Would the partners still say yes?"
+  ],
+  "ask": [
+   "What is the IRR, in percent?",
+   22.07,
+   0.11
+  ],
+  "files": [
+   "buyout-returns-working.xlsx",
+   "buyout-returns-completed.xlsx"
+  ],
+  "name": "Does this buyout pay?",
+  "cat": "Investment",
+  "level": "Advanced",
+  "co": "Ravenhill Labels",
+  "brief": "A fund can buy a label maker for 6.5 times EBITDA, with more than half of it borrowed. The partners want 20% a year. Where would the return come from?",
+  "make": [
+   "A five-year debt schedule with all spare cash going to the loan",
+   "IRR and money multiple for the fund",
+   "The return split into growth, multiple and debt repaid"
+  ],
+  "steps": [
+   "Price: EBITDA times the multiple, plus fees. Debt is a multiple of EBITDA. The fund pays the rest.",
+   "Each year: EBITDA less interest on opening debt, tax, equipment and working capital.",
+   "Use what is left to repay debt.",
+   "Year five: sell at the exit multiple, repay the debt and give the rest to the fund.",
+   "Money multiple is money out divided by money in. IRR is that multiple to the power of one fifth, less one.",
+   "Split the gain: EBITDA growth times entry multiple, change in multiple times exit EBITDA, and debt repaid."
+  ],
+  "traps": [
+   "Counting on a higher multiple at the exit. Test the case with the same multiple first.",
+   "Charging tax on EBITDA. Depreciation and interest come off before tax."
+  ],
+  "skills": "Buyout model, cash sweep, IRR, value creation",
+  "learn": "merger.html",
+  "pic": [
+   "chess",
+   "Does This|Buyout|Pay?"
+  ]
+ },
+ "merger-eps": {
+  "check": [
+   "The price is 357,500,000, which is 20.4 times Vesper’s profit",
+   "Without synergies, EPS moves from 2.10 to 2.03, a change of −3.1%",
+   "With the planned 6 million of synergies the change is 1.7%",
+   "The deal needs 3,858,509 of synergies a year to break even. Did the chief executive say when they arrive?"
+  ],
+  "ask": [
+   "What synergies before tax does the deal need to break even?",
+   3858508.77,
+   5000
+  ],
+  "files": [
+   "merger-eps-working.xlsx",
+   "merger-eps-completed.xlsx"
+  ],
+  "name": "Will the deal help our shareholders?",
+  "cat": "Deal analysis",
+  "level": "Advanced",
+  "co": "Orion Medical and Vesper Devices",
+  "brief": "Orion wants to buy Vesper with cash, new debt and new shares. The chief executive says that earnings per share will rise in the first year. Check it.",
+  "make": [
+   "Earnings per share before and after the deal",
+   "The effect of each part of the funding",
+   "The synergies needed to break even"
+  ],
+  "steps": [
+   "Price: Vesper’s shares times the offer price, which includes the premium.",
+   "Split the price into cash, debt and new shares. New shares are the amount divided by Orion’s share price.",
+   "Add both profits. Take off interest on the debt, lost interest on the cash and the yearly charge on assets bought, all after tax.",
+   "Divide by old plus new shares.",
+   "Compare with Orion alone.",
+   "Find the synergies before tax that make both figures equal."
+  ],
+  "traps": [
+   "Forgetting the interest you no longer earn on the cash.",
+   "Reading a higher EPS as proof of a good deal. Cheap debt raises EPS even when the price is too high."
+  ],
+  "skills": "Accretion and dilution, deal funding, synergies",
+  "learn": "merger.html",
+  "pic": [
+   "bubbles",
+   "Good for|Share-|holders?"
+  ]
+ },
+ "rental-property": {
+  "check": [
+   "The agent’s yield is 9.0%. After empty flats and costs it is 6.1%",
+   "The mortgage takes 62,025, and 16,300 is left in the first year",
+   "That is 3.3% on the 499,200 the buyer puts in",
+   "IRR over five years is 9.9%. Most of it comes from the sale, so what if prices stay flat?"
+  ],
+  "ask": [
+   "What is the IRR over five years, in percent?",
+   9.88,
+   0.11
+  ],
+  "files": [
+   "rental-property-working.xlsx",
+   "rental-property-completed.xlsx"
+  ],
+  "name": "Is this rental building a good buy?",
+  "cat": "Investment",
+  "level": "Intermediate",
+  "co": "Quayside Homes",
+  "brief": "Eight flats are for sale and the agent quotes a yield of 9%. The agent forgot empty flats, repairs and the bank.",
+  "make": [
+   "Net operating income and the true yield",
+   "Cash left each year after the mortgage",
+   "IRR over five years, with the sale"
+  ],
+  "steps": [
+   "Rent for a full year if every flat is let. Then take off the empty share.",
+   "Take off running costs. The result is net operating income.",
+   "Divide by the price for the net yield, and compare with the agent’s figure.",
+   "Use PMT for the yearly mortgage payment. Pay it once a year to keep the model simple.",
+   "Grow rent and costs, and list five years of cash after the mortgage.",
+   "In year five, sell at the net yield you bought at, pay the selling cost and repay the loan. Then find the IRR."
+  ],
+  "traps": [
+   "Comparing the agent’s 9% with a bank rate. It is before any cost.",
+   "Leaving buying costs out of the money you put in."
+  ],
+  "skills": "Net operating income, yield, mortgage, IRR",
+  "learn": "capex.html",
+  "pic": [
+   "briefcase",
+   "Is This|Building a|Good Buy?"
+  ]
+ },
+ "arr-bridge": {
+  "check": [
+   "ARR grew from 1,071,000 to 1,367,700",
+   "Net revenue retention is 101.9% and gross is 90.8%",
+   "The sales team counted new customers: 127.7%",
+   "The largest expansion is 50% of all expansion. Without it, net retention is 96.3%"
+  ],
+  "ask": [
+   "What is net revenue retention, in percent?",
+   101.93,
+   0.11
+  ],
+  "files": [
+   "arr-bridge-working.xlsx",
+   "arr-bridge-completed.xlsx"
+  ],
+  "name": "Build the ARR bridge an investor trusts",
+  "cat": "SaaS metrics",
+  "level": "Intermediate",
+  "co": "Cobalt Desk",
+  "brief": "The sales team reports net revenue retention of 128%. The investor has the customer list and gets a lower number. Find out who is right.",
+  "make": [
+   "An ARR bridge from 60 customers: new, expansion, contraction and churn",
+   "Net and gross revenue retention",
+   "One line on why the sales team’s figure is too high"
+  ],
+  "steps": [
+   "Compare opening and closing ARR for each customer.",
+   "New: nothing before, something now. Churn: something before, nothing now.",
+   "Expansion and contraction are changes in customers who were there on both dates.",
+   "Net retention: opening ARR plus expansion, less contraction and churn, divided by opening ARR.",
+   "Gross retention leaves expansion out, so it can never be above 100%.",
+   "Rebuild the sales team’s figure. Try adding new customers."
+  ],
+  "traps": [
+   "Putting new customers into net retention. They were not there to be retained.",
+   "Reporting net retention alone. One large expansion can hide many losses."
+  ],
+  "skills": "ARR movements, NRR, GRR, concentration",
+  "learn": "saas.html",
+  "pic": [
+   "stairs",
+   "The|ARR|Bridge"
+  ]
+ },
+ "cohort-triangle": {
+  "check": [
+   "After one month 83.1% stay, after three 59.1% and after six 25.3%",
+   "One month after starting, 78.0% of the January to March groups were still there, and 86.4% of the May to July groups",
+   "So the newer groups leave more slowly. Something changed in the spring, and the total never showed it",
+   "One subscriber brings about 41.03 of gross profit over the first seven months. Is the cost to win one below that?"
+  ],
+  "ask": [
+   "What share of subscribers is still active three months after the starting month, in percent?",
+   59.11,
+   0.11
+  ],
+  "files": [
+   "cohort-triangle-working.xlsx",
+   "cohort-triangle-completed.xlsx"
+  ],
+  "name": "How long do subscribers stay?",
+  "cat": "SaaS metrics",
+  "level": "Advanced",
+  "co": "Fern Fitness App",
+  "brief": "Total subscribers grow every month, so the team is happy. A list of 420 people with start and end dates shows what total growth hides.",
+  "make": [
+   "A retention table by starting month",
+   "Average retention after one, three and six months",
+   "Lifetime value, and whether newer groups behave better"
+  ],
+  "steps": [
+   "A cohort is everyone who started in the same month. Count each one with COUNTIFS.",
+   "For month 1, count the people still active one month after their starting month. A person who ended in month 3 is counted up to month 2.",
+   "Divide by the size of the cohort.",
+   "Leave cells empty when the month has not happened yet.",
+   "Average each column, weighted by cohort size.",
+   "Compare the first three cohorts with the last three at the same age."
+  ],
+  "traps": [
+   "Averaging cells that have not happened yet as zero.",
+   "Averaging percentages of small and large cohorts as if they were the same size."
+  ],
+  "skills": "Cohorts, retention, COUNTIFS, lifetime value",
+  "learn": "saas.html",
+  "pic": [
+   "stack",
+   "How Long Do They Stay?"
+  ]
+ },
+ "channel-payback": {
+  "check": [
+   "The average CAC is 442, but 587 without the free sign-ups",
+   "Trade fairs take 23.7 months to pay back and earn 2.0 for each 1 spent",
+   "Partners has the best LTV to CAC among the paid channels, 8.6",
+   "Customers from social ads leave fastest, so a low CAC there tells only half of the story"
+  ],
+  "ask": [
+   "How many months do trade fairs take to pay back?",
+   23.74,
+   0.11
+  ],
+  "files": [
+   "channel-payback-working.xlsx",
+   "channel-payback-completed.xlsx"
+  ],
+  "name": "Which marketing channel pays back?",
+  "cat": "SaaS metrics",
+  "level": "Intermediate",
+  "co": "Maple Invoice",
+  "brief": "The average cost to win a customer looks healthy. The average hides one channel that needs almost two years to earn its money back.",
+  "make": [
+   "CAC, payback and LTV to CAC for each channel",
+   "The figures with and without free sign-ups",
+   "A new split of the same budget"
+  ],
+  "steps": [
+   "Add the ad spend and the sales cost of each channel, then divide by new customers.",
+   "Gross profit a month: average revenue times gross margin.",
+   "Payback: CAC divided by gross profit a month.",
+   "Lifetime: one divided by monthly churn. LTV is gross profit a month times lifetime.",
+   "Work out the average with and without the free channel.",
+   "Move budget from the weakest channel to the strongest, and say what could go wrong."
+  ],
+  "traps": [
+   "Leaving sales salaries out of CAC. The partner channel looks cheap only because of that.",
+   "Expecting the next customer to cost the same as the average one. Channels get dearer as you spend more."
+  ],
+  "skills": "CAC, LTV, payback, marketing budget",
+  "learn": "saas.html",
+  "pic": [
+   "funnel",
+   "Which|Channel|Pays?"
+  ]
+ },
+ "sales-pipeline": {
+  "check": [
+   "The 45 deals add up to 1,342,000",
+   "12 deals are stale and 16 have a closing date outside the quarter",
+   "The weighted forecast is 149,765",
+   "The three largest deals that count make up 44% of it. What happens if one slips by a month?"
+  ],
+  "ask": [
+   "What is your weighted forecast?",
+   149764.99,
+   5
+  ],
+  "files": [
+   "sales-pipeline-working.xlsx",
+   "sales-pipeline-completed.xlsx"
+  ],
+  "name": "How much of the pipeline is real?",
+  "cat": "Forecasting",
+  "level": "Intermediate",
+  "co": "Aspen Cloud Services",
+  "brief": "The sales director promises 1.2 million next quarter from 45 open deals. Some have not moved for months. Finance needs a number it can plan with.",
+  "make": [
+   "A weighted forecast for the first quarter of 2027",
+   "The deals you removed and the rule you used",
+   "A question for the sales director on three large deals"
+  ],
+  "steps": [
+   "Use the win rates from last year’s closed deals, by stage. Do not use the rates the salespeople typed.",
+   "Mark a deal as stale if nobody touched it for more than 45 days.",
+   "Mark a deal as out if its closing date has passed or falls after the quarter.",
+   "Weight each remaining deal: amount times the win rate of its stage.",
+   "Add up by stage. Compare with the promise and with the quarter’s target.",
+   "Look at how much depends on the three largest deals."
+  ],
+  "traps": [
+   "Adding up all open deals. That is a wish list.",
+   "Trusting a closing date that lies in the past. The deal is not closed and the date was not updated."
+  ],
+  "skills": "Weighted pipeline, data rules, forecasting",
+  "learn": "airevenue.html",
+  "pic": [
+   "desk",
+   "Is the Pipeline Real?"
+  ]
+ },
+ "messy-sales": {
+  "check": [
+   "8 lines are duplicates, worth 5,660",
+   "Clean sales are 175,326",
+   "North is the largest region, with 69,287",
+   "A plain SUM on the export adds only the amounts stored as numbers and gives 96,681. Did you notice before you cleaned it?"
+  ],
+  "ask": [
+   "What are clean sales in total?",
+   175325.79,
+   0.6
+  ],
+  "files": [
+   "messy-sales-working.xlsx",
+   "messy-sales-completed.xlsx"
+  ],
+  "name": "Clean a messy sales export",
+  "cat": "Data",
+  "level": "Beginner",
+  "co": "Sundial Stationery",
+  "brief": "The export has 160 lines, nine ways to write four regions, amounts stored as text and orders that appear twice. The sales meeting is in an hour.",
+  "make": [
+   "A clean table with region, amount and a duplicate mark",
+   "Sales by region from the clean data",
+   "The size of the mistake if nobody had cleaned it"
+  ],
+  "steps": [
+   "Keep the export as it is. Do your work on a separate sheet, so you can always go back.",
+   "Clean the region: TRIM takes out extra spaces. Then look it up in the Names sheet.",
+   "Turn the amount into a number: take out the comma with SUBSTITUTE, then use VALUE.",
+   "Mark a line as a duplicate if the same order number appeared above it.",
+   "Add sales by region and leave the duplicates out.",
+   "Prove it: the regions must add up to the clean total."
+  ],
+  "traps": [
+   "Deleting duplicate lines from the export. Mark them, so that someone can check your work.",
+   "Removing negative amounts. They are returns and belong in the total."
+  ],
+  "skills": "Text functions, duplicates, data checks",
+  "learn": "aipq.html",
+  "pic": [
+   "database",
+   "Clean the Messy|File"
+  ]
+ },
+ "stock-abc": {
+  "check": [
+   "8 of the 40 items make up the first 80% of use. Count these every month",
+   "22 items are C. Count them twice a year",
+   "6 items have more than nine months of stock",
+   "They hold 10,932 of cash, which is 9% of all stock"
+  ],
+  "ask": [
+   "How much cash sits in items with more than nine months of stock?",
+   10932.13,
+   5
+  ],
+  "files": [
+   "stock-abc-working.xlsx",
+   "stock-abc-completed.xlsx"
+  ],
+  "name": "Which stock deserves your time?",
+  "cat": "Working capital",
+  "level": "Beginner",
+  "co": "Cedar Point Hardware",
+  "brief": "A hardware shop counts all 40 items every month. A few of them matter a lot, and some will sit on the shelf for more than a year.",
+  "make": [
+   "An A, B or C for each item",
+   "Months of stock for each item",
+   "A list of slow items and the cash inside them"
+  ],
+  "steps": [
+   "Yearly use in money: units sold in a year times unit cost.",
+   "Share of the total for each item.",
+   "Running share: add the shares of all items that are at least as large. SUMIF does it without sorting.",
+   "A is the first 80%, B the next 15% and C the rest.",
+   "Months of stock: units on hand divided by units sold in a month.",
+   "Mark items with more than nine months of stock and add up what they cost."
+  ],
+  "traps": [
+   "Sorting by unit cost. A cheap item that sells every hour can be an A.",
+   "Dropping every slow item. Ask first if customers buy it together with something else."
+  ],
+  "skills": "ABC analysis, stock cover, slow stock",
+  "learn": "costs.html",
+  "pic": [
+   "blocks",
+   "Which|Stock|Matters?"
+  ]
+ },
+ "power-bill": {
+  "check": [
+   "High-low gives 21.66 an hour. It uses the month with the wrong bill",
+   "With all 24 months, regression gives 14.18 an hour and an R squared of 0.75",
+   "Without month 18, it gives 11.23 an hour, 9,424 fixed and an R squared of 0.93",
+   "A month with 1,500 hours should cost 26,269. High-low would say 31,255"
+  ],
+  "ask": [
+   "What should a month with 1,500 machine hours cost, without the unusual month?",
+   26268.57,
+   5
+  ],
+  "files": [
+   "power-bill-working.xlsx",
+   "power-bill-completed.xlsx"
+  ],
+  "name": "Is the power bill fixed or variable?",
+  "cat": "Forecasting",
+  "level": "Intermediate",
+  "co": "Ironbark Foundry",
+  "brief": "The electricity bill moves every month. The budget holds it flat. Two years of bills and machine hours can split it into a fixed part and a part for each hour.",
+  "make": [
+   "Fixed cost and cost per machine hour, by two methods",
+   "A budget for a month with 1,500 machine hours",
+   "One sentence on why the two methods differ"
+  ],
+  "steps": [
+   "High-low: take the months with the most and the fewest hours. The change in cost divided by the change in hours is the cost per hour.",
+   "Fixed cost is what remains in either month.",
+   "Regression uses all months: SLOPE gives the cost per hour and INTERCEPT the fixed part.",
+   "RSQ says how much of the change in cost follows machine hours.",
+   "Look at the largest gap between bill and line. Find out what happened in that month.",
+   "Leave out that month and run the regression again. Use the second result for the budget."
+  ],
+  "traps": [
+   "Trusting high-low when one of its two months was unusual. It uses only two bills.",
+   "Using the line far outside the hours you have seen."
+  ],
+  "skills": "High-low method, regression, R squared",
+  "learn": "forecasting.html",
+  "pic": [
+   "scale",
+   "Fixed Cost or Variable?"
+  ]
+ },
+ "bank-rec": {
+  "check": [
+   "The bank shows 33,799.52 and the ledger 33,824.52, a gap of 25.00",
+   "4 ledger lines are not in the bank yet, and 3 bank lines are not in the ledger",
+   "One payment was typed with two digits swapped. It explains 90.00",
+   "Both sides end at 33,591.27. A difference that divides by 9 often means swapped digits"
+  ],
+  "ask": [
+   "What is the correct balance on both sides?",
+   33591.27,
+   0.011
+  ],
+  "files": [
+   "bank-rec-working.xlsx",
+   "bank-rec-completed.xlsx"
+  ],
+  "name": "Match the bank to the books",
+  "cat": "Month end",
+  "level": "Beginner",
+  "co": "Lark & Finch Interiors",
+  "brief": "The bank says one number and the ledger says another. The difference is 8 items hidden in more than 40 lines. Close the month only when each one has a name.",
+  "make": [
+   "The status of every ledger line and every bank line",
+   "A reconciliation where both sides end at the same balance",
+   "The corrections to post in the ledger"
+  ],
+  "steps": [
+   "For each ledger line, find the same reference in the bank with SUMIF and compare the amounts.",
+   "For each bank line, check that the reference is in the ledger.",
+   "Items in the ledger but not in the bank are timing: payments and receipts still on their way.",
+   "Items in the bank but not in the ledger need a journal: fees and interest.",
+   "Same reference, different amount: one of them is a typing mistake. Here the bank is right.",
+   "Adjust the bank balance for timing and the ledger for corrections. The two must be equal."
+  ],
+  "traps": [
+   "Posting the difference to a “sundry” account. That hides the mistake for a year.",
+   "Correcting the ledger for payments that are only on their way. They are already there."
+  ],
+  "skills": "Bank reconciliation, lookups, corrections",
+  "learn": "aibankrec.html",
+  "pic": [
+   "checklist",
+   "Match the Bank"
+  ]
+ },
+ "accruals": {
+  "check": [
+   "Prepayments are 48,400 and accruals are 115,800",
+   "November should carry 43,400 for these ten items",
+   "The yearly bonus alone needs an accrual of 77,000",
+   "So far this year, profit was too high by 67,400. Who needs to know before the board does?"
+  ],
+  "ask": [
+   "What is the total of accruals at 30 November?",
+   115800,
+   2
+  ],
+  "files": [
+   "accruals-working.xlsx",
+   "accruals-completed.xlsx"
+  ],
+  "name": "Put costs in the right month",
+  "cat": "Month end",
+  "level": "Beginner",
+  "co": "Teal Harbour Design",
+  "brief": "The bookkeeper records a cost on the day it is paid. So a full year of insurance sits in one month, and the yearly bonus is nowhere. Fix ten items before the report goes out.",
+  "make": [
+   "Prepaid and accrued amounts for ten items at 30 November",
+   "The cost that November should carry",
+   "One journal for prepayments and one for accruals"
+  ],
+  "steps": [
+   "For each item, count the months it covers, first and last month included.",
+   "Divide the total by those months for the monthly cost.",
+   "Count the months that have passed by 30 November and work out the cost so far.",
+   "Paid more than the cost so far? The rest is prepaid, an asset.",
+   "Paid less? The difference is accrued, a liability.",
+   "Write the two journals, and check that each has equal debits and credits."
+  ],
+  "traps": [
+   "Waiting for the invoice. The cost exists when the work is done.",
+   "Counting from March to February as 11 months. Both end months count, so it is 12."
+  ],
+  "skills": "Accruals, prepayments, cut-off, journals",
+  "learn": "aiclose.html",
+  "pic": [
+   "calendar",
+   "Costs in the Right Month"
+  ]
+ },
+ "asset-register": {
+  "check": [
+   "Depreciation for 2026 is 86,406",
+   "The three sales bring a total loss of 2,955",
+   "Net value goes from 423,365 to 460,804",
+   "3 assets are fully written off and still in use. Is the assumed life right?"
+  ],
+  "ask": [
+   "What is depreciation for 2026?",
+   86405.95,
+   5
+  ],
+  "files": [
+   "asset-register-working.xlsx",
+   "asset-register-completed.xlsx"
+  ],
+  "name": "Rebuild a fixed asset register",
+  "cat": "Month end",
+  "level": "Intermediate",
+  "co": "Oxbow Farm Machinery",
+  "brief": "The auditor asks for the asset register and the file has only purchase dates and prices. Rebuild 18 assets, with three sold in the year.",
+  "make": [
+   "Depreciation for 2026 on each asset",
+   "Gain or loss on the three assets sold",
+   "A roll-forward from opening to closing net value"
+  ],
+  "steps": [
+   "Read the policy: equal parts, a full month in the month of purchase and none in the month of sale.",
+   "Count the months owned before 2026, but never more than the asset’s life.",
+   "Count the months owned by the end of 2026, or by the month of sale.",
+   "Depreciation for 2026: the difference in months times cost less final value, divided by total months.",
+   "For sold assets, compare the sale price with net value on that day.",
+   "Roll forward: opening plus purchases, less depreciation, less net value sold. It must equal the sum of the assets still owned."
+  ],
+  "traps": [
+   "Charging depreciation on an asset that is already written off. One of them is, and two more reach the end of their life during the year.",
+   "Leaving sold assets in the closing balance."
+  ],
+  "skills": "Depreciation, disposals, roll-forward",
+  "learn": "foundations.html",
+  "pic": [
+   "grid",
+   "Rebuild the Asset Register"
+  ]
+ },
+ "deferred-revenue": {
+  "check": [
+   "Invoices of 2026 come to 585,000. Revenue is 294,100",
+   "Deferred revenue at the end of the year is 466,800",
+   "298,800 of it becomes revenue in 2027 and 168,000 later",
+   "The founder’s figure was too high by 290,900. Under IFRS 15 it follows the service, not the invoice"
+  ],
+  "ask": [
+   "What is revenue for 2026?",
+   294100,
+   5
+  ],
+  "files": [
+   "deferred-revenue-working.xlsx",
+   "deferred-revenue-completed.xlsx"
+  ],
+  "name": "Cash received is not revenue yet",
+  "cat": "Month end",
+  "level": "Intermediate",
+  "co": "Heron Learning",
+  "brief": "A training platform invoices whole contracts on the first day. The founder reports the invoices as revenue. The auditor will not.",
+  "make": [
+   "Revenue for 2026 from 16 contracts",
+   "Deferred revenue at the end of the year",
+   "The part that turns into revenue in 2027 and the part after that"
+  ],
+  "steps": [
+   "Divide each contract by its months. The service is the same every month, so revenue is spread evenly.",
+   "Count the months before 2026 and the months up to December 2026, never more than the contract has.",
+   "Revenue for 2026: the difference in months times the monthly amount.",
+   "Deferred revenue: the invoice less all revenue so far.",
+   "Roll forward: opening deferred, plus invoices of 2026, less revenue of 2026. It must equal the list.",
+   "Split the closing balance: up to 12 months ahead, and later."
+  ],
+  "traps": [
+   "Forgetting contracts from 2025. They still bring revenue in 2026.",
+   "Showing the whole balance as short term. Long contracts run past 2027."
+  ],
+  "skills": "Revenue over time, deferred revenue, roll-forward",
+  "learn": "airevenue.html",
+  "pic": [
+   "hourglass",
+   "Cash Is Not Revenue"
+  ]
+ },
+ "lease-schedule": {
+  "check": [
+   "The liability starts at 246,012 and the asset at 250,012",
+   "Year one costs 67,223 in the profit and loss, against rent of 60,000",
+   "EBITDA rises by 60,000, with no change in cash",
+   "Over five years both methods cost the same, 304,000. Only the timing differs"
+  ],
+  "ask": [
+   "What is the lease liability on the first day?",
+   246011.85,
+   5
+  ],
+  "files": [
+   "lease-schedule-working.xlsx",
+   "lease-schedule-completed.xlsx"
+  ],
+  "name": "Bring a lease onto the balance sheet",
+  "cat": "Accounting",
+  "level": "Advanced",
+  "co": "Falcon Freight",
+  "brief": "A freight firm signs a five-year warehouse lease and calls it rent. Under IFRS 16 it is a liability and an asset, and EBITDA changes too.",
+  "make": [
+   "Lease liability and right-of-use asset on the first day",
+   "A five-year schedule for both",
+   "The effect on EBITDA and profit in year one, with the journals"
+  ],
+  "steps": [
+   "Discount the five payments at the borrowing rate. That is the liability on the first day.",
+   "The asset is the liability plus the costs paid to set up the lease.",
+   "Each year: add interest on the opening liability, then take off the payment.",
+   "Depreciate the asset in equal parts over five years.",
+   "Compare interest plus depreciation with the old rent, year by year.",
+   "Split the liability after year one: the part due within 12 months and the rest."
+  ],
+  "traps": [
+   "Calling the whole payment a cost. It repays the liability, and only the interest is a cost.",
+   "Reporting higher EBITDA as better trading. The warehouse and the cash are the same."
+  ],
+  "skills": "IFRS 16, present value, journals",
+  "learn": "ailease.html",
+  "pic": [
+   "doors",
+   "Lease on|the|Books"
+  ]
+ },
+ "stock-value": {
+  "check": [
+   "3,600 kilos are left",
+   "FIFO values them at 28,490 and weighted average at 25,477",
+   "Profit is 3,013 higher with FIFO, because prices rose",
+   "4 of the six blends need a write-down, 1,407 in total"
+  ],
+  "ask": [
+   "What is closing stock by FIFO?",
+   28490,
+   5
+  ],
+  "files": [
+   "stock-value-working.xlsx",
+   "stock-value-completed.xlsx"
+  ],
+  "name": "What is the stock worth?",
+  "cat": "Accounting",
+  "level": "Intermediate",
+  "co": "Copper Beech Tea",
+  "brief": "Tea prices rose all year, so the same warehouse has two honest values. Six slow blends may also be worth less than they cost.",
+  "make": [
+   "Closing stock and cost of sales by FIFO and by weighted average",
+   "The difference in profit between the two",
+   "The write-down on the slow blends"
+  ],
+  "steps": [
+   "Units left: opening plus purchases less sales.",
+   "FIFO: the oldest units leave first, so the stock left comes from the newest purchases. Work backwards from the last one.",
+   "Weighted average: total cost divided by total units, times the units left.",
+   "Cost of sales is total cost less closing stock.",
+   "Slow blends: sale price less the cost to sell is what each can still bring.",
+   "Take the lower of cost and that value, blend by blend, and add up the write-downs."
+  ],
+  "traps": [
+   "Netting blends that gained value against blends that lost it. Each one is tested by itself.",
+   "Changing the method each year to get the profit you like. IAS 2 allows both, but you must keep to one for similar stock."
+  ],
+  "skills": "FIFO, weighted average, net realisable value",
+  "learn": "foundations.html",
+  "pic": [
+   "books",
+   "What Is|the Stock Worth?"
+  ]
+ },
+ "bad-debt": {
+  "check": [
+   "Customers owe 357,800, and 72.8% of it is late",
+   "The provision should be 55,591",
+   "The old rule gives only 7,156, which is 48,435 too little",
+   "The customer in liquidation makes up 62% of the provision. Did you ask whether the debt is insured?"
+  ],
+  "ask": [
+   "What provision do you need in total?",
+   55591.04,
+   5
+  ],
+  "files": [
+   "bad-debt-working.xlsx",
+   "bad-debt-completed.xlsx"
+  ],
+  "name": "How much will customers never pay?",
+  "cat": "Accounting",
+  "level": "Intermediate",
+  "co": "Slate River Plumbing Supplies",
+  "brief": "The finance manager uses 2% of all unpaid invoices every year. The auditor asks for a method based on real losses and on what may come next.",
+  "make": [
+   "Ageing of 48 unpaid invoices",
+   "Loss rates from three years of history, adjusted for the outlook",
+   "The provision and the journal"
+  ],
+  "steps": [
+   "Take out the customer in liquidation and judge it alone.",
+   "Days late: report date less due date. Put each invoice in one of five groups.",
+   "Loss rate for each group: amounts never paid divided by amounts that reached that group, from history.",
+   "Multiply by the outlook factor, because builders are having a hard year.",
+   "Amount in each group times its rate, plus the single customer, is the provision you need.",
+   "Journal: the provision you need less the one already in the books."
+  ],
+  "traps": [
+   "Leaving invoices that are not late yet at zero. IFRS 9 expects a small loss there too.",
+   "Counting the customer in liquidation twice, once alone and once in a group."
+  ],
+  "skills": "IFRS 9 provision matrix, ageing, journals",
+  "learn": "ailate.html",
+  "pic": [
+   "phonebill",
+   "Who Will|Never|Pay?"
+  ]
+ },
+ "group-accounts": {
+  "check": [
+   "Group profit is 288,000, not the 300,000 you get by adding the two",
+   "Unrealised profit in stock is 12,000",
+   "Goodwill is 200,000, and other owners hold 118,000",
+   "Of the profit, 270,000 belongs to the owners of Elder. Both sides of the balance sheet show 2,923,000"
+  ],
+  "ask": [
+   "What is group profit after tax?",
+   288000,
+   1
+  ],
+  "files": [
+   "group-accounts-working.xlsx",
+   "group-accounts-completed.xlsx"
+  ],
+  "name": "Two companies, one report",
+  "cat": "Accounting",
+  "level": "Advanced",
+  "co": "Elder Group",
+  "brief": "Elder bought 80% of Rowe on 1 January. The owner adds the two profits together and tells the bank. Part of that profit was made by selling to itself.",
+  "make": [
+   "A consolidated profit and loss and balance sheet",
+   "Goodwill and the share of other owners",
+   "A list of the eliminations, with a reason for each"
+  ],
+  "steps": [
+   "Add the two companies line by line.",
+   "Take out sales between them, from revenue and from cost of sales.",
+   "Find the profit in goods that Rowe still holds. The group has not earned it yet, so take it out of stock and add it to cost of sales.",
+   "Take out what they owe each other.",
+   "Replace the investment with goodwill: price paid less 80% of Rowe’s equity on the day of purchase.",
+   "Give the other owners 20% of Rowe’s equity at the start, plus 20% of its profit. Then check that the balance sheet balances."
+  ],
+  "traps": [
+   "Taking out only the sales and not the profit in stock. Group profit would be too high.",
+   "Adding Rowe’s share capital to the group. It was bought, so it goes out against the investment."
+  ],
+  "skills": "Consolidation, eliminations, goodwill, minority share",
+  "learn": "merger.html",
+  "pic": [
+   "bubbles",
+   "Two Firms, One Report"
+  ]
+ },
+ "expense-audit": {
+  "check": [
+   "36 of the 160 claims need a question. They are worth 3,347",
+   "Over the limit: 13. No receipt: 11. Weekend: 8. Possible duplicate: 6",
+   "The amount above the limits is 424",
+   "Freya has the most flagged claims, 7. Ask before you judge: one job may simply need weekend travel"
+  ],
+  "ask": [
+   "How many claims need a question?",
+   36,
+   0
+  ],
+  "files": [
+   "expense-audit-working.xlsx",
+   "expense-audit-completed.xlsx"
+  ],
+  "name": "Audit 160 expense claims",
+  "cat": "Month end",
+  "level": "Intermediate",
+  "co": "Silver Birch Consulting",
+  "brief": "Managers approved every claim in the file. The policy has four rules. Write four tests, and let the file tell you which claims need a conversation.",
+  "make": [
+   "Four tests on 160 claims",
+   "A list of claims to ask about, with the rule they break",
+   "A polite message to one employee"
+  ],
+  "steps": [
+   "Over the limit: bring the limit for the category with a lookup and compare.",
+   "No receipt: the claim is above 20 and the receipt column says No.",
+   "Weekend: WEEKDAY tells you the day. Claims on Saturday or Sunday need approval.",
+   "Possible duplicate: same employee, same date and same amount appeared before. Use COUNTIFS on the rows above.",
+   "Mark a claim once, even if it breaks two rules.",
+   "Count and add up by rule, then by employee."
+  ],
+  "traps": [
+   "Writing “fraud” in the report. A flag is a question and not a finding.",
+   "Adding the four rule totals together. A claim that breaks two rules would count twice."
+  ],
+  "skills": "Rule tests, COUNTIFS, fair reporting",
+  "learn": "aiexpense.html",
+  "pic": [
+   "read",
+   "Audit the|Expense|Claims"
+  ]
+ },
+ "bad-month": {
+  "check": [
+   "EBITDA is −64,770 against −30,500, so the gap is −34,270",
+   "Gross profit explains −18,170 of it and operating costs explain −16,100",
+   "Subscription revenue is short by 8,410: volume +25,853, mix −34,033, price −230",
+   "The marketing note explains 9,500 of a 14,400 overspend. Did you ask about the other 4,900?"
+  ],
+  "ask": [
+   "What is the mix effect on subscription revenue? Use a minus sign if it reduces revenue",
+   -34032.85,
+   5
+  ],
+  "files": [
+   "bad-month-working.xlsx",
+   "bad-month-completed.xlsx"
+  ],
+  "name": "Explain a bad month",
+  "cat": "Variance analysis",
+  "level": "Intermediate",
+  "co": "Lumora Software",
+  "brief": "Revenue missed budget by half a percent, yet the loss more than doubled. The CFO wants to know why before lunch.",
+  "make": [
+   "A profit bridge from budget to actual EBITDA",
+   "The subscription gap split into volume, mix and price",
+   "Four sentences for the CFO"
+  ],
+  "steps": [
+   "Work out each variance as its effect on profit: actual less budget for revenue, budget less actual for costs.",
+   "Add them up. They must equal the change in EBITDA.",
+   "Split the subscription gap. Volume: extra customers times the average budget price.",
+   "Mix: for each plan, actual customers less its budget share of them, times its budget price. Price: actual customers times the change in price.",
+   "Read the notes from the budget owners and compare each one with its figure. Do they explain the whole gap?",
+   "Write four sentences: the result, the two main reasons, what is one-time and what needs a decision."
+  ],
+  "traps": [
+   "Repeating the sales note that discounting caused the miss. The price effect is tiny, and mix is the reason.",
+   "Accepting a note that explains only part of a gap."
+  ],
+  "skills": "Profit bridge, volume, mix and price, CFO commentary",
+  "learn": "variance.html",
+  "pic": null
+ },
+ "thirteen-weeks": {
+  "check": [
+   "The lowest point is week 13, at 260,100",
+   "Headroom above the minimum is 10,100",
+   "With open invoices two weeks later, the low point is week 9, at 255,800",
+   "You used due date plus the usual days late, and not the due date alone"
+  ],
+  "ask": [
+   "What is the lowest closing cash in the 13 weeks?",
+   260100,
+   1
+  ],
+  "files": [
+   "thirteen-weeks-working.xlsx",
+   "thirteen-weeks-completed.xlsx"
+  ],
+  "name": "Forecast 13 weeks of cash",
+  "cat": "Cash flow",
+  "level": "Intermediate",
+  "co": "Lumora Software",
+  "brief": "The bank wants at least 250,000 in the account. Customers pay late, and each one is late in its own way.",
+  "make": [
+   "A 13-week cash forecast from 30 November",
+   "The lowest week and the headroom above the minimum",
+   "A second version where open invoices arrive two weeks later"
+  ],
+  "steps": [
+   "For each invoice, add the usual days late to the due date. That is the day to expect the money.",
+   "Turn that day into a week number. Week 1 starts on Monday 30 November.",
+   "Fill the receipts row with SUMIFS on the week number.",
+   "Place the regular items in the weeks given.",
+   "Carry the closing cash of each week into the next one.",
+   "Find the lowest week and compare it with the bank minimum.",
+   "Put 14 in the test cell, so that every open invoice arrives two weeks later, and read the result again."
+  ],
+  "traps": [
+   "Using the due date alone. One customer always pays 30 days late.",
+   "Looking only at the last week. Cash can fall below the minimum in the middle and recover."
+  ],
+  "skills": "13-week cash forecast, payment habits, headroom",
+  "learn": "cash.html",
+  "pic": null
+ },
+ "board-page": {
+  "check": [
+   "The first sentence says the loss was more than twice the plan: 64,770 against 30,500",
+   "It says that cash gets within 10,100 of the bank minimum, in week 13",
+   "Each decision names an amount and a date",
+   "Someone outside finance can explain the page back to you"
+  ],
+  "ask": [
+   "How many times larger was the loss than the plan? Give one decimal",
+   2.12,
+   0.06
+  ],
+  "files": [
+   "board-page-working.xlsx",
+   "board-page-completed.xlsx"
+  ],
+  "name": "Write one page for the board",
+  "cat": "Board reporting",
+  "level": "Beginner",
+  "co": "Lumora Software",
+  "brief": "Five directors, ten minutes and one page. Two of them do not work in finance.",
+  "make": [
+   "A headline that states the result and the reason",
+   "Three facts with numbers, and the cash position",
+   "The decisions the board has to make"
+  ],
+  "steps": [
+   "Work out the few figures you need: loss against plan, gross margin and the lowest cash of the next 13 weeks.",
+   "Write the headline as one sentence with the result and the reason.",
+   "Choose three facts. Each one gets a number and a reason.",
+   "Say how close cash comes to the bank minimum, and when.",
+   "Write each decision with an amount, a date and a name.",
+   "Read it to someone outside finance. Change every word they ask about."
+  ],
+  "traps": [
+   "Sending the full profit and loss with a note. The board then does your job in the meeting.",
+   "Hiding the bad news in the third paragraph."
+  ],
+  "skills": "Board writing, choosing facts, decisions",
+  "learn": "board.html",
+  "pic": null
+ }
+}
