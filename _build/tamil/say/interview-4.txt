@@ -1,0 +1,33 @@
+Welcome to Marginova. இது lesson four. ஒரு coffee chain இதோ. Sales ஏறுது, profit குறையுது. CEO-கிட்ட என்ன சொல்லுவீங்க?
+
+உங்களுக்கு twenty minutes-உம், ஒரு pen-உம் குடுப்பாங்க. அவங்களுக்கு perfect-ஆன number வேண்டாம். நீங்க எப்படி யோசிக்கிறீங்கன்னு பாக்கணும்.
+
+எதையும் calculate பண்றதுக்கு முன்னாடி, கேளுங்க. எதோட compare பண்றோம்? Last year-ஆ, budget-ஆ? Company-ல ஏதாவது மாறிச்சா?
+
+ஆமா, நாலு புது shops open பண்ணோம்னு சொல்றாங்க. இந்த முழு case-க்கும் key அதுதான். அப்புறம் அவங்க என்ன முடிவு பண்ணணும்னு கேளுங்க. கேக்கலைன்னா, தப்பான problem-ஐ ரொம்ப நல்லா solve பண்ணுவீங்க.
+
+Revenue, twelve million-ல இருந்து twelve point nine-க்கு போச்சு. ஆனா அது புது shops-ஓட. அதனால split பண்றோம். இந்த year, minus புது shops. அதுதான் பழைய shops.
+
+அப்புறம் பழைய shops-ல change. ஒவ்வொரு column-க்கும் profit.
+
+Profit, one thousand six eighty thousand-ல இருந்து one thousand one thirty-க்கு விழுந்துச்சு. அது five fifty. நாலு புது shops-ல, two sixty loss. அது புதுசு, அதனால அது normal. ஆனா பழைய shops-உம் two ninety கம்மியா சம்பாதிக்குது.
+
+இதை பாருங்க. பழைய shops-ல, revenue வளரவே இல்ல. Growth, புது shops-ல மட்டும்தான். Milk-உம் beans-உம் விலை ஏறுச்சு, people cost-உம் ஏறுச்சு. ஆனா prices அப்படியே இருக்கு.
+
+அதனால இப்படி எழுதுங்க. Drop, five fifty. புது shops-ல இருந்து two sixty, பழைய shops-ல இருந்து two ninety.
+
+அப்புறம், ஒரே ஒரு idea. பழைய shops-ல, coffee விலை two percent ஏறினா என்ன? four dollar coffee-ல, அது eight cents. அது two forty thousand dollars.
+
+ஆனா customers போயிட்டா என்ன ஆகும்னு யாராவது கேப்பாங்க. அதனால நீங்களே first சொல்லுங்க. one percent போனா, seventy nine thousand இழப்போம். அப்பவும் one sixty one முன்னாடிதான் இருப்போம்.
+
+அப்புறம் அவங்ககிட்ட சொல்லுங்க. பதில் first வரும். Profit five fifty thousand விழுந்துச்சு. அதுல கிட்டத்தட்ட பாதி, புது shops. இன்னொரு பாதி, பழைய shops-ல ஏறின costs. அப்புறம் நீங்க என்ன பண்ணுவீங்கன்னு. Prices-ஐ two percent ஏத்துவேன், first மூணு shops-ல test பண்ணுவேன்.
+
+அப்புறம் உங்களுக்கு தெரியாதது. புது shops எப்போ சம்பாதிக்க ஆரம்பிக்கும்னு பாக்கணும். ரெண்டு years-க்கு மேல ஆகும்னா, இப்போதைக்கு புதுசா open பண்றதை நிறுத்துவேன். இவங்களை CEO-கிட்ட அனுப்பலாம்னு அவங்களுக்கு தோணும்.
+
+சரி, ஒரு recap. First கேளுங்க. என்ன மாறிச்சு, என்ன முடிவு பண்ணணும்?
+
+அதை parts-ஆ split பண்ணுங்க. பழையது, புதுசு, price, cost.
+
+அப்புறம் பதில், உங்க idea, இன்னும் open-ஆ இருக்கிறது.
+
+Try பண்ணி, ஒரு friend-கிட்ட சொல்லுங்க. அப்புறம், ஒரு plan போடலாம்.

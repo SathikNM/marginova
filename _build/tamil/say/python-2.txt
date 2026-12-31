@@ -1,0 +1,27 @@
+Welcome to Marginova. இது lesson two. five hundred and four rows இருக்கணும், four ninety seven-தான் இருக்கு. ஏழு missing.
+
+Excel-ல, இப்போ scroll பண்ணிக்கிட்டு இருப்பீங்க. இங்க, நாம கேக்கிறோம்.
+
+Month வச்சு group பண்ணி, எத்தனை வேற வேற gyms இருக்குன்னு count பண்ணுங்க. ஆறு, ஆறு, ஆறு. August-ல, அஞ்சு. அப்போ ஒரு gym அதோட numbers-ஐ அனுப்பல. யாரும் கவனிக்கல.
+
+எது? அதுக்கு, ஒரு pivot table build பண்றோம். Excel-ல இருக்கிற அதேதான். Gyms, rows-க்கு போகும். Months, columns-க்கு போகும். Amounts add ஆகும்.
+
+அதோ ஒரு ஓட்டை. Airport, August-ல. NaN-னா, இங்க எதுவும் இல்ல. அதனால அவங்களுக்கு phone பண்ணோம், ஆமா. அனுப்ப மறந்துட்டாங்க.
+
+அன்னைக்கே அந்த file-ஐ அனுப்பிட்டாங்க. அதனால அதை படிச்சு, மத்ததுக்கு கீழ போடுறோம். முன்னாடி use பண்ண அதே command.
+
+five hundred and four rows. Profit கிட்டத்தட்ட twelve thousand dollars ஏறுச்சு. அப்புறம் pivot table-ஐ மறுபடியும் run பண்றேன், அதோ இருக்கு.
+
+மத்த rows-ஐயும் பாருங்க. Station, year முழுக்க better ஆகுது. Parkside, month-க்கு seventeen thousand-ல இருந்து seven-க்கு இறங்குது. அதுக்கு திரும்ப வருவோம்.
+
+இது எல்லாம் என்ன பண்ணுதுன்னு, உங்களுக்கு ஏற்கனவே தெரியும். அதுக்கு ஒரு புது பேரு மட்டும்தான் கத்துக்கிறீங்க. Pivot table, pivot table-தான். சம் இஃப்ஸ்-னா group by, sum. VLOOKUP-க்கு இங்க பேரு merge.
+
+Filter-க்கு, condition-ஐ square brackets-ல எழுதுவீங்க. Sort-னா, sort values. இந்த அஞ்சை வச்சு, உங்க வேலையில பெரும்பாலானதை பண்ணலாம்.
+
+ஒரு recap. Calculate பண்றதுக்கு முன்னாடி, count பண்ணுங்க.
+
+NaN-னா, அங்க எதுவும் இல்ல. ஏன்னு கண்டுபிடிங்க.
+
+ஆரம்பிக்க, அஞ்சு commands போதும்.
+
+Line வச்சு pivot try பண்ணுங்க. அப்புறம் அதை budget-ஓட compare பண்ணலாம்.

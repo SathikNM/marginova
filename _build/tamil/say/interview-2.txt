@@ -1,0 +1,31 @@
+Welcome to Marginova. இது lesson two. உங்ககிட்ட thirty minutes இருக்கு, file இதோ.
+
+நிறைய பேர் உடனே type பண்ண ஆரம்பிச்சிடுவாங்க. முதல் mistake அதுதான்.
+
+மூணு minutes எடுத்து, படிக்க மட்டும் செய்யுங்க. எல்லா questions-ஐயும். பல நேரம், question one-ஐ எப்படி build பண்ணணும்னு, question six சொல்லிடும். அப்புறம் easy-ஆனதுல start பண்ணுங்க.
+
+twenty two minutes-ல நிறுத்திடுங்க, ஏதாவது missing-னாலும் சரி. பண்ணதை check பண்ணுங்க. அப்புறம் அதை பத்தி ஒரு sentence எழுதுங்க. கிட்டத்தட்ட யாரும் அதை பண்ண மாட்டாங்க. ஆனா அவங்க ஞாபகம் வச்சுக்கிறது அதைத்தான்.
+
+Data இதோ. Month, region, product, units. ஆனா prices இங்க இருக்கு, வேற ஒரு table-ல.
+
+அதனால first, revenue வேணும். Units, times price. Price-ஐ VLOOKUP கண்டுபிடிக்கும். Dollar signs-ஐ மறக்காதீங்க. எல்லா test-லயும், mistake number one அதுதான்.
+
+அப்புறம் questions. Total. அதுல எவ்வளவு South-ல இருந்து வருது.
+
+அப்புறம் January-ல இருந்து March வரைக்கும் மட்டும். April-ல இருந்து June-க்கு, ஒண்ணுல இருந்து இன்னொண்ணை கழிங்க. அப்புறம் change. Minus twenty seven percent. அப்போ அங்க ஏதோ நடந்திருக்கு.
+
+மத்த ரெண்டு regions-உம் விழுந்துச்சா? எல்லாத்துல இருந்தும், South-ஐ கழிங்க. இல்ல. அது fifteen percent வளர்ந்திருக்கு. அப்போ அது season இல்ல. South மட்டும்தான்.
+
+அப்புறம் best product. ஒவ்வொண்ணையும், அதோட price-க்கு பக்கத்துல add பண்ணுங்க. பேரை index-உம் match-உம் கண்டுபிடிக்கும். C thirty.
+
+இப்போ, யாரும் கேக்காத ஒரு check. மூணு regions-உம் சேர்ந்து, total வருதா? OK. அவங்க ஒரே ஒரு cell-ஐ மட்டும் பாத்தா, அது இதுவாதான் இருக்கும்.
+
+அப்புறம் உங்க sentence. April-ல இருந்து South twenty seven percent விழுந்துச்சு, மத்தது fifteen வளர்ந்துச்சு, April-ல அங்க என்ன மாறிச்சுன்னு கேப்பேன். அது இனிமே Excel பதில் இல்ல. அது FP&A பதில்.
+
+ஒரு recap. First படிங்க, மூணு minutes.
+
+யாரும் கேக்கலைன்னாலும், ஒரு check add பண்ணுங்க.
+
+என்ன பாக்குறீங்கன்னு, ஒரு sentence எழுதுங்க.
+
+இப்போ நீங்க பண்ணுங்க, clock வச்சு. Next, எல்லாரும் பயப்படுற question.

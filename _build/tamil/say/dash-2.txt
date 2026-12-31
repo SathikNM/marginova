@@ -1,0 +1,33 @@
+Welcome to Marginova. இது lesson two. ஒரு car-ல ஒரு அழகான dashboard இருக்கும், நீங்க பாக்காத ஒரு engine-உம் இருக்கும்.
+
+நாமளும் அதையேதான் பண்றோம். எல்லா formulas-உம் ஒரே sheet-க்கு போகும். Page, results-ஐ மட்டும்தான் காட்டும்.
+
+அப்போ மூணு sheets இருக்கு. Data-ல, புது numbers-ஐ paste பண்ணுவீங்க, வேற எதையும் மாத்த மாட்டீங்க.
+
+Calc-ல, எல்லா formulas-உம் இருக்கும்.
+
+Dashboard, results-ஐ மட்டும் காட்டும். ஏதாவது தப்பா இருந்தா, எங்க பாக்கணும்னு உங்களுக்கு தெரியும்.
+
+படிக்கிறவங்க என்ன choose பண்ணாங்களோ, அதுல start பண்றோம். Month ஒரு word, Dec மாதிரி. match, அதை ஒரு number-ஆ மாத்தும். twelve.
+
+ஒரு சின்ன trick இதோ. All shops-னு choose பண்ணா, ஒரு star-ஐ use பண்றோம். சம் இஃப்ஸ்-க்கு, star-னா எதுவா வேணும்னாலும் இருக்கலாம். அப்போ ஒரே formula, ஒரு shop-க்கும், எல்லா shops-க்கும் வேலை செய்யும்.
+
+இப்போ revenue. Month இதுவா, இல்ல இதுக்கு முன்னாடி இருந்து, shop-உம் match ஆனா, அதை add பண்ணு. அப்போ இது இந்த year இதுவரைக்கும். five thousand two forty four thousand dollars.
+
+அடுத்ததும் அதேதான், வேற column-ஓட. Gross profit, staff, customers. முழு engine-உம் அவ்வளவுதான்.
+
+அப்புறம் அதே months-க்கு budget. Difference, twelve thousand கீழ. Percent-ல, அது minus zero point two-தான். அப்போ company நல்லா இருக்கு.
+
+Gross margin-னா, gross profit-ஐ revenue-ஆல divide பண்ணது. கிட்டத்தட்ட sixty one percent. Staff cost twenty nine.
+
+இன்னும் ஒரு table, shops-க்கு. அதே சம் இஃப்ஸ், ஆனா இந்த column-ல இருக்கிற shop பேரோட. Budget-க்கு அதை right side-க்கு copy பண்ணுங்க, அப்புறம் percent, எல்லாத்தையும் கீழ copy பண்ணுங்க.
+
+இதை பாருங்க. Station, budget-ஐ விட six point six percent கீழ. Total, நல்லா இருக்கோம்னு சொல்லுச்சு. Shops வேற ஒண்ணை சொல்லுது. இந்த table இங்க இருக்கிறது அதனாலதான்.
+
+ஒரு recap. மூணு sheets, மூணு வேலைகள்.
+
+Star-னா எல்லாம். அப்போ ஒரே formula போதும், ரெண்டு வேண்டாம்.
+
+Total-க்கு கீழயும் பாருங்க. நல்ல shops, ஒரு கெட்ட shop-ஐ மறைச்சிடும்.
+
+போய் fill பண்ணுங்க. அப்புறம், எல்லாரும் பாக்குற part-ஐ build பண்ணலாம்.

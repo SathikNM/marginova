@@ -1,0 +1,25 @@
+Welcome to Marginova. இது lesson four. பெரும்பாலான dashboards தப்பா போறது charts-லதான். threeD, எட்டு colors, eleven pieces இருக்கிற ஒரு pie.
+
+நமக்கு ரெண்டு போதும். அதுவும் simple.
+
+ஒரு easy rule இருக்கு. Time-ஓட ஏதாவது மாறினா, ஒரு line. ஒண்ணோட ஒண்ணு compare பண்ணா, bars.
+
+ஒரே ஒரு number-னா, chart தேவை இல்ல. அந்த number-ஐ பெருசா எழுதுங்க. இந்த மூணு போதும், பல years ஓட்டிடலாம்.
+
+First, line-க்கு numbers. Choose பண்ண shop-க்கு, month வாரியா revenue. Right side-ல, budget.
+
+இன்னும் ஒரு column. இந்த month ஏற்கனவே முடிஞ்சிருந்தா, revenue-ஐ காட்டு. இல்லைன்னா, NA. அதாவது not available. Chart அதை வரையாது. அப்போ June-ல, line June-லயே நின்னுடும், zero-க்கு விழாது.
+
+முதல் chart ஒரு line. Budget light-ஆ இருக்கு, ஏன்னா அது compare பண்ண மட்டும்தான். உண்மையிலயே நடந்தது, dark blue. Axis zero-ல start ஆகுது, அதனால மோசமா காட்டுறோம்னு யாரும் சொல்ல முடியாது.
+
+ரெண்டாவது, shops-ஐ அவங்க budget-ஓட compare பண்ணி காட்டும், percent-ல. இப்போ தூரத்துல இருந்தே தெரியுது. Station.
+
+மறுபடியும் Station-ஐ choose பண்ணுங்க. அது எப்போ ஆரம்பிச்சுதுன்னு line காட்டுது. August-ல, இன்னும் budget பக்கத்துலயே இருக்கு. September-ல இருந்து, ரொம்ப கீழ. நாலு months-ல, அது sixty two thousand dollars.
+
+ஒரு recap. Time-னா line, compare-னா bars.
+
+Zero-ல start பண்ணுங்க, ஒரே ஒரு strong color use பண்ணுங்க.
+
+இன்னும் வராத months-க்கு, NA use பண்ணுங்க.
+
+இப்போ நீங்க பண்ணுங்க. இன்னும் ஒரு lesson இருக்கு, page பேச ஆரம்பிக்கும்.

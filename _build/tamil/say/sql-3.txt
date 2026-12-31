@@ -1,0 +1,27 @@
+Welcome to Marginova. இது lesson three. Orders ஒரு table-ல இருக்கு, regions இன்னொரு table-ல இருக்கு. Excel-ல, VLOOKUP use பண்ணுவீங்க.
+
+SQL-ல, அதுக்கு பேரு join. அதுல ஒரு trap இருக்கு, ஒரு தடவை அதை நீங்க பாக்கணும்.
+
+Customer one hundred and one-ஓட ஒரு order இதோ. Database அந்த number-ஐ எடுத்து, customer table-ல தேடும். கிடைச்சிடுச்சு. North.
+
+Customer one sixty two? அதுக்கு partner இல்ல. அப்போ ஒரு normal join, அந்த order-ஐ விட்டுடும். உங்ககிட்ட சொல்லாது. அதை ஞாபகம் வச்சுக்கோங்க.
+
+அப்போ, region வாரியா revenue. Orders-ஐ எடுத்து, அதுக்கு o-னு பேரு வைக்கிறோம், type பண்ண easy. Customers-ஐ join பண்றோம், அது c. On-ங்கிறது, எது ஒண்ணா இருக்கணும்னு சொல்லும்.
+
+இப்போ அஞ்சு lines, ஆனா அதுல நாலு உங்களுக்கு தெரியும். நம்ம regions இதோ. North-தான் ரொம்ப பெருசு.
+
+ஆனா அதை add பண்ணா, five sixty four thousand five sixty four வருது. Lesson two-ல, five sixty nine thousand eight seventy nine. அப்போ ஏதோ missing. இந்த query அதை கண்டுபிடிக்கும். Left join, எல்லா orders-ஐயும் வச்சிருக்கும். அப்புறம் customer இல்லாததை தேடுறோம்.
+
+twenty three orders, five thousand three fifteen dollars. அது மூணு புது customers, யாரும் அவங்களை customer table-ல போடல. Sales-க்கு ஒரு email போதும். ஆனா lesson two-ல வந்த total இல்லைன்னா, இதை நாம பாத்திருக்கவே மாட்டோம்.
+
+இப்போ products. ஒவ்வொரு product-க்கும், unit cost இருக்கு. அப்போ quantity times cost-ஐ, amount-ஓட compare பண்ணுங்க. அதுதான் margin, அந்த formula Excel-ல இருந்தே உங்களுக்கு தெரியும்.
+
+முதல் row-ஐ பாருங்க. Dish tabs. twelve percent, அடுத்தது thirty five. ஒரு box-ஐ twenty three dollars-க்கு வாங்கி, twenty seven-க்கு விக்கிறோம், அதுவும் discount-க்கு முன்னாடி. அந்த price-ஐ ஏத்த யாரோ மறந்துட்டாங்க. அதுல fifty one thousand dollars revenue இருக்கு.
+
+சரி, ஒரு quick recap. எது match ஆகணும்னு, on சொல்லும்.
+
+Join, rows-ஐ தொலைச்சிடலாம். எதுன்னு left join காட்டும்.
+
+ஒவ்வொரு join-க்கு அப்புறமும், total-ஐ compare பண்ணுங்க.
+
+இப்போ நீங்க பண்ணுங்க. அதுக்கு அப்புறம், budget against actual.

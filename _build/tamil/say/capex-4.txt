@@ -1,0 +1,27 @@
+Welcome to Marginova. இது lesson four. உண்மையில, எப்பவும் ஒரே idea இருக்காது. ஆறு இருக்கும், எல்லாருக்கும் அவங்களோடதுதான் best.
+
+நம்மகிட்ட six hundred thousand dollars இருக்கு. ஆறும் சேர்ந்து nine seventy ஆகும்.
+
+List இதோ. அதுல ஒண்ணு easy. Solar roof-க்கு, NPV negative. அது நல்ல idea-தான், ஆனா இந்த price-ல, நமக்கு loss. அதனால அது வெளிய, இல்ல யாராவது better offer கொண்டு வரணும்.
+
+மத்ததுக்கு, ஒரு புது question கேக்கிறோம். ஒவ்வொரு dollar-உம் என்ன கொண்டு வருது? NPV-ஐ cost-ஆல divide பண்ணுங்க. Slicer, ஒவ்வொரு dollar-க்கும் fifty two cents கொண்டு வருது. Super.
+
+அப்புறம் அதை rank பண்றோம். Slicer first, online shop second, oven மூணாவது.
+
+இப்போ ranking-ல கீழ போகப் போக, costs-ஐ add பண்றோம். six hundred thousand-க்கு கீழ இருந்து, NPV plus-ஆவும் இருக்கிற வரைக்கும், அது yes.
+
+Oven, slicer, online shop. அடுத்து van வரும், ஆனா அதுக்கு இடம் இல்ல.
+
+அது five seventy five thousand dollars, மேல one fifty seven thousand கொண்டு வருது. அப்போ owner-க்கு மூணு yes, மூணு no, ஒவ்வொண்ணுக்கும் ஒரு reason தெரியும். யாரும் கத்த வேண்டிய தேவை இல்ல.
+
+ஆனா ranking-ஐ கண்ணை மூடிக்கிட்டு follow பண்ணாதீங்க. ஒரு பெரிய project-க்கு கொஞ்சம்தான் இடம் கம்மின்னா, கையால வேற mix try பண்ணி, அதிகமான NPV இருக்கிறதை எடுங்க. ஒரு புது door வேணும்னு fire inspector சொன்னா, door-ஐ வாங்குங்க. அதுக்கு NPV calculate பண்ணாதீங்க.
+
+அந்த வேலையை யார் செய்வாங்கன்னும் கேளுங்க. பல நேரம், problem பணம் இல்ல. Time-தான்.
+
+ஒரு recap. NPV negative-னா, அது வெளிய.
+
+ஒவ்வொரு dollar-க்கும் வர்ற NPV-ஐ வச்சு rank பண்ணி, list-ல கீழ போங்க.
+
+அந்த mix-ஐ, கையால check பண்ணுங்க.
+
+seven hundred thousand-ஓட try பண்ணுங்க. Last lesson-ல, நாம எவ்வளவு தப்பா இருக்கலாம்னு கேக்கலாம்.

@@ -1,0 +1,31 @@
+Welcome to Marginova. இது lesson four. Finance ஒவ்வொரு month-உம் கேக்கிற question இதுதான். நிறைய பேருக்கு தப்பான number வர்றதும் இங்கதான்.
+
+First, வேணும்னே தப்பா பண்ணிப் பாக்கலாம்.
+
+Budget-ஐயும், region வச்சு சும்மா join பண்றேன். பாக்க நல்லா இருக்கு, error எதுவும் இல்ல. North-க்கு two point three million dollars. Super. ஆனா அது முழுக்க தப்பு.
+
+என்ன நடந்துச்சு? Budget-ல, ஒவ்வொரு region-க்கும் twelve rows இருக்கு, ஒவ்வொரு month-க்கும் ஒண்ணு. அதனால ஒவ்வொரு order-க்கும் twelve partners கிடைச்சு, twelve தடவை count ஆயிடுச்சு. Error message எதுவும் இல்ல, வெறும் தப்பான number. எல்லாருக்கும் ஒரு தடவை இது நடக்கும்.
+
+அதனால rule இதுதான். First, actuals-ஓட ஒரு சின்ன table பண்ணுங்க. ஒவ்வொரு region-க்கும் ஒரு row.
+
+அப்புறம் budget-க்கும் அதேதான்.
+
+அதுக்கு அப்புறம், அந்த ரெண்டையும் join பண்ணுங்க. ஒரு row, ஒரு row-ஓட சேரும்.
+
+இப்போ difference சரியா இருக்கும். SQL-ல, அதை with-ங்கிற word வச்சு பண்ணுவோம்.
+
+With actual as, அப்புறம் brackets-ல ஒரு query. அதுதான் முதல் சின்ன table. இந்த query உங்களுக்கு தெரியும், அது lesson three-ல இருந்து வருது. ரெண்டாவது, plan.
+
+அப்புறம் அதை join பண்ணி, கழிக்கிறோம். Run பண்ணலாம். East, fourteen thousand six eleven dollars பின்னாடி இருக்கு. South கொஞ்சம் பின்னாடி, மத்த ரெண்டும் முன்னாடி.
+
+அது எப்போ நடந்துச்சு? அதே query, ஆனா East-க்கு மட்டும், month வாரியா. July, August ரெண்டும் சரி. அப்புறம் September-ல இருந்து, ஒவ்வொரு month-உம் பின்னாடி. நாலு thousand, மூணு, நாலு, அஞ்சு.
+
+அது நாலு months-ல fifteen thousand six eighteen dollars. Year-ஓட மொத்த gap-ஐ விட அதிகம். அப்போ East-க்கு அது கெட்ட year இல்ல. August வரைக்கும் நல்ல year, அப்புறம் ஏதோ உடைஞ்சிடுச்சு. அது முழுக்க வேற conversation.
+
+ஒரு recap. ரெண்டு நீளமான lists-ஐ, நேரா join பண்ணாதீங்க.
+
+First add பண்ணுங்க, அப்புறம் join பண்ணுங்க.
+
+எப்போ ஆரம்பிச்சுதுன்னு பாக்க, month வாரியா split பண்ணுங்க.
+
+South-ஐ போய் பாருங்க. Last lesson-ல, யார் வாங்குறதை நிறுத்தினாங்கன்னு கண்டுபிடிக்கலாம்.

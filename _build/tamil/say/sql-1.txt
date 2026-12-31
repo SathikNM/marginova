@@ -1,0 +1,29 @@
+Welcome to Marginova. வாங்க. உங்களுக்கு ஒரு number வேணும். அது system-ல இருக்கு, நீங்க IT-கிட்ட ஒரு export கேக்கிறீங்க. Thursday வருது. அதுல ஒரு column missing.
+
+SQL இருந்தா, நீங்களே database-கிட்ட கேக்கலாம். எல்லாரும் நினைக்கிறதை விட, அது ரொம்ப easy.
+
+Excel-ல, எல்லா rows-ஐயும் பாத்து, அதுலயே வேலை செய்யுவீங்க. Database-ல, நீங்க ஒரு question கேப்பீங்க, பதில் மட்டும்தான் கிடைக்கும். ரெண்டாயிரம் rows இருந்தாலும், two hundred million இருந்தாலும், ஒண்ணுதான். நீங்க எதையும் உடைக்க முடியாது, ஏன்னா படிக்க மட்டும்தான் செய்யுறீங்க.
+
+இது DB Browser, இது free. நாலு tables. Budget, customers, orders, products. ஒரு table, ஒரு sheet மாதிரி. Columns இருக்கும், rows இருக்கும். உள்ள பாக்கலாம்.
+
+Orders இதோ. ஒரு ID, date, அப்புறம் ஒரு customer ID, பேரு இல்ல. Product, எத்தனை, amount dollars-ல.
+
+பேரு எல்லாம் இங்க இருக்கு. Customer one hundred and one, பேரோடயும் region-ஓடயும். Lesson three-ல, ரெண்டையும் சேர்க்கலாம்.
+
+இப்போ Execute SQL-க்கு போறோம். உங்க முதல் query இதுதான். Select, star, from orders. Star-னா, எல்லா columns-உம். அப்புறம் இந்த சின்ன arrow-ஐ press பண்ணுங்க.
+
+அதோ இருக்கு, மொத்தம் two thousand four hundred. ஆனா எனக்கு எல்லா columns-உம் வேண்டாம். அதனால அதோட பேரை எழுதுறேன். ID, day, amount.
+
+பெரிய orders மட்டும். Where amount ஆயிரம், இல்ல அதுக்கு மேல. சத்தமா படிச்சுப் பாருங்க, கிட்டத்தட்ட English மாதிரியே இருக்கு. அதை run பண்றோம்.
+
+ரொம்ப பெரியது first. அது order by. Desc-னா descending. அப்போ one thousand eight hundred dollars. அது ஒரே ஒரு query, கத்துக்க நாலே words.
+
+ஒரு recap. Select, எந்த columns.
+
+From, எந்த table.
+
+Where, எந்த rows.
+
+Order by, எந்த order-ல.
+
+இப்போ நீங்க பண்ணுங்க. Next, database-ஐயே add பண்ண வைக்கலாம்.

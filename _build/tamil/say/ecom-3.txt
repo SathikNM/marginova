@@ -1,0 +1,31 @@
+Welcome to Marginova. இது lesson three. ஒரு புது customer-க்கு twenty five dollars pay பண்றோம், முதல் order twelve கொண்டு வருது.
+
+அப்போ எல்லாமே ஒரே ஒரு விஷயத்தை பொறுத்து இருக்கு. அவங்க திரும்ப வர்றாங்களா?
+
+அதை கண்டுபிடிக்கிறது இப்படித்தான். January-ல முதல் தடவையா வாங்கின எல்லாரையும் எடுங்க. அது ஒரு group. அப்புறம் ஒவ்வொரு month-உம் அவங்களை பாருங்க. அதுல எத்தனை பேர் மறுபடியும் வந்தாங்க?
+
+February-க்கும் March-க்கும் அதையே பண்ணுங்க. அதுக்கு பேரு cohort. ஒரே நேரத்துல start பண்ணவங்க ஒரு group, அவ்வளவுதான்.
+
+January. one hundred பேர் வாங்கினாங்க. ஒரு month கழிச்சு, அதுல twenty two பேர் மறுபடியும் வந்தாங்க. ஆறு months-க்கு அப்புறமும், இன்னும் fifteen. அது good. அவங்க food வாங்குறாங்க, pets-க்கு ஒவ்வொரு month-உம் பசிக்கும்.
+
+இப்போ கீழ போங்க. twenty two, twenty three, twenty one. அப்புறம் April. fourteen. அது six-க்கு விழுது. அப்போ April-ல என்ன நடந்துச்சு? ஒரு பெரிய sale. forty percent கம்மி. நிறைய பேர் price-க்காக வந்தாங்க, நமக்காக இல்ல.
+
+அப்போ ஆறு months-ல, ஒருத்தர்கிட்ட இருந்து எத்தனை orders வருது? அந்த row-ஐ add பண்ணுங்க. கிட்டத்தட்ட ரெண்டு. ஆனா April-க்கு, ஒன்றரைதான்.
+
+Average one point nine three orders. ஒரு order twelve point three three கொண்டு வருது. அப்போ ஒரு customer, ஆறு months-ல கிட்டத்தட்ட twenty four dollars கொண்டு வர்றாங்க.
+
+இந்த customer-க்கு என்ன pay பண்ணோம்? twenty five point four five. ஒண்ணுல இருந்து இன்னொண்ணை கழிங்க. ஆறு months ஆகியும், இன்னும் zero-க்கு ஒன்றரை dollars கீழ இருக்கோம்.
+
+அப்போ ஒவ்வொரு ads dollar-க்கும், கிட்டத்தட்ட ninety cents-தான் திரும்ப வருது. பணம் போனது அங்கதான். இப்போ உங்ககிட்ட ஒரு rule-உம் இருக்கு. ஒரு customer-க்கு twenty four dollars-க்கு மேல pay பண்ணாதீங்க. Search அதுக்கு கீழ இருக்கு, influencers-உம் அப்படித்தான். Social video இல்ல.
+
+அப்போ என்ன செய்யுறது? Social video ரொம்ப costly. அதை நிறுத்துங்க, இல்ல நிறைய cheap ஆக்குங்க. அந்த பணத்துல கொஞ்சத்தை search-க்கு மாத்துங்க. ஆனா step by step. முதல்ல வந்தவங்களை விட, அடுத்து வர்ற customers-க்கு கொஞ்சம் அதிகமா ஆகும்.
+
+அப்புறம் அந்த பெரிய sale. திரும்ப வரவே போகாத ஒருத்தருக்கு, forty percent குடுக்காதீங்க. ரெண்டாவது order-க்கு ten percent குடுங்க. அப்போ இருக்கப் போறவங்களுக்குதான் குடுக்கிறீங்க.
+
+சரி, ஒரு recap. ஒரே month-ல start பண்ணவங்க group-ஐ follow பண்ணுங்க.
+
+அவங்க orders-ஐ count பண்ணி, ஒரு order சம்பாதிக்கிறதால multiply பண்ணுங்க.
+
+அதுதான் உங்க limit. ஒரு புது customer-க்கு, அதை விட கம்மியா ஆகணும்.
+
+Try பண்ணுங்க. Next, warehouse-க்குள்ள போகலாம்.
