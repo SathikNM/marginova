@@ -355,6 +355,12 @@ function getData(days) {
   return JSON.stringify(out);
 }
 
+function getLearners() { // every learner, for the Excel file. The page itself shows the newest 500
+  owner_();
+  var read = function (n) { return tab_(n).getDataRange().getValues().slice(1); };
+  return JSON.stringify(summarise_({ enquiries: [], learners: read('Learners'), downloads: [], activity: read('Activity') }, 0, Date.now(), Session.getScriptTimeZone(), 1e6).learners);
+}
+
 function setStatus(id, status) {
   owner_();
   if (['New', 'Answered'].indexOf(status) < 0) throw new Error('Unknown status.');
@@ -374,7 +380,7 @@ function tidy_() { // rows are in date order, so the old ones are at the top
   });
 }
 
-function summarise_(d, days, now, zone) {
+function summarise_(d, days, now, zone, most) {
   var ms = function (x) { return new Date(x).getTime(); }, DAY = 864e5;
   var day = function (t) { return Utilities.formatDate(new Date(t), zone, 'yyyy-MM-dd'); };
   var from = days ? now - days * DAY : 0, before = days ? from - days * DAY : 0;
@@ -383,11 +389,15 @@ function summarise_(d, days, now, zone) {
   ['visits', 'views', 'starts', 'finishes', 'certificates', 'enquiries', 'learners', 'downloads'].forEach(function (k) { tiles[k] = { now: 0, was: 0 }; });
   var courses = {}, pages = {}, sources = {}, devices = {}, zones = {}, series = {}, people = {}, certs = [];
   var up = function (o, k) { k = k || 'Not known'; o[k] = (o[k] || 0) + 1; };
-  d.learners.forEach(function (r) { if (!r[1]) return; people[r[1]] = { when: ms(r[0]), name: String(r[2]), email: String(r[3]), course: String(r[4]), news: r[5] === 'Yes', country: String(r[6] || ''), university: String(r[7] || ''), faculty: String(r[8] || ''), stage: String(r[9] || ''), heard: String(r[10] || ''), lessons: 0, started: {}, finished: {}, last: ms(r[0]) }; count('learners', part(ms(r[0]))); });
+  d.learners.forEach(function (r) { if (!r[1]) return; people[r[1]] = { when: ms(r[0]), name: String(r[2]), email: String(r[3]), course: String(r[4]), news: r[5] === 'Yes', country: String(r[6] || ''), university: String(r[7] || ''), faculty: String(r[8] || ''), stage: String(r[9] || ''), heard: String(r[10] || ''), lessons: 0, courses: {}, last: ms(r[0]) }; count('learners', part(ms(r[0]))); });
   d.activity.forEach(function (r) {
     if (!r[0]) return;
     var t = ms(r[0]), p = part(t), what = r[1], id = String(r[3]), who = people[r[9]], name = String(r[4] || r[3]);
-    if (who) { who.last = Math.max(who.last, t); if (what === 'lesson') who.lessons++; if (what === 'start') who.started[id] = name; if (what === 'finish') who.finished[id] = name; }
+    if (who) { who.last = Math.max(who.last, t); if (what === 'lesson') who.lessons++; if (id && ['start', 'lesson', 'finish'].indexOf(what) >= 0) {
+      var k = who.courses[id] = who.courses[id] || { name: course_(id).name || name, of: course_(id).count, start: 0, finish: 0, last: 0, done: {} };
+      k.last = Math.max(k.last, t); if (what === 'finish') k.finish = k.finish ? Math.min(k.finish, t) : t; else k.start = k.start ? Math.min(k.start, t) : t; // the first start and the first finish
+      if (what === 'lesson') k.done[r[5]] = 1;
+    } }
     if (what === 'certificate') certs.push({ when: t, course: name, no: String(r[5]), who: who ? who.name : '' });
     count({ visit: 'visits', view: 'views', start: 'starts', finish: 'finishes', certificate: 'certificates' }[what] || 'lessons', p);
     if (p !== 'now') return;
@@ -405,7 +415,7 @@ function summarise_(d, days, now, zone) {
   return {
     days: days, tiles: tiles, unanswered: enquiries.filter(function (x) { return x.status !== 'Answered'; }).length,
     enquiries: enquiries.sort(late).slice(0, 300), downloads: downloads.sort(late).slice(0, 300), certificates: certs.sort(late).slice(0, 300),
-    learners: Object.keys(people).map(function (k) { var x = people[k], list = function (o) { return Object.keys(o).map(function (i) { return o[i]; }); }; x.started = list(x.started); x.finished = list(x.finished); return x; }).sort(function (a, b) { return b.last - a.last; }).slice(0, 500),
+    learners: Object.keys(people).map(function (k) { var x = people[k]; x.courses = Object.keys(x.courses).map(function (i) { var c = x.courses[i]; c.done = Object.keys(c.done).length; return c; }).sort(function (a, b) { return b.last - a.last; }); return x; }).sort(function (a, b) { return b.last - a.last; }).slice(0, most || 500),
     courses: Object.keys(courses).map(function (k) { return courses[k]; }).sort(function (a, b) { return b.start - a.start || b.lesson - a.lesson; }),
     pages: top(pages, 15), sources: top(sources, 10), devices: top(devices, 3), zones: top(zones, 12), bars: bars, weekly: step === 7
   };
