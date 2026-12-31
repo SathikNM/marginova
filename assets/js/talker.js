@@ -1,9 +1,11 @@
-/* The speaking robot at the top of the home page. It plays silently with its words on screen, and speaks when a visitor asks.
+/* The speaking robot at the top of the home page. It plays and speaks by itself, pauses when it is out of sight and carries on after.
+   Browsers can refuse sound until the visitor clicks, taps or presses a key. Then it plays silently, and speaks from the start at that moment.
+   It speaks once, then repeats silently. A tap on the robot turns the voice off, or on again.
    The film is made in _build/robot/speaking. To bring back the silent 3D robot, set heroRobot in _build/build.mjs. */
 (function () {
   "use strict";
   var box = document.getElementById("talker"); if (!box) return;
-  var film = box.querySelector("video"), say = document.getElementById("talk-say"), btn = document.getElementById("talk"), hold = document.getElementById("talk-hold");
+  var film = box.querySelector("video"), say = document.getElementById("talk-say"), stage = document.getElementById("talk");
   /* start in seconds, the words (* marks a highlight), when each word is spoken after the start */
   var LINES = [
     [0.3, "Hello! Yes, *you!", [0.0, 0.48, 0.8]],
@@ -33,7 +35,7 @@
     [35.1, "*Marginova. AI finance, for all.", [0.0, 0.85, 1.05, 1.61, 1.86]]
   ], END = 40.6;
   var saver = navigator.connection && navigator.connection.saveData, calm = saver || matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var loud = false, stopped = calm, seen = false, now = -1, words = [], raf = 0;
+  var voice = !calm, waiting = false, resting = calm, seen = false, woke = 0, now = -1, words = [], raf = 0;
 
   var show = function (i) {
     if (i === now) return;
@@ -51,31 +53,35 @@
     if (i >= 0) words.forEach(function (el, k) { el.className = t >= LINES[i][0] + LINES[i][2][k] ? "on" : ""; });
   };
   var tick = function () { raf = 0; follow(); if (!film.paused) raf = requestAnimationFrame(tick); };
-  var label = function () {
-    btn.lastChild.textContent = loud ? "Turn the sound off" : "Hear the robot speak";
-    btn.setAttribute("aria-pressed", String(loud)); box.classList.toggle("loud", loud);
-    hold.textContent = film.paused ? "Play" : "Pause"; hold.setAttribute("aria-label", film.paused ? "Play the robot film" : "Pause the robot film");
+  var label = function () { stage.setAttribute("aria-pressed", String(!film.paused && !film.muted)); };
+  var play = function () {
+    if (!film.getAttribute("src")) film.src = "assets/films/" + (innerWidth < 760 ? "robot-speaks-small.mp4" : "robot-speaks.mp4");
+    film.muted = !voice; film.loop = !voice;
+    var p = film.play();
+    if (p && p.catch) p.catch(function (e) { if (e.name === "NotAllowedError" && !film.muted) { waiting = true; voice = false; if (seen && !document.hidden) play(); } });
   };
-  var load = function () { if (!film.getAttribute("src")) { film.src = "assets/films/" + (innerWidth < 760 ? "robot-speaks-small.mp4" : "robot-speaks.mp4"); } };
-  var play = function () { load(); var p = film.play(); if (p && p.catch) p.catch(function () { quiet(); label(); }); };
-  var quiet = function () { loud = false; film.muted = true; film.loop = true; };
+  var speak = function () { waiting = false; voice = true; resting = false; try { film.currentTime = 0; } catch (e) {} if (seen && !document.hidden) play(); };
 
-  btn.addEventListener("click", function () {
-    if (loud) { quiet(); label(); return; }
-    load(); loud = true; stopped = false; film.muted = false; film.volume = 1; film.loop = false;
-    try { film.currentTime = 0; } catch (e) {}
-    play(); label();
+  /* the first click, tap or key anywhere lets the robot speak, if the browser had refused */
+  var drag = false; document.addEventListener("touchstart", function () { drag = false; }, { passive: true }); document.addEventListener("touchmove", function () { drag = true; }, { passive: true }); /* scrolling with a finger is not a tap */
+  var first = function (e) { if (!waiting || (e.type === "touchend" && drag) || (e.type === "keydown" && /^(Tab|Escape|Shift|Control|Alt|Meta)$/.test(e.key))) return; woke = Date.now(); speak(); };
+  ["click", "touchend", "keydown"].forEach(function (k) { document.addEventListener(k, first, { capture: true, passive: true }); });
+  stage.addEventListener("click", function () {
+    if (Date.now() - woke < 700) return;
+    if (voice && !film.paused) { voice = false; film.muted = film.loop = true; label(); } else speak();
   });
-  hold.addEventListener("click", function () { stopped = !film.paused; if (stopped) film.pause(); else play(); });
-  film.addEventListener("click", function () { btn.click(); });
+  stage.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); stage.click(); } });
   film.addEventListener("playing", function () { box.classList.add("live"); label(); if (!raf) tick(); });
-  film.addEventListener("pause", label);
-  film.addEventListener("ended", function () { quiet(); label(); if (calm) { stopped = true; show(0); words.forEach(function (w) { w.className = "on"; }); box.classList.remove("live"); } else play(); });
+  film.addEventListener("pause", label); film.addEventListener("volumechange", label);
+  film.addEventListener("ended", function () { voice = false; if (calm) { resting = true; box.classList.remove("live"); invite(); } else if (seen && !document.hidden) play(); });
 
-  /* it stops when nobody can see it, and it never starts talking again by itself */
-  var turn = function () { if (seen && !document.hidden) { if (!stopped) play(); } else if (!film.paused) { film.pause(); quiet(); label(); } };
-  new IntersectionObserver(function (e) { seen = e[e.length - 1].isIntersecting; turn(); }, { threshold: 0.15 }).observe(film);
+  /* out of sight, or on another tab: pause. Back again: carry on from the same word */
+  var turn = function () { if (seen && !document.hidden) { if (!resting) play(); } else film.pause(); };
+  new IntersectionObserver(function (e) { seen = e[e.length - 1].intersectionRatio >= 0.3; turn(); }, { threshold: [0, 0.3] }).observe(film);
   document.addEventListener("visibilitychange", turn);
-  show(0); words.forEach(function (w) { w.className = "on"; });
-  btn.hidden = hold.hidden = false; label();
+  addEventListener("pagehide", function () { film.pause(); });
+
+  /* visitors who ask for less movement or less data get a still picture, and can tap it */
+  var invite = function () { now = -1; say.hidden = false; say.innerHTML = '<b class="on">Tap me and I will speak!</b>'; };
+  if (calm) invite(); else { show(0); words.forEach(function (w) { w.className = "on"; }); }
 })();

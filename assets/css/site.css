@@ -461,8 +461,7 @@ video.lesson{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);bac
 .talker .bubble::after{content:"";position:absolute;left:50%;bottom:-9px;margin-left:-9px;border:solid #0000;border-width:10px 9px 0;border-top-color:#fff}
 .talker .bubble>*{opacity:0;transition:opacity .12s}.talker .bubble>.on{opacity:1}.talker .bubble b{font-weight:800;color:var(--blue)}
 .stage{position:relative;aspect-ratio:4/3;cursor:pointer;-webkit-mask:linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000),linear-gradient(#0000,#000 5%,#000 96%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000) intersect,linear-gradient(#0000,#000 5%,#000 96%,#0000)}
-.stage img,.stage video{position:absolute;inset:0;width:100%;height:100%;display:block}.stage video{opacity:0}.live .stage video{opacity:1}.live .stage img{opacity:0}
-.talkbtns{display:flex;justify-content:center;gap:10px;margin-top:10px;min-height:50px}.talkbtns .btn{gap:10px}.talkbtns .mini{background:#fff;min-width:78px}
+.stage:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.stage img,.stage video{position:absolute;inset:0;width:100%;height:100%;display:block}.stage video{opacity:0}.live .stage video{opacity:1}.live .stage img{opacity:0}
 @media print{.talker{display:none}}
 /* home page: the robot, the AI course rail, find the mistake */
 @media(min-width:900px){.hero.ai .in{align-items:center;grid-template-columns:1fr 1.12fr;gap:36px}.hero.ai .say{padding-bottom:0}}

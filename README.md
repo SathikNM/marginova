@@ -37,7 +37,7 @@ The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pag
 - `_build/ai.mjs`: the AI agents, readiness questions, prompts and short projects
 - `assets/js/agents.js`: the free agents that visitors use. Copy an `add(...)` block to add one, then run the build so it joins the list and the search
 - `assets/js/home.js`: the AI course row and "find the mistake" on the home page (its lines are in `_build/build.mjs`)
-- `assets/js/talker.js`: the speaking robot at the top of the home page: its words on screen, their timing and the sound button. The film is `assets/films/robot-speaks.mp4` (and `-small` for phones). It is made from `_build/robot/speaking`: `hero.js` holds the scenes, `rig.js` the robot, `music.py` the music and sounds (it needs `voice.wav` from the promo source files)
+- `assets/js/talker.js`: the speaking robot at the top of the home page: its words on screen, their timing, and when it speaks or pauses. The film is `assets/films/robot-speaks.mp4` (and `-small` for phones). It is made from `_build/robot/speaking`: `hero.js` holds the scenes, `rig.js` the robot, `music.py` the music and sounds (it needs `voice.wav` from the promo source files)
 - **To bring back the silent robot with the profit bridge:** change `heroRobot` from `'speaking'` to `'bridge'` in `_build/build.mjs`, then run the build
 - `_build/robot/robot.js`: that silent 3D robot. After a change, run `npm install` and `npm run build` in `_build/robot`. That writes `assets/js/robot.js`. Open `index.html?poster=9.2` to see one still moment, which is how `assets/img/robot.webp` was made. It is drawn with three.js (MIT licence)
 - `assets/js/agent-run.js`: the page that runs them, with the chat window
