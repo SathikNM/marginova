@@ -2,7 +2,7 @@
 
 > Marginova (marginovaai.com) teaches finance and does finance work. It has 87 free online finance courses, 105 free finance tools, and two paid services for companies: a part-time finance analyst and short-term projects.
 
-- All courses are free today and need no account. Finishing one gives a certificate of completion, which is not an accredited qualification.
+- All courses are free today. A short sign-up (name, email, country, university and faculty) opens them, with no password. Finishing one gives a certificate of completion, which is not an accredited qualification.
 - The free finance tools run on built-in rules in the visitor's browser. They are not a live AI service, and the figures typed into them are not sent to Marginova.
 - Fees for company work are agreed in writing after a conversation. There is no public price list.
 - Marginova does not give investment advice.

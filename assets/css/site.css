@@ -472,3 +472,7 @@ video.lesson{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);bac
 .spot{list-style:none;display:grid;gap:10px}.spot button{width:100%;text-align:left;background:#fff;border:2px solid #C5D2F2;border-radius:12px;padding:16px 18px;font:500 1.08rem/1.4 var(--head);color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}.spot button:hover{border-color:var(--blue);background:var(--wash)}
 .spot .fine{border-color:var(--line);color:var(--soft)}.spot .caught{border-color:var(--gold);background:var(--cream)}#spot-say{min-height:3.2em;margin-top:16px}.paper.lined{border:1px solid var(--line)}
 @media print{.robot,.rail{display:none}}
+/* course sign-up */
+.su-lead{margin-top:10px}.signup{max-height:calc(100dvh - 24px);overflow:auto;padding:28px}.signup form{display:grid;gap:14px;margin-top:18px}.signup label[hidden]{display:none}.signup label:not(.tick){font-weight:600}.signup label small{display:block;font-weight:400;color:var(--soft);margin-top:5px}.signup .tick{margin-top:2px}.signup .status:empty{display:none}
+.cover{position:relative;cursor:pointer}.cover .btn{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);white-space:nowrap}
+.closed .lessonband~section,.closed .study .btns{display:none}

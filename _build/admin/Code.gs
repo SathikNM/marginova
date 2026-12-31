@@ -6,7 +6,7 @@
 
 var TABS = {
   Enquiries: ['When', 'Id', 'Name', 'Email', 'Company', 'Needs', 'Message', 'Status'],
-  Learners: ['When', 'Key', 'Name', 'Email', 'First course', 'Wants news'],
+  Learners: ['When', 'Key', 'Name', 'Email', 'First course', 'Wants news', 'Country', 'University', 'Faculty'],
   Downloads: ['When', 'Name', 'Email', 'Report', 'File', 'Wants news'],
   Activity: ['When', 'What', 'Page', 'Course', 'Course name', 'Detail', 'Came from', 'Device', 'Time zone', 'Learner key']
 };
@@ -32,7 +32,7 @@ function receive_(d) {
   }
   if (d.form === 'leave') return key_(d.key) ? forget_(key_(d.key)) : false;
   var email = String(d.email || '').trim().slice(0, 150), name = text_(d.name, 100);
-  if (!/^[^\s@<>"',;]+@[^\s@<>"',;]+\.[^\s@<>"',;]+$/.test(email) || !room_('m', 20, 1)) return false;
+  if (!/^[^\s@<>"',;]+@[^\s@<>"',;]+\.[^\s@<>"',;]+$/.test(email) || !(d.form === 'learner' ? room_('l', 200, 1) : room_('m', 20, 1))) return false; // a whole class may sign up at once
   if (d.form === 'enquiry') {
     if (!name || !text_(d.message, 10)) return false;
     var row = [now, Utilities.getUuid(), name, text_(email, 150), text_(d.company, 120), text_(d.need, 80), text_(d.message, 5000), 'New'];
@@ -43,8 +43,8 @@ function receive_(d) {
   if (d.form === 'learner') {
     if (!name || !key_(d.key)) return false;
     forget_(key_(d.key));
-    add_('Learners', [[now, key_(d.key), name, text_(email, 150), text_(d.course, 120), d.updates === 'yes' ? 'Yes' : 'No']]);
-    tell_('New learner: ' + plain_(d.name, 60), [plain_(d.name, 100) + ' (' + email + ') joined the learner list.', 'Course: ' + plain_(d.course, 120)], email);
+    add_('Learners', [[now, key_(d.key), name, text_(email, 150), text_(d.first || (d.country ? '' : d.course), 120), d.updates === 'yes' ? 'Yes' : 'No', text_(d.country, 60), text_(d.university, 120), text_(d.faculty, 90)]]);
+    tell_('New learner: ' + plain_(d.name, 60), [plain_(d.name, 100) + ' (' + email + ') signed up for the courses.', 'Country: ' + plain_(d.country, 60), 'University: ' + plain_(d.university, 120), 'Faculty: ' + plain_(d.faculty, 90), 'Course: ' + plain_(d.first, 120)], email);
     return true;
   }
   if (d.form === 'download') return add_('Downloads', [[now, name, text_(email, 150), text_(d.report, 120), text_(d.file, 120), d.updates === 'yes' ? 'Yes' : 'No']]);
@@ -66,6 +66,7 @@ function room_(kind, max, n) {
 function tab_(name) {
   var book = SpreadsheetApp.getActiveSpreadsheet(), s = book.getSheetByName(name);
   if (!s) { s = book.insertSheet(name); s.appendRow(TABS[name]); s.setFrozenRows(1); }
+  else if (s.getLastColumn() < TABS[name].length) s.getRange(1, 1, 1, TABS[name].length).setValues([TABS[name]]); // columns added later
   return s;
 }
 function locked_(work) { var l = LockService.getScriptLock(); l.waitLock(15000); try { return work(); } finally { l.releaseLock(); } }
@@ -129,7 +130,7 @@ function summarise_(d, days, now, zone) {
   ['visits', 'views', 'starts', 'finishes', 'certificates', 'enquiries', 'learners', 'downloads'].forEach(function (k) { tiles[k] = { now: 0, was: 0 }; });
   var courses = {}, pages = {}, sources = {}, devices = {}, zones = {}, series = {}, people = {}, certs = [];
   var up = function (o, k) { k = k || 'Not known'; o[k] = (o[k] || 0) + 1; };
-  d.learners.forEach(function (r) { if (!r[1]) return; people[r[1]] = { when: ms(r[0]), name: String(r[2]), email: String(r[3]), course: String(r[4]), news: r[5] === 'Yes', lessons: 0, started: {}, finished: {}, last: ms(r[0]) }; count('learners', part(ms(r[0]))); });
+  d.learners.forEach(function (r) { if (!r[1]) return; people[r[1]] = { when: ms(r[0]), name: String(r[2]), email: String(r[3]), course: String(r[4]), news: r[5] === 'Yes', country: String(r[6] || ''), university: String(r[7] || ''), faculty: String(r[8] || ''), lessons: 0, started: {}, finished: {}, last: ms(r[0]) }; count('learners', part(ms(r[0]))); });
   d.activity.forEach(function (r) {
     if (!r[0]) return;
     var t = ms(r[0]), p = part(t), what = r[1], id = String(r[3]), who = people[r[9]], name = String(r[4] || r[3]);

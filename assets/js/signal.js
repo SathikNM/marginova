@@ -1,4 +1,4 @@
-// Counts visits and course activity without names or cookies, and runs the optional learner list.
+// Counts visits and course activity without names or cookies, and adds the learner's key once they have signed up (signup.js).
 // It sends to the "inbox" address in config.js. Nothing is sent if that is empty, if the visitor turned counting off
 // on the privacy page, or if the browser asks sites not to track.
 (function () {
@@ -62,25 +62,5 @@
   document.addEventListener("mnv-certificate", function (e) {
     var x = e.detail, sent = get("mnv-told", {}), k = "no-" + x.no; if (quiet() || sent[k]) return;
     sent[k] = 1; put("mnv-told", sent); tell({ t: "certificate", c: x.id, n: x.name, d: x.no });
-  });
-
-  /* ---- the learner list: only for people who choose to join ---- */
-  var join = document.getElementById("join"); if (!join || !cfg.inbox) return;
-  var form = join.querySelector("form"), say = join.querySelector(".status"), on = join.querySelector("[data-joined]"), leave = on.querySelector("button");
-  var send = function (o) { return fetch(cfg.inbox, { method: "POST", body: JSON.stringify(o) }).then(function (r) { return r.json(); }).then(function (r) { if (!r.ok) throw 0; }); };
-  var show = function () { var who = me(); form.hidden = !!who; on.hidden = !who; if (who) on.querySelector("p").textContent = "You are on the learner list as " + who.name + "."; };
-  join.hidden = false; show();
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var f = new FormData(form), b = form.querySelector("button"), a = new Uint8Array(12), key = "";
-    if (window.crypto) crypto.getRandomValues(a); [].forEach.call(a, function (x) { key += ("0" + x.toString(16)).slice(-2); });
-    b.disabled = true; say.textContent = "One moment.";
-    send({ form: "learner", key: key, name: f.get("name"), email: f.get("email"), updates: f.get("updates") || "", _gotcha: f.get("_gotcha"), course: c ? c.name : "" })
-      .then(function () { put("mnv-learner", { key: key, name: String(f.get("name")).trim() }); say.textContent = "Thank you. You are on the list."; show(); }, function () { say.textContent = "That did not go through. Check your email address and connection, then try again."; })
-      .then(function () { b.disabled = false; });
-  });
-  leave.addEventListener("click", function () {
-    leave.disabled = true; say.textContent = "One moment.";
-    send({ form: "leave", key: me().key }).then(function () { put("mnv-learner", null); say.textContent = "Your name and email are deleted from the list."; show(); }, function () { say.textContent = "That did not go through. Check your connection and try again."; }).then(function () { leave.disabled = false; });
   });
 })();

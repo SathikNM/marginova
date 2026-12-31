@@ -7,7 +7,7 @@ import { createHash } from 'node:crypto';
 // [title, description] for pages where the words people search differ from the heading. Titles stay under about 60 characters.
 const head = {
   'index.html': ['Marginova: Free AI and FP&A Courses, Part-Time Analysts', 'AI Finance for all. Marginova offers {courses} free FP&A and AI finance courses with certificates, {agents} free finance tools, and part-time analysts for companies.'],
-  'courses.html': ['Free FP&A and Finance Courses with Certificates | Marginova', '{courses} free online finance courses with certificates: FP&A, Excel, budgeting, forecasting, financial modelling, Power BI and AI for finance. No account needed.'],
+  'courses.html': ['Free FP&A and Finance Courses with Certificates | Marginova', '{courses} free online finance courses with certificates: FP&A, Excel, budgeting, forecasting, financial modelling, Power BI and AI for finance.'],
   'ai-pro.html': ['Free AI for Finance Courses, in Three Levels | Marginova', 'Learn AI for finance free: {ai} courses on ChatGPT, Claude, Copilot and Gemini for FP&A and accounting, plus {agents} finance tools, prompts and a build lab.'],
   'course-claude-fpa.html': ['Claude for FP&A: Free Course with 10 Lessons | Marginova', 'Free Claude for FP&A course: ten recorded lessons on variance analysis, forecasting, model audits, SaaS metrics, cash and board reporting, with working files.'],
   'services.html': ['FP&A and Finance Services for Companies | Marginova', 'Outsourced FP&A support: a part-time analyst on a monthly retainer, or a short-term project with one agreed fee. Reporting, budgets, models and cash.'],
@@ -145,7 +145,7 @@ export function seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starte
 
 > Marginova (marginovaai.com) teaches finance and does finance work. It has ${nCourses} free online finance courses, ${live.list.length} free finance tools, and two paid services for companies: a part-time finance analyst and short-term projects.
 
-- All courses are free today and need no account. Finishing one gives a certificate of completion, which is not an accredited qualification.
+- All courses are free today. A short sign-up (name, email, country, university and faculty) opens them, with no password. Finishing one gives a certificate of completion, which is not an accredited qualification.
 - The free finance tools run on built-in rules in the visitor's browser. They are not a live AI service, and the figures typed into them are not sent to Marginova.
 - Fees for company work are agreed in writing after a conversation. There is no public price list.
 - Marginova does not give investment advice.
