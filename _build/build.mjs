@@ -5,7 +5,8 @@ import { titled, wordless, byTopic } from './thumbs.mjs';
 import { createHash } from 'node:crypto';
 // a stamp made from the file's content, so a browser fetches a changed file at once instead of showing its old copy
 const stamps = {}, fresh = html => html.replace(/agent\.html#([a-z0-9-]+)/g, 'agent-$1.html').replace(/((?:src|href|poster)=")(assets\/(?:css|js|thumbs|films|img)\/[^"?#]+)"/g, (m, a, f) => { const u = new URL('../' + f, import.meta.url); if (!(f in stamps)) stamps[f] = existsSync(u) ? createHash('sha1').update(readFileSync(u)).digest('hex').slice(0, 8) : ''; return stamps[f] ? `${a}${f}?v=${stamps[f]}"` : m; });
-import { services, posts, reports, topics, classes } from './content.mjs';
+import { services, posts as firstPosts, reports, topics, classes } from './content.mjs';
+import { articles, topicsOf, topicOf as artTopic } from './articles/index.mjs';
 import { videos } from './videos.mjs';
 import { checklists, glossary } from './resources.mjs';
 import { agents, readiness, prompts, projects } from './ai.mjs';
@@ -19,6 +20,7 @@ import { studentPages, dated, current } from './student-pages.mjs';
 import { learnerPages } from './learner-pages.mjs';
 import { seo, toolName } from './seo.mjs';
 
+const posts = [...firstPosts, ...articles];
 const root = new URL('../', import.meta.url);
 const win = {}; new Function('window', readFileSync(new URL('assets/js/config.js', root), 'utf8'))(win);
 const site = String(win.MARGINOVA.siteUrl || '').replace(/\/$/, '');
@@ -44,7 +46,7 @@ const storyMenu = [['stories.html', 'Student stories', 'Real people, with their 
 const companyMenu = menu([['Work with us', [['part-time-analyst.html', 'Part-time analyst', 'Every month, for one agreed fee'], ['short-projects.html', 'Short-term projects', 'One problem, one fee'], ['training.html', 'Team training', 'Built on your own reports'], ['how-we-work.html', 'How we work', 'The first 90 days'], ['reports.html', 'Sample reports', 'See what you would get']]], ['What we can take on', [...services.map(s => [`service-${s.id}.html`, s.name]), ['services.html', 'See all services']]]]);
 const drop = (name, on, inside, badge = '') => `<details class="drop${inside.includes('mega') ? ' wide' : ''}"><summary${on ? ' aria-current="true"' : ''}>${name}${badge}</summary>${inside}</details>`;
 const plainMenu = l => `<div>${l.map(([u, n, d]) => `<a href="${u}">${n}<small>${d}</small></a>`).join('')}</div>`;
-const bar = `<aside class="strip" data-comp="${current.id}" data-opens="${current.opens}" data-closes="${current.closes}" data-results="${current.results}" aria-label="News"><div class="in"><a href="${current.id}.html"><b data-comp-say>${current.opens ? '' : 'Opens soon'}</b><span><strong>${current.name}</strong>, our first student competition</span></a><p><a href="agents.html">AI agents</a><a href="about.html">About</a><a href="contact.html">Talk to us</a></p></div></aside>`;
+const bar = `<aside class="strip" data-comp="${current.id}" data-opens="${current.opens}" data-closes="${current.closes}" data-results="${current.results}" aria-label="News"><div class="in"><a href="${current.id}.html"><b data-comp-say>${current.opens ? '' : 'Opens soon'}</b><span><strong>${current.name}</strong>, our first student competition</span></a><p><a href="insights.html">Articles</a><a href="agents.html">AI agents</a><a href="about.html">About</a><a href="contact.html">Talk to us</a></p></div></aside>`;
 const cta = (h, p, sample = true) => `<section class="band on-blue close"><div class="in"><div><h2>${h}</h2><p class="lead" style="margin-top:16px">${p}</p></div><div class="btns"><a class="btn" href="contact.html">Talk to us</a>${sample ? '<a class="btn line" href="reports.html">See sample reports</a>' : ''}</div></div></section>`;
 
 let search; // what Google and AI assistants read (seo.mjs), set once the courses are loaded
@@ -80,6 +82,7 @@ ${drop('Free', inLibrary.includes(active), freeMenu)}
 ${drop('Success stories', active === 'stories.html', plainMenu(storyMenu))}
 <a href="ai-pro.html"${cur('ai-pro.html')}><strong>AI Pro</strong></a>
 ${drop('For companies', ['services.html', 'how-we-work.html', 'reports.html'].includes(active), companyMenu)}
+<a class="small" href="insights.html"${cur('insights.html')}>Articles</a>
 <a class="small" href="agents.html"${cur('agents.html')}>AI agents</a>
 <a class="small" href="about.html"${cur('about.html')}>About</a>
 <a class="btn small" href="contact.html">Talk to us</a>
@@ -115,7 +118,7 @@ const sceneOf = (id, topic) => titled[id] ? titled[id][0] : byTopic[topic || 're
 const tiles = () => `<div class="tiles">${services.map(s => `<a class="tile ${s.tone}" href="service-${s.id}.html"><div><h3>${s.name}</h3><p>${s.line}</p></div><figure>${view(wordless[s.id])}</figure></a>`).join('')}</div>`;
 const low = n => n.toLowerCase().replace('kpi', 'KPI').replace(/^ai /, 'AI ');
 const mins = p => Math.max(2, Math.round(p.body.replace(/<[^>]+>/g, ' ').split(/\s+/).length / 200));
-const card = p => `<a class="post" href="article-${p.id}.html"><div class="cover">${shot('a-' + p.id)}</div><h3>${p.title}</h3><p>${p.line}</p><span class="tag">${p.cat}, ${mins(p)} min read</span></a>`;
+const card = p => `<a class="post" href="article-${p.id}.html" data-text="${[p.title, p.line, p.cat, p.seo ? p.seo.join(' ') : ''].join(' ').replace(/<[^>]+>/g, '').replace(/"/g, '&quot;')}"><div class="cover">${shot('a-' + p.id)}</div><h3>${p.title}</h3><p>${p.line}</p><span class="tag">${p.cat}, ${mins(p)} min read</span></a>`;
 const faq = list => `<div class="faq">${list.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`;
 const ticks = l => `<ul class="ticks">${l.map(x => `<li>${x}</li>`).join('')}</ul>`;
 const need = f => { if (!existsSync(new URL('downloads/' + f, root))) throw new Error('Missing file: downloads/' + f); return f; };
@@ -483,15 +486,18 @@ const courseOf = id => { // what the quiz needs to know about a course
 };
 learnerPages({ page, view, chips, ticks, faq, need, courseOf });
 
-/* ---------- insights ---------- */
-page('insights.html', 'Finance articles | Marginova', 'Practical guides on variance analysis, pricing, cash forecasting, budgeting, board packs and financial models.', `
-<section class="band"><div class="in"><div class="headrow"><h1>Articles</h1><p class="lead">Practical guides on profit, cash and planning, each with a worked example you can copy.</p></div><div class="posts">${posts.map(card).join('')}</div></div></section>
-${cta('Have a question we have not covered?', 'Send it to us. Good questions often become the next guide.')}`, 'insights.html');
-posts.forEach((p, i) => {
-  const s = services.find(x => x.id === p.svc), next = [1, 2, 3].map(k => posts[(i + k) % posts.length]);
+/* ---------- articles ---------- */
+const day = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const artsIn = id => posts.filter(p => artTopic(p) === id);
+page('insights.html', 'Finance articles | Marginova', `${posts.length} practical finance articles with worked examples: variances, pricing, cash, budgets, KPIs, Excel models, month-end, SaaS metrics, valuation and AI.`, `
+<section class="band on-blue arthead"><div class="in"><h1>Articles</h1><p class="lead" style="margin-top:16px">${posts.length} practical guides on profit, cash and planning. Most have a worked example you can copy.</p><label for="art-find" class="find">Find an article<input id="art-find" type="search" autocomplete="off" placeholder="For example: cash, discount, IFRS"></label><p class="tag" id="art-say" role="status"></p></div></section>
+<section class="band"><div class="in withside"><nav class="side" aria-label="Article topics"><h2>Topics</h2>${topicsOf.map(t => `<a href="#${t[0]}">${t[1]}<i>${artsIn(t[0]).length}</i></a>`).join('')}</nav><div>${topicsOf.map(t => `<section class="arts" id="${t[0]}"><h2>${t[1]}</h2><p class="lead">${t[2]}</p><div class="posts two">${artsIn(t[0]).map(card).join('')}</div></section>`).join('')}<p class="lead" id="art-none" hidden>No article matches that. Try one word, or <a href="contact.html">send us the question</a>.</p></div></div></section>
+${cta('Have a question we have not covered?', 'Send it to us. Good questions often become the next guide.')}`, 'insights.html', ['articles.js']);
+posts.forEach(p => {
+  const s = services.find(x => x.id === p.svc), t = topicsOf.find(x => x[0] === artTopic(p)), mates = artsIn(t[0]), at = mates.indexOf(p), next = [1, 2, 3].map(k => mates[(at + k) % mates.length]);
   page(`article-${p.id}.html`, `${p.title} | Marginova`, p.line, `
-<article><header class="band on-blue"><div class="in split even"><div><h1 style="font-size:clamp(2.2rem,4.4vw,3.6rem)">${p.title}</h1><p class="lead" style="margin-top:20px">${p.line}</p><p style="margin-top:20px">${p.cat}, 24 December 2026, ${mins(p)} min read</p></div><figure class="shot">${view(sceneOf('a-' + p.id), 1)}</figure></div></header>
-<div class="band"><div class="prose">${p.body}<p><a class="more" href="service-${s.id}.html">How we help with ${low(s.name)}</a></p></div></div></article>
+<article><header class="band on-blue"><div class="in split even"><div><p class="crumb"><a href="insights.html">Articles</a> / <a href="insights.html#${t[0]}">${t[1]}</a></p><h1 style="font-size:clamp(2.2rem,4.4vw,3.6rem)">${p.title}</h1><p class="lead" style="margin-top:20px">${p.line}</p><p style="margin-top:20px">${p.cat}, ${day(p.date || '2026-12-24')}, ${mins(p)} min read</p></div><figure class="shot">${view(sceneOf('a-' + p.id), 1)}</figure></div></header>
+<div class="band"><div class="in withside read"><div class="prose">${p.body}<p><a class="more" href="service-${s.id}.html">How we help with ${low(s.name)}</a></p></div><nav class="side" aria-label="${t[1]}"><h2>${t[1]}</h2>${mates.map(m => m === p ? `<a href="article-${m.id}.html" aria-current="page">${m.title}</a>` : `<a href="article-${m.id}.html">${m.title}</a>`).join('')}<a class="all" href="insights.html">All ${posts.length} articles</a></nav></div></div></article>
 <section class="band pale"><div class="in"><h2 style="margin-bottom:32px">Keep reading</h2><div class="posts">${next.map(card).join('')}</div></div></section>`, 'insights.html');
 });
 
@@ -647,7 +653,8 @@ page('404.html', 'Page not found | Marginova', 'This page does not exist.', `
 const plain = h => h.replace(/<(table|div)[\s\S]*?<\/table><\/div>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,:])/g, '$1').trim();
 const ask = [
   ...glossary.flatMap(g => g[1].map(t => ['Glossary', t[0], t[1] + (t[2] ? ` Sum: ${t[2]}.` : '') + ' ' + t[3], 'glossary.html'])),
-  ...posts.flatMap(p => p.body.split('<h2>').map((x, i) => { const [h, b] = i ? x.split('</h2>') : [p.title, x]; return ['Article', i ? `${plain(h).replace(/^\d+\. /, '')}` : h, plain(b), `article-${p.id}.html`]; })),
+  ...articles.map(p => ['Article', p.title, plain(p.line + ' ' + p.body.split('\n').filter(x => x.startsWith('<p>')).slice(0, 2).join(' ')), `article-${p.id}.html`]),
+  ...firstPosts.flatMap(p => p.body.split('<h2>').map((x, i) => { const [h, b] = i ? x.split('</h2>') : [p.title, x]; return ['Article', i ? `${plain(h).replace(/^\d+\. /, '')}` : h, plain(b), `article-${p.id}.html`]; })),
   ...services.flatMap(s => [['Service', s.name, s.line + ' ' + s.lead, `service-${s.id}.html`], ...s.faq.map(q => ['Service', q[0], q[1], `service-${s.id}.html`])]),
   ...projects.map(p => ['Short project', p[0], `You send: ${p[1].toLowerCase()}. You get: ${p[2].toLowerCase()}. About ${p[3]} working days.`, 'short-projects.html']),
   ...checklists.map(k => ['Checklist', k.name, k.line, `checklists.html#${k.id}`]),

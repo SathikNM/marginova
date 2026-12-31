@@ -32,7 +32,7 @@ const head = {
   'ai-check.html': ['AI Readiness Check for Finance Teams | Marginova'],
   'glossary.html': ['Finance Glossary: {terms} Terms in Plain Words | Marginova', '{terms} finance and FP&A terms explained in plain words, with formulas and worked numbers: EBITDA, gross margin, NRR, runway, working capital and more.'],
   'checklists.html': ['Month-End Close and Finance Checklists | Marginova', 'Free finance checklists for month-end close, tight cash, budget season, board packs and meetings with lenders or investors.'],
-  'insights.html': ['FP&A and Finance Articles with Examples | Marginova'],
+  'insights.html': ['100 FP&A and Finance Articles with Examples | Marginova'],
   'videos.html': ['Short Finance Videos: Margin, Cash, Profit | Marginova'],
   'resources.html': ['Free Finance Resources and Templates | Marginova', 'Free finance resources: articles, videos, checklists, calculators, a glossary, Excel templates and a company challenge for students.'],
   'projects.html': ['FP&A Practice Projects with Excel Files | Marginova', '{projects} free FP&A practice projects with Excel files and answers: loss-making products, a broken model, late payers, a people budget and 13 weeks of cash.'],
@@ -119,7 +119,7 @@ export function seo({ root, site, recorded, rtimes, rmedia, rfile, rmins, starte
 
   // services, articles, labs, free tools
   for (const s of services) put(`service-${s.id}.html`, { graph: () => [{ '@type': 'Service', name: plain(s.name), description: plain(s.line), url: abs(`service-${s.id}.html`), provider: org }, crumbs([['Services', 'services.html'], [s.name, `service-${s.id}.html`]])] });
-  for (const p of posts) put(`article-${p.id}.html`, { image: img('a-' + p.id), type: 'article', graph: (when, changed) => [{ '@type': 'Article', headline: plain(p.title), description: plain(p.line), url: abs(`article-${p.id}.html`), datePublished: '2026-12-24', dateModified: changed.slice(0, 10), author: org, publisher: org, ...(img('a-' + p.id) ? { image: img('a-' + p.id) } : {}) }, crumbs([['Articles', 'insights.html'], [p.title, `article-${p.id}.html`]])] });
+  for (const p of posts) put(`article-${p.id}.html`, { ...(p.seo ? { title: p.seo[0], desc: p.seo[1] } : {}), image: img('a-' + p.id), type: 'article', graph: (when, changed) => [{ '@type': 'Article', headline: plain(p.title), description: plain(p.line), url: abs(`article-${p.id}.html`), datePublished: p.date || '2026-12-24', dateModified: changed.slice(0, 10), author: org, publisher: org, ...(img('a-' + p.id) ? { image: img('a-' + p.id) } : {}) }, crumbs([['Articles', 'insights.html'], [p.title, `article-${p.id}.html`]])] });
   for (const l of labs) put(`${l.id}.html`, { image: img(l.id) });
   for (const a of live.list) {
     const t = tool[a.id] || a.name, f = `agent-${a.id}.html`;

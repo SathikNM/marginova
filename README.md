@@ -34,6 +34,7 @@ The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pag
 
 ## Change the content
 - `_build/content.mjs`: services, articles, the report library, practice questions and course dates
+- `_build/articles/`: the other 92 articles, one text file per topic. To add one, copy a block that starts with `===` and change it. Each `sum` line is a calculation that the build checks against the text, and the build stops if a figure is wrong. Then run `node _build/make-thumbs.mjs` for its picture and the build again. The first 8 articles are in `_build/content.mjs`
 - `_build/ai.mjs`: the AI agents, readiness questions, prompts and short projects
 - `assets/js/agents.js`: the free agents that visitors use. Copy an `add(...)` block to add one, then run the build so it joins the list and the search
 - `assets/js/home.js`: the AI course row and "find the mistake" on the home page (its lines are in `_build/build.mjs`)
