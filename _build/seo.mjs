@@ -8,7 +8,7 @@ import { createHash } from 'node:crypto';
 const head = {
   'index.html': ['Marginova: Free AI and FP&A Courses, Part-Time Analysts', 'AI Finance for all. Marginova offers {courses} free FP&A and AI finance courses with certificates, {agents} free finance tools, and part-time analysts for companies.'],
   'courses.html': ['Free FP&A and Finance Courses with Certificates | Marginova', '{courses} free online finance courses with certificates: FP&A, Excel, budgeting, forecasting, financial modelling, Power BI and AI for finance.'],
-  'ai-pro.html': ['Free AI for Finance Courses, in Three Levels | Marginova', 'Learn AI for finance free: {ai} courses on ChatGPT, Claude, Copilot and Gemini for FP&A and accounting, plus {agents} finance tools, prompts and a build lab.'],
+  'ai-pro.html': ['Free AI for Finance Courses, in Three Levels | Marginova', 'Learn AI for finance free: {ai} courses on ChatGPT, Claude, Copilot and Gemini for FP&A and accounting, plus {agents} finance tools and ready prompts.'],
   'course-claude-fpa.html': ['Claude for FP&A: Free Course with 10 Lessons | Marginova', 'Free Claude for FP&A course: ten recorded lessons on variance analysis, forecasting, model audits, SaaS metrics, cash and board reporting, with working files.'],
   'services.html': ['FP&A and Finance Services for Companies | Marginova', 'Outsourced FP&A support: a part-time analyst on a monthly retainer, or a short-term project with one agreed fee. Reporting, budgets, models and cash.'],
   'part-time-analyst.html': ['Part-Time Finance Analyst, Outsourced FP&A | Marginova', 'Hire a part-time finance analyst on a monthly retainer. Management reports, forecasts, cash flow and board packs for one agreed fee.'],

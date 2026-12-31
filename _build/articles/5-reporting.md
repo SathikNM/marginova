@@ -166,7 +166,7 @@ Show the screen to someone who did not build it. Hide it after ten seconds, and 
 
 Look at the number of visits after a month. If nobody opens it, do not send a reminder. Sit with one user for 15 minutes, and watch what they do. They will probably export a table to Excel. That table is the dashboard they needed.
 
-> Practise in the [sales dashboard build lab](lab-dashboard.html), or take the free [Excel Dashboards course](dash.html).
+> Take the free [Excel Dashboards course](dash.html).
 
 === investor-update
 pic: rocket | Write an Investor Update

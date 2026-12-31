@@ -17,7 +17,7 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 - **Open a competition:** put the case file in `downloads/competitions`, fill in `file`, `opens`, `closes` and `results`, and paste your entry form address into `entryForm` in `assets/js/config.js`. The page then opens and closes by its dates. The build stops if a part is missing. The answer key and the case stay out of this public repository until the opening day.
 - **Add a winner:** add one line to `winners`, after the student agrees to be named.
 - **Set a live cohort date:** fill in `start`, `time` and `join` for that cohort. The menu then shows how many are open.
-- **Add a build lab:** copy an entry in `labs`. `_build/practice.py` makes the Excel files for labs and newer projects, and prints the numbers that the pages must show.
+- **Build labs are off the site.** Set `showLabs` to `true` in `_build/student.mjs` to bring the pages back, then add links to them in `_build/build.mjs`. To add a lab, copy an entry in `labs`. `_build/practice.py` makes the Excel files for labs and newer projects, and prints the numbers that the pages must show.
 
 ## Path quiz, weekly challenge, leaderboard, job kit and ambassadors
 The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pages.mjs` and the browser part in `assets/js/community.js`.

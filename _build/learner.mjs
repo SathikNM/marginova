@@ -15,7 +15,7 @@ export const goals = {
   explain: { name: 'Finance storyteller path', line: 'Find what moved, say why, and get people to act on it.', steps: ['reporting', 'variance', 'kpi', 'aistory', 'partner', 'board', 'aiboard'], end: ['projects.html#bad-month', 'Explain a bad month', 'Practice project'] },
   plan: { name: 'Planning path', line: 'Build a budget from real drivers, then keep it honest.', steps: ['budgeting', 'forecasting', 'cash', 'revenue', 'headcount', 'aiforecast', 'aiscenario'], end: ['projects.html#clinic-budget', 'Budget the people in a clinic', 'Practice project'] },
   model: { name: 'Modeller path', line: 'Link the statements, test the model and use it to decide.', steps: ['capex', 'threestatement', 'dcf', 'fundraise', 'aiaudit', 'merger', 'aicase'], end: ['projects.html#broken-model', 'Audit a broken model', 'Practice project'] },
-  ai: { name: 'AI in finance path', line: 'Start safely, let AI do the first draft, and catch what it gets wrong.', steps: ['firstweek', 'datasafe', 'prompting', 'aivariance', 'claude', 'aiagents', 'aiclose', 'aicash'], end: ['lab-ai.html', 'AI writes, you check', 'Build lab'] },
+  ai: { name: 'AI in finance path', line: 'Start safely, let AI do the first draft, and catch what it gets wrong.', steps: ['firstweek', 'datasafe', 'prompting', 'aivariance', 'claude', 'aiagents', 'aiclose', 'aicash'], end: ['course-checking-ai.html', 'Checking AI work', 'Starter course'] },
   business: { name: 'Business owner path', line: 'Know what you earn, what you can spend and what to fix first.', steps: ['pricing-margin', 'cash-forecasting', 'costs', 'monthly-report', 'aismall', 'budgeting', 'cash'], end: ['checkup.html', 'Profit check-up', 'Your own figures'] }
 };
 

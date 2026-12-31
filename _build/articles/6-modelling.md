@@ -177,7 +177,7 @@ A PivotTable answers a quick question faster than any formula. Power Query is be
 
 Take a ledger export with a few hundred lines. Build a profit and loss account by month with SUMIFS, add names with XLOOKUP, and check that the total matches the export. If you can do that in 20 minutes, you are ready for most junior analyst tests.
 
-> The free [Excel for FP&A course](excel.html) has a file for each lesson. Then try the [duplicate payments lab](lab-duplicates.html).
+> The free [Excel for FP&A course](excel.html) has a file for each lesson. Then try the [duplicate finder](agent-duplicate-finder.html) on your own payments.
 
 === circular-interest
 pic: bug | Fix Circular Interest
