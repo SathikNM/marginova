@@ -31,7 +31,8 @@ def words(t):   # numbers as English words, so the voice never says them in Tami
     for a, b in SOUND: t = re.sub(a, b, t)
     def one(m):
         a, _, b = m.group().replace(',', '').partition('.'); return ' '.join(num(int(a)) + (['point'] + [ONES[int(c)] for c in b] if b else []))
-    return re.sub(r'\d[\d,]*\.?\d+|\d', one, t)
+    t = re.sub(r'\bQ(\d)', r'Q \1', t)
+    return re.sub(r'\bhundred (one|two|three|four|five|six|seven|eight|nine)\b', r'hundred and \1', re.sub(r'\d[\d,]*\.?\d+|\d', one, t))
 def fit(x, B, E, L, P, T, out, n):   # writes one lesson: T holds the start and end of each group in x
     ends = np.cumsum([len(s) for s in L]) - 1; parts = [np.zeros(SR // 2, 'float32')]; t = .5; flat = []; caps = []
     for k, ((a, z), b, e) in enumerate(zip(T, B, E, strict=True)):
