@@ -1,0 +1,31 @@
+Welcome to Marginova. இது lesson four. List clean ஆயிடுச்சு, அடுத்து report. நாலு branches, ஆறு months.
+
+twenty four formulas எழுதலாம். இல்ல ஒண்ணே ஒண்ணு.
+
+Table-ல என்ன இருக்குன்னு சொல்றோம். ஒரு detail, months எல்லாம் உண்மையான dates-னு. அது வெறும் words-ஆ இருந்தா, வேற formula வேணும். எல்லா இடத்துலயும் copy பண்ணக் கூடிய ஒண்ணை கேக்கிறோம்.
+
+அதோ வந்துடுச்சு. ஒரே formula, dollar signs சரியான இடத்துல.
+
+அப்புறம் அது என்ன பாக்குதுன்னு. March-தான் best month. Harbor ஏறுது, அப்புறம் June-ல விழுது.
+
+அதால பாக்க முடியாததையும் சொல்லுது. Harbor ஏன் விழுந்துச்சுன்னு. Comment எழுதுறதுக்கு முன்னாடி, பெரிய rentals-ஐ பாருங்கன்னு சொல்லுது. சரி, அதையே பண்ணலாம்.
+
+Formula, முதல் cell-க்கு போகுது. Branch match ஆகி, date அந்த month-ல இருந்தா, அது amount-ஐ add பண்ணும்.
+
+பக்கத்துல copy பண்ணுங்க, அப்புறம் கீழ. twenty four cells. Right side-ல total.
+
+கீழயும் total. seventy five thousand six fifty nine. அது lesson two-ல வந்த number.
+
+Harbor. May-ல eight thousand six sixty two, June-ல one thousand two eighty nine. பாக்க disaster மாதிரி இருக்கு. எதுவும் சொல்லாம இதை அனுப்பினா, யாராவது branch manager-க்கு phone பண்ணிடுவாங்க.
+
+அதனால list-ஐ amount வச்சு sort பண்ணேன். May-ல, ரெண்டு party tents இருந்துச்சு, ஒவ்வொண்ணும் thirty days. five thousand seven hundred dollars. ஒரே festival-ஆ இருக்கலாம்.
+
+அதை எடுத்துட்டா, Harbor இன்னும் குறைஞ்சிருக்கு, ஆனா அது வேற கதை. அப்போ comment, May-ல ரெண்டு நீளமான tent rentals, June slow. வித்தியாசமான number-ஐ AI கண்டுபிடிச்சுது. Reason நம்மகிட்ட இருந்து வந்துச்சு. சேர்ந்து வேலை செய்யுறது இப்படித்தான்.
+
+ஒரு recap. Table-ஐ சொல்லுங்க. Rows-ல என்ன, columns-ல என்ன.
+
+எல்லா cells-லயும் வேலை செய்யுற ஒரே formula-வை கேளுங்க.
+
+Comment எழுதுறதுக்கு முன்னாடி, list-ஐ பாருங்க.
+
+இப்போ நீங்க பண்ணுங்க. இன்னும் ஒரு lesson இருக்கு, ஏமாறாம இருக்கிறதை பத்தி.

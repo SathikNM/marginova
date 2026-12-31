@@ -1,0 +1,31 @@
+Welcome to Marginova. இது lesson three. ஒரு client அதுக்கு client projects-னு பேரு வைக்கிறாங்க. இன்னொருத்தர் restaurant takings-னு சொல்றாங்க.
+
+ரெண்டும் ஒண்ணுதான். அது revenue. ஒவ்வொரு client-க்கும் ஒரு புது report build பண்ணா, வீட்டுக்கே போக மாட்டீங்க.
+
+தயவு செஞ்சு, அவங்க books-ஐ மாத்த சொல்லாதீங்க. அவங்க accountant அப்படித்தான் set பண்ணியிருக்காங்க, அது அவங்களுக்கு பிடிக்காது.
+
+நீங்க அதை translate பண்ணுங்க. அவங்களோட ஒவ்வொரு account-க்கும், உங்க line ஒண்ணு கிடைக்கும். ஒரு தடவை பண்ணுவீங்க. அப்புறம் ஒவ்வொரு month-உம் அது வேலை செய்யும்.
+
+ரெண்டு clients இதோ, அவங்க சொந்த books-ல இருக்கிற பேரோட. இந்த column-ல, நம்ம line-ஐ எழுதுறோம். Client projects? அது revenue. Freelance designers, direct costs, ஏன்னா ஒரு project-க்கு மட்டும்தான் அவங்க தேவை.
+
+Payroll, people-க்கு போகுது. Tools-உம் rent-உம், other costs.
+
+அப்புறம் restaurant. Takings, catering, ரெண்டுமே revenue. Food, drink. ரெண்டு வகையான wages இருக்கு, kitchen, service. நமக்கு அது ஒரே line. People.
+
+இப்போ எல்லாருக்கும் ஒரே formula. இந்த client-க்கு, இந்த line-க்கு, amounts-ஐ add பண்ணு. அதை right side-க்கும், கீழயும் copy பண்ணுங்க. முழு report-உம் அவ்வளவுதான்.
+
+அப்புறம் profit. Studio-க்கு four thousand three fifty, restaurant-க்கு seven thousand eight fifty. People cost, இங்க revenue-ல forty three percent, அங்க forty one. இப்போ அவங்களை compare பண்ணலாம். முன்னாடி முடியாது.
+
+எப்பவும் இந்த check. நம்ம profit, அவங்க books-ல இருக்கிறதோட ஒண்ணா? ஒரு client புது account add பண்ணி, நீங்க translate பண்ண மறந்துட்டா, இது Stop-னு சொல்லும். அவங்க பாக்கிறதுக்கு முன்னாடி, நீங்க பாத்துடுவீங்க.
+
+Report எல்லாருக்கும் ஒண்ணுதான். ஆனா முதல் page அப்படி இல்ல. Restaurant, food-ஐயும் wages-ஐயும் பாக்க நினைக்கும். Software company, cash எவ்வளவு நாள் வரும்னு கேக்கும்.
+
+ஒரு law firm-க்கு, எந்த hours-க்கு இன்னும் bill போடலைன்னு தெரியணும். அதனால முதல் page-ல மூணு numbers-ஐ மாத்துங்க, மீதியை அப்படியே வைங்க. அது அவங்களுக்காகவே பண்ணதுன்னு client நினைப்பாங்க. அது உண்மைதான்.
+
+ஒரு recap. அவங்க books-ஐ translate பண்ணுங்க, மாத்தாதீங்க.
+
+எல்லாருக்கும் ஒரே formula, கடைசியில ஒரு check-ஓட.
+
+முதல் page-ஐ அவங்களோடதா மாத்துங்க.
+
+Try பண்ணுங்க. அதுக்கு அப்புறம், யாருக்கு phone பண்ணணும்னு கண்டுபிடிக்கலாம்.

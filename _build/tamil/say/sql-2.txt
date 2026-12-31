@@ -1,0 +1,29 @@
+Welcome to Marginova. இது lesson two. Orders list நல்லாதான் இருக்கு. ஆனா meeting-ல யாரும், order number five thousand seven seventy six-ஐ பத்தி கேக்க மாட்டாங்க.
+
+May-ல எவ்வளவுன்னுதான் கேப்பாங்க.
+
+Pivot tables தெரிஞ்சா, இந்த lesson உங்களுக்கு தெரியும். Rows-ல நீங்க போடுறதுதான், group by. Values-னா, sum, count, இல்ல average.
+
+List-ல ஒரு filter-னா, அது where. Totals-ல ஒரு filter-னா, அதுக்கு தனி word. Having.
+
+ஒரே ஒரு number-ல start பண்றோம். Amount-ஓட sum, அதுக்கு revenue-னு பேரு வைக்கிறோம். Count star, rows-ஐ மட்டும் count பண்ணும்.
+
+five sixty nine thousand eight seventy nine dollars, two thousand four hundred orders-ல இருந்து. அதை எழுதி வைங்க. எல்லாத்தையும் அதோட check பண்ணுவோம். இப்போ month வாரியா. Date-ல முதல் ஏழு letters, இயரும் month-உம். அதனால அதை மட்டும் எடுத்து, அதை வச்சு group பண்றோம்.
+
+Run பண்ணுங்க. January, கிட்டத்தட்ட thirty nine thousand. கீழ scroll பண்ணா, முழு இயரும் தெரியும்.
+
+அதேதான், customer வாரியா. ரொம்ப பெரியது first. பாருங்க, number ஆறுக்கு அப்புறம் ஒரு பெரிய gap இருக்கு.
+
+அதனால அவங்களை மட்டும் பாக்கலாம். Having revenue above thirty thousand. Where இல்ல, ஏன்னா இது ஒரு total. தனித்தனி orders எல்லாம் ரொம்ப சின்னது. ஆறு customers.
+
+Next report-ல, அதுக்கு ஒரு slide-ஏ போடலாம். ஆறு customers, two fifty five thousand dollars கொண்டு வர்றாங்க.
+
+அது மொத்த revenue-ல forty five percent. அதுல ஒருத்தர் போனாலும், எல்லாருக்கும் வலிக்கும். அதை அஞ்சு சின்ன lines-ல கண்டுபிடிச்சோம்.
+
+ஒரு recap. Group by, உங்க report-ஓட rows-ஐ உருவாக்கும்.
+
+Where, list-ஐ filter பண்ணும். Having, totals-ஐ filter பண்ணும்.
+
+Total-ஐ ஞாபகம் வச்சுக்கோங்க. அடுத்து வர்ற ஒவ்வொரு query-உம், அதோட match ஆகணும்.
+
+Product வாரியா try பண்ணுங்க. அப்புறம், பேரு எல்லாம் கொண்டு வரலாம்.

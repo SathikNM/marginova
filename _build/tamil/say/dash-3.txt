@@ -1,0 +1,25 @@
+Welcome to Marginova. இது lesson three. இப்போ page. மேல இருக்கிற row-தான் ரொம்ப முக்கியம்.
+
+ஏன்னா பாதி பேர், வேற எதையும் பாக்கவே மாட்டாங்க.
+
+முதல் tile, revenue. அது Calc sheet-க்கு வெறும் ஒரு link. பக்கத்துல, budget-ல இருந்து difference. இங்க calculation எதுவும் இல்ல, links மட்டும்தான்.
+
+அப்புறம் gross margin, staff cost. ரெண்டாவது question-க்கு அது பதில் சொல்லும். அதுல போதுமான அளவு சம்பாதிக்கிறோமா?
+
+கடைசியா இருக்கிறதுதான் என்னோட favourite. ஒவ்வொரு customer-க்கும் revenue. six point nine two dollars. ஒரு coffee, ஒரு cookie. Shop-ல இருக்கிறவங்களுக்கு இது புரியும், இதை பத்தி அவங்களால ஏதாவது செய்ய முடியும்.
+
+இப்போ colors. First owner-ஓட பேசி, limits-ஐ முடிவு பண்றேன். Budget against, minus one percent-க்கு கீழ போனா red. Margin, sixty-க்கு கீழ போனா red. Staff, thirty-க்கு மேல போனா red.
+
+ரெண்டுக்கும் நடுவுல, color எதுவும் இல்ல. அது முக்கியம். எல்லாத்துக்கும் ஒரு color இருந்தா, red-ஐ யாரும் பாக்க மாட்டாங்க. Excel-ல, அதுக்கு பேரு conditional formatting, ஒவ்வொரு color-க்கும் ஒரு rule.
+
+Test பண்ணலாம். Station-ஐ choose பண்றேன். அதோ அந்த red number. Budget-ஐ விட six point six percent கீழ.
+
+Staff cost-உம் red, thirty percent-க்கு மேல. ஆனா margin நல்லா இருக்கு. அப்போ coffee problem இல்ல, prices-உம் problem இல்ல. Customers கம்மி, ஆனா counter-க்கு பின்னாடி அதே அளவு people. அதை மூணே seconds-ல பாத்துடுறீங்க.
+
+சரி, ஒரு quick recap. Tiles, result-ஐ மட்டும்தான் காட்டும்.
+
+Red-னா, ஏதாவது பண்ணுங்க. Color இல்லாம இருந்தாலும் OK.
+
+Limits-ஐ first பேசி முடிவு பண்ணுங்க.
+
+இப்போ நீங்க, நாலு shops-ஓடயும் பண்ணுங்க. அதுக்கு அப்புறம், charts பண்ணலாம்.

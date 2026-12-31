@@ -1,0 +1,31 @@
+Welcome to Marginova. இது lesson three. ஆறு gyms, ஏழு lines. அது forty two numbers, against forty two budgets.
+
+கையால, அது ஒரு முழு மதியம். இங்க, நாலு lines.
+
+முதல்ல, budget-ஐ படிக்கிறோம். அப்புறம் இயரை add பண்றோம், gym வச்சும், line வச்சும்.
+
+இப்போ merge. அதுதான் உங்க VLOOKUP. ஆனா அது ஒரே நேரத்துல ரெண்டு விஷயத்தை தேடும், gym-உம் line-உம். அப்புறம் difference-க்கு ஒரு புது column. ஒரே line, எல்லா rows-க்கும் வேலை செய்யும்.
+
+Total? Budget-ஐ விட seventy one thousand eight eighty nine dollars மேல இருக்கோம். அப்போ எல்லாரும் சந்தோஷம், சரிதானே?
+
+அதை sort பண்ணி, ரொம்ப மோசமான நாலை பாக்கலாம். Parkside, memberships. Budget-ஐ விட thirty nine thousand dollars கீழ.
+
+அப்புறம் Riverside, energy. Plan-ஐ விட seventeen thousand அதிகம். Parkside-ல இன்னும் ரெண்டு. அப்போ நமக்கு forty two topics இல்ல. ரெண்டுதான்.
+
+Gym வாரியா? Station, budget-ஐ விட one forty thousand மேல, அது மத்த எல்லாத்தையும் மறைச்சிடுது. Parkside, fifty three thousand கீழ. Total-ஐ மட்டும் பாத்தா, கஷ்டத்துல இருக்கிற ஒரு gym உங்களுக்கு தெரியாது.
+
+அப்போ message இதுதான். Station super-ஆ போகுது, மத்ததை மறைக்குது.
+
+Parkside, ஒவ்வொரு month-உம் members-ஐ இழக்குது.
+
+Riverside, energy-க்கு ரொம்ப அதிகமா pay பண்ணுது.
+
+மத்த மூணும் plan-ல இருக்கு. five hundred and four rows-ல இருந்து, நாலு sentences.
+
+சரி, ஒரு quick recap. Merge-தான் உங்க VLOOKUP.
+
+Sort பண்ணி, முதல் சிலதை பாருங்க.
+
+Total-ஐ நம்பாதீங்க. ஒரு நல்ல gym, ஒரு கெட்ட gym-ஐ மறைச்சிடும்.
+
+ரொம்ப நல்லா இருக்கிற நாலு lines-ஐ கண்டுபிடிங்க. அப்புறம், அந்த energy bill-ஐ பாக்கலாம்.

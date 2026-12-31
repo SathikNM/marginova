@@ -1,0 +1,23 @@
+Welcome to Marginova. இது lesson two. Owner கேக்கிறாங்க, என் பணம் எப்போ திரும்ப வரும்? அது நல்ல question. ஆனா அது மட்டும் போதாது.
+
+அதனால அதுக்கு பதில் சொல்லி, அப்புறம் அதை விட better-ஆன ஒண்ணை கேக்கலாம்.
+
+Lesson one-ல வந்த cash இதோ. இந்த row-ல, year year-ஆ அதை add பண்றோம். இன்னும் எவ்வளவு வரணும்னு அப்போ தெரியும்.
+
+நாலு years-க்கு அப்புறம், பத்து thousand. அஞ்சாவது இயர்ல, அது plus ஆயிடுது. அப்போ payback four point one years. கடைசியில, pay பண்ணதை விட three thirty eight thousand dollars அதிகமா இருக்கு. ஆனா இது, ஏழாவது இயர்ல வர்ற dollar-ஐயும், இன்னைக்கு dollar மாதிரியே count பண்ணுது. அது அப்படி இல்ல.
+
+Owner இந்த பணத்தை வேற எங்கயாவது போட்டு, இயருக்கு ten percent சம்பாதிக்கலாம். அப்போ ஒரு year கழிச்சு வர்ற one hundred dollars, இன்னைக்கு ninety one worth. ஏழு years கழிச்சு வந்தா, fifty one-தான். Interest இருக்கிறது அங்கதான். இந்த ten percent-ல. Cash-லயும் அதை கழிச்சா, ரெண்டு தடவை count பண்றீங்க.
+
+அதனால ஒவ்வொரு இயருக்கும் அதை பண்றோம். Cash-ஐ one point one-ஆல, நாம wait பண்ற ஒவ்வொரு இயருக்கும் ஒரு தடவை divide பண்ணுங்க. அதை copy பண்ணுங்க.
+
+அப்புறம் எல்லாத்தையும் add பண்ணுங்க. ninety five thousand six thirty nine dollars. அதுதான் NPV, net present value. அதோட அர்த்தம், நம்ம பணம் திரும்ப வருது, அதுல இயருக்கு ten percent சம்பாதிக்கிறோம், அதுக்கும் மேல ninety six thousand dollars. அப்போ zero-க்கு மேல இருந்தா, அது worth.
+
+Excel-ல அதுக்கு ஒரு function இருக்கு. ஆனா கவனம். NPV, ஒரு year கழிச்சுதான் start ஆகும். அதனால இன்னைக்கு pay பண்ற பணம், brackets-க்கு வெளிய போகணும். உள்ள போட்டா, result தப்பா இருக்கும், Excel உங்ககிட்ட சொல்லாது.
+
+ஒரு recap. பணம் எப்போ திரும்ப வரும்னு, payback சொல்லும்.
+
+அதுக்கு மேல எவ்வளவு சம்பாதிக்கிறீங்கன்னு, NPV சொல்லும். Zero-க்கு மேலன்னா, yes.
+
+Function-ல, இன்னைக்கு cash வெளியவே இருக்கணும்.
+
+fifteen percent-ஓட try பண்ணுங்க. அப்புறம், எல்லாருக்கும் பிடிச்ச number-ஐ பாக்கலாம்.

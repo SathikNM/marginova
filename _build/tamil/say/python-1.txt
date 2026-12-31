@@ -1,0 +1,25 @@
+Welcome to Marginova. வாங்க. Finance-ல வேலை செஞ்சா, இதை நீங்க பண்ணியிருப்பீங்க. ஒரு file open, copy, paste. அடுத்த file open, copy, paste. twelve தடவை.
+
+Python அதை ஒரே line-ல பண்ணிடும். அதுக்கு நீங்க programmer ஆக வேண்டியது இல்ல.
+
+நான் இன்னும் தினமும் Excel use பண்றேன். ஒரே ஒரு file, மத்தவங்களும் அதுல வேலை செஞ்சா, அங்கயே இருங்க. ஆனா ஒவ்வொரு month-உம், நிறைய files-ல அதே steps பண்ணா, அது Python-க்கான வேலை. இல்ல, list ரொம்ப பெருசா இருந்தா.
+
+இது ஒரு notebook. ஒரு box-ல சில lines எழுதி, shift-உம் enter-உம் press பண்ணா, result கீழ தெரியும். முதல் line எப்பவும் இதுதான். Pandas-ங்கிறது, Python-ல tables-ஓட வேலை செய்யுற part. Screen இல்லாத Excel-னு நினைச்சுக்கோங்க.
+
+இப்போ January file-ஐ படிக்கிறோம், அதுக்கு jan-னு பேரு வைக்கிறோம். Head, முதல் அஞ்சு rows-ஐ காட்டும். Month, gym, line, amount. Costs எல்லாம் minus-ல இருக்கு.
+
+அதனால amount-ஓட sum-தான் profit. January-ல one forty two thousand forty seven dollars, ஆறு gyms-உம் சேர்த்து.
+
+இப்போ twelve-உம். முதல் line, gym twenty twenty six-னு start ஆகுற எல்லா file-ஐயும் தேடும். Star-னா, இங்க எது வேணும்னாலும் இருக்கலாம். ரெண்டாவது line, ஒவ்வொண்ணையும் படிச்சு, ஒண்ணா சேர்க்கும். அப்புறம் மூணு விஷயம் கேக்கிறோம். எத்தனை files, எத்தனை rows, total எவ்வளவு.
+
+twelve files, four ninety seven rows, one point four million dollars profit. அதுக்கு ஒரு second கூட ஆகல. Next month, மறுபடியும் run பண்ணா போதும்.
+
+ஆனா கொஞ்சம் பொறுங்க. twelve months, six gyms, seven lines. அது four ninety seven-ஆ? கணக்கு போட்டு பாருங்க, next lesson-ல அதை பாக்கலாம்.
+
+ஒரு recap. ஒரு box-ல எழுதி, shift-உம் enter-உம் press பண்ணுங்க.
+
+Read CSV ஒரு file-ஐ open பண்ணும், concat நிறையதை ஒண்ணா சேர்க்கும்.
+
+எப்பவும் count பண்ணுங்க. Files, rows, total.
+
+இப்போ நீங்க பண்ணுங்க. அப்புறம், இல்லாத அந்த rows-ஐ கண்டுபிடிக்கலாம்.

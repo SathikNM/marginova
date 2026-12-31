@@ -1,0 +1,29 @@
+Welcome to Marginova. இது lesson three. ஒவ்வொரு company-லயும் ஒண்ணு இருக்கும். பத்து years முன்னாடி யாரோ எழுதின ஒரு formula. அவங்க இப்போ அங்க இல்ல.
+
+யாருக்கும் அது புரியாது, அதை தொட யாருக்கும் தைரியம் இல்ல.
+
+நம்மோடது இதுதான். அது discount-ஐ கண்டுபிடிக்கும். ஒரு if-க்குள்ள, ஒரு if-க்குள்ள, ஒரு if-க்குள்ள, ஒரு if. ஒரு minute பாத்தா, உங்களுக்கு புரிஞ்சிடும். ஆனா அதுல ஒரு mistake இருந்தா, பாப்பீங்களா?
+
+நம்ம customers-க்கு கிடைக்கிற price list இதுதான். three days-ல இருந்து, five percent. seven days-ல இருந்து, ten percent. அந்த மாதிரி.
+
+ரெண்டு விஷயம் கேக்கிறேன். இதை simple-ஆன words-ல explain பண்ணு. Price list-ஓட compare பண்ணு. அது என்ன பண்ணுதுன்னு மட்டும் கேட்டா, என்ன பண்ணுதுன்னு மட்டும்தான் சொல்லும். அது சரியான்னு சொல்லாது.
+
+Explanation இதோ. அஞ்சு lines, எல்லாருக்கும் புரியும்.
+
+ஆனா அது match ஆகல. Price list, day seven-ல இருந்துன்னு சொல்லுது. Formula, seven-க்கு மேலன்னு சொல்லுது. அதனால day eight-ல start ஆகுது. ஒரு சின்ன sign missing. அது twenty five rentals.
+
+அப்புறம் இன்னும் சின்னதா ஒண்ணை suggest பண்ணுது. அது price list-ஐயே பாக்கும். கடைசி part எனக்கு பிடிச்சிருக்கு. மாத்துறதுக்கு முன்னாடி, compare பண்ணு. seven days rentals மட்டும்தான் வேற மாதிரி இருக்கணும்.
+
+அதனால அது சொல்றதையே செய்யுறோம். புது formula, அடுத்த column-க்கு போகுது. பழையதை delete பண்ணல.
+
+Dollars-ல difference எவ்வளவு? ரெண்டாவது rental-ஐ பாருங்க. seven days-க்கு ஒரு party tent. Customer thirty three dollars அதிகமா pay பண்ணியிருக்காங்க.
+
+எல்லாம் சேர்த்து, twenty five rentals, ஆறு months-ல five fifty eight dollars. அது பெரிய பணம் இல்ல. ஆனா நம்ம price list-ஐ படிக்கத் தெரிஞ்ச twenty five customers. அதனால அவங்களுக்கு phone பண்ணி, திரும்ப குடுக்கிறோம். இப்போ formula-வை fix பண்றோம்.
+
+சரி, ஒரு quick recap. அது என்ன பண்ணுதுன்னு, simple-ஆன words-ல கேளுங்க.
+
+Rule-ஐயும் குடுங்க, அப்போ அது compare பண்ண முடியும்.
+
+புது formula-வை பழையதுக்கு பக்கத்துல போட்டு, difference-ஐ பாருங்க.
+
+உங்க company-ல இருக்கிற அந்த formula-வை கண்டுபிடிங்க. அதுக்கு அப்புறம், report-ஐ build பண்ணலாம்.
