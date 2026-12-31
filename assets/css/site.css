@@ -514,3 +514,8 @@ video.lesson{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);bac
 @media(min-width:700px){.withbot .bot,.botside .bot{width:200px;margin-left:24px}}
 @media(min-width:960px){.withbot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 40px;align-items:center}.withbot::after{display:none}.withbot .bot,.botside .bot{float:none;width:auto;margin:0}.withbot .bot{order:1;margin-block:-44px}.withbot .bot img{height:310px;max-width:none}.withbot.stand{align-items:end}.withbot.stand .bot{margin-block:-30px -40px}.withbot.stand .bot img{height:290px}.withbot.above .bot{margin-bottom:24px}.botside{display:flex;flex-direction:column}.botside .bot{order:1;margin-top:10px}.botside .bot img{height:270px}}
 @media print{.bot{display:none}}
+/* New Year touch on the logo, see site.js */
+.logo:has(.ny){position:relative}.logo:has(.ny) img{display:block}.ny{position:absolute;left:0;bottom:0;width:100%;height:auto;overflow:visible;pointer-events:none}.ny text{font:800 62px var(--head);fill:#C98200;letter-spacing:.04em}
+.ny .tw{transform-box:fill-box;transform-origin:center;animation:ny-tw 1.4s ease-in-out 3 both}.ny .hat{transform-box:fill-box;transform-origin:50% 100%;animation:ny-hat .7s cubic-bezier(.3,1.6,.6,1) both}
+@keyframes ny-tw{0%,100%{transform:scale(1)}45%{transform:scale(.35) rotate(25deg);opacity:.4}}@keyframes ny-hat{from{transform:translateY(-40px) rotate(-25deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.ny *{animation:none!important}}
