@@ -49,7 +49,7 @@ th{color:var(--soft);font-weight:600;font-size:.85rem;white-space:nowrap}td.n,th
   var el = function (tag, cls, kids) { var e = document.createElement(tag); if (cls) e.className = cls; [].concat(kids === undefined ? [] : kids).forEach(function (k) { e.append(k); }); return e; };
   var num = function (n) { return n.toLocaleString("en-US"); };
   var when = function (t) { return new Date(t).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }); };
-  var date = function (s) { return new Date(s + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }); };
+  var date = function (s) { return typeof s === "number" ? new Date(s).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : new Date(s + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }); };
   var card = function (title, kids) { return el("section", "card", [el("h2", "", title)].concat(kids)); };
   var none = function (t) { return el("p", "empty", t); };
   var mail = function (a, s) { var x = el("a", "", a); x.href = "mailto:" + encodeURIComponent(a).replace("%40", "@") + (s ? "?subject=" + encodeURIComponent(s) : ""); return x; };
@@ -86,6 +86,64 @@ th{color:var(--soft);font-weight:600;font-size:.85rem;white-space:nowrap}td.n,th
   var place = function (z) { return z.indexOf("/") < 0 ? z : z.split("/").slice(1).join(", ").replace(/_/g, " ") + " (" + z.split("/")[0] + ")"; };
   var page = function (p) { return p === "index.html" ? "Home page" : p.replace(".html", ""); };
   var courses = function () { return table(["Course", "#Started", "#Lessons done", "#Finished", "#Finish rate", "#Certificates"], D.courses.map(function (c) { return [c.name, c.start, c.lesson, c.finish, c.start ? Math.round(c.finish / c.start * 100) + "%" : "–", c.certificate]; }), "Nobody has started a course in this period."); };
+  // one line for each course of each learner, newest first
+  var steps = function (list) { var a = []; list.forEach(function (p) { p.courses.forEach(function (c) { a.push({ who: p, c: c }); }); }); return a.sort(function (x, y) { return y.c.last - x.c.last; }); };
+
+  /* ---- Excel file, made here in the browser. Text cells stay text, so nothing a visitor typed can run as a formula ---- */
+  var xml = function (v) { return String(v).replace(/[^\u0009\u000a\u0020-\ud7ff\ue000-\ufffd\ud800-\udfff]/g, "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); };
+  var letter = function (i) { return String.fromCharCode(65 + i); };
+  var sheet = function (heads, rows) { // heads: [title, width]. A Date becomes an Excel date
+    var cell = function (v, r, c, bold) {
+      var at = ' r="' + letter(c) + r + '"'; if (v === "" || v === undefined || v === null) return "";
+      if (v instanceof Date) return "<c" + at + ' s="2"><v>' + (Math.floor((v.getTime() - v.getTimezoneOffset() * 6e4) / 864e5) + 25569) + "</v></c>";
+      if (typeof v === "number") return "<c" + at + "><v>" + v + "</v></c>";
+      return "<c" + at + ' t="inlineStr"' + (bold ? ' s="1"' : "") + '><is><t xml:space="preserve">' + xml(v) + "</t></is></c>";
+    };
+    var line = function (row, r, bold) { return '<row r="' + r + '">' + row.map(function (v, c) { return cell(v, r, c, bold); }).join("") + "</row>"; }, end = letter(heads.length - 1) + (rows.length + 1);
+    return '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><dimension ref="A1:' + end + '"/><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>' +
+      heads.map(function (h, i) { return '<col min="' + (i + 1) + '" max="' + (i + 1) + '" width="' + h[1] + '" customWidth="1"/>'; }).join("") + "</cols><sheetData>" + line(heads.map(function (h) { return h[0]; }), 1, true) + rows.map(function (r, i) { return line(r, i + 2); }).join("") + '</sheetData><autoFilter ref="A1:' + end + '"/></worksheet>';
+  };
+  var zip = function (files) { // a plain zip without compression, which is all an .xlsx needs
+    var enc = new TextEncoder(), crcs = [], parts = [], list = [], at = 0, n, k;
+    for (n = 0; n < 256; n++) { var c = n; for (k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; crcs[n] = c >>> 0; }
+    var crc = function (b) { var x = 0xFFFFFFFF; for (var i = 0; i < b.length; i++) x = crcs[(x ^ b[i]) & 255] ^ (x >>> 8); return (x ^ 0xFFFFFFFF) >>> 0; };
+    var bytes = function (spec) { var size = spec.reduce(function (a, s) { return a + s[0]; }, 0), d = new DataView(new ArrayBuffer(size)), p = 0; spec.forEach(function (s) { if (s[0] === 2) d.setUint16(p, s[1], true); else d.setUint32(p, s[1], true); p += s[0]; }); return new Uint8Array(d.buffer); };
+    files.forEach(function (f) {
+      var name = enc.encode(f[0]), data = enc.encode("<" + '?xml version="1.0" encoding="UTF-8" standalone="yes"?>' + f[1]), same = [[2, 20], [2, 2048], [2, 0], [2, 0], [2, 33], [4, crc(data)], [4, data.length], [4, data.length], [2, name.length], [2, 0]];
+      parts.push(bytes([[4, 0x04034b50]].concat(same)), name, data);
+      list.push(bytes([[4, 0x02014b50], [2, 20]].concat(same, [[2, 0], [2, 0], [2, 0], [4, 0], [4, at]])), name);
+      at += 30 + name.length + data.length;
+    });
+    var size = list.reduce(function (a, b) { return a + b.length; }, 0);
+    return new Blob(parts.concat(list, [bytes([[4, 0x06054b50], [2, 0], [2, 0], [2, files.length], [2, files.length], [4, size], [4, at], [2, 0]])]), { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
+  };
+  var book = function (list) {
+    var day = function (t) { return t ? new Date(t) : ""; }, sheets = [
+      ["Learners", sheet([["Name", 26], ["Email", 32], ["Country", 18], ["University", 34], ["Faculty", 26], ["Year or job", 20], ["Heard from", 18], ["Signed up", 13], ["Courses started", 16], ["Courses finished", 16], ["Lessons done", 14], ["Last active", 13], ["Wants news", 12]],
+        list.map(function (p) { return [p.name, p.email, p.country, p.university, p.faculty, p.stage, p.heard, day(p.when), p.courses.length, p.courses.filter(function (c) { return c.finish; }).length, p.lessons, day(p.last), p.news ? "Yes" : "No"]; }))],
+      ["Course dates", sheet([["Name", 26], ["Email", 32], ["Course", 46], ["Started", 13], ["Finished", 13], ["Lessons done", 14], ["Lessons in course", 18]],
+        steps(list).map(function (s) { return [s.who.name, s.who.email, s.c.name, day(s.c.start), day(s.c.finish), s.c.done, s.c.of || ""]; }))]];
+    var main = "http://schemas.openxmlformats.org/spreadsheetml/2006/main", rel = "http://schemas.openxmlformats.org/officeDocument/2006/relationships", pack = "http://schemas.openxmlformats.org/package/2006/", type = "application/vnd.openxmlformats-officedocument.spreadsheetml.";
+    return zip([
+      ["[Content_Types].xml", '<Types xmlns="' + pack + 'content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="' + type + 'sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="' + type + 'styles+xml"/>' + sheets.map(function (s, i) { return '<Override PartName="/xl/worksheets/sheet' + (i + 1) + '.xml" ContentType="' + type + 'worksheet+xml"/>'; }).join("") + "</Types>"],
+      ["_rels/.rels", '<Relationships xmlns="' + pack + 'relationships"><Relationship Id="rId1" Type="' + rel + '/officeDocument" Target="xl/workbook.xml"/></Relationships>'],
+      ["xl/workbook.xml", '<workbook xmlns="' + main + '" xmlns:r="' + rel + '"><sheets>' + sheets.map(function (s, i) { return '<sheet name="' + s[0] + '" sheetId="' + (i + 1) + '" r:id="rId' + (i + 1) + '"/>'; }).join("") + "</sheets></workbook>"],
+      ["xl/_rels/workbook.xml.rels", '<Relationships xmlns="' + pack + 'relationships">' + sheets.map(function (s, i) { return '<Relationship Id="rId' + (i + 1) + '" Type="' + rel + '/worksheet" Target="worksheets/sheet' + (i + 1) + '.xml"/>'; }).join("") + '<Relationship Id="rId9" Type="' + rel + '/styles" Target="styles.xml"/></Relationships>'],
+      ["xl/styles.xml", '<styleSheet xmlns="' + main + '"><numFmts count="1"><numFmt numFmtId="164" formatCode="dd\\ mmm\\ yyyy"/></numFmts><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF12398F"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"/><xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/></cellXfs></styleSheet>']
+    ].concat(sheets.map(function (s, i) { return ["xl/worksheets/sheet" + (i + 1) + ".xml", s[1]]; })));
+  };
+  var excel = function () {
+    var b = el("button", "", "Download Excel file"), say = el("span", "empty", "All learners, with the dates of each course."), box = el("div", "act", [b, say]); b.type = "button"; box.style.cssText = "align-items:center;margin-bottom:18px"; say.setAttribute("role", "status");
+    b.onclick = function () {
+      b.disabled = true; say.textContent = "Preparing your file.";
+      ask("getLearners", [], function (j) {
+        var list = JSON.parse(j), n = new Date(), a = el("a"), u = URL.createObjectURL(book(list)), two = function (x) { return ("0" + x).slice(-2); };
+        a.href = u; a.target = "_self"; a.download = "marginova-learners-" + n.getFullYear() + "-" + two(n.getMonth() + 1) + "-" + two(n.getDate()) + ".xlsx"; document.body.append(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
+        b.disabled = false; say.textContent = num(list.length) + (list.length === 1 ? " learner" : " learners") + ". Look in your downloads.";
+      }, function () { b.disabled = false; say.textContent = "The file was not made."; });
+    };
+    return box;
+  };
   var views = {
     Overview: function () {
       var fresh = D.enquiries.filter(function (m) { return m.status !== "Answered"; }).slice(0, 3);
@@ -96,7 +154,9 @@ th{color:var(--soft);font-weight:600;font-size:.85rem;white-space:nowrap}td.n,th
     Learners: function () {
       var by = function (k) { var o = {}; D.learners.forEach(function (p) { var v = (p[k] || "").trim(), i = v.toLowerCase(); if (v) { o[i] = o[i] || [v, 0]; o[i][1]++; } }); return Object.keys(o).map(function (i) { return o[i]; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 15); };
       return [el("div", "two", [card("Countries", rows(by("country"), "No sign-ups with a country yet.")), card("Universities", rows(by("university"), "No sign-ups with a university yet.")), card("Faculties", rows(by("faculty"), "No sign-ups with a faculty yet.")), card("Year of study or job", rows(by("stage"), "Nobody has answered this yet.")), card("How they heard about you", rows(by("heard"), "Nobody has answered this yet."))]),
-        card("People who signed up", [table(["Name", "Email", "Country", "University", "Faculty", "Year or job", "Heard from", "Started", "#Lessons", "Finished", "Last active", "News"], D.learners.map(function (p) { return [p.name, mail(p.email), p.country, p.university, p.faculty, p.stage, p.heard, p.started.join(", ") || p.course, p.lessons, p.finished.join(", "), when(p.last), p.news ? "Yes" : "No"]; }), "Nobody has signed up yet. Learners fill in the form before their first course.")]), el("p", "empty", "Email news only to people with Yes in the last column.")];
+        excel(),
+        card("Start and finish dates", table(["Learner", "Course", "Started", "Finished", "#Lessons done"], steps(D.learners).slice(0, 500).map(function (s) { return [s.who.name, s.c.name, s.c.start ? date(s.c.start) : "", s.c.finish ? date(s.c.finish) : "Not yet", num(s.c.done) + (s.c.of ? " of " + num(s.c.of) : "")]; }), "Nobody has started a course yet.")),
+        card("People who signed up", [table(["Name", "Email", "Country", "University", "Faculty", "Year or job", "Heard from", "Signed up", "#Courses started", "#Courses finished", "#Lessons", "Last active", "News"], D.learners.map(function (p) { return [p.name, mail(p.email), p.country, p.university, p.faculty, p.stage, p.heard, date(p.when), p.courses.length, p.courses.filter(function (c) { return c.finish; }).length, p.lessons, when(p.last), p.news ? "Yes" : "No"]; }), "Nobody has signed up yet. Learners fill in the form before their first course.")]), el("p", "empty", "Email news only to people with Yes in the last column.")];
     },
     Courses: function () { return [card("Courses", courses()), card("Certificates made", table(["When", "Course", "Number", "Learner"], D.certificates.map(function (c) { return [when(c.when), c.course, c.no, c.who || "Did not share a name"]; }), "No certificates yet."))]; },
     Visitors: function () { return [chart(), el("div", "two", [card("Most viewed pages", rows(D.pages, "No views yet.", page)), card("Where visits come from", rows(D.sources, "No visits yet.")), card("Time zone of the visitor", rows(D.zones, "No visits yet.", place)), card("Phone or computer", rows(D.devices, "No visits yet."))])]; },
