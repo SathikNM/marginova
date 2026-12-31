@@ -21,7 +21,7 @@ def make(path, done):
     for i, c in enumerate('BCD'): ans(w, f'{c}6', f'=Together!$D$9*{c}5'); ans(w, f'{c}8', f'=-({c}6+{c}7)*$B$13'); ans(w, f'{c}9', f'=SUM({c}6:{c}8)'); ans(w, f'{c}10', f'={c}9/(1+$B$12)^{i+1}')
     ans(w, 'B7', '=-Together!B11'); w['C7'] = 0; w['D7'] = 0; ans(w, 'E9', '=D9/B12'); ans(w, 'E10', '=E9/(1+B12)^3'); todo(w, 'B6:D10'); todo(w, 'E9:E10'); fmt(w, 'C7:D7', N)
     rows(w, 12, [('We want to earn, a year', .12, '0%'), ('Tax', .25, '0%'), ('All of it, today', '=SUM(B10:E10)', N), ('Worth alone', '=Price!B14', N), ('Worth to us', '=B14+B15', N), ('What they ask', '=Price!B10', N), ('What is left for us', '=B16-B17', N), ('Part of the savings that the seller gets', '=Price!B15/B14', '0%')])
-    w = b.sheet('Earnings', 'Profit for each share', 'US dollars, thousands. Year 3', [40, 14, 14, 16, 16], 'B5'); head(w, 4, ['', 'Corvane', 'Pellman', 'Together, no savings', 'Together'])
+    w = b.sheet('Earnings', 'Profit for each share', 'US dollars, thousands. Year 3, before amortisation of what we buy', [40, 14, 14, 16, 16], 'B5'); head(w, 4, ['', 'Corvane', 'Pellman', 'Together, no savings', 'Together'])
     for r, (n, x, y) in enumerate([('EBITDA', 14400, '=Price!B9'), ('Savings', 0, 0), ('Depreciation', -2700, -840), ('Interest', -600, 0)], 5): put(w, r, [n, x, y]); 
     for r in (5, 7): ans(w, f'D{r}', f'=B{r}+C{r}'); ans(w, f'E{r}', f'=D{r}')
     w['D6'] = 0; ans(w, 'E6', '=Together!D9'); ans(w, 'D8', '=B8-B17*B18'); ans(w, 'E8', '=D8')

@@ -24,7 +24,7 @@ def book(path, done):
     fmt(w, f'A5:A{e}', DT); w['F5'] = 'All hours'; w['F6'] = 'Hours in the sheet Projects'; w['F7'] = 'Missing'; ans(w, 'G5', f'=SUM(D5:D{e})'); ans(w, 'G6', '=SUM(Projects!D5:D9)'); ans(w, 'G7', '=G5-G6'); todo(w, 'G5:G7', '0')
     w = b.sheet('People', 'What one hour costs us', 'Salary and social costs, divided by the hours', [14, 14], 'A5'); head(w, 4, ['Person', 'Dollars'])
     for i, r in enumerate(PE): put(w, 5 + i, list(r))
-    w = b.sheet('Projects', 'Is the project worth it?', 'Dollars. Euros at 1.10, the made-up rate at the end of November', [18, 12, 12, 10, 12, 13, 11], 'A5'); head(w, 4, ['Project', 'Fee', 'Fee, dollars', 'Hours', 'Cost', 'Profit', '%'])
+    w = b.sheet('Projects', 'Is the project worth it?', 'Dollars. Euros at 1.10, the made-up average rate of November', [18, 12, 12, 10, 12, 13, 11], 'A5'); head(w, 4, ['Project', 'Fee', 'Fee, dollars', 'Hours', 'Cost', 'Profit', '%'])
     for i, (p, f, c) in enumerate(PJ):
         k = 5 + i; put(w, k, [p, f]); w[f'C{k}'] = f'=B{k}*Rates!$F$5' if c == 'EUR' else f'=B{k}'; ans(w, f'D{k}', f'=SUMIFS(Hours!$D$5:$D${e},Hours!$C$5:$C${e},A{k})')
         ans(w, f'E{k}', f'=SUMPRODUCT((Hours!$C$5:$C${e}=A{k})*Hours!$D$5:$D${e}*SUMIF(People!$A$5:$A$10,Hours!$B$5:$B${e},People!$B$5:$B$10))'); ans(w, f'F{k}', f'=C{k}-E{k}'); ans(w, f'G{k}', f'=F{k}/C{k}')
@@ -40,7 +40,7 @@ def book(path, done):
         k = 5 + i; w[f'A{k}'] = c; ans(w, f'B{k}', f'=SUMIFS(Expenses!$B$5:$B${x},Expenses!$D$5:$D${x},A{k})'); v = sum(r[1] for r in EX if r[3] == c); w[f'C{k}'] = f'{v:,}'; w[f'C{k}'].alignment = Alignment(horizontal='left')
     w['A13'] = 'Together'; w['B13'] = '=SUM(B5:B12)'; w['C13'] = '=SUM(C5:C12)'; w['E5'] = 'All expenses'; w['F5'] = f'=SUM(Expenses!B5:B{x})'; w['E6'] = 'Difference to the formulas'; ans(w, 'F6', '=F5-B13'); todo(w, 'B5:B12', N); fmt(w, 'B13:C13', '#,##0'); fmt(w, 'F5:F5', N); todo(w, 'F6:F6', '0'); total(w, 13, 3)
     w = b.sheet('Rates', 'Invoices in two currencies', 'The rates are made up. In Google Sheets, GOOGLEFINANCE gives you the real one, and it changes', [12, 18, 12, 11, 34, 12, 14, 14], 'A8')
-    w['E4'] = 'One euro in dollars'; w['F4'] = 'Rate'; [setattr(w[c], 'font', Font(bold=True)) for c in ('E4', 'F4')]; w['E5'] = 'End of November, closed'; w['F5'] = 1.10; w['E6'] = 'Today, 14 December'; w['F6'] = 1.14; fmt(w, 'F5:F6', '0.00')
+    w['E4'] = 'One euro in dollars'; w['F4'] = 'Rate'; [setattr(w[c], 'font', Font(bold=True)) for c in ('E4', 'F4')]; w['E5'] = 'Average of November, closed'; w['F5'] = 1.10; w['E6'] = 'Today, 14 December'; w['F6'] = 1.14; fmt(w, 'F5:F6', '0.00')
     head(w, 7, ['Invoice', 'Client', 'Amount', 'Currency', '', '', 'With today’s rate', 'With the closed rate'])
     for i, r in enumerate(INV): k = 8 + i; put(w, k, list(r)); ans(w, f'G{k}', f'=IF(D{k}="EUR",C{k}*$F$6,C{k})'); ans(w, f'H{k}', f'=IF(D{k}="EUR",C{k}*$F$5,C{k})')
     w['B13'] = 'Revenue, November'; w['E13'] = 'Difference'; ans(w, 'F13', '=G13-H13'); [ans(w, f'{c}13', f'=SUM({c}8:{c}12)') for c in 'GH']; fmt(w, 'C8:C12', N); todo(w, 'G8:H12', N); todo(w, 'F13:F13', N); fmt(w, 'G13:H13', N); total(w, 13, 8)

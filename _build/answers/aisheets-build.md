@@ -9,7 +9,7 @@
 **Two questions first:**
 
 - Should the profit include the payments with the company card? I’ve left them out.
-- Is the rate for the end of November the right one?
+- Is the average rate of November the right one?
 
 **The formula for the hours:**
 

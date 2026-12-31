@@ -2,7 +2,7 @@
 
 1. We sold more than planned, and earned less on it
 2. Our margin falls every quarter, from 29.5% to 25.1%
-3. Subcontractors cost us twice the share that we planned
+3. Subcontractors cost us almost twice the share that we planned
 4. With a subcontractor, a roof costs twice as much
 5. One more crew of our own saves about 340,000 dollars a year
 
