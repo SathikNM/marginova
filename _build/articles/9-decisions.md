@@ -513,7 +513,7 @@ Fitting out and stock cost 400. Fixed costs are 18 a month. Of every sale, 40% i
 |10 to 12|45|0.0|0.0
 |*First year|||−61.2
 
-The money you need is not 400. It is 461.2, and payback becomes 6.4 years. If you have only 400, the branch closes in month five, however good the location is.
+The money you need is not 400. It is 461.2, and payback becomes 6.4 years. If you have only 400, it is all spent by opening day, and nothing is left for the first month’s loss, however good the location is.
 
 ## Missing cost 2: your own customers
 

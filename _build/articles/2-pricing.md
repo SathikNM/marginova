@@ -5,7 +5,7 @@ svc: pricing-profitability
 title: Contribution margin: the number behind most pricing decisions
 line: It tells you what one more sale is worth, and when a low price still helps.
 seo: Contribution Margin: Formula and Examples | Marginova || Contribution margin explained: the formula, how it differs from gross margin, and a worked example of when to accept a special order below full cost.
-sum: 120-72=48; 48/120*100=40; 85-72=13; 500*13=6,500; 48-13~35; 6500/35~185.7; 120*.05=6; 48-6=42; 100-72=28
+sum: 120-72=48; 48/120*100=40; 85-72=13; 500*13=6,500; 6500/48~135.4; 120*.05=6; 48-6=42; 100-72=28
 
 Contribution margin is the selling price less every cost that exists only because you made the sale. What remains contributes to fixed costs first, and to profit after that.
 
@@ -34,7 +34,7 @@ If you have spare capacity, rent will be the same with or without the hotel. The
 
 Three conditions must hold before you say yes:
 
-- **The capacity is really spare.** If the order pushes out normal customers, you give up 48 to gain 13. Losing more than 185 normal sales would wipe out the benefit.
+- **The capacity is really spare.** If the order pushes out normal customers, you give up 48 to gain 13. Losing more than 135 normal sales would wipe out the benefit.
 - **Your other customers will not ask for the same price.**
 - **It is a single order.** If every order is “special”, nobody is left to pay the rent.
 

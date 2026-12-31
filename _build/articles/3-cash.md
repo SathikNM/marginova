@@ -392,7 +392,7 @@ svc: cash-flow-planning
 title: How much cash should a business keep? Three ways to set the floor
 line: “Three months of costs” is a slogan. Build the number from your own risks.
 seo: How Much Cash Should a Business Keep in Reserve? | Marginova || How much cash should a business keep? Three ways to set a minimum balance from your payroll, your worst month and your loan terms, with a worked example.
-sum: 210*.25=52.5; 140+210*.25=192.5; 120+45=165; 210*3=630
+sum: 210*.25=52.5; 140+210*.25=192.5; 120+45=165; (140+210)*3=1,050
 
 Every cash forecast needs a line that says “do not go below this”. Without one, a balance of 150 is good news to one person and an emergency to another. Set it from your own risks, not from a rule you read somewhere.
 
@@ -436,7 +436,7 @@ Decide the actions now. When the balance is falling, people argue about whether 
 
 ## Can you hold too much?
 
-Yes. Money that sits idle has a cost, especially when you pay interest on a loan. If the balance stays above twice your floor for six months, choose a purpose: repay debt, take supplier discounts, invest or pay the owners. Three months of costs would be 630 for this company, and holding that much without a reason is a choice too.
+Yes. Money that sits idle has a cost, especially when you pay interest on a loan. If the balance stays above twice your floor for six months, choose a purpose: repay debt, take supplier discounts, invest or pay the owners. Three months of payroll and other fixed costs would be 1,050 for this company, and holding that much without a reason is a choice too.
 
 ## Review it twice a year
 

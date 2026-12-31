@@ -41,7 +41,7 @@ export const lessons = [
     recap('Before you move on', [['Owners want more than banks', 'Because they get paid last'], ['WACC is the average', 'By share of the money'], ['It’s a guess', 'So give the source, and a range']], 'Try it with more money from the bank.', ['So, a quick recap. Owners want more than banks, because they get paid last.', 'The WACC is the average of the two.', 'And it’s a guess. So give your source, and use a range.', 'Now you. After that, we get to the price.'])
   ] },
 { id: 4, name: 'From cash to a price', line: 'Five years are easy. The rest of time is most of the value.',
-  task: 'Build the Value sheet. Then change the growth for ever to 5 percent, and write down why that’s not possible.',
+  task: 'Build the Value sheet. Then change the growth for ever to 5 percent, and write down why that’s not possible in dollars or euros. In a currency with higher inflation, such as the rupee, both the growth and the discount rate are higher.',
   q: { q: 'The company is worth 36.0 million dollars. It has 3.6 million more loans than cash, and 2 million shares. What’s one share worth, in dollars? Use one decimal.', answer: 16.2, why: '(36.0 − 3.6) ÷ 2 = 16.2.' },
   slides: [
     title(4, 'From cash to a price', T, ['Lesson four. We’ve got the cash, and we’ve got the rate. Now we put them together.', 'And there’s one number in this lesson that you should be a little afraid of.']),

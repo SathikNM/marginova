@@ -1927,7 +1927,8 @@
   ],
   "traps": [
    "Waiting for the invoice. The cost exists when the work is done.",
-   "Counting from March to February as 11 months. Both end months count, so it is 12."
+   "Counting from March to February as 11 months. Both end months count, so it is 12.",
+   "Copying the audit line into year-end accounts. Spreading the fee over the year is a choice for monthly reports. In IFRS and US GAAP accounts, the cost follows the auditor’s work, and much of that comes after year end."
   ],
   "skills": "Accruals, prepayments, cut-off, journals",
   "learn": "aiclose.html",
