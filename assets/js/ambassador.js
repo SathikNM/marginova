@@ -47,7 +47,7 @@
   /* ---- the dashboard ---- */
   var agreement = function (box) {
     var a = D.agreement; box.textContent = "";
-    box.append(el("h3", "", a.title), el("p", "", a.intro));
+    box.append(el("h3", "", a.title), el("p", "", a.intro), el("ul", "", a.glance.map(function (g) { return el("li", "", g[0] + ": " + g[1].charAt(0).toLowerCase() + g[1].slice(1) + "."); })));
     a.parts.forEach(function (p, i) {
       box.append(el("h4", "", (i + 1) + ". " + p[0])); var ul = null;
       p[1].forEach(function (t) { if (t.indexOf("- ") === 0) { if (!ul) { ul = el("ul"); box.append(ul); } ul.append(el("li", "", t.slice(2))); } else { ul = null; box.append(el("p", "", t)); } });
