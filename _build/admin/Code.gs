@@ -98,9 +98,9 @@ var MAIL = {
   anHour: 15,        // the mailbox may send 20 an hour until its first paid renewal (31 January 2027), then 500. Some stay free for the owner
   welcome: 3,        // a sign-up older than this many days gets no welcome
   tries: 3,          // an email that fails is tried again in the next runs, up to this many times
-  quiet: [3, 7, 14, 28], // days without a visit before each reminder. A learner who comes back starts again
-  gap: 3,            // days between two reminders, at least
-  perCourse: 4,      // reminders for one course, ever
+  quiet: [3, 6, 9, 12, 15], // days without a visit before each reminder. A learner who comes back starts again
+  gap: 2.8,          // days between two reminders, at least. Just under 3, so a late run does not push the next one back a day
+  perCourse: 5,      // reminders for one course, ever
   forgetAfter: 30,   // days without a visit after which we leave the learner alone
   lateWish: 7,       // a finish older than this gets no email
   wishesADay: 3,     // congratulation emails to one address in 24 hours
