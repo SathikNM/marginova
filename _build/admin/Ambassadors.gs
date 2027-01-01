@@ -169,7 +169,7 @@ function sign_(me, d) {
     setCells_(me.id, { 8: 'Yes', 9: d.page === 'yes' ? 'Yes' : 'No' }); // the agreement says that the name joins the sign-up form
     try { // the signature is saved, so a problem with the email must not lose it
       var got = signed_(me.id);
-      mailAmbassador_(me.email, 'Signed agreement', 'Your signed Marginova agreement', 'Your agreement is signed', ['Thank you, ' + (first_(name) || name) + '. Your signed agreement is attached. You can also open it in your dashboard at any time.', 'Students can now choose your name when they sign up. Share your own link to make it easier for them.'], 'Open your dashboard', SITE + AMB.page, { name: pdfName_(got), b64: Utilities.base64Encode(agreementPdf_(me, got)) });
+      mailAmbassador_(me.email, 'Signed agreement', 'Your signed Marginova agreement', 'Your agreement is signed', ['Thank you, ' + (first_(name) || name) + '. Your signed agreement is attached. You can also open it in your dashboard at any time.', 'Students can now choose your name when they sign up. Share your own link to make it easier for them. Your badge, with your name and university, is ready to create in your dashboard too.'], 'Open your dashboard', SITE + AMB.page, { name: pdfName_(got), b64: Utilities.base64Encode(agreementPdf_(me, got)) });
     } catch (err) { console.error(err); }
     tell_(plain_(name, 60) + ' signed the ambassador agreement', [plain_(name, 80) + ' (' + me.email + ') signed the student ambassador agreement, number ' + no + '.', 'Their name is now in the course sign-up form.', 'The PDF is in your admin page, under Ambassadors.'], me.email);
   }
@@ -201,7 +201,7 @@ function welcome_(name, email, university, country, show) {
   return JSON.stringify({ id: id, mailed: invite_(findAmbassador_(id)) });
 }
 function invite_(p) {
-  return mailAmbassador_(p.email, 'Welcome', 'Your Marginova ambassador dashboard is open', 'Welcome, ' + (first_(p.name) || p.name) + '!', ['You are a Marginova student ambassador for ' + p.university + ', and your own dashboard is open.', 'Sign in with this email address. We send you a code each time, so there is no password. Then read the agreement and sign it on the page.', 'After that you see your own link, the students who chose you, and your signed agreement as a PDF.'], 'Open your dashboard', SITE + AMB.page);
+  return mailAmbassador_(p.email, 'Welcome', 'Your Marginova ambassador dashboard is open', 'Welcome, ' + (first_(p.name) || p.name) + '!', ['You are a Marginova student ambassador for ' + p.university + ', and your own dashboard is open.', 'Sign in with this email address. We send you a code each time, so there is no password. Then read the agreement and sign it on the page.', 'After that you see your own link, your personal badge, the students who chose you, and your signed agreement as a PDF.'], 'Open your dashboard', SITE + AMB.page);
 }
 function inviteAmbassador(id) { owner_(); var p = findAmbassador_(id); if (!p || !p.active) throw new Error('This ambassador is not active.'); if (!invite_(p)) throw new Error('The email did not go out. Try again in an hour.'); return true; }
 function setAmbassador(id, what, on) {

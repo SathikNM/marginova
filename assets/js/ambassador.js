@@ -42,7 +42,7 @@
   });
   $("#am-again").addEventListener("click", function () { var b = this; send($(".status", check), b).then(function () { $(".status", check).textContent = "We sent a new code. Use the newest email."; }); });
   $("#am-back").addEventListener("click", function () { step("in"); ask.elements.email.focus(); });
-  $("#ad-out").addEventListener("click", function () { var t = get(); put(""); D = null; post({ form: "amb-out", token: t }).catch(function () {}); step("in"); $(".status", ask).textContent = "You are signed out."; ask.elements.email.focus(); });
+  $("#ad-out").addEventListener("click", function () { var t = get(); put(""); D = null; noBadge(); strokes = []; form.reset(); $("#as-name").value = ""; $("#as-par").hidden = true; $("#as-draw").hidden = false; $("#ad-saved").hidden = true; post({ form: "amb-out", token: t }).catch(function () {}); step("in"); $(".status", ask).textContent = "You are signed out."; ask.elements.email.focus(); });
 
   /* ---- the dashboard ---- */
   var agreement = function (box) {
@@ -119,6 +119,40 @@
     pdf().then(function (f) { var a = el("a"); a.href = f.url; a.download = f.name; document.body.append(a); a.click(); a.remove(); told.textContent = "Saved. Look in your downloads."; }, function (e) { fail(e, told); });
   });
   $("#ad-copy").addEventListener("click", function () { var b = this, i = $("#ad-link"); i.select(); (navigator.clipboard ? navigator.clipboard.writeText(i.value) : Promise.reject()).catch(function () { document.execCommand("copy"); }).then(function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 2000); }); });
+
+  /* ---- the badge with the signed name: drawn here in the browser, 1600 by 1900, ready for LinkedIn ---- */
+  var badge = null, bsay = $("#ab-say"), pic = $("#ab-pic");
+  var rows = function (g, font, size, least, text, w) { // the largest size that fits on one line, or else two lines
+    var set = function (s) { g.font = font.replace("@", s); }, wide = function (t) { return g.measureText(t).width; }, s = size, a = text.split(" "), best = null;
+    for (set(s); wide(text) > w && s > least; set(--s)); if (wide(text) <= w) return { size: s, list: [text] };
+    for (var i = 1; i < a.length; i++) { var two = [a.slice(0, i).join(" "), a.slice(i).join(" ")], m = Math.max(wide(two[0]), wide(two[1])); if (!best || m < best.m) best = { m: m, two: two }; }
+    if (!best) best = { m: wide(text), two: [text] };
+    s = Math.min(s, Math.floor(s * w / best.m)); set(s); return { size: s, list: best.two };
+  };
+  var drawBadge = function () {
+    var img = new Image(), F = 'px Outfit,"Segoe UI",system-ui,sans-serif';
+    return Promise.all([new Promise(function (ok, no) { img.onload = ok; img.onerror = no; img.src = "assets/img/ambassador.svg"; }), document.fonts.load("800 100px Outfit"), document.fonts.load("700 50px Outfit")]).then(function () {
+      var g = pic.getContext("2d"), round = function (x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
+      g.fillStyle = "#12398F"; g.fillRect(0, 0, 1600, 1900); g.fillStyle = "#fff"; round(40, 40, 1520, 1820, 52); g.fill(); g.strokeStyle = "#F0AE1B"; g.lineWidth = 6; round(65, 65, 1470, 1770, 34); g.stroke();
+      g.drawImage(img, 270, 105, 1060, 1060); g.textAlign = "center"; g.textBaseline = "alphabetic";
+      var write = function (font, size, least, text, colour, y, up) { var r = rows(g, font, size, least, text, 1300); g.fillStyle = colour; r.list.forEach(function (t, i) { g.fillText(t, 800, y - (up ? (r.list.length - 1 - i) * r.size * 1.08 : -i * r.size * 1.2)); }); };
+      write("800 @" + F, 104, 74, D.signed.name, "#0D2C74", 1337, true);
+      g.fillStyle = "#F0AE1B"; round(710, 1382, 180, 9, 4.5); g.fill();
+      write("700 @" + F, 57, 57, "Marginova Student Ambassador", "#2158D9", 1480); write("700 @" + F, 50, 38, D.university, "#46527A", 1564); write("700 @" + F, 46, 46, "marginovaai.com", "#0D2C74", 1752);
+      pic.setAttribute("aria-label", "Ambassador badge for " + D.signed.name + ", " + D.university);
+      return new Promise(function (ok, no) { pic.toBlob(function (b) { if (b) ok(b); else no(); }, "image/png"); });
+    }).then(function (b) { return badge = new File([b], "marginova-ambassador-badge-" + (D.signed.name.toLowerCase().normalize("NFD").replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "") || "student") + ".png", { type: "image/png" }); });
+  };
+  $("#ab-make").addEventListener("click", function () {
+    var b = this; b.disabled = true; bsay.textContent = "Drawing your badge.";
+    drawBadge().then(function () {
+      $("#ab-plain").hidden = true; pic.hidden = false; b.hidden = true; $("#ab-save").hidden = false; $("#ab-save").focus({ preventScroll: true }); bsay.textContent = "Your badge is ready.";
+      $("#ab-share").hidden = !(navigator.canShare && navigator.canShare({ files: [badge] }));
+    }, function () { bsay.textContent = "The badge was not drawn. Check your connection and try again."; }).then(function () { b.disabled = false; });
+  });
+  $("#ab-save").addEventListener("click", function () { var a = el("a"), u = URL.createObjectURL(badge); a.href = u; a.download = badge.name; document.body.append(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 60000); bsay.textContent = "Saved. Look in your downloads."; });
+  $("#ab-share").addEventListener("click", function () { navigator.share({ files: [badge], title: "Marginova Student Ambassador" }).catch(function () {}); });
+  var noBadge = function () { badge = file = null; pic.hidden = true; $("#ab-plain").hidden = false; $("#ab-make").hidden = false; $("#ab-save").hidden = $("#ab-share").hidden = true; bsay.textContent = told.textContent = ""; }; // the next person on this computer starts clean
 
   /* ---- start ---- */
   if (!cfg.inbox) { step("in"); $(".status", ask).textContent = "The dashboard is not connected yet."; return; }
