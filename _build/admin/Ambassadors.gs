@@ -74,10 +74,14 @@ function mailAmbassador_(to, what, subject, title, text, button, link, file) {
   try {
     send_({
       to: to, name: 'Marginova', subject: subject, file: file,
-      body: [title, ''].concat(text.join('\n\n'), link ? ['', button + ': ' + link] : [], '', 'Best wishes,', 'Marginova', '', why).join('\n'),
+      body: [title, ''].concat(text.map(function (x) { return Array.isArray(x) ? x.map(function (s, i) { return (i + 1) + '. ' + s[0] + ': ' + s[1]; }).join('\n') : x; }).join('\n\n'), link ? ['', button + ': ' + link] : [], '', 'Best wishes,', 'Marginova', '', why).join('\n'),
       htmlBody: '<div style="background:#eef2fa;padding:24px 12px"><div style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:12px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;color:#1b2540">' +
         '<div style="background:#12398F;border-bottom:4px solid #F0AE1B;padding:18px 28px;color:#ffffff;font-size:20px;font-weight:bold">Marginova</div><div style="padding:28px">' +
-        '<h1 style="margin:0 0 16px;font-size:24px;line-height:1.25;color:#12398F">' + h(title) + '</h1>' + text.map(function (x) { return '<p style="margin:0 0 16px">' + h(x) + '</p>'; }).join('') +
+        '<h1 style="margin:0 0 16px;font-size:24px;line-height:1.25;color:#12398F">' + h(title) + '</h1>' + text.map(function (x) { // a list inside the text becomes numbered steps
+          return !Array.isArray(x) ? '<p style="margin:0 0 16px">' + h(x) + '</p>' : '<table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="margin:0 0 8px;font-size:16px;line-height:1.5;color:#1b2540">' + x.map(function (s, i) {
+            return '<tr><td width="44" valign="top" style="padding:0 0 16px"><div style="width:30px;height:30px;line-height:30px;border-radius:15px;background:#F0AE1B;color:#0D2C74;font-weight:bold;text-align:center">' + (i + 1) + '</div></td><td valign="top" style="padding:2px 0 16px"><b style="color:#12398F">' + h(s[0]) + '</b><br>' + h(s[1]) + '</td></tr>';
+          }).join('') + '</table>';
+        }).join('') +
         (link ? '<p style="margin:24px 0"><a href="' + h(link) + '" style="display:inline-block;background:#12398F;color:#ffffff;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:8px">' + h(button) + '</a></p>' : '') +
         '<p style="margin:0">Best wishes,<br>Marginova</p></div><div style="padding:16px 28px;background:#f6f8fc;font-size:13px;color:#55607a">' + h(why) + '</div></div></div>'
     });
@@ -201,7 +205,7 @@ function welcome_(name, email, university, country, show) {
   return JSON.stringify({ id: id, mailed: invite_(findAmbassador_(id)) });
 }
 function invite_(p) {
-  return mailAmbassador_(p.email, 'Welcome', 'Your Marginova ambassador dashboard is open', 'Welcome, ' + (first_(p.name) || p.name) + '!', ['You are a Marginova student ambassador for ' + p.university + ', and your own dashboard is open.', 'Sign in with this email address. We send you a code each time, so there is no password. Then read the agreement and sign it on the page.', 'After that you see your own link, your personal badge, the students who chose you, and your signed agreement as a PDF.'], 'Open your dashboard', SITE + AMB.page);
+  return mailAmbassador_(p.email, 'Welcome', 'You are approved as a Marginova student ambassador', 'Congratulations, ' + (first_(p.name) || p.name) + '!', ['We approved you as a Marginova student ambassador at ' + p.university + '. Three short steps are left.', [['Open your dashboard', 'Sign in with this email address. We send you a code, so there is no password.'], ['Read and sign the agreement', 'You sign on the page, with your finger or your mouse.'], ['Get your badge and your agreement letter', 'Both open as soon as you sign. Your own link and your list of students open too.']]], 'Open my dashboard', SITE + AMB.page);
 }
 function inviteAmbassador(id) { owner_(); var p = findAmbassador_(id); if (!p || !p.active) throw new Error('This ambassador is not active.'); if (!invite_(p)) throw new Error('The email did not go out. Try again in an hour.'); return true; }
 function setAmbassador(id, what, on) {
