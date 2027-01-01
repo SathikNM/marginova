@@ -87,19 +87,25 @@ function tell_(subject, lines, reply) {
   } catch (err) { console.error(err); } // the row is already saved
 }
 
-/* ---------- emails to learners: a reminder when a course stands still, best wishes when it is finished ----------
-   A time trigger runs courseEmails every hour (Triggers > Add trigger). Run emailSamples to send both emails to yourself.
+/* ---------- emails to learners: a welcome after the sign-up, a reminder when a course stands still, best wishes when it is finished ----------
+   A time trigger runs courseEmails every 10 minutes (Triggers > Add trigger). Run emailSamples to send all three to yourself.
+   They leave from hello@marginovaai.com: the owner's Gmail has that address under "Send mail as", and the Gmail service in appsscript.json may only send.
+   Without that service they leave from the owner's own address, and no welcome is sent.
    Names of courses come from the list below, never from what a browser sent, so nobody can put their own text in our emails. */
 var SITE = 'https://marginovaai.com/';
 var MAIL = {
-  quiet: [3, 10],    // days without a visit before the first and the second reminder. A learner who comes back starts again
-  gap: 7,            // days between two reminders, at least
-  perCourse: 2,      // reminders for one course, ever
+  from: 'hello@marginovaai.com',
+  anHour: 15,        // the mailbox may send 20 an hour until its first paid renewal (31 January 2027), then 500. Some stay free for the owner
+  welcome: 3,        // a sign-up older than this many days gets no welcome
+  tries: 3,          // an email that fails is tried again in the next runs, up to this many times
+  quiet: [3, 7, 14, 28], // days without a visit before each reminder. A learner who comes back starts again
+  gap: 3,            // days between two reminders, at least
+  perCourse: 4,      // reminders for one course, ever
   forgetAfter: 30,   // days without a visit after which we leave the learner alone
   lateWish: 7,       // a finish older than this gets no email
   wishesADay: 3,     // congratulation emails to one address in 24 hours
   hours: [16, 20],   // reminders go out between these hours in Riyadh. Best wishes go out at any hour
-  keepBack: 20       // Google allows 100 emails a day on a free account. This many stay free for the owner's own alerts
+  keepBack: 20       // only without the Gmail service: Google then allows 100 emails a day, and this many stay free for the owner's own alerts
 };
 /* courses:start (written by _build/build.mjs) */
 var COURSES = {
@@ -197,14 +203,31 @@ function courseEmails() {
   var lock = LockService.getUserLock(); if (!lock.tryLock(1000)) return; // not the script lock: sending takes time, and the inbox needs that one
   try {
     var read = function (n) { return tab_(n).getDataRange().getValues().slice(1); }, now = new Date();
-    var hour = Number(Utilities.formatDate(now, Session.getScriptTimeZone(), 'H')), room = MailApp.getRemainingDailyQuota() - MAIL.keepBack;
-    plan_(read('Learners'), read('Activity'), read('Emails'), now.getTime(), hour >= MAIL.hours[0] && hour < MAIL.hours[1]).slice(0, Math.max(0, room)).forEach(function (m) {
+    var hour = Number(Utilities.formatDate(now, Session.getScriptTimeZone(), 'H')), log = read('Emails'), own = hello_(), cache = CacheService.getScriptCache(), sent = {}, bad = 0;
+    log.forEach(function (r) { if (r[1] && now - new Date(r[0]) < 36e5) sent[r[1]] = 1; });
+    var room = own ? MAIL.anHour - Object.keys(sent).length : MailApp.getRemainingDailyQuota() - MAIL.keepBack;
+    plan_(read('Learners'), read('Activity'), log, now.getTime(), hour >= MAIL.hours[0] && hour < MAIL.hours[1]).filter(function (m) {
+      return (own || m.what !== 'Welcome') && !cache.get('left:' + m.email.toLowerCase());
+    }).slice(0, Math.max(0, room)).forEach(function (m) {
+      if (bad > 2) return; // something is wrong with the mailbox: wait for the next run
       var id = Utilities.getUuid(), letter = letter_(m, id);
-      // written down first: if something breaks, a learner misses one email and never gets it twice
+      // written down first: if the run breaks off, a learner misses one email and never gets it twice
       add_('Emails', m.courses.map(function (c) { return [new Date(), id, text_(m.email, 150), m.what, text_(c.id, 60), text_(c.name, 120), 'Sent']; }));
-      try { MailApp.sendEmail(letter); } catch (err) { console.error(err); failed_(id); }
+      try { send_(letter); } catch (err) { bad++; console.error(err); failed_(id); }
     });
   } finally { lock.releaseLock(); }
+}
+
+function hello_() { return typeof Gmail !== 'undefined'; }
+function send_(x) {
+  if (!hello_()) return MailApp.sendEmail({ to: x.to, name: x.name, subject: x.subject, body: x.body, htmlBody: x.htmlBody });
+  var b64 = function (t) { return Utilities.base64Encode(t, Utilities.Charset.UTF_8); }, wrap = function (t) { return b64(t).replace(/(.{76})/g, '$1\r\n'); }, cut = 'mnv' + Utilities.getUuid().replace(/-/g, '');
+  var part = function (type, t) { return ['--' + cut, 'Content-Type: ' + type + '; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', wrap(t)]; };
+  // a long subject is cut into pieces of whole characters, because one encoded word may hold 75 signs
+  var subject = (x.subject.match(/[\s\S]{1,14}/gu) || []).map(function (t) { return '=?UTF-8?B?' + b64(t) + '?='; }).join('\r\n ');
+  var mime = ['From: ' + x.name + ' <' + MAIL.from + '>', 'To: <' + x.to.replace(/[\r\n<>]/g, '') + '>', 'Subject: ' + subject].concat(x.stop ? ['List-Unsubscribe: <' + x.stop + '>'] : [],
+    ['MIME-Version: 1.0', 'Content-Type: multipart/alternative; boundary="' + cut + '"', ''], part('text/plain', x.body), part('text/html', x.htmlBody), ['--' + cut + '--', '']).join('\r\n');
+  Gmail.Users.Messages.send({ raw: Utilities.base64EncodeWebSafe(mime, Utilities.Charset.UTF_8) }, 'me');
 }
 
 // Decides who gets what. It only reads, so it can be tested without sending anything.
@@ -213,8 +236,9 @@ function plan_(learners, activity, emails, now, remind) {
   var people = {}, byKey = {}, out = [];
   learners.forEach(function (r) { // two browsers with one email are one learner
     var id = low(r[3]); if (!r[1] || !id) return;
-    var p = people[id] = people[id] || { email: String(r[3]).trim(), courses: {}, last: 0, stopped: false, wished: {}, wishes: {}, reminders: [], per: {} };
+    var p = people[id] = people[id] || { email: String(r[3]).trim(), courses: {}, last: 0, stopped: false, wished: {}, wishes: {}, reminders: [], per: {}, joined: 0, first: '', mailed: false, failed: {} };
     p.name = String(r[2] || ''); p.last = Math.max(p.last, ms(r[0])); byKey[r[1]] = p;
+    if (ms(r[0]) >= p.joined) { p.joined = ms(r[0]); p.first = String(r[4] || ''); }
   });
   activity.forEach(function (r) {
     var p = byKey[r[9]]; if (!p) return;
@@ -225,7 +249,9 @@ function plan_(learners, activity, emails, now, remind) {
   });
   emails.forEach(function (r) {
     var p = people[low(r[2])], t = ms(r[0]); if (!p) return;
-    if (r[3] === 'Stopped') p.stopped = true;
+    if (r[3] === 'Stopped') { p.stopped = true; return; }
+    var k = r[3] + '|' + r[4]; if (r[6] === 'Failed' && (p.failed[k] = (p.failed[k] || 0) + 1) < MAIL.tries) return;
+    p.mailed = true;
     if (r[3] === 'Best wishes') { p.wished[r[4]] = 1; if (now - t < DAY) p.wishes[r[1]] = 1; }
     if (r[3] === 'Reminder') { p.reminders.push(t); p.per[r[4]] = (p.per[r[4]] || 0) + 1; }
   });
@@ -233,7 +259,9 @@ function plan_(learners, activity, emails, now, remind) {
   all.forEach(function (p) {
     var fresh = Object.keys(p.courses).filter(function (id) { var c = p.courses[id]; return c.finish && now - c.finish <= MAIL.lateWish * DAY && !p.wished[id]; });
     if (fresh.length && Object.keys(p.wishes).length < MAIL.wishesADay) out.push({ what: 'Best wishes', email: p.email, name: p.name, courses: fresh.slice(0, 10).map(course_) });
+    else if (!p.mailed && !fresh.length && now - p.joined <= MAIL.welcome * DAY) out.push({ what: 'Welcome', email: p.email, name: p.name, courses: [course_(byName_(p.first))] });
   });
+  out.sort(function (a, b) { return (a.what === 'Welcome') - (b.what === 'Welcome'); }); // best wishes first, if there is no room for all
   if (remind) all.forEach(function (p) {
     var since = p.reminders.filter(function (t) { return t > p.last; }).length, quiet = now - p.last, lastOne = Math.max.apply(null, [0].concat(p.reminders));
     if (since >= MAIL.quiet.length || quiet < MAIL.quiet[since] * DAY || quiet > MAIL.forgetAfter * DAY || now - lastOne < MAIL.gap * DAY) return;
@@ -248,6 +276,7 @@ function course_(id) {
   var c = COURSES.hasOwnProperty(id) ? COURSES[id] : null; // a course that is newer than this script gets a general text
   return c ? { id: id, name: c[0], count: c[1], url: SITE + (c[2] || id + '.html'), unit: c[2] ? 'step' : 'lesson' } : { id: id, name: '', count: 0, url: SITE + 'courses.html', unit: 'lesson' };
 }
+function byName_(name) { return Object.keys(COURSES).filter(function (id) { return COURSES[id][0] === name; })[0] || ''; }
 function first_(name) { // letters only, so a web address typed as a name never reaches an email
   var w = String(name || '').trim().split(/\s+/).filter(function (x) { return /^[\p{L}\p{M}'\u2019-]{2,30}$/u.test(x); });
   return w.filter(function (x) { return x.length > 2; })[0] || w[0] || '';
@@ -261,6 +290,11 @@ function letter_(m, id) {
     text = [m.done && left ? 'You have finished ' + m.done + ' of ' + unit(c.count) + ' in ' + what + '. Only ' + unit(left) + ' to go.' : 'You started ' + what + ' and have not finished it yet.',
       'Finish the course to get your free badge and certificate.'];
     button = 'Continue the course'; link = c.url; more = 'Open it in the browser you used before, because your progress is saved there.';
+  } else if (m.what === 'Welcome') {
+    subject = 'Welcome to Marginova' + (hi ? ', ' + hi : '');
+    title = 'Welcome' + (hi ? ', ' + hi : '') + '!';
+    text = ['You are signed up, and every course is open to you. They are all free.', 'Take one lesson at a time, and mark each one when you finish it. Finish a whole course to get a free badge and certificate.'].concat(c.name ? ['You chose ' + c.name + '. It is a good place to begin.'] : [], ['Do you have a question? Reply to this email.']);
+    button = c.name ? 'Open your course' : 'See the courses'; link = c.url; more = 'Use the same browser each time, because your progress is saved there.';
   } else {
     var several = m.courses.length > 1;
     subject = !several && c.name ? 'Congratulations on finishing ' + c.name : several ? 'Congratulations on finishing ' + m.courses.length + ' courses' : 'Congratulations on finishing your course';
@@ -274,7 +308,7 @@ function letter_(m, id) {
   var h = function (x) { return String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
   var para = function (x) { return '<p style="margin:0 0 16px">' + h(x) + '</p>'; };
   return {
-    to: m.email, name: 'Marginova', subject: subject,
+    to: m.email, name: 'Marginova', subject: subject, stop: stop,
     body: [title, '', hello, hello ? '' : null].filter(function (x) { return x !== null; }).concat(text.join('\n\n'), '', button + ': ' + link, more, '', 'Best wishes,', 'Marginova', '', why, 'Stop course emails: ' + stop).join('\n').replace(/\n{3,}/g, '\n\n'),
     htmlBody: '<div style="background:#eef2fa;padding:24px 12px"><div style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:12px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;color:#1b2540">' +
       '<div style="background:#12398F;border-bottom:4px solid #F0AE1B;padding:18px 28px;color:#ffffff;font-size:20px;font-weight:bold">Marginova</div><div style="padding:28px">' +
@@ -298,12 +332,13 @@ function stop_(id) {
 function leave_(key) {
   var low = function (x) { return String(x || '').toLowerCase(); }, rows = tab_('Learners').getDataRange().getValues().slice(1), me = rows.filter(function (r) { return r[1] === key; })[0];
   forget_(key); if (!me || rows.some(function (r) { return r[1] !== key && low(r[3]) === low(me[3]); })) return true;
+  CacheService.getScriptCache().put('left:' + low(me[3]), '1', 21600); // no emails to this address for 6 hours, so nobody can flood it by joining and leaving
   return locked_(function () { var s = tab_('Emails'), v = s.getDataRange().getValues(); for (var i = v.length - 1; i > 0; i--) if (low(v[i][2]) === low(me[3]) && v[i][3] !== 'Stopped') s.deleteRow(i + 1); return true; });
 }
 function emailSamples() { // to the owner only
   var to = Session.getEffectiveUser().getEmail(), c = [course_('foundations')];
-  [{ what: 'Reminder', email: to, name: 'Sathik', courses: c, done: 2 }, { what: 'Best wishes', email: to, name: 'Sathik', courses: c }].forEach(function (m) {
-    var x = letter_(m, 'sample'); x.subject = '[Sample] ' + x.subject; MailApp.sendEmail(x);
+  [{ what: 'Welcome', email: to, name: 'Sathik', courses: c }, { what: 'Reminder', email: to, name: 'Sathik', courses: c, done: 2 }, { what: 'Best wishes', email: to, name: 'Sathik', courses: c }].forEach(function (m) {
+    var x = letter_(m, 'sample'); x.subject = '[Sample] ' + x.subject; send_(x);
   });
 }
 
