@@ -34,7 +34,7 @@ th{color:var(--soft);font-weight:600;font-size:.85rem;white-space:nowrap}td.n,th
 .row{margin:0 0 11px}.row div{display:flex;justify-content:space-between;gap:12px}.row span{overflow-wrap:anywhere}.row u{display:block;height:7px;border-radius:0 4px 4px 0;background:var(--blue);margin-top:4px}
 .msg{border-left:4px solid var(--line)}.msg.new{border-color:var(--gold)}.msg header{all:unset;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between}.msg p{margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}.msg .meta{color:var(--soft);margin:2px 0}
 .act{display:flex;flex-wrap:wrap;gap:10px}a{color:var(--blue)}a.btn{display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600}
-.empty{color:var(--soft)}#err{background:var(--cream);padding:14px 18px;border-radius:10px;margin-bottom:18px}[hidden]{display:none!important}
+button.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}.note{background:var(--cream);padding:14px 18px;border-radius:10px;margin-bottom:18px}.add{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:14px;align-items:end}.add label{font-weight:600;font-size:.9rem}.add input{display:block;width:100%;font:inherit;min-height:40px;border:1px solid #A9BDEB;border-radius:8px;padding:6px 12px;margin-top:4px}.empty{color:var(--soft)}#err{background:var(--cream);padding:14px 18px;border-radius:10px;margin-bottom:18px}[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -44,7 +44,7 @@ th{color:var(--soft);font-weight:600;font-size:.85rem;white-space:nowrap}td.n,th
 <script>
 (function () {
   "use strict";
-  var $ = function (i) { return document.getElementById(i); }, D = null, tab = "Overview", TABS = ["Overview", "Enquiries", "Learners", "Courses", "Visitors", "Downloads"];
+  var $ = function (i) { return document.getElementById(i); }, D = null, note = "", tab = "Overview", TABS = ["Overview", "Enquiries", "Learners", "Ambassadors", "Courses", "Visitors", "Downloads"];
   // every value is placed as text, never as HTML, because visitors wrote it
   var el = function (tag, cls, kids) { var e = document.createElement(tag); if (cls) e.className = cls; [].concat(kids === undefined ? [] : kids).forEach(function (k) { e.append(k); }); return e; };
   var num = function (n) { return n.toLocaleString("en-US"); };
@@ -81,7 +81,28 @@ th{color:var(--soft);font-weight:600;font-size:.85rem;white-space:nowrap}td.n,th
   var message = function (m) {
     var open = m.status !== "Answered", b = el("button", "", open ? "Mark as answered" : "Mark as new"), reply = mail(m.email, "Your message to Marginova"); reply.textContent = "Reply by email"; reply.className = "btn"; b.type = "button";
     b.onclick = function () { b.disabled = true; ask("setStatus", [m.id, open ? "Answered" : "New"], function () { m.status = open ? "Answered" : "New"; D.unanswered += open ? -1 : 1; draw(); }, function () { b.disabled = false; }); };
-    return el("article", "card msg" + (open ? " new" : ""), [el("header", "", [el("h3", "", m.name + (m.company ? ", " + m.company : "")), el("span", "empty", when(m.when))]), el("p", "meta", m.email + (m.need ? ". " + m.need : "")), el("p", "", m.message), el("div", "act", [reply, b])]);
+    return el("article", "card msg" + (open ? " new" : ""), [el("header", "", [el("h3", "", m.name + (m.company ? ", " + m.company : "")), el("span", "empty", when(m.when))]), el("p", "meta", m.email + (m.need ? ". " + m.need : "")), el("p", "", m.message), el("div", "act", (m.need === "Student ambassador" && !isAmb(m.email) ? [approve(m)] : []).concat([reply, b]))]);
+  };
+  /* ---- student ambassadors (Ambassadors.gs) ---- */
+  var isAmb = function (email) { return D.ambassadors.some(function (a) { return a.email.toLowerCase() === email.trim().toLowerCase(); }); };
+  var button = function (text, work) { var b = el("button", "", text); b.type = "button"; b.onclick = function () { b.disabled = true; work(function () { b.disabled = false; }); }; return b; };
+  var saved = function (j) { note = JSON.parse(j).mailed ? "Approved. The email with the dashboard link is on its way." : "Approved, but the email did not go out. Use \u201cSend the invitation again\u201d in an hour."; tab = "Ambassadors"; load(); };
+  var approve = function (m) { var b = button("Approve as ambassador", function (free) { ask("approveEnquiry", [m.id], saved, free); }); b.className = "gold"; return b; };
+  var ambassador = function (a) {
+    var flip = function (what, yes, no) { return button(a[what] ? no : yes, function (free) { ask("setAmbassador", [a.id, what, !a[what]], function () { a[what] = !a[what]; draw(); }, free); }); };
+    var state = !a.active ? "Ended" : !a.signed ? "Waiting for the signature" : !a.current ? "Must sign the new version" : "Signed on " + date(a.signed);
+    var acts = a.active ? [flip("listed", "Show in the sign-up form", "Hide from the sign-up form")].concat(a.signed ? [flip("page", "Show on the ambassadors page", "Hide from the ambassadors page")] : []) : [];
+    if (a.signed) acts.unshift(button("Download the agreement", function (free) { ask("ambassadorPdf", [a.id], function (j) { var r = JSON.parse(j), b = atob(r.pdf), u = new Uint8Array(b.length), x = el("a"); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); x.href = URL.createObjectURL(new Blob([u], { type: "application/pdf" })); x.target = "_self"; x.download = r.file; document.body.append(x); x.click(); x.remove(); free(); }, free); }));
+    if (a.active && !a.current) acts.push(button("Send the invitation again", function (free) { ask("inviteAmbassador", [a.id], function () { note = "The invitation is on its way to " + a.name + "."; draw(); }, free); }));
+    acts.push(flip("active", "Start again", "End the role"));
+    return el("article", "card msg" + (a.active && !a.current ? " new" : ""), [el("header", "", [el("h3", "", a.name + ", " + a.university), el("span", "empty", state)]), el("p", "meta", [mail(a.email), a.country ? ". " + a.country : "", ". Ambassador since " + date(a.since)]),
+      el("p", "", num(a.students) + (a.students === 1 ? " student" : " students") + " signed up, " + num(a.finished) + (a.finished === 1 ? " course" : " courses") + " finished, " + num(a.visits) + (a.visits === 1 ? " visit" : " visits") + " from their link. " + (a.active && a.listed ? "Students can choose them in the sign-up form." : "Not in the sign-up form.")), el("div", "act", acts)]);
+  };
+  var addForm = function () {
+    var f = el("form", "add"), go = el("button", "", "Approve and send the dashboard link");
+    [["name", "Full name", "text"], ["email", "Email", "email"], ["university", "University", "text"], ["country", "Country", "text"]].forEach(function (x) { var i = el("input"); i.name = x[0]; i.type = x[2]; i.required = x[0] !== "country"; i.maxLength = 120; f.append(el("label", "", [x[1], i])); });
+    f.append(go); f.onsubmit = function (e) { e.preventDefault(); go.disabled = true; var v = {}; ["name", "email", "university", "country"].forEach(function (k) { v[k] = f.elements[k].value; }); ask("addAmbassador", [v], saved, function () { go.disabled = false; }); };
+    return f;
   };
   var place = function (z) { return z.indexOf("/") < 0 ? z : z.split("/").slice(1).join(", ").replace(/_/g, " ") + " (" + z.split("/")[0] + ")"; };
   var page = function (p) { return p === "index.html" ? "Home page" : p.replace(".html", ""); };
@@ -119,8 +140,8 @@ th{color:var(--soft);font-weight:600;font-size:.85rem;white-space:nowrap}td.n,th
   };
   var book = function (list) {
     var day = function (t) { return t ? new Date(t) : ""; }, sheets = [
-      ["Learners", sheet([["Name", 26], ["Email", 32], ["Country", 18], ["University", 34], ["Faculty", 26], ["Year or job", 20], ["Heard from", 18], ["Signed up", 13], ["Courses started", 16], ["Courses finished", 16], ["Lessons done", 14], ["Last active", 13], ["Wants news", 12]],
-        list.map(function (p) { return [p.name, p.email, p.country, p.university, p.faculty, p.stage, p.heard, day(p.when), p.courses.length, p.courses.filter(function (c) { return c.finish; }).length, p.lessons, day(p.last), p.news ? "Yes" : "No"]; }))],
+      ["Learners", sheet([["Name", 26], ["Email", 32], ["Country", 18], ["University", 34], ["Faculty", 26], ["Year or job", 20], ["Heard from", 18], ["Ambassador", 24], ["Signed up", 13], ["Courses started", 16], ["Courses finished", 16], ["Lessons done", 14], ["Last active", 13], ["Wants news", 12]],
+        list.map(function (p) { return [p.name, p.email, p.country, p.university, p.faculty, p.stage, p.heard, p.ambassador, day(p.when), p.courses.length, p.courses.filter(function (c) { return c.finish; }).length, p.lessons, day(p.last), p.news ? "Yes" : "No"]; }))],
       ["Course dates", sheet([["Name", 26], ["Email", 32], ["Course", 46], ["Started", 13], ["Finished", 13], ["Lessons done", 14], ["Lessons in course", 18]],
         steps(list).map(function (s) { return [s.who.name, s.who.email, s.c.name, day(s.c.start), day(s.c.finish), s.c.done, s.c.of || ""]; }))]];
     var main = "http://schemas.openxmlformats.org/spreadsheetml/2006/main", rel = "http://schemas.openxmlformats.org/officeDocument/2006/relationships", pack = "http://schemas.openxmlformats.org/package/2006/", type = "application/vnd.openxmlformats-officedocument.spreadsheetml.";
@@ -156,7 +177,14 @@ th{color:var(--soft);font-weight:600;font-size:.85rem;white-space:nowrap}td.n,th
       return [el("div", "two", [card("Countries", rows(by("country"), "No sign-ups with a country yet.")), card("Universities", rows(by("university"), "No sign-ups with a university yet.")), card("Faculties", rows(by("faculty"), "No sign-ups with a faculty yet.")), card("Year of study or job", rows(by("stage"), "Nobody has answered this yet.")), card("How they heard about you", rows(by("heard"), "Nobody has answered this yet."))]),
         excel(),
         card("Start and finish dates", table(["Learner", "Course", "Started", "Finished", "#Lessons done"], steps(D.learners).slice(0, 500).map(function (s) { return [s.who.name, s.c.name, s.c.start ? date(s.c.start) : "", s.c.finish ? date(s.c.finish) : "Not yet", num(s.c.done) + (s.c.of ? " of " + num(s.c.of) : "")]; }), "Nobody has started a course yet.")),
-        card("People who signed up", [table(["Name", "Email", "Country", "University", "Faculty", "Year or job", "Heard from", "Signed up", "#Courses started", "#Courses finished", "#Lessons", "Last active", "News"], D.learners.map(function (p) { return [p.name, mail(p.email), p.country, p.university, p.faculty, p.stage, p.heard, date(p.when), p.courses.length, p.courses.filter(function (c) { return c.finish; }).length, p.lessons, when(p.last), p.news ? "Yes" : "No"]; }), "Nobody has signed up yet. Learners fill in the form before their first course.")]), el("p", "empty", "Email news only to people with Yes in the last column.")];
+        card("People who signed up", [table(["Name", "Email", "Country", "University", "Faculty", "Year or job", "Heard from", "Ambassador", "Signed up", "#Courses started", "#Courses finished", "#Lessons", "Last active", "News"], D.learners.map(function (p) { return [p.name, mail(p.email), p.country, p.university, p.faculty, p.stage, p.heard, p.ambassador, date(p.when), p.courses.length, p.courses.filter(function (c) { return c.finish; }).length, p.lessons, when(p.last), p.news ? "Yes" : "No"]; }), "Nobody has signed up yet. Learners fill in the form before their first course.")]), el("p", "empty", "Email news only to people with Yes in the last column.")];
+    },
+    Ambassadors: function () {
+      var open = D.enquiries.filter(function (m) { return m.need === "Student ambassador" && !isAmb(m.email) && m.status !== "Answered"; }), out = [];
+      if (note) { var n = el("p", "note", note); n.setAttribute("role", "status"); out.push(n); note = ""; }
+      if (open.length) out.push(el("h2", "", "Applications waiting for you")); out = out.concat(open.map(message));
+      out.push(el("h2", "", "Your ambassadors")); out = out.concat(D.ambassadors.length ? D.ambassadors.map(ambassador) : [card("Nobody yet", none("Approve an application, or add someone below."))]);
+      return out.concat(card("Add someone you already approved", [el("p", "empty", "They get an email with their dashboard link. Their name joins the sign-up form when they sign the agreement."), addForm()]));
     },
     Courses: function () { return [card("Courses", courses()), card("Certificates made", table(["When", "Course", "Number", "Learner"], D.certificates.map(function (c) { return [when(c.when), c.course, c.no, c.who || "Did not share a name"]; }), "No certificates yet."))]; },
     Visitors: function () { return [chart(), el("div", "two", [card("Most viewed pages", rows(D.pages, "No views yet.", page)), card("Where visits come from", rows(D.sources, "No visits yet.")), card("Time zone of the visitor", rows(D.zones, "No visits yet.", place)), card("Phone or computer", rows(D.devices, "No visits yet."))])]; },

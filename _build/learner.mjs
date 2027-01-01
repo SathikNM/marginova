@@ -44,9 +44,7 @@ export const weekly = [
 // { week: 1, name: 'Full name', college: 'College', text: 'Their answer, in their own words.' }
 export const weeklyBest = [];
 
-/* ---------- student ambassadors ---------- */
-// Add one after you choose them and they agree to show their name: { name: 'Full name', university: 'University', country: 'Country', link: 'https://www.linkedin.com/in/...' }
-export const ambassadors = [];
+// Student ambassadors are approved in the admin page (_build/admin/Ambassadors.gs), not here.
 
 /* ---------- interview questions ---------- */
 export const interview = [

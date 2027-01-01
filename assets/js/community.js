@@ -8,6 +8,13 @@
   var save = function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
   var make = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
 
+  /* ---- student ambassadors: remember whose link brought the visitor (signup.js), and list those who agreed to be shown ---- */
+  var amb = new URLSearchParams(location.search).get("amb"); if (/^[a-z0-9-]{3,40}$/.test(amb || "")) { try { localStorage.setItem("mnv-amb", amb); } catch (e) {} }
+  var team = $("#our-ambassadors");
+  if (team && cfg.inbox) fetch(cfg.inbox + "?show=ambassadors").then(function (r) { return r.json(); }).then(function (r) {
+    (r.ambassadors || []).filter(function (a) { return a.page; }).forEach(function (a) { var li = make("li"); li.append(make("h3", "", a.name), make("p", "", a.university)); $("ul", team).append(li); team.hidden = false; });
+  }).catch(function () {});
+
   /* ---- WhatsApp group: hidden until "community" in config.js has an invite link ---- */
   var wa = /^https:\/\/((chat|www)\.)?whatsapp\.com\//.test(cfg.community || "") ? cfg.community : "";
   if (wa) {

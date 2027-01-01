@@ -20,6 +20,19 @@
   };
   deliver().catch(function () {});
 
+  /* ---- ambassadors who agreed to be listed (Ambassadors.gs, ambassadorList_). Their own link, ?amb=..., chooses them (community.js saves it) ---- */
+  var ambassadors = function (pick, say) {
+    var line = say.textContent, mine = ""; try { mine = localStorage.getItem("mnv-amb") || ""; } catch (e) {}
+    var tell = function () { say.textContent = pick.value && pick.value !== "none" ? "Your ambassador can see your first name, the first letter of your last name, the day you sign up, and how many courses you start and finish." : line; };
+    pick.addEventListener("change", tell);
+    fetch(cfg.inbox + "?show=ambassadors").then(function (r) { return r.json(); }).then(function (r) {
+      var l = r.ambassadors; if (!Array.isArray(l) || !l.length) return; // "None" stays the only choice
+      var ask = new Option("Choose one", ""); pick.insertBefore(ask, pick.firstChild); pick.required = true;
+      l.forEach(function (a) { pick.add(new Option(a.name + ", " + a.university, a.id)); });
+      pick.value = l.some(function (a) { return a.id === mine; }) ? mine : ""; tell();
+    }).catch(function () {});
+  };
+
   /* ---- the form ---- */
   var box, again;
   var build = function () {
@@ -32,6 +45,7 @@
       '<label for="su-uni">University or college<input id="su-uni" name="university" autocomplete="organization" maxlength="120" required><small>Not studying? Write your company, or \u201cNone\u201d.</small></label>' +
       '<label for="su-fac">Faculty<select id="su-fac" name="faculty" required>' + opts(FACULTIES.concat("Other")) + "</select></label>" +
       '<label for="su-other" hidden>Your faculty<input id="su-other" name="other" maxlength="80"></label>' +
+      '<label for="su-amb">Student ambassador<select id="su-amb" name="ambassador"><option value="none">None</option></select><small id="su-amb-say">Did an ambassador invite you? Choose their name. If not, choose \u201cNone\u201d.</small></label>' +
       '<label for="su-stage"><span>Year of study or job <i>(optional)</i></span><select id="su-stage" name="stage">' + opts(STAGES, "Skip this") + "</select></label>" +
       '<label for="su-heard"><span>How did you hear about us? <i>(optional)</i></span><select id="su-heard" name="heard">' + opts(SOURCES, "Skip this") + "</select></label>" +
       '<label class="tick" for="su-news"><input id="su-news" name="updates" type="checkbox" value="yes">Tell me about new courses</label><input name="_gotcha" tabindex="-1" autocomplete="off" hidden>' +
@@ -40,6 +54,7 @@
     document.body.appendChild(box);
     var form = box.querySelector("form"), fac = box.querySelector("#su-fac"), other = box.querySelector("#su-other"), say = box.querySelector(".status"), go = form.querySelector("[type=submit]");
     var who = get(); if (who) { box.querySelector("#su-name").value = who.name || ""; box.querySelector(".su-lead").textContent = "You joined our learner list before. Please add the rest once, and every course opens."; }
+    ambassadors(box.querySelector("#su-amb"), box.querySelector("#su-amb-say"));
     fac.addEventListener("change", function () { var on = fac.value === "Other"; other.parentNode.hidden = !on; other.required = on; if (on) other.focus(); });
     box.querySelector(".shut").addEventListener("click", function () { box.close(); });
     box.addEventListener("close", function () { if (!isIn()) again = null; });
@@ -53,7 +68,7 @@
       if (!key) { crypto.getRandomValues(a); [].forEach.call(a, function (x) { key += ("0" + x.toString(16)).slice(-2); }); }
       var id = place && (place.getAttribute("data-course") || place.getAttribute("data-lab")), c = (window.MNV_COURSES || {})[id], first = c ? c.name : "", faculty = fac.value === "Other" ? "Other: " + v("other") : fac.value;
       // "course" repeats the new details for an inbox script from before they had their own columns
-      put({ key: key, name: v("name"), full: 1, wait: { form: "learner", key: key, name: v("name"), email: v("email"), country: v("country"), university: v("university"), faculty: faculty, stage: v("stage"), heard: v("heard"), updates: f.get("updates") || "", _gotcha: f.get("_gotcha"), first: first, course: [v("country"), v("university"), faculty, first, v("stage"), v("heard")].filter(Boolean).join(" | ") } });
+      put({ key: key, name: v("name"), full: 1, wait: { form: "learner", key: key, name: v("name"), email: v("email"), country: v("country"), university: v("university"), faculty: faculty, stage: v("stage"), heard: v("heard"), ambassador: v("ambassador") === "none" ? "" : v("ambassador"), updates: f.get("updates") || "", _gotcha: f.get("_gotcha"), first: first, course: [v("country"), v("university"), faculty, first, v("stage"), v("heard")].filter(Boolean).join(" | ") } });
       try { if (!localStorage.getItem("mnv-name")) localStorage.setItem("mnv-name", v("name").slice(0, 60)); } catch (x) {}
       go.disabled = true; say.textContent = "One moment.";
       Promise.race([deliver().catch(function () {}), new Promise(function (r) { setTimeout(r, 7000); })]).then(function () {

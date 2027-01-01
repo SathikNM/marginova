@@ -1,25 +1,27 @@
 /* Marginova admin. This script lives inside the "Marginova admin data" sheet.
    Two web addresses run the same code:
-   - the inbox (access: Anyone): the website posts to it. It can add rows, and it can show the university totals of the public leaderboard. It shows nothing else.
+   - the inbox (access: Anyone): the website posts to it. It can add rows, and it can show the university totals of the public leaderboard and the names of the listed ambassadors. An ambassador who signed in with an emailed code also gets their own dashboard from it (Ambassadors.gs). It shows nothing else.
    - the admin page (access: Only myself): Google asks for the owner's sign-in before it opens.
    Every function that reads data also checks the signed-in person, so the inbox address cannot show it. */
 
 var TABS = {
   Enquiries: ['When', 'Id', 'Name', 'Email', 'Company', 'Needs', 'Message', 'Status'],
-  Learners: ['When', 'Key', 'Name', 'Email', 'First course', 'Wants news', 'Country', 'University', 'Faculty', 'Year or job', 'Heard from'],
+  Learners: ['When', 'Key', 'Name', 'Email', 'First course', 'Wants news', 'Country', 'University', 'Faculty', 'Year or job', 'Heard from', 'Ambassador'],
   Downloads: ['When', 'Name', 'Email', 'Report', 'File', 'Wants news'],
   Activity: ['When', 'What', 'Page', 'Course', 'Course name', 'Detail', 'Came from', 'Device', 'Time zone', 'Learner key'],
   Emails: ['When', 'Id', 'Email', 'What', 'Course', 'Course name', 'Result'], // every email sent to a learner, and who asked us to stop
+  Ambassadors: ['When', 'Id', 'Name', 'Email', 'University', 'Country', 'Status', 'In the sign-up form', 'On the ambassadors page'], // see Ambassadors.gs
+  Agreements: ['When', 'Number', 'Ambassador id', 'Signed name', 'Email', 'Version', 'Fingerprint of the text', 'Signature', 'Parent or guardian'],
   Universities: ['Name as typed', 'Show it as (empty hides it)'] // optional: join two spellings on the public leaderboard
 };
 var KINDS = ['visit', 'view', 'start', 'lesson', 'finish', 'certificate'];
 var KEEP_DAYS = 425; // activity older than about 14 months is deleted
 
-/* ---------- the public inbox: adds rows, returns only yes or no ---------- */
+/* ---------- the public inbox: adds rows and returns only yes or no, except to a signed-in ambassador ---------- */
 function doPost(e) {
-  var ok = false;
-  try { ok = receive_(JSON.parse(String(e.postData.contents).slice(0, 20000))); } catch (err) { console.error(err); }
-  return ContentService.createTextOutput(JSON.stringify({ ok: ok })).setMimeType(ContentService.MimeType.JSON);
+  var out = { ok: false };
+  try { var d = JSON.parse(String(e.postData.contents).slice(0, 20000)); out = d && /^amb-/.test(d.form) ? ambassador_(d) : { ok: receive_(d) }; } catch (err) { console.error(err); }
+  return ContentService.createTextOutput(JSON.stringify(out)).setMimeType(ContentService.MimeType.JSON);
 }
 
 function receive_(d) {
@@ -45,9 +47,10 @@ function receive_(d) {
   }
   if (d.form === 'learner') {
     if (!name || !key_(d.key)) return false;
+    var amb = referred_(d.ambassador);
     forget_(key_(d.key));
-    add_('Learners', [[now, key_(d.key), name, text_(email, 150), text_(d.first || (d.country ? '' : d.course), 120), d.updates === 'yes' ? 'Yes' : 'No', text_(d.country, 60), text_(d.university, 120), text_(d.faculty, 90), text_(d.stage, 60), text_(d.heard, 60)]]);
-    tell_('New learner: ' + plain_(d.name, 60), [plain_(d.name, 100) + ' (' + email + ') signed up for the courses.', 'Country: ' + plain_(d.country, 60), 'University: ' + plain_(d.university, 120), 'Faculty: ' + plain_(d.faculty, 90), 'Year or job: ' + (plain_(d.stage, 60) || 'Not given'), 'Heard from: ' + (plain_(d.heard, 60) || 'Not given'), 'Course: ' + plain_(d.first, 120)], email);
+    add_('Learners', [[now, key_(d.key), name, text_(email, 150), text_(d.first || (d.country ? '' : d.course), 120), d.updates === 'yes' ? 'Yes' : 'No', text_(d.country, 60), text_(d.university, 120), text_(d.faculty, 90), text_(d.stage, 60), text_(d.heard, 60), amb]]);
+    tell_('New learner: ' + plain_(d.name, 60), [plain_(d.name, 100) + ' (' + email + ') signed up for the courses.', 'Country: ' + plain_(d.country, 60), 'University: ' + plain_(d.university, 120), 'Faculty: ' + plain_(d.faculty, 90), 'Year or job: ' + (plain_(d.stage, 60) || 'Not given'), 'Heard from: ' + (plain_(d.heard, 60) || 'Not given'), 'Course: ' + plain_(d.first, 120), 'Ambassador: ' + (amb || 'None')], email);
     return true;
   }
   if (d.form === 'download') return add_('Downloads', [[now, name, text_(email, 150), text_(d.report, 120), text_(d.file, 120), d.updates === 'yes' ? 'Yes' : 'No']]);
@@ -206,7 +209,7 @@ function courseEmails() {
     var hour = Number(Utilities.formatDate(now, Session.getScriptTimeZone(), 'H')), log = read('Emails'), own = hello_(), cache = CacheService.getScriptCache(), sent = {}, bad = 0;
     log.forEach(function (r) { if (r[1] && now - new Date(r[0]) < 36e5) sent[r[1]] = 1; });
     var room = own ? MAIL.anHour - Object.keys(sent).length : MailApp.getRemainingDailyQuota() - MAIL.keepBack;
-    plan_(read('Learners'), read('Activity'), log, now.getTime(), hour >= MAIL.hours[0] && hour < MAIL.hours[1]).filter(function (m) {
+    plan_(read('Learners'), read('Activity'), log.filter(function (r) { return r[3] !== 'Ambassador'; }), now.getTime(), hour >= MAIL.hours[0] && hour < MAIL.hours[1]).filter(function (m) {
       return (own || m.what !== 'Welcome') && !cache.get('left:' + m.email.toLowerCase());
     }).slice(0, Math.max(0, room)).forEach(function (m) {
       if (bad > 2) return; // something is wrong with the mailbox: wait for the next run
@@ -220,13 +223,14 @@ function courseEmails() {
 
 function hello_() { return typeof Gmail !== 'undefined'; }
 function send_(x) {
-  if (!hello_()) return MailApp.sendEmail({ to: x.to, name: x.name, subject: x.subject, body: x.body, htmlBody: x.htmlBody });
+  if (!hello_()) return MailApp.sendEmail({ to: x.to, name: x.name, subject: x.subject, body: x.body, htmlBody: x.htmlBody, attachments: x.file ? [Utilities.newBlob(Utilities.base64Decode(x.file.b64), 'application/pdf', x.file.name)] : [] });
   var b64 = function (t) { return Utilities.base64Encode(t, Utilities.Charset.UTF_8); }, wrap = function (t) { return b64(t).replace(/(.{76})/g, '$1\r\n'); }, cut = 'mnv' + Utilities.getUuid().replace(/-/g, '');
   var part = function (type, t) { return ['--' + cut, 'Content-Type: ' + type + '; charset=UTF-8', 'Content-Transfer-Encoding: base64', '', wrap(t)]; };
   // a long subject is cut into pieces of whole characters, because one encoded word may hold 75 signs
   var subject = (x.subject.match(/[\s\S]{1,14}/gu) || []).map(function (t) { return '=?UTF-8?B?' + b64(t) + '?='; }).join('\r\n ');
   var mime = ['From: ' + x.name + ' <' + MAIL.from + '>', 'To: <' + x.to.replace(/[\r\n<>]/g, '') + '>', 'Subject: ' + subject].concat(x.stop ? ['List-Unsubscribe: <' + x.stop + '>'] : [],
-    ['MIME-Version: 1.0', 'Content-Type: multipart/alternative; boundary="' + cut + '"', ''], part('text/plain', x.body), part('text/html', x.htmlBody), ['--' + cut + '--', '']).join('\r\n');
+    ['MIME-Version: 1.0'], x.file ? ['Content-Type: multipart/mixed; boundary="' + cut + 'f"', '', '--' + cut + 'f'] : [], ['Content-Type: multipart/alternative; boundary="' + cut + '"', ''], part('text/plain', x.body), part('text/html', x.htmlBody), ['--' + cut + '--', ''],
+    x.file ? ['--' + cut + 'f', 'Content-Type: application/pdf; name="' + x.file.name + '"', 'Content-Disposition: attachment; filename="' + x.file.name + '"', 'Content-Transfer-Encoding: base64', '', x.file.b64.replace(/(.{76})/g, '$1\r\n'), '--' + cut + 'f--', ''] : []).join('\r\n');
   Gmail.Users.Messages.send({ raw: Utilities.base64EncodeWebSafe(mime, Utilities.Charset.UTF_8) }, 'me');
 }
 
@@ -377,6 +381,7 @@ function owner_() { if (!isOwner_()) throw new Error('This page is private.'); }
 
 function doGet(e) {
   if (e && e.parameter && e.parameter.show === 'universities') return ContentService.createTextOutput(JSON.stringify({ universities: board_() })).setMimeType(ContentService.MimeType.JSON);
+  if (e && e.parameter && e.parameter.show === 'ambassadors') return ContentService.createTextOutput(JSON.stringify({ ambassadors: ambassadorList_() })).setMimeType(ContentService.MimeType.JSON);
   if (!isOwner_()) return ContentService.createTextOutput('This page is private.');
   return HtmlService.createHtmlOutputFromFile('Admin').setTitle('Marginova admin').addMetaTag('viewport', 'width=device-width,initial-scale=1');
 }
@@ -385,7 +390,9 @@ function getData(days) {
   owner_();
   var read = function (n) { return tab_(n).getDataRange().getValues().slice(1); };
   tidy_();
-  var out = summarise_({ enquiries: read('Enquiries'), learners: read('Learners'), downloads: read('Downloads'), activity: read('Activity') }, Number(days) || 0, Date.now(), Session.getScriptTimeZone());
+  var learners = read('Learners'), activity = read('Activity');
+  var out = summarise_({ enquiries: read('Enquiries'), learners: learners, downloads: read('Downloads'), activity: activity }, Number(days) || 0, Date.now(), Session.getScriptTimeZone());
+  out.ambassadors = ambassadors_(learners, activity); named_(out.learners);
   out.sheet = SpreadsheetApp.getActiveSpreadsheet().getUrl();
   return JSON.stringify(out);
 }
@@ -393,8 +400,9 @@ function getData(days) {
 function getLearners() { // every learner, for the Excel file. The page itself shows the newest 500
   owner_();
   var read = function (n) { return tab_(n).getDataRange().getValues().slice(1); };
-  return JSON.stringify(summarise_({ enquiries: [], learners: read('Learners'), downloads: [], activity: read('Activity') }, 0, Date.now(), Session.getScriptTimeZone(), 1e6).learners);
+  return JSON.stringify(named_(summarise_({ enquiries: [], learners: read('Learners'), downloads: [], activity: read('Activity') }, 0, Date.now(), Session.getScriptTimeZone(), 1e6).learners));
 }
+function named_(list) { var n = {}; people_().forEach(function (p) { n[p.id] = p.name; }); list.forEach(function (x) { x.ambassador = n[x.ambassador] || x.ambassador; }); return list; } // the sheet keeps the ambassador's id
 
 function setStatus(id, status) {
   owner_();
@@ -424,7 +432,7 @@ function summarise_(d, days, now, zone, most) {
   ['visits', 'views', 'starts', 'finishes', 'certificates', 'enquiries', 'learners', 'downloads'].forEach(function (k) { tiles[k] = { now: 0, was: 0 }; });
   var courses = {}, pages = {}, sources = {}, devices = {}, zones = {}, series = {}, people = {}, certs = [];
   var up = function (o, k) { k = k || 'Not known'; o[k] = (o[k] || 0) + 1; };
-  d.learners.forEach(function (r) { if (!r[1]) return; people[r[1]] = { when: ms(r[0]), name: String(r[2]), email: String(r[3]), course: String(r[4]), news: r[5] === 'Yes', country: String(r[6] || ''), university: String(r[7] || ''), faculty: String(r[8] || ''), stage: String(r[9] || ''), heard: String(r[10] || ''), lessons: 0, courses: {}, last: ms(r[0]) }; count('learners', part(ms(r[0]))); });
+  d.learners.forEach(function (r) { if (!r[1]) return; people[r[1]] = { when: ms(r[0]), name: String(r[2]), email: String(r[3]), course: String(r[4]), news: r[5] === 'Yes', country: String(r[6] || ''), university: String(r[7] || ''), faculty: String(r[8] || ''), stage: String(r[9] || ''), heard: String(r[10] || ''), ambassador: String(r[11] || ''), lessons: 0, courses: {}, last: ms(r[0]) }; count('learners', part(ms(r[0]))); });
   d.activity.forEach(function (r) {
     if (!r[0]) return;
     var t = ms(r[0]), p = part(t), what = r[1], id = String(r[3]), who = people[r[9]], name = String(r[4] || r[3]);

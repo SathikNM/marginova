@@ -21,7 +21,7 @@
   /* ---- sending: a few events travel together ---- */
   var page = location.pathname.split("/").pop() || "index.html", queue = [], timer;
   var from = function () {
-    var tag = new URLSearchParams(location.search).get("utm_source"), host = ""; if (tag) return tag.slice(0, 60);
+    var ask = new URLSearchParams(location.search), amb = ask.get("amb"), tag = /^[a-z0-9-]{3,40}$/.test(amb || "") ? "amb-" + amb : ask.get("utm_source"), host = ""; if (tag) return tag.slice(0, 60);
     try { host = new URL(document.referrer).hostname.replace(/^www\./, ""); } catch (e) {}
     return !host || host === location.hostname ? "Direct" : host;
   };

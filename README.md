@@ -23,7 +23,8 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pages.mjs` and the browser part in `assets/js/community.js`.
 - **WhatsApp group:** paste the invite link into `community` in `assets/js/config.js`. Every group button appears then. Without a link they stay hidden.
 - **Weekly challenge:** a new problem opens each Monday from `weeklyStart`, without a build. Add more to the end of `weekly`. Answers arrive in the admin inbox as enquiries.
-- **Best weekly answers and ambassadors:** add one line to `weeklyBest` or `ambassadors`, after the student agrees to be named.
+- **Best weekly answers:** add one line to `weeklyBest`, after the student agrees to be named.
+- **Ambassadors:** approve an application in the admin page (Enquiries or Ambassadors tab). The script then emails the dashboard link. Someone who ticked the consent box on the application joins the list in the course sign-up form at once, and anyone else joins it when they sign the agreement. `ambassador-dashboard.html` and `assets/js/ambassador.js` are the dashboard, and `_build/admin/Ambassadors.gs` is the other side: the emailed sign-in codes, the agreement text, the signatures and the PDF. It is a second file in the same live script as `Code.gs`, so paste both, and update both deployments. Never change an agreement version that somebody has signed: add a new version and set `AGREEMENT` to it. An ambassador's link ends in `?amb=` and their id, which chooses them in the sign-up form and counts visits.
 - **Leaderboard:** the inbox script sends university totals only (`board_` in `_build/admin/Code.gs`), for universities with three or more learners. To join two spellings, add a row to the Universities tab of the sheet: the name as typed, then the name to show. An empty second cell hides the name.
 - **CV template:** `_build/cv-template.py` makes it.
 
