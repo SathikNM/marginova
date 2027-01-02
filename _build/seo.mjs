@@ -28,6 +28,7 @@ const head = {
   'checkup.html': ['Free Profit Check-Up for Your Business | Marginova'],
   'reports.html': ['Free Excel Finance Templates and Sample Reports | Marginova', 'Free Excel templates and sample reports: management report, budget, 13-week cash forecast, three-statement model, price volume mix and board pack.'],
   'sample-board-pack.html': ['Board Pack Example with KPIs and Variance | Marginova', 'A full board pack example to read online: KPIs, budget variance, cash, bank limits, forecast, 2027 budget, risks and decisions. PDF and Excel too.'],
+  'board-pack-maker.html': ['Free Board Pack Maker: Excel to PDF Report | Marginova', 'Free board pack generator. Type your numbers or upload Excel and get KPIs, budget variance, cash, forecast, risks and decisions as a PDF. No account.'],
   'sample-report.html': ['Management Report Example with Commentary | Marginova'],
   'ai-prompts.html': ['AI Prompts for Finance and FP&A, Free to Copy | Marginova', 'Free AI prompts for finance: variance commentary, forecasts, board questions, payment reminders and learning finance. Copy, paste and check.'],
   'ai-check.html': ['AI Readiness Check for Finance Teams | Marginova'],
