@@ -548,3 +548,6 @@ video.lesson{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);bac
 /* finance jobs (jobs.html) */
 .jobband{padding-top:clamp(24px,3vw,40px)}.joblist{list-style:none}.joblist li{display:grid;gap:16px 32px;padding:24px 0;border-bottom:1px solid var(--line)}.joblist h3{margin:12px 0 6px;overflow-wrap:anywhere}.joblist p{color:var(--soft)}.joblist small{display:block;margin-top:4px;font-size:.95rem;color:var(--soft)}.joblist .btn{justify-self:start}.jobsrc{margin-top:36px}
 @media(min-width:760px){.joblist li{grid-template-columns:1fr auto;align-items:center}}
+/* sample board pack */
+.packnav{position:sticky;top:88px;z-index:5;background:var(--wash);padding-block:14px;margin-bottom:14px}
+.pack{list-style:none;display:grid;gap:26px;max-width:1120px;margin-inline:auto}.pack li{scroll-margin-top:170px}.pack a,.packshot{display:block}.pack img,.packshot img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px #1a3f991a}

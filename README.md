@@ -62,7 +62,8 @@ The words, the date and the page are in `_build/live-class.mjs`.
 - `_build/videos.mjs`: the video list. To add your own recording, put the `.mp4` and a `.jpg` cover in `videos/`, or paste a YouTube link into `youtube`. `_build/render-videos.mjs` made the three animated ones
 - `_build/course-claude.mjs`: the Claude for FP&A course: slides, narration, tasks and questions. `_build/course-prompts.mjs` holds its prompts and `_build/answers` the answers Claude gave. `live(...)` replays a prompt and its answer, and `calc(...)` lists what to do in the spreadsheet recording. The files are in `downloads/claude-fpa` (made by `_build/course-files.py`) and are open to everyone, without the email step
 - `downloads/`: the report files. To add one, put it here and add an entry to `reports` in `_build/content.mjs`
-- `_build/workbooks.py` and `_build/board-pack.html`: the sources of the Excel files and the board pack
+- `_build/workbooks.py`: the source of the Excel reports
+- `_build/boardpack/`: the sample board pack. `model.py` holds every number of the made-up company, `pack.py` writes the pages and `workbook.py` the Excel file. After a change, run `bash _build/boardpack/publish.sh` and then the build. It needs Playwright, openpyxl, LibreOffice, Pillow and Poppler, and it stops if a page overflows or if the Excel file and the pack disagree
 - `_build/learn.mjs`: the starter courses, learning paths and the first ten practice projects
 - `_build/projects/`: the other practice projects, in Python. Run `python3 _build/projects/make.py [ids]` to rebuild the working and completed files. It needs openpyxl and LibreOffice, checks each main number a second way and writes `made.json`
 - `_build/project-pages.mjs`: the projects page, the page of each project, and the guidance for the older projects

@@ -146,7 +146,7 @@ ${T('A tight fortnight, simplified. Illustrative figures.', ['', 'Week 8', 'Week
 <p>Ask what a director would do differently after reading it. If the answer is nothing, move the page to an appendix or drop it.</p>
 <h2>Check the numbers against each other</h2>
 <p>Trust goes quickly when cash on page 2 differs from cash on page 9. Before you send the pack, check that profit, cash and headcount match everywhere they appear, and that the forecast begins from the actual figures you are reporting.</p>
-<p class="note">See how the first pages can look in the <a href="sample-report.html">sample report</a>.</p>` },
+<p class="note">See all of this in our <a href="sample-board-pack.html">sample board pack</a>, which you can read online.</p>` },
   { id: 'model-checks', vis: 'checks', cat: 'Financial modelling', bg: 'var(--pale)', svc: 'financial-modelling',
     title: 'Seven checks before you trust a financial model', line: 'Most serious model errors show up in under an hour if you know where to look.',
     body: `<p>You have been handed a model, and a real decision depends on it. You do not need to read every formula. Run these seven checks first.</p>
@@ -209,8 +209,8 @@ export const reports = [
     inside: ['Scenario switch that drives the whole model', 'Every assumption on one sheet', 'Five checks that must pass'], files: [['Excel', 'marginova-three-statement-model.xlsx']] },
   { id: 'price-volume-mix', vis: 'variance', svc: 'variance-analysis', name: 'Price, volume, mix and cost analysis', line: 'Shows how much of a gross profit change came from each cause, product by product.',
     inside: ['Five sample products', 'Four effects that add up to the full change', 'Bridge chart ready to paste into a report'], files: [['Excel', 'marginova-price-volume-mix.xlsx']] },
-  { id: 'board-pack', vis: 'board', svc: 'board-investor-reporting', name: 'Board pack', line: 'Seven pages: summary, results, bridge, outlook, cash, risks and the decisions needed.',
-    inside: ['Every heading states its conclusion', 'Numbers agree from page to page', 'Decisions listed on the summary page'], files: [['PDF', 'marginova-board-pack.pdf']] }
+  { id: 'board-pack', vis: 'board', svc: 'board-investor-reporting', name: 'Board pack', line: 'A 26-page pack for a made-up medical supplies company. Five questions lead from the result to the decisions.',
+    inside: ['Budget, variance, 14 KPIs, cash, bank limits, forecast and next year’s budget', 'Every heading states its conclusion, and every page says what comes next', 'The Excel file works out profit, variance and KPIs for any period you choose'], files: [['PDF', 'marginova-board-pack.pdf'], ['Excel', 'marginova-board-pack.xlsx']], view: 'sample-board-pack.html' }
 ];
 
 // Practice topics on the Courses page. "answer" is a number; "why" appears after the student checks.
