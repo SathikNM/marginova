@@ -79,6 +79,8 @@
   };
   var ask = function (then) { if (!box) build(); again = then || null; box.showModal(); var first = box.querySelector("#su-name"); (first.value ? box.querySelector("#su-email") : first).focus(); };
 
+  window.MNV_SIGNUP = { isIn: isIn, ask: ask }; // for other pages that need the sign-up, such as the Excel test
+
   /* ---- course pages stay closed until the form is sent ---- */
   var list = document.querySelector(".lessons[data-course],.csteps[data-course]"), covers = [];
   var open = function () {

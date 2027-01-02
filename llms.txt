@@ -118,6 +118,8 @@
 - [Weekly challenge](https://marginovaai.com/weekly.html): One short finance problem each week.
 - [University leaderboard](https://marginovaai.com/leaderboard.html): Universities by courses finished and learners, as totals only.
 - [Job-ready kit](https://marginovaai.com/job-kit.html): CV template, interview questions with answers and certificates on LinkedIn.
+- [Interview preparation](https://marginovaai.com/interview-prep.html): FP&A interview questions with model answers and a practice interview.
+- [Practice Excel test](https://marginovaai.com/excel-test.html): A 45-minute Excel test for finance interviews, with a score and an answer file.
 - [Student ambassadors](https://marginovaai.com/ambassadors.html): A volunteer role for one student at each university.
 
 ## Practice projects

@@ -1,0 +1,182 @@
+{
+ "co": "Puffin Travel Goods",
+ "lines": 256,
+ "products": [
+  "Large case",
+  "Cabin case",
+  "Backpack",
+  "Laptop bag",
+  "Travel pillow",
+  "Packing cubes"
+ ],
+ "words": [
+  "Revenue for the half year was 341,071 at a gross margin of 43.8%, and June finished 2,587 below budget.",
+  "Discounts on backpacks and cabin cases explain 2,086 of that gap, fewer units and a different mix explain the rest, and the margin fell from 44.5% in January to April to 42.6% in May and June.",
+  "I would ask who approved the discounts, and hold the list price on backpacks until we know, because backpacks earn more than any other product."
+ ],
+ "questions": [
+  {
+   "q": "How many lines in the sales list are a second copy of an invoice?",
+   "how": "Count each invoice number down the list. The second time it appears, it is a copy.",
+   "tol": 0.1,
+   "kind": "",
+   "answer": 4,
+   "slips": [],
+   "learn": "excel"
+  },
+  {
+   "q": "What is the total revenue for the six months? Leave the copies out and keep the credit notes in.",
+   "how": "Units × price for each line, with 0 units for a copy.",
+   "tol": 1.5,
+   "kind": "",
+   "answer": 341071.44,
+   "slips": [
+    [
+     345550.44,
+     "You counted the copied invoices. Take them out first."
+    ],
+    [
+     342131.44,
+     "You left out the credit notes. They reduce revenue, so they stay in."
+    ]
+   ],
+   "learn": "excel"
+  },
+  {
+   "q": "How much of that revenue comes from the North?",
+   "how": "Some lines say “North ” with a space at the end. TRIM cleans them, then SUMIFS finds them all.",
+   "tol": 1.5,
+   "kind": "",
+   "answer": 75260.8,
+   "slips": [
+    [
+     68268.8,
+     "Some lines are missing. Look for a space after the word North."
+    ],
+    [
+     78215.8,
+     "You counted the copied invoices. Take them out first."
+    ]
+   ],
+   "learn": "excel"
+  },
+  {
+   "q": "What is the gross profit for the six months?",
+   "how": "Revenue less units × unit cost. Look up the cost of each product.",
+   "tol": 1.5,
+   "kind": "",
+   "answer": 149446.44,
+   "slips": [
+    [
+     151328.44,
+     "You counted the copied invoices. Take them out first."
+    ],
+    [
+     149871.44,
+     "You left out the credit notes. They reduce profit, so they stay in."
+    ]
+   ],
+   "learn": "excel"
+  },
+  {
+   "q": "What is the gross margin, in %? Give one decimal.",
+   "how": "Gross profit ÷ revenue.",
+   "tol": 0.06,
+   "kind": "%",
+   "answer": 43.82,
+   "slips": [
+    [
+     77.99,
+     "That is the markup on cost. Divide by revenue instead."
+    ],
+    [
+     50.75,
+     "You averaged the six margins. Divide total profit by total revenue."
+    ]
+   ],
+   "learn": "foundations"
+  },
+  {
+   "q": "Which product earns the most gross profit?",
+   "how": "Add up gross profit by product, then take the largest. It is not the product with the most revenue.",
+   "tol": 0,
+   "kind": "pick",
+   "answer": "Backpack",
+   "slips": [
+    [
+     "Large case",
+     "That one has the most revenue. Look at profit."
+    ]
+   ],
+   "learn": "ratios"
+  },
+  {
+   "q": "How far is June revenue from the budget for June? Use a minus sign if it is below.",
+   "how": "June revenue less budget units × budget price for the six products.",
+   "tol": 1.5,
+   "kind": "",
+   "answer": -2587.0,
+   "slips": [
+    [
+     2587.0,
+     "The amount is right and the sign is wrong. Actual less budget."
+    ]
+   ],
+   "learn": "variance"
+  },
+  {
+   "q": "How much of that gap comes from price? Use a minus sign if price hurt.",
+   "how": "For each product: June units × (actual price − budget price). In total, June revenue less June units at the budget price.",
+   "tol": 1.5,
+   "kind": "",
+   "answer": -2086.0,
+   "slips": [
+    [
+     2086.0,
+     "The amount is right and the sign is wrong."
+    ],
+    [
+     -501.0,
+     "That is the part from volume and mix. Price is the rest."
+    ]
+   ],
+   "learn": "variance"
+  },
+  {
+   "q": "Forecast revenue for the full year. Assume that each month from July to December is 5% above the average of April, May and June.",
+   "how": "Six months of actual revenue, plus 6 × the average of April to June × 1.05.",
+   "tol": 3,
+   "kind": "",
+   "answer": 705405.56,
+   "slips": [
+    [
+     688056.32,
+     "You left out the 5%."
+    ],
+    [
+     364334.12,
+     "That is July to December only. Add the first six months."
+    ],
+    [
+     699196.45,
+     "You used the average of all six months. Use April to June."
+    ]
+   ],
+   "learn": "forecasting"
+  },
+  {
+   "q": "At the six-month gross margin, how much revenue does the company need each month to cover its fixed costs?",
+   "how": "Fixed costs ÷ gross margin.",
+   "tol": 60,
+   "kind": "",
+   "answer": 47926.87,
+   "slips": [
+    [
+     21000,
+     "Those are the fixed costs. Divide them by the margin."
+    ]
+   ],
+   "learn": "costs"
+  }
+ ]
+}
