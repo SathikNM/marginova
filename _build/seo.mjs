@@ -3,9 +3,11 @@
 // Everything here must also be true on the page itself. Do not add ratings, prices or clients that the site does not show.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { packHead, packs, packFile } from './packs/pages.mjs';
 
 // [title, description] for pages where the words people search differ from the heading. Titles stay under about 60 characters.
 const head = {
+  ...packHead,
   'index.html': ['Marginova: Free AI and FP&A Courses, Part-Time Analysts', 'AI Finance for all. Marginova offers {courses} free FP&A and AI finance courses with certificates, {agents} free finance tools, and part-time analysts for companies.'],
   'courses.html': ['Free FP&A and Finance Courses with Certificates | Marginova', '{courses} free online finance courses with certificates: FP&A, Excel, budgeting, forecasting, financial modelling, Power BI and AI for finance.'],
   'ai-pro.html': ['Free AI for Finance Courses, in Three Levels | Marginova', 'Learn AI for finance free: {ai} courses on ChatGPT, Claude, Copilot and Gemini for FP&A and accounting, plus {agents} finance tools and ready prompts.'],
@@ -177,7 +179,7 @@ ${[li('Find your finance path', 'quiz.html', 'Five questions that give the right
 ${projects.map(k => li(k.name, `project-${k.id}.html`, `${k.cat}, ${k.level.toLowerCase()}. ${plain(k.brief)}`)).join('\n')}
 
 ## Articles and references
-${[...posts.map(p => li(p.title, `article-${p.id}.html`, p.line)), li('Glossary', 'glossary.html', `${terms} finance terms in plain words.`), li('Checklists', 'checklists.html', 'Month-end close, tight cash, budgets, board packs and funding.'), li('Sample reports', 'reports.html', 'Sample financial reports and Excel files.')].join('\n')}
+${[...posts.map(p => li(p.title, `article-${p.id}.html`, p.line)), li('Glossary', 'glossary.html', `${terms} finance terms in plain words.`), li('Checklists', 'checklists.html', 'Month-end close, tight cash, budgets, board packs and funding.'), li('Sample reports', 'reports.html', 'Sample financial reports and Excel files.'), li('50 report packs', 'report-packs.html', 'Sample report packs on cash, budgets, margins, investors, deals and single industries, each with a PDF and an Excel file.'), ...packs.map(p => li(p.name, packFile(p), p.question))].join('\n')}
 
 ## Free finance tools
 ${live.list.map(a => li(a.name, `agent-${a.id}.html`, a.line)).join('\n')}

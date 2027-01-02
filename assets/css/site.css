@@ -551,6 +551,8 @@ video.lesson{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);bac
 /* sample board pack */
 .packnav{position:sticky;top:88px;z-index:5;background:var(--wash);padding-block:14px;margin-bottom:14px}
 .pack{list-style:none;display:grid;gap:26px;max-width:1120px;margin-inline:auto}.pack li{scroll-margin-top:170px}.pack a,.packshot{display:block}.pack img,.packshot img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px #1a3f991a}
+/* report packs (report-packs.html) */
+.rpacks{list-style:none;padding:0;margin:clamp(28px,3.4vw,44px) 0 0;display:grid;gap:clamp(28px,3vw,44px) 28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.rpacks a{display:grid;gap:6px;color:var(--ink);text-decoration:none}.rpacks img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;transition:border-color .2s}.rpacks a:hover img,.rpacks a:focus-visible img{border-color:var(--blue)}.rpacks b{font:600 1.2rem/1.25 var(--head)}.rpacks a:hover b{text-decoration:underline;text-underline-offset:.18em}.rpacks span,.rpacks small{color:var(--soft)}.rpacks small{font-size:.95rem}
 /* board pack maker (board-pack-maker.html) */
 .bp-top{padding-block:clamp(28px,3.4vw,48px)}.bp-top h1{font-size:clamp(2.1rem,3.6vw,3rem)}.bp-safe{margin-top:16px;max-width:80ch}
 .bpm{padding:16px max(2vw,14px) 28px;background:var(--wash);border-block:1px solid var(--line);scroll-margin-top:88px}

@@ -349,7 +349,7 @@
     try { known = sessionStorage.getItem("mnv-reports") === "1"; } catch (e) {}
     var save = function (file) {
       var a = document.createElement("a");
-      a.href = "downloads/" + file; a.download = file;
+      a.href = "downloads/" + file; a.download = file.split("/").pop();
       document.body.appendChild(a); a.click(); a.remove();
     };
     $$("[data-file]").forEach(function (b) {

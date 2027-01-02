@@ -52,7 +52,7 @@ export const wordless = {
   'board-investor-reporting': 'table', 'ai-finance': 'robotdesk', 'pricing-profitability': 'tag', 'strategic-planning': 'chess',
   'r-management-report': 'clipboard', 'r-budget-and-forecast': 'calendar', 'r-13-week-cash': 'thirteen', 'r-three-statement-model': 'gears', 'r-price-volume-mix': 'tagbox', 'r-board-pack': 'table',
   'insights.html': 'read', 'videos.html': 'play', 'course-claude-fpa.html': 'claude', 'projects.html': 'flag', 'paths.html': 'threeroads', 'checklists.html': 'checklist', 'challenge.html': 'chess',
-  'labs.html': 'labbench', 'competitions.html': 'trophy', 'tools.html': 'toolbox', 'agents.html': 'robotdesk', 'ai-check.html': 'gauges', 'reports.html': 'stack', 'glossary.html': 'books',
+  'labs.html': 'labbench', 'competitions.html': 'trophy', 'tools.html': 'toolbox', 'agents.html': 'robotdesk', 'ai-check.html': 'gauges', 'reports.html': 'stack', 'report-packs.html': 'clipboard', 'glossary.html': 'books',
   // short projects, in the order of the list in ai.mjs
   'p-0': 'bug', 'p-1': 'thirteen', 'p-2': 'tag', 'p-3': 'table', 'p-4': 'target', 'p-5': 'calendar', 'p-6': 'rocket', 'p-7': 'robotdesk', 'p-8': 'levers',
   student: 'books', analyst: 'desk', manager: 'table', owner: 'runway'

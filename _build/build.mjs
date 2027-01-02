@@ -1,6 +1,7 @@
 // Writes every HTML page into the folder above. Run: node _build/build.mjs
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { makerPage } from './boardpack/page.mjs';
+import { packs, packFile, libraryPage, packPage } from './packs/pages.mjs';
 import { visuals, lesson } from './visuals.mjs';
 import { titled, wordless, byTopic } from './thumbs.mjs';
 import { createHash } from 'node:crypto';
@@ -47,10 +48,10 @@ const library = [['insights.html', 'Articles'], ['videos.html', 'Videos'], ['che
 const inLibrary = ['resources.html', 'insights.html', 'tools.html', 'ai.html', 'agents.html'];
 // menus: [title, [[page, name, what it is]]]
 const menu = groups => `<div class="mega m${groups.length}">${groups.map(([t, l]) => `<section><h3>${t}</h3>${l.map(([u, n, d]) => `<a href="${u}">${n}${d ? `<small>${d}</small>` : ''}</a>`).join('')}</section>`).join('')}</div>`;
-const freeMenu = menu([['Read and watch', [['insights.html', 'Articles'], ['videos.html', 'Videos'], ['checklists.html', 'Checklists'], ['glossary.html', 'Glossary'], ['resources.html', 'See everything free']]], ['Use on your own numbers', [['board-pack-maker.html', 'Board pack maker'], ['agents.html', 'AI agents'], ['ai-prompts.html', 'AI prompts'], ['checkup.html', 'Profit check-up'], ['tools.html', 'Calculators'], ['ai-check.html', 'AI readiness check']]], ['Practise', [['projects.html', 'Practice projects'], ['challenge.html', 'Company challenge'], ['reports.html', 'Sample reports'], ['interview-prep.html', 'Interview preparation'], ['job-kit.html', 'Job-ready kit'], ['jobs.html', 'Finance jobs'], ['certificate.html', 'Badges and certificates']]]]);
+const freeMenu = menu([['Read and watch', [['insights.html', 'Articles'], ['videos.html', 'Videos'], ['checklists.html', 'Checklists'], ['glossary.html', 'Glossary'], ['resources.html', 'See everything free']]], ['Use on your own numbers', [['board-pack-maker.html', 'Board pack maker'], ['agents.html', 'AI agents'], ['ai-prompts.html', 'AI prompts'], ['checkup.html', 'Profit check-up'], ['tools.html', 'Calculators'], ['ai-check.html', 'AI readiness check']]], ['Practise', [['projects.html', 'Practice projects'], ['challenge.html', 'Company challenge'], ['reports.html', 'Sample reports'], ['report-packs.html', '50 report packs'], ['interview-prep.html', 'Interview preparation'], ['job-kit.html', 'Job-ready kit'], ['jobs.html', 'Finance jobs'], ['certificate.html', 'Badges and certificates']]]]);
 const studentMenu = [['weekly.html', 'Weekly challenge', 'One short problem, Monday to Sunday'], ['leaderboard.html', 'University leaderboard', 'Learners and finished courses'], ['competitions.html', 'All competitions', 'How they work, and the rules'], [`${current.id}.html`, current.name, 'The first case'], ['winners.html', 'Winners', 'Names and their work'], ['sample-entry.html', 'Sample entry', 'Marked with the judges’ five points'], ['projects.html', 'Sample projects', 'Warm up with a file and an answer']];
 const storyMenu = [['stories.html', 'Student stories', 'Real people, with their agreement'], ['winners.html', 'Competition winners', 'The top three of each case'], ['stories.html#write', 'Write your story', 'A short post about your work'], ['ambassadors.html', 'Student ambassadors', 'One student at each university'], ['invite.html', 'Invite a friend', 'A badge when three friends join'], ['certificate.html', 'Badges and certificates', 'Show what you finished']];
-const companyMenu = menu([['Work with us', [['part-time-analyst.html', 'Part-time analyst', 'Every month, for one agreed fee'], ['short-projects.html', 'Short-term projects', 'One problem, one fee'], ['training.html', 'Team training', 'Built on your own reports'], ['how-we-work.html', 'How we work', 'The first 90 days'], ['reports.html', 'Sample reports', 'See what you would get']]], ['What we can take on', [...services.map(s => [`service-${s.id}.html`, s.name]), ['services.html', 'See all services']]]]);
+const companyMenu = menu([['Work with us', [['part-time-analyst.html', 'Part-time analyst', 'Every month, for one agreed fee'], ['short-projects.html', 'Short-term projects', 'One problem, one fee'], ['training.html', 'Team training', 'Built on your own reports'], ['how-we-work.html', 'How we work', 'The first 90 days'], ['reports.html', 'Sample reports', 'See what you would get'], ['report-packs.html', '50 report packs', 'One for each question']]], ['What we can take on', [...services.map(s => [`service-${s.id}.html`, s.name]), ['services.html', 'See all services']]]]);
 const drop = (name, on, inside, badge = '') => `<details class="drop${inside.includes('mega') ? ' wide' : ''}"><summary${on ? ' aria-current="true"' : ''}>${name}${badge}</summary>${inside}</details>`;
 const plainMenu = l => `<div>${l.map(([u, n, d]) => `<a href="${u}">${n}<small>${d}</small></a>`).join('')}</div>`;
 const bar = `<aside class="strip" data-comp="${current.id}" data-opens="${current.opens}" data-closes="${current.closes}" data-results="${current.results}" aria-label="News"><div class="in"><a href="${current.id}.html"><b data-comp-say>${current.opens ? '' : 'Opens soon'}</b><span><strong>${current.name}</strong>, our first student competition</span></a><p><a href="insights.html">Articles</a><a href="agents.html">AI agents</a><a href="about.html">About</a><a href="contact.html">Talk to us</a></p></div></aside>`;
@@ -102,7 +103,7 @@ ${body}
 <nav aria-label="Courses"><h3>Courses</h3>${learning.map(([u, n]) => `<a href="${u}">${n}</a>`).join('')}</nav>
 <nav aria-label="Resources"><h3>Resources</h3>${library.map(([u, n]) => `<a href="${u}">${n}</a>`).join('')}</nav>
 <nav aria-label="Students"><h3>Students</h3><a href="quiz.html">Find your path</a><a href="interview-prep.html">Interview preparation</a><a href="job-kit.html">Job-ready kit</a><a href="jobs.html">Finance jobs</a><a href="weekly.html">Weekly challenge</a><a href="leaderboard.html">University leaderboard</a><a href="ambassadors.html">Ambassadors</a><a href="invite.html">Invite a friend</a><a href="competitions.html">Competitions</a><a href="winners.html">Winners</a><a href="sample-entry.html">Sample entry</a><a href="projects.html">Practice projects</a><a href="stories.html">Success stories</a><a href="certificate.html">Certificates</a></nav>
-<nav aria-label="Company"><h3>Marginova</h3><a href="services.html">Services</a><a href="reports.html">Sample reports</a><a href="training.html">Team training</a><a href="how-we-work.html">How we work</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
+<nav aria-label="Company"><h3>Marginova</h3><a href="services.html">Services</a><a href="reports.html">Sample reports</a><a href="report-packs.html">50 report packs</a><a href="training.html">Team training</a><a href="how-we-work.html">How we work</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
 <div><h3>Contact</h3><a href="contact.html">Send a message</a><a data-c="email" hidden></a><a data-c="phone" hidden></a><a data-c="whatsapp" hidden></a><a data-wa hidden>WhatsApp group</a><a data-c="linkedin" hidden></a><span data-c="location" hidden style="display:block;padding:7px 0"></span></div>
 <div class="base"><span>© 2026 Marginova</span><span>Sample figures on this site are illustrative.</span></div>
 </div></footer>
@@ -174,6 +175,7 @@ const shelf = [
   ['agents.html', 'AI agents', `${live.list.length} free agents that work on your own figures.`, 'agent', 'i'],
   ['ai-check.html', 'AI readiness check', 'Ten questions that show what to fix before you automate.', 'plan', ''],
   ['reports.html', 'Sample reports', `${reports.length} reports and working files to download once you leave your email.`, 'board', 'g'],
+  ['report-packs.html', `${packs.length} report packs`, 'One for each question: cash, budgets, margins, investors and single industries. Read them online.', 'report', 'b'],
   ['glossary.html', 'Glossary', `${terms} finance terms in plain words, with the sums.`, 'report', '']
 ];
 
@@ -375,9 +377,14 @@ ${cta('Need more than a calculator?', 'We build the full model behind these answ
 /* ---------- report library ---------- */
 page('reports.html', 'Sample financial reports to download | Marginova', 'Sample financial reports: management report, budget and forecast, 13-week cash forecast, three-statement model, price volume mix analysis and board pack.', `
 <section class="on-blue fanwrap"><div class="band"><div class="in split even"><div><h1>Sample reports you can open, change and learn from</h1><p class="lead" style="margin-top:20px">The Excel files have working formulas and clear input cells. Leave your email, download the file, and replace our made-up numbers with your own.</p><nav class="jump" aria-label="Reports">${reports.map(r => `<a href="#${r.id}">${r.name}</a>`).join('')}</nav></div><div class="fan" aria-hidden="true">${['model', 'forecast', 'cash', 'report'].map(v => `<div>${visuals[v]()}</div>`).join('')}</div></div></div></section>
+<section class="band goldband" style="padding-block:clamp(40px,5vw,64px)"><div class="in split"><div><h2>Looking for one topic? Read ${packs.length} more packs</h2><p class="lead" style="margin-top:14px">Each one answers a different question, from a weekly flash report to a company valuation, with its own Excel file.</p></div><div class="btns" style="margin:0"><a class="btn" href="report-packs.html">See the ${packs.length} packs</a></div></div></section>
 <section class="band"><div class="in library">${reports.map(r => `<article id="${r.id}"><figure class="shot">${view(wordless['r-' + r.id])}</figure><div><h2>${r.name}</h2><p class="lead">${r.line}</p>${ticks(r.inside)}<div class="btns">${getBtns(r)}${r.view ? `<a class="btn line" href="${r.view}">Read online</a>` : ''}</div><a class="more" href="service-${r.svc}.html">Have us build this for you</a></div></article>`).join('')}</div></section>
 ${gate}
 ${cta('Need a report that is not here?', 'Tell us what it should answer, and we will tell you whether we can prepare it.', false)}`, 'reports.html');
+
+/* ---------- 50 report packs: packs/pages.mjs ---------- */
+page(...libraryPage(cta));
+for (const p of packs) page(...packPage(p, { cta, gate, getBtns }));
 
 /* ---------- course: Claude for FP&A ---------- */
 page(`${course.id}.html`, `${cname} course | Marginova`, `Ten recorded lessons on using Claude for variance analysis, forecasting, model audits, SaaS metrics, cash and board reporting.`, `
@@ -690,6 +697,7 @@ const ask = [
   ...projects.map(p => ['Short project', p[0], `You send: ${p[1].toLowerCase()}. You get: ${p[2].toLowerCase()}. About ${p[3]} working days.`, 'short-projects.html']),
   ...checklists.map(k => ['Checklist', k.name, k.line, `checklists.html#${k.id}`]),
   ...reports.map(r => ['Sample report', r.name, r.line, `reports.html#${r.id}`]),
+  ...packs.map(p => ['Report pack', p.name, `${p.question} ${p.line}`, packFile(p)]),
   ...videos.map(v => ['Video', v.title, v.line, `videos.html#${v.id}`]),
   ...live.list.map(a => ['Free agent', a.name, a.line, `agent.html#${a.id}`]),
   // answers to the questions visitors ask most

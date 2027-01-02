@@ -290,6 +290,57 @@
 - [Glossary](https://marginovaai.com/glossary.html): 51 finance terms in plain words.
 - [Checklists](https://marginovaai.com/checklists.html): Month-end close, tight cash, budgets, board packs and funding.
 - [Sample reports](https://marginovaai.com/reports.html): Sample financial reports and Excel files.
+- [50 report packs](https://marginovaai.com/report-packs.html): Sample report packs on cash, budgets, margins, investors, deals and single industries, each with a PDF and an Excel file.
+- [13-week cash forecast](https://marginovaai.com/pack-13-week-cash.html): Can we pay everyone for the next 13 weeks, and which week is the tightest?
+- [12-month cash flow plan](https://marginovaai.com/pack-12-month-cash-flow.html): We sell most of our goods in summer. How much must we borrow in spring, and when can we pay it back?
+- [Group cash and bank report](https://marginovaai.com/pack-bank-position.html): Where is our cash, how safe is it, and how much of it could work harder?
+- [Working capital review](https://marginovaai.com/pack-working-capital.html): Sales grew and profit is fine. Why is there never any cash?
+- [Customer payments report](https://marginovaai.com/pack-late-payers.html): Who owes us money, how late are they, and who do we call first?
+- [Cash runway report](https://marginovaai.com/pack-startup-runway.html): When does the money run out, and when must we start raising more?
+- [Bank loan and covenant report](https://marginovaai.com/pack-loan-covenants.html): Will we pass every bank test, and how much could profit fall before we fail one?
+- [Currency risk report](https://marginovaai.com/pack-currency-risk.html): How much profit would we lose if the dollar or the euro fell by 10%?
+- [Monthly management accounts](https://marginovaai.com/pack-management-accounts.html): How did May go, what does the balance sheet say, and where did the cash go?
+- [Weekly flash report](https://marginovaai.com/pack-weekly-flash.html): What happened this week, and what must we do by Monday?
+- [KPI dashboard](https://marginovaai.com/pack-kpi-dashboard.html): Which measures move our profit, and which ones need help now?
+- [Quarterly business review](https://marginovaai.com/pack-quarterly-review.html): Did each business unit do what it promised, and what changes next quarter?
+- [Annual results pack](https://marginovaai.com/pack-year-end-results.html): What kind of year was 2026, and is the company stronger than five years ago?
+- [Branch performance report](https://marginovaai.com/pack-branch-performance.html): Which branches make the money, which ones lose it, and what do we do with each?
+- [Month-end close report](https://marginovaai.com/pack-month-end-close.html): Why does our month end take so long, and how do we close in five days?
+- [Annual budget pack](https://marginovaai.com/pack-annual-budget.html): What will we earn next year, what must be true for it, and what are we asking the board to approve?
+- [Rolling 12-month forecast](https://marginovaai.com/pack-rolling-forecast.html): Where will we finish this year, what changed since last month, and what do the next 12 months look like?
+- [Three futures: scenario plan](https://marginovaai.com/pack-scenario-plan.html): What happens to profit and cash if prices fall, and what would we do about it?
+- [Headcount plan](https://marginovaai.com/pack-headcount-plan.html): Whom do we hire, when do they start, and what will the team cost?
+- [Investment budget](https://marginovaai.com/pack-capex-plan.html): We have money for about half of the projects. Which ones do we choose?
+- [Zero-based cost budget](https://marginovaai.com/pack-zero-based-budget.html): If we started from zero today, which costs would we choose to pay?
+- [Forecast accuracy report](https://marginovaai.com/pack-forecast-accuracy.html): Can we trust our forecast, and who should change how they make it?
+- [Three-year growth plan](https://marginovaai.com/pack-three-year-plan.html): How do we double the company in three years without running out of cash?
+- [Budget variance report](https://marginovaai.com/pack-budget-variance.html): We sold more bikes than planned. Why did gross profit fall?
+- [Price increase paper](https://marginovaai.com/pack-price-increase.html): How much can we raise prices before we lose more than we gain?
+- [Product profitability report](https://marginovaai.com/pack-product-profitability.html): Which products really earn money after all their costs?
+- [Customer profitability report](https://marginovaai.com/pack-customer-profitability.html): Our largest customer wants a bigger discount. Do we make money from them at all?
+- [Overhead cost review](https://marginovaai.com/pack-overhead-review.html): Overheads grow faster than sales. Where does the money go, and what is growth really worth?
+- [Purchasing and supplier report](https://marginovaai.com/pack-purchasing-savings.html): Where do we overpay, and which suppliers could stop our business?
+- [Stock health report](https://marginovaai.com/pack-stock-report.html): We have too much stock, and customers still cannot get what they want. Why?
+- [Subscription metrics report](https://marginovaai.com/pack-saas-metrics.html): Our subscriptions grow fast. Is that growth healthy, or do new customers hide the ones we lose?
+- [Customer retention report](https://marginovaai.com/pack-cohort-retention.html): How many customers stay after the first boxes, and are newer customers better than older ones?
+- [Unit economics report](https://marginovaai.com/pack-unit-economics.html): Do we earn more from a customer than we pay to win one, and in which channel?
+- [Sales pipeline and forecast](https://marginovaai.com/pack-sales-pipeline.html): Will we reach the quarter’s sales goal with the deals we have today?
+- [Marketing return report](https://marginovaai.com/pack-marketing-return.html): Which marketing money brings guests we would not have had anyway?
+- [Quarterly investor update](https://marginovaai.com/pack-investor-update.html): What do our investors need to know this quarter, and how can they help?
+- [Investment decision paper](https://marginovaai.com/pack-investment-appraisal.html): Should we spend £2.4 million on a new oven line?
+- [Company valuation report](https://marginovaai.com/pack-company-valuation.html): What is the company worth today, and what would change that?
+- [Fundraising and ownership pack](https://marginovaai.com/pack-fundraising-pack.html): How much money should we raise, and how much of the company will we give away?
+- [Acquisition paper](https://marginovaai.com/pack-acquisition-paper.html): Should we buy our smaller rival, and what is the most we should pay?
+- [Quality of earnings report](https://marginovaai.com/pack-due-diligence.html): The seller says EBITDA is 6,480. How much of it is real and will come back next year?
+- [Bank loan request](https://marginovaai.com/pack-loan-request.html): Why should the bank lend us £900,000, and how do we pay it back?
+- [Hotel performance report](https://marginovaai.com/pack-hotel-performance.html): Our hotels are full. Why does profit not grow?
+- [Construction project report](https://marginovaai.com/pack-construction-projects.html): Which building projects make money, and where have we counted profit too early?
+- [Factory performance report](https://marginovaai.com/pack-factory-performance.html): The factory runs day and night. How much of that time makes good products?
+- [Restaurant performance report](https://marginovaai.com/pack-restaurant-performance.html): Every restaurant is busy. Which ones make money, and which dishes?
+- [Services firm performance report](https://marginovaai.com/pack-services-utilisation.html): We work long hours. Why is so little of it paid for?
+- [Charity finance report](https://marginovaai.com/pack-charity-report.html): Did we spend every gift as we promised, and can we keep our doors open?
+- [Risk report for the board](https://marginovaai.com/pack-risk-report.html): What could hurt us most in the next 12 months, and are we ready for it?
+- [Internal controls review](https://marginovaai.com/pack-internal-controls.html): Could money leave the company without anyone noticing?
 
 ## Free finance tools
 - [Bank matcher](https://marginovaai.com/agent-bank-matcher.html): Matches bank lines to the ledger and lists what is left on each side.

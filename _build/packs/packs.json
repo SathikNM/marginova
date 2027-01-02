@@ -1,0 +1,912 @@
+[
+ {
+  "slug": "13-week-cash",
+  "name": "13-week cash forecast",
+  "group": "Cash and funding",
+  "company": "Dunmore Fresh Foods",
+  "sector": "Food wholesaler",
+  "period": "4 January to 4 April 2027",
+  "unit": "US$ thousands",
+  "question": "Can we pay everyone for the next 13 weeks, and which week is the tightest?",
+  "line": "Weekly receipts and payments, the lowest week, a late-payment test and three ways to close the gap.",
+  "pages": [
+   "13-week cash forecast, cover",
+   "We can pay everyone, but cash falls to 128 in the week of 22 Feb, below our minimum of 250",
+   "Four weeks use 475 of cash: supplier bills stay high while hotels are quiet",
+   "If 15% of receipts come two weeks late, we need 20 from the overdraft",
+   "Three actions lift the lowest week from 128 to 388"
+  ]
+ },
+ {
+  "slug": "12-month-cash-flow",
+  "name": "12-month cash flow plan",
+  "group": "Cash and funding",
+  "company": "Saltmarsh Outdoor",
+  "sector": "Camping and garden furniture maker",
+  "period": "January to December 2027",
+  "unit": "£ thousands",
+  "question": "We sell most of our goods in summer. How much must we borrow in spring, and when can we pay it back?",
+  "line": "A seasonal business, month by month: profit turned into cash, the peak loan and the date it is repaid.",
+  "pages": [
+   "12-month cash flow plan, cover",
+   "We need a loan of 1,171 by May and can repay all of it by August",
+   "Materials are paid two months before the sale, so the busy season costs cash first",
+   "The plan by month: EBITDA of 566 becomes +36 of cash after tax, the machine and the dividend",
+   "A weak summer needs 1,269, more than the bank offers. Moving the machine to September protects us"
+  ]
+ },
+ {
+  "slug": "bank-position",
+  "name": "Group cash and bank report",
+  "group": "Cash and funding",
+  "company": "Belcourt Marine Services",
+  "sector": "Ship repair group in four countries",
+  "period": "31 March 2027",
+  "unit": "US$ thousands",
+  "question": "Where is our cash, how safe is it, and how much of it could work harder?",
+  "line": "Every account in one currency, bank limits, a ten-day view and the interest we could earn on spare cash.",
+  "pages": [
+   "Group cash and bank report, cover",
+   "We hold 15,154, but 59% sits in one bank and 3,733 of spare cash earns almost nothing",
+   "Every account covers its next 30 days",
+   "Bank A holds 2,917 more than our limit allows",
+   "Two moves bring every bank inside its limit and earn 132 more a year"
+  ]
+ },
+ {
+  "slug": "working-capital",
+  "name": "Working capital review",
+  "group": "Cash and funding",
+  "company": "Kestrel Bathroom Supplies",
+  "sector": "Distributor of taps and showers",
+  "period": "Eight quarters to December 2026",
+  "unit": "€ thousands",
+  "question": "Sales grew and profit is fine. Why is there never any cash?",
+  "line": "Customer, stock and supplier days over two years, what each day is worth and how to release the cash.",
+  "pages": [
+   "Working capital review, cover",
+   "Growth is not the reason. Slower days took 1,670 of cash, and growth took 680",
+   "Customers, stock and suppliers all moved the wrong way, and the gap grew by 36 days",
+   "690 of stock has not sold for six months, and 650 is overdue because of our own errors",
+   "Three targets release 1,160, about 7 months of EBITDA"
+  ]
+ },
+ {
+  "slug": "late-payers",
+  "name": "Customer payments report",
+  "group": "Cash and funding",
+  "company": "Ironbridge Packaging",
+  "sector": "Box and carton maker",
+  "period": "30 June 2027",
+  "unit": "£ thousands",
+  "question": "Who owes us money, how late are they, and who do we call first?",
+  "line": "Invoices by age, twelve customers ranked by risk, expected losses and a call list for the week.",
+  "pages": [
+   "Customer payments report, cover",
+   "884 is overdue, more than twice last July’s amount, and three customers owe 54% of it",
+   "297 is more than 60 days late. That part causes most of the expected loss",
+   "Eastgate and Brampton come first: one is very late, the other owes the most",
+   "The call list for this week covers 69% of the overdue amount"
+  ]
+ },
+ {
+  "slug": "startup-runway",
+  "name": "Cash runway report",
+  "group": "Cash and funding",
+  "company": "Lumiq Health",
+  "sector": "Health software startup",
+  "period": "October 2026 to December 2027",
+  "unit": "US$ thousands",
+  "question": "When does the money run out, and when must we start raising more?",
+  "line": "Monthly burn, the month cash ends in three cases, and the date to open the next round.",
+  "pages": [
+   "Cash runway report, cover",
+   "On plan, cash lasts until December 2027. We must open the next round by May 2027",
+   "The team is 70% of our cost, and burn stops growing when revenue passes 120 a month",
+   "Revenue grows from 66 to 171 a month, while costs grow from 243 to 346",
+   "We set three dates now, so that we raise money while we still have a choice"
+  ]
+ },
+ {
+  "slug": "loan-covenants",
+  "name": "Bank loan and covenant report",
+  "group": "Cash and funding",
+  "company": "Northcairn Logistics",
+  "sector": "Road freight company",
+  "period": "December 2026 to March 2028",
+  "unit": "£ thousands",
+  "question": "Will we pass every bank test, and how much could profit fall before we fail one?",
+  "line": "Three bank tests over six quarters, the room left in each, a stress test and the repayment calendar.",
+  "pages": [
+   "Bank loan and covenant report, cover",
+   "We pass every test, but June 2027 is tight: a fall of 3.9% in EBITDA would break one",
+   "June 2027 is the tightest date in all three tests, because truck repayments rise before profit does",
+   "If EBITDA falls 10%, we fail a test at 3 of the next 5 dates",
+   "3,800 of the term loan falls due in 2029, so we should start talking to the bank in 2027"
+  ]
+ },
+ {
+  "slug": "currency-risk",
+  "name": "Currency risk report",
+  "group": "Cash and funding",
+  "company": "Tamarind Spice Exports",
+  "sector": "Spice exporter",
+  "period": "Year to March 2028",
+  "unit": "INR lakhs",
+  "question": "How much profit would we lose if the dollar or the euro fell by 10%?",
+  "line": "Net exposure by currency, contracts already signed, the effect of a move and a simple hedging rule.",
+  "pages": [
+   "Currency risk report, cover",
+   "A 10% fall in all four currencies would cost 333, or 34% of our yearly profit",
+   "The dollar is the real risk. We hedge the euro well, but the dollar too little",
+   "Our rule asks for 1,144 of dollar hedges. We have 620, so we should buy 524",
+   "New hedges cut the cost of a 10% fall from 333 to 231"
+  ]
+ },
+ {
+  "slug": "management-accounts",
+  "name": "Monthly management accounts",
+  "group": "Results and reporting",
+  "company": "Wrenfield Furniture",
+  "sector": "Maker of office furniture",
+  "period": "May 2027 and five months to date",
+  "unit": "£ thousands",
+  "question": "How did May go, what does the balance sheet say, and where did the cash go?",
+  "line": "Profit, balance sheet and cash flow on one thread, with notes on every large difference.",
+  "pages": [
+   "Monthly management accounts, cover",
+   "May sales were our best in a year, but EBITDA was 17 under budget because timber cost more",
+   "Two lines explain the year: materials are 69 over budget and delivery 21",
+   "The balance sheet is sound, but customers and stock grew by 284 in one month",
+   "We earned 1,228 in five months, but cash fell by 431"
+  ]
+ },
+ {
+  "slug": "weekly-flash",
+  "name": "Weekly flash report",
+  "group": "Results and reporting",
+  "company": "Pebble & Pine Home",
+  "sector": "Online homeware shop",
+  "period": "Week 47, 15 to 21 November 2027",
+  "unit": "US$ thousands",
+  "question": "What happened this week, and what must we do by Monday?",
+  "line": "Two pages that a busy team reads in three minutes, with the month-end landing already worked out.",
+  "pages": [
+   "Weekly flash report, cover",
+   "A strong weekend put sales 4.8% above budget, but 46 products ran out of stock",
+   "Social shops and our own website beat budget. Marketplaces and business orders did not"
+  ]
+ },
+ {
+  "slug": "kpi-dashboard",
+  "name": "KPI dashboard",
+  "group": "Results and reporting",
+  "company": "Solvane Solar",
+  "sector": "Home solar installer",
+  "period": "January to December 2026",
+  "unit": "€ thousands",
+  "question": "Which measures move our profit, and which ones need help now?",
+  "line": "Twelve measures with trends and targets, how they connect, and a close look at the three red ones.",
+  "pages": [
+   "KPI dashboard, cover",
+   "Six measures are on track, 3 need watching and 3 are off track",
+   "The same problem runs through the reds: we sell more than we can install",
+   "Fixing these four measures is worth 1,943 a year, and the largest part comes from enquiries"
+  ]
+ },
+ {
+  "slug": "quarterly-review",
+  "name": "Quarterly business review",
+  "group": "Results and reporting",
+  "company": "Arden Learning Group",
+  "sector": "Language schools and online courses",
+  "period": "Quarter 2, April to June 2027",
+  "unit": "€ thousands",
+  "question": "Did each business unit do what it promised, and what changes next quarter?",
+  "line": "Three business units side by side, promises against results, projects and next quarter’s plan.",
+  "pages": [
+   "Quarterly business review, cover",
+   "Revenue matched the budget, but profit was 39 short: online did well and the schools did not",
+   "Online courses now earn 24% of sales, against 14% in the schools",
+   "We kept five of the eight promises we made in April",
+   "Next quarter we fix the schools, feed online and protect company training"
+  ]
+ },
+ {
+  "slug": "year-end-results",
+  "name": "Annual results pack",
+  "group": "Results and reporting",
+  "company": "Corvane Instruments",
+  "sector": "Maker of laboratory scales",
+  "period": "Year to 31 December 2026, with four earlier years",
+  "unit": "€ thousands",
+  "question": "What kind of year was 2026, and is the company stronger than five years ago?",
+  "line": "Five years of profit, cash, returns and debt, explained for shareholders, with the dividend proposal.",
+  "pages": [
+   "Annual results pack, cover",
+   "Our best year so far: revenue grew 10% and operating profit grew 32%",
+   "Each 100 we invest now earns 18 a year, up from 12 in 2022",
+   "North America and Asia brought 73% of the growth",
+   "We propose a dividend of 560 and keep 1,165 in the company"
+  ]
+ },
+ {
+  "slug": "branch-performance",
+  "name": "Branch performance report",
+  "group": "Results and reporting",
+  "company": "Sunmarket Pharmacy",
+  "sector": "Pharmacy chain with 14 branches",
+  "period": "Year to June 2027",
+  "unit": "SAR thousands",
+  "question": "Which branches make the money, which ones lose it, and what do we do with each?",
+  "line": "Fourteen branches ranked on like-for-like sales, rent and profit, with a decision for each group.",
+  "pages": [
+   "Branch performance report, cover",
+   "Five branches earn 81% of branch profit, and 4 lose money",
+   "Like for like, sales grew 3.8%. The margin separates the good branches from the weak ones",
+   "Newer northern districts grow and earn. Older southern branches shrink, and their margins are thin",
+   "We sort the 14 branches into four groups, each with one plan"
+  ]
+ },
+ {
+  "slug": "month-end-close",
+  "name": "Month-end close report",
+  "group": "Results and reporting",
+  "company": "Halden Engineering Group",
+  "sector": "Engineering group with five companies",
+  "period": "Close of March 2027",
+  "unit": "Working days and US$ thousands",
+  "question": "Why does our month end take so long, and how do we close in five days?",
+  "line": "The close day by day, the tasks that hold everyone up, corrections after close and a plan for five days.",
+  "pages": [
+   "Month-end close report, cover",
+   "We closed March in 10 working days. Three tasks caused most of the delay, and five days is possible",
+   "The close waits for stock and supplier invoices, and everything after them starts late",
+   "Four changes take the close from 10 days to 5 by September"
+  ]
+ },
+ {
+  "slug": "annual-budget",
+  "name": "Annual budget pack",
+  "group": "Budgets and plans",
+  "company": "Marlow Vet Clinics",
+  "sector": "Group of six animal clinics",
+  "period": "Budget for 2028",
+  "unit": "£ thousands",
+  "question": "What will we earn next year, what must be true for it, and what are we asking the board to approve?",
+  "line": "A budget built from visits, prices and people, with the bridge from this year, monthly phasing and tests.",
+  "pages": [
+   "Annual budget pack, cover",
+   "The budget lifts EBITDA by 8% to 539, and the price rise pays for dearer medicines and higher pay",
+   "We build the budget from visits and income per visit, clinic by clinic",
+   "EBITDA is highest in July at 93 and lowest in December at −7",
+   "If visits fall 3% short, EBITDA is 371. Visits matter more than any other assumption"
+  ]
+ },
+ {
+  "slug": "rolling-forecast",
+  "name": "Rolling 12-month forecast",
+  "group": "Budgets and plans",
+  "company": "Orison Print & Packaging",
+  "sector": "Printer of labels and boxes",
+  "period": "Forecast made in July 2027",
+  "unit": "US$ thousands",
+  "question": "Where will we finish this year, what changed since last month, and what do the next 12 months look like?",
+  "line": "Actual months, a forecast that moves on every month, the landing against budget and the reasons it changed.",
+  "pages": [
+   "Rolling 12-month forecast, cover",
+   "We expect to finish 2027 at 1,391, which is 63 under budget and 6 under last month’s forecast",
+   "The new press starts earlier, but two box customers order less until September",
+   "The next 12 months bring EBITDA of 1,514, if the new press lifts margin to 35.2%",
+   "Three actions could bring 64 by December and close the whole gap of 63"
+  ]
+ },
+ {
+  "slug": "scenario-plan",
+  "name": "Three futures: scenario plan",
+  "group": "Budgets and plans",
+  "company": "Bluefjord Seafood",
+  "sector": "Salmon exporter",
+  "period": "2028 plan year",
+  "unit": "US$ thousands",
+  "question": "What happens to profit and cash if prices fall, and what would we do about it?",
+  "line": "A low, base and high case built from the same drivers, with early signs to watch and a ready answer for each.",
+  "pages": [
+   "Three futures: scenario plan, cover",
+   "In the low case EBITDA is 650 and cash ends 1,765 below our minimum",
+   "Each case tells one story, and all its numbers fit that story",
+   "Price decides the year. A fall of $0.55 a kilo costs 3,355, and nothing else comes close",
+   "Four actions bring 1,880, enough to cover the whole gap of 1,765"
+  ]
+ },
+ {
+  "slug": "headcount-plan",
+  "name": "Headcount plan",
+  "group": "Budgets and plans",
+  "company": "Cloudberry Software",
+  "sector": "Business software company",
+  "period": "2028 by month",
+  "unit": "€ thousands",
+  "question": "Whom do we hire, when do they start, and what will the team cost?",
+  "line": "People by team and month, the full cost of each role, leavers, and a test of every new hire.",
+  "pages": [
+   "Headcount plan, cover",
+   "We add 20 jobs and reach 129 people. The team costs 9,932, or 55.5% of revenue",
+   "Product and sales get 65% of the new jobs",
+   "Monthly cost climbs from 727 to 864. The pay rise comes in April and the spring hires in May",
+   "Three gates protect us: each group of hires starts only if the business is on plan"
+  ]
+ },
+ {
+  "slug": "capex-plan",
+  "name": "Investment budget",
+  "group": "Budgets and plans",
+  "company": "Stonebridge Dairy",
+  "sector": "Milk and cheese maker",
+  "period": "Projects for 2028",
+  "unit": "£ thousands",
+  "question": "We have money for about half of the projects. Which ones do we choose?",
+  "line": "Twelve projects ranked by safety, return and payback, a cut-off line and a spending calendar.",
+  "pages": [
+   "Investment budget, cover",
+   "We choose eight of twelve projects for 2,360. They bring 533 a year",
+   "Must-do projects come first, then value for each 1 spent",
+   "The yoghurt line is the hard choice: it takes 60% of the money and returns less than we need",
+   "We pay half of the money in the second half of the year, after the spring milk season"
+  ]
+ },
+ {
+  "slug": "zero-based-budget",
+  "name": "Zero-based cost budget",
+  "group": "Budgets and plans",
+  "company": "Fairhaven Insurance Brokers",
+  "sector": "Insurance broker",
+  "period": "Overheads for 2028",
+  "unit": "€ thousands",
+  "question": "If we started from zero today, which costs would we choose to pay?",
+  "line": "Every overhead as a choice: what we must pay, what earns its cost and what we stop.",
+  "pages": [
+   "Zero-based cost budget, cover",
+   "Starting from zero, we need 2,875, not 4,028. That saves 1,153 a year",
+   "We asked the same four questions about every cost",
+   "Four changes bring 68% of the saving",
+   "Costs come back when nobody watches them, so we agree three rules"
+  ]
+ },
+ {
+  "slug": "forecast-accuracy",
+  "name": "Forecast accuracy report",
+  "group": "Budgets and plans",
+  "company": "Meridian Kitchenware",
+  "sector": "Pots and pans wholesaler",
+  "period": "Twelve months to June 2027",
+  "unit": "US$ thousands",
+  "question": "Can we trust our forecast, and who should change how they make it?",
+  "line": "Forecast against actual for a year, the size and direction of the misses, by product and by planner.",
+  "pages": [
+   "Forecast accuracy report, cover",
+   "We miss by 5.2% on average, and we were too hopeful in 10 of 12 months",
+   "The misses are not luck: too high in quiet months, too low before the holidays",
+   "Two product groups cause 63% of all misses, and both are small",
+   "Four changes should cut the average miss from 5.2% to 4%"
+  ]
+ },
+ {
+  "slug": "three-year-plan",
+  "name": "Three-year growth plan",
+  "group": "Budgets and plans",
+  "company": "Tallow & Finch Coffee",
+  "sector": "Coffee roaster with cafés",
+  "period": "2027 to 2030",
+  "unit": "£ thousands",
+  "question": "How do we double the company in three years without running out of cash?",
+  "line": "Three growth moves, the yearly profit and cash they bring, the money we need and the points where we stop.",
+  "pages": [
+   "Three-year growth plan, cover",
+   "Sales grow from 5,367 to 14,230 by 2030, and EBITDA from 318 to 1,899",
+   "Offices and online bring 48% of the growth and need little money. Cafés bring the name",
+   "The plan uses 879 of cash in two years, then pays for itself",
+   "We spend in steps, and each step has a point where we stop"
+  ]
+ },
+ {
+  "slug": "budget-variance",
+  "name": "Budget variance report",
+  "group": "Profit and cost",
+  "company": "Redfern Cycles",
+  "sector": "Bicycle maker",
+  "period": "First half of 2027",
+  "unit": "€ thousands",
+  "question": "We sold more bikes than planned. Why did gross profit fall?",
+  "line": "Volume, mix, price and cost split product by product, with each part given to the person who can change it.",
+  "pages": [
+   "Budget variance report, cover",
+   "We sold 10% more bikes, but the wrong ones: gross profit is 469 under budget",
+   "Electric bikes lost 296: fewer units, lower prices and dearer batteries",
+   "Two causes sit inside the company, and one comes from the market",
+   "Each effect has one owner. Together the actions bring back about 470 by December"
+  ]
+ },
+ {
+  "slug": "price-increase",
+  "name": "Price increase paper",
+  "group": "Profit and cost",
+  "company": "Ostler & Grey Workwear",
+  "sector": "Uniform and workwear supplier",
+  "period": "Prices from 1 April 2028",
+  "unit": "£ thousands",
+  "question": "How much can we raise prices before we lose more than we gain?",
+  "line": "The break-even loss of customers, four price options, risk by customer group and a plan to tell customers.",
+  "pages": [
+   "Price increase paper, cover",
+   "An average rise of 5.1% adds 200 of gross profit, and still adds 143 if we lose a quarter more customers than we expect",
+   "One rise for everyone works less well: even 8% brings only 186, and the builders leave",
+   "Hospitals and builders react most to price, so we speak to them first",
+   "We tell customers early, in person for the large ones, and we explain why"
+  ]
+ },
+ {
+  "slug": "product-profitability",
+  "name": "Product profitability report",
+  "group": "Profit and cost",
+  "company": "Velmora Skincare",
+  "sector": "Skincare brand",
+  "period": "Year to September 2027",
+  "unit": "US$ thousands",
+  "question": "Which products really earn money after all their costs?",
+  "line": "Twelve products after discounts, shipping, returns and advertising, with a keep, fix or stop decision.",
+  "pages": [
+   "Product profitability report, cover",
+   "Four products earn 81% of the money, while 5 of twelve leave less than 15 cents for each dollar",
+   "From every $100 at list price, we keep $28. Making and advertising the products take most of it",
+   "Gross margin hides the problem: small cheap products cost as much to ship as large ones",
+   "We grow four products, repair six and stop two. Together this adds about 211 a year"
+  ]
+ },
+ {
+  "slug": "customer-profitability",
+  "name": "Customer profitability report",
+  "group": "Profit and cost",
+  "company": "Pikeworth Foods",
+  "sector": "Supplier of sauces to shops and restaurants",
+  "period": "Year to March 2027",
+  "unit": "£ thousands",
+  "question": "Our largest customer wants a bigger discount. Do we make money from them at all?",
+  "line": "The full cost to serve each customer, the whale curve, and a ready position for the next negotiation.",
+  "pages": [
+   "Customer profitability report, cover",
+   "Marlin Markets is 28% of sales, and we earn only 175 on it after all costs",
+   "Marlin costs 16% of its sales to serve, against 9% for everyone else",
+   "Our largest customer adds less profit than six others",
+   "We can say yes to a discount, but only if Marlin changes how it buys"
+  ]
+ },
+ {
+  "slug": "overhead-review",
+  "name": "Overhead cost review",
+  "group": "Profit and cost",
+  "company": "Castellan Security Systems",
+  "sector": "Alarm and camera installer",
+  "period": "2024 to 2027",
+  "unit": "AED thousands",
+  "question": "Overheads grow faster than sales. Where does the money go, and what is growth really worth?",
+  "line": "Four years of overheads split into fixed and growing costs, compared by department, with savings that do not hurt service.",
+  "pages": [
+   "Overhead cost review, cover",
+   "Overheads grew 42% since 2024 and sales 26%. The difference costs 986 a year",
+   "Salaries, software and professional fees explain almost all of the extra cost",
+   "Each cost had a good reason on the day we agreed to it. Nobody looked at the total",
+   "Six ideas save 731 a year, and we can start two of them this month"
+  ]
+ },
+ {
+  "slug": "purchasing-savings",
+  "name": "Purchasing and supplier report",
+  "group": "Profit and cost",
+  "company": "Larkfield Hospitality",
+  "sector": "Group of nine restaurants and bars",
+  "period": "Year to August 2027",
+  "unit": "£ thousands",
+  "question": "Where do we overpay, and which suppliers could stop our business?",
+  "line": "Spending by category, price rises by supplier, savings we can prove and a risk check of the top suppliers.",
+  "pages": [
+   "Purchasing and supplier report, cover",
+   "Our prices rose 6.6% and the market 4.8%. We can prove savings of 266",
+   "Our own restaurants pay different prices for the same item, sometimes from the same supplier",
+   "Coastline Fish is late on one delivery in six, and it would take seven weeks to replace",
+   "Five steps bring 266 a year, and most of it arrives within three months"
+  ]
+ },
+ {
+  "slug": "stock-report",
+  "name": "Stock health report",
+  "group": "Profit and cost",
+  "company": "Tembo Auto Parts",
+  "sector": "Car parts wholesaler",
+  "period": "30 September 2027",
+  "unit": "US$ thousands",
+  "question": "We have too much stock, and customers still cannot get what they want. Why?",
+  "line": "Stock by speed of sale, sold-out fast movers, dead stock, and how much to order of each group.",
+  "pages": [
+   "Stock health report, cover",
+   "We hold 1,845 too much stock, and customers still find the fast parts sold out",
+   "640 items bring 68% of sales with 20% of the stock. 3,460 items sell nothing",
+   "Filters, brakes and batteries sell fast, and they are sold out one day in eight",
+   "We sell the dead stock, order fast parts weekly and cut stock by about 1,500"
+  ]
+ },
+ {
+  "slug": "saas-metrics",
+  "name": "Subscription metrics report",
+  "group": "Growth and investors",
+  "company": "Fernlight",
+  "sector": "Staff planning software",
+  "period": "Year to December 2027",
+  "unit": "US$ thousands",
+  "question": "Our subscriptions grow fast. Is that growth healthy, or do new customers hide the ones we lose?",
+  "line": "ARR, new, lost and growing customers month by month, net and gross retention by customer size, and the Rule of 40.",
+  "pages": [
+   "Subscription metrics report, cover",
+   "ARR grew 36% to 11,392. Our larger customers buy more each year, and our small ones shrink",
+   "We lost 1,465 of ARR this year, so 33% of everything we sold only filled the hole",
+   "Small customers keep only 79% of their value after a year. Large ones grow to 117%",
+   "Growth plus margin is 29%. Small customers explain most of the distance to 40%",
+   "We move sales effort to larger customers and repair the first 90 days"
+  ]
+ },
+ {
+  "slug": "cohort-retention",
+  "name": "Customer retention report",
+  "group": "Growth and investors",
+  "company": "Harvest Crate",
+  "sector": "Weekly food box subscription",
+  "period": "Customers who joined January to August 2027",
+  "unit": "€",
+  "question": "How many customers stay after the first boxes, and are newer customers better than older ones?",
+  "line": "Every monthly group of new customers followed over time, the point where they leave, and what each group is worth.",
+  "pages": [
+   "Customer retention report, cover",
+   "28% of new customers leave after the first month. The change we made in May keeps more of them",
+   "Each line is one month of new customers. The lines from May onward stay darker for longer",
+   "A customer earns back the €74 we paid to win them in month 2",
+   "People leave when the welcome discount ends, and when they throw food away"
+  ]
+ },
+ {
+  "slug": "unit-economics",
+  "name": "Unit economics report",
+  "group": "Growth and investors",
+  "company": "Ridgewell Energy Apps",
+  "sector": "Home energy app and smart meters",
+  "period": "Third quarter of 2027",
+  "unit": "£",
+  "question": "Do we earn more from a customer than we pay to win one, and in which channel?",
+  "line": "Cost to win a customer (CAC), lifetime value (LTV) and payback by channel, with the limits we set for each pound we spend.",
+  "pages": [
+   "Unit economics report, cover",
+   "Each £1 we spend to win a customer brings £3.5 back, but three of six channels bring less than £3",
+   "Referrals and builders bring loyal customers. Door to door customers leave after 19 months",
+   "Keeping customers longer helps as much as paying less for them, and it costs less",
+   "We move £130 thousand a quarter to better channels and gain about £673 thousand of lifetime value"
+  ]
+ },
+ {
+  "slug": "sales-pipeline",
+  "name": "Sales pipeline and forecast",
+  "group": "Growth and investors",
+  "company": "Torvik Automation",
+  "sector": "Robots for warehouses",
+  "period": "Fourth quarter of 2027, week 6",
+  "unit": "€ thousands",
+  "question": "Will we reach the quarter’s sales goal with the deals we have today?",
+  "line": "Every stage, the honest forecast, the deals that decide the quarter and the ones that have stopped moving.",
+  "pages": [
+   "Sales pipeline and forecast, cover",
+   "We expect 6,623 against a goal of 6,200. The sales team says 9,730, and we do not plan on that",
+   "Three deals worth 3,170 have stopped moving. They decide the quarter",
+   "We win 37 of 312 first meetings. The largest loss comes after the site visit",
+   "Four deals need a director this week, and next quarter needs more first meetings"
+  ]
+ },
+ {
+  "slug": "marketing-return",
+  "name": "Marketing return report",
+  "group": "Growth and investors",
+  "company": "Calder Coast Holidays",
+  "sector": "Holiday cottages online",
+  "period": "Year to October 2027",
+  "unit": "£ thousands",
+  "question": "Which marketing money brings guests we would not have had anyway?",
+  "line": "True return by channel, the point where more money stops working, and a better split of the same budget.",
+  "pages": [
+   "Marketing return report, cover",
+   "Each £1 of marketing brings £1.36 of gross profit, not the £2.44 our channels claim",
+   "We switched channels off in ten regions for four weeks, and many bookings came anyway",
+   "More money works less and less. In Google ads, the last pound no longer pays for itself",
+   "The same 2,270 in better places adds about 417 of gross profit"
+  ]
+ },
+ {
+  "slug": "investor-update",
+  "name": "Quarterly investor update",
+  "group": "Growth and investors",
+  "company": "Solenne Batteries",
+  "sector": "Batteries for apartment buildings",
+  "period": "Third quarter of 2027",
+  "unit": "€ thousands",
+  "question": "What do our investors need to know this quarter, and how can they help?",
+  "line": "Good news, bad news, the numbers, cash and runway, goals kept and missed, and three clear requests.",
+  "pages": [
+   "Quarterly investor update, cover",
+   "Revenue grew 24% to 1,165 this quarter, and we have cash for 18 months. Installations are behind",
+   "September revenue is 2.3 times October’s, and each battery earns more",
+   "We used 320 a month this quarter. Without new money, cash lasts until March 2029",
+   "We kept three of the six goals we set in June"
+  ]
+ },
+ {
+  "slug": "investment-appraisal",
+  "name": "Investment decision paper",
+  "group": "Investment and deals",
+  "company": "Brockhurst Bakery",
+  "sector": "Bread and cakes for supermarkets",
+  "period": "New oven line, 2028 to 2035",
+  "unit": "£ thousands",
+  "question": "Should we spend £2.4 million on a new oven line?",
+  "line": "Net present value, rate of return and payback, tested against fewer orders, higher costs and a late start.",
+  "pages": [
+   "Investment decision paper, cover",
+   "Yes. The line costs 2,610 today and is worth 1,150 more than that, with money back in 4.1 years",
+   "The line brings about 721 a year after tax, once it runs at full speed",
+   "Extra loaves could fall 45% short before we lose money on the line",
+   "Repairing the old line is cheaper today, and it leaves the new orders to someone else",
+   "We pay in four steps, and we can stop before each one"
+  ]
+ },
+ {
+  "slug": "company-valuation",
+  "name": "Company valuation report",
+  "group": "Investment and deals",
+  "company": "Halvorsen Marine Supplies",
+  "sector": "Equipment for fishing boats",
+  "period": "Valuation at 31 December 2027",
+  "unit": "€ thousands",
+  "question": "What is the company worth today, and what would change that?",
+  "line": "Future cash flow in today’s money, prices of similar companies, the step from company value to owners’ value, and the range.",
+  "pages": [
+   "Company valuation report, cover",
+   "The company is worth 25,900 to 33,200. After loans, the owners’ part is 21,160 to 28,460",
+   "Free cash flow grows from 2,274 to 3,245 in five years",
+   "Lenders come first: 4,740 goes to them, and the rest belongs to the owners",
+   "Half a point on the discount rate moves the value by about 2,095",
+   "Three steps in the next year could lift the value before any sale"
+  ]
+ },
+ {
+  "slug": "fundraising-pack",
+  "name": "Fundraising and ownership pack",
+  "group": "Investment and deals",
+  "company": "Kindling Learning",
+  "sector": "Reading app for schools",
+  "period": "Series A, spring 2028",
+  "unit": "US$ thousands",
+  "question": "How much money should we raise, and how much of the company will we give away?",
+  "line": "Use of the money, runway, ownership before and after, and who gets what when the company is sold.",
+  "pages": [
+   "Fundraising and ownership pack, cover",
+   "We raise 6,000 for 25% of the company. It carries us to Q2 30, when customers pay our costs",
+   "68% of the money pays for product and sales, and 500 stays in reserve",
+   "Founders go from 68% to 47%, and they keep the largest part",
+   "At a low price, new investors take their money back first. Above 24,000, everyone gets their share",
+   "Six million gives us room for one bad year without giving away too much"
+  ]
+ },
+ {
+  "slug": "acquisition-paper",
+  "name": "Acquisition paper",
+  "group": "Investment and deals",
+  "company": "Wexcombe Lift Services",
+  "sector": "Lift repair and maintenance",
+  "period": "Offer for Dunmore Lifts, 2028",
+  "unit": "£ thousands",
+  "question": "Should we buy our smaller rival, and what is the most we should pay?",
+  "line": "What we buy, the price, savings we trust, how we pay and the plan for the first 100 days.",
+  "pages": [
+   "Acquisition paper, cover",
+   "Buy Dunmore, but pay no more than 10,800. The seller asks 11,600",
+   "Dunmore earns 1,180 of EBITDA from steady yearly contracts",
+   "We plan on 475 a year of savings, not the 645 that looks possible",
+   "The seller waits two years for 1,200, and gets it only if customers stay",
+   "In the first 100 days, customers must notice nothing except a faster answer"
+  ]
+ },
+ {
+  "slug": "due-diligence",
+  "name": "Quality of earnings report",
+  "group": "Investment and deals",
+  "company": "Ashdown Pet Foods",
+  "sector": "Pet food maker, seen by a buyer",
+  "period": "Three years to September 2027",
+  "unit": "US$ thousands",
+  "question": "The seller says EBITDA is 6,480. How much of it is real and will come back next year?",
+  "line": "Adjusted EBITDA, the real level of debt, normal working capital and the questions a buyer should ask before signing.",
+  "pages": [
+   "Quality of earnings report, cover",
+   "We trust 5,140 of EBITDA, not 6,480. Our price is 14,559 lower than the seller’s",
+   "Eight corrections take 1,340 off. The two largest will not come back next year",
+   "The seller shows EBITDA growth of 38% in two years. We see 18%",
+   "The seller sold stock and stopped paying suppliers just before the last day",
+   "We found 1,815 of debt that is not on the seller’s list"
+  ]
+ },
+ {
+  "slug": "loan-request",
+  "name": "Bank loan request",
+  "group": "Investment and deals",
+  "company": "Fennimore Joinery",
+  "sector": "Windows and doors from wood",
+  "period": "Loan from April 2028",
+  "unit": "£ thousands",
+  "question": "Why should the bank lend us £900,000, and how do we pay it back?",
+  "line": "What the money is for, the cash that repays it, the security and what happens in a bad year, on the pages a bank wants to see.",
+  "pages": [
+   "Bank loan request, cover",
+   "We ask for a loan of 900 over five years. Our cash covers each payment at least 1.26 times",
+   "In 2029 we create 487 of cash and pay 278 on loans",
+   "If sales fall 10% in 2029, we still have £1.16 for each £1 we must pay",
+   "The security is worth 1,410 to the bank, for loans of 1,035"
+  ]
+ },
+ {
+  "slug": "hotel-performance",
+  "name": "Hotel performance report",
+  "group": "Industries and control",
+  "company": "Casa Alondra Hotels",
+  "sector": "Four city hotels",
+  "period": "August 2027",
+  "unit": "€ thousands",
+  "question": "Our hotels are full. Why does profit not grow?",
+  "line": "Occupancy, room price and RevPAR by hotel, the cost of booking websites, staff hours and next month’s bookings.",
+  "pages": [
+   "Hotel performance report, cover",
+   "We filled 86% of rooms, but profit is 667 against 700 a year ago. Booking websites and staff took the gain",
+   "Málaga is full at 93%, and it still earns 5% less for each room than its neighbours. It sells too cheaply",
+   "We keep 36% of income before rent. Staff hours decide the rest",
+   "Booking websites bring 54% of nights and keep 18% of each price",
+   "Two price rules and one shift plan bring profit back above last year"
+  ]
+ },
+ {
+  "slug": "construction-projects",
+  "name": "Construction project report",
+  "group": "Industries and control",
+  "company": "Harrow & Finch Builders",
+  "sector": "Schools, clinics and offices",
+  "period": "31 October 2027",
+  "unit": "£ thousands",
+  "question": "Which building projects make money, and where have we counted profit too early?",
+  "line": "Work finished against money billed, final margin by project, changes not yet agreed and cash still tied up.",
+  "pages": [
+   "Construction project report, cover",
+   "Six projects should earn 2,130, a margin of 6.9%. Dock Street loses 40 unless the customer pays for changes",
+   "We count profit by cost. 65% of the work is finished",
+   "We did 785 of work that we have not billed yet",
+   "Customers have not agreed to 605 of changes, and 78% of it is one project",
+   "We have signed enough work until Q2 28. After that we need new contracts"
+  ]
+ },
+ {
+  "slug": "factory-performance",
+  "name": "Factory performance report",
+  "group": "Industries and control",
+  "company": "Zellberg Packaging",
+  "sector": "Plastic caps and lids",
+  "period": "September 2027",
+  "unit": "€ thousands",
+  "question": "The factory runs day and night. How much of that time makes good products?",
+  "line": "Overall equipment effectiveness (OEE), the largest time losses, cost for each thousand pieces and waste.",
+  "pages": [
+   "Factory performance report, cover",
+   "We use 75% of our factory time for good products. Mould changes and breakdowns take 319 hours",
+   "Line 2 is the weakest at 66%, because it stops often and wastes more than any other line",
+   "Three reasons explain 74% of the 593 lost hours",
+   "A thousand pieces cost €0.83 more than the standard, or 60 in the month",
+   "Three projects bring back about 190 hours a month without a new machine"
+  ]
+ },
+ {
+  "slug": "restaurant-performance",
+  "name": "Restaurant performance report",
+  "group": "Industries and control",
+  "company": "Saffron & Smoke",
+  "sector": "Six restaurants",
+  "period": "Four weeks to 26 September 2027",
+  "unit": "£ thousands",
+  "question": "Every restaurant is busy. Which ones make money, and which dishes?",
+  "line": "Prime cost by restaurant, dishes by profit and popularity, staff cost by day and food waste.",
+  "pages": [
+   "Restaurant performance report, cover",
+   "We earned 151 on sales of 1,372. York, Camden and Leeds spend more than 60% on food and staff",
+   "Camden has our second-highest sales and only 14 of profit",
+   "Mixed grill and butter chicken carry the menu. Three dishes need a change",
+   "Monday and Tuesday staff cost 45% of sales, against 28% on Saturday",
+   "Prime cost above 60% costs us 35 every four weeks. Four actions win back 22"
+  ]
+ },
+ {
+  "slug": "services-utilisation",
+  "name": "Services firm performance report",
+  "group": "Industries and control",
+  "company": "Merriton Advisory",
+  "sector": "Consulting firm with 64 people",
+  "period": "Third quarter of 2027",
+  "unit": "US$ thousands",
+  "question": "We work long hours. Why is so little of it paid for?",
+  "line": "Paid hours by team, the price we really get, project overruns and unbilled work.",
+  "pages": [
+   "Services firm performance report, cover",
+   "Customers pay for 69% of our hours, and we get 82% of our list price",
+   "People and change sells only 56% of its hours. Operations and Finance advice are close to their limit",
+   "The hospital project needs 67% more hours than planned and earns $154 an hour",
+   "2,950 of our work waits to become money. 40% of it is not even billed",
+   "Our goal is 72% paid hours and 84% of list price by March, worth about 312 a quarter"
+  ]
+ },
+ {
+  "slug": "charity-report",
+  "name": "Charity finance report",
+  "group": "Industries and control",
+  "company": "Brightwater Youth Trust",
+  "sector": "Charity for young people",
+  "period": "Year to March 2027",
+  "unit": "£ thousands",
+  "question": "Did we spend every gift as we promised, and can we keep our doors open?",
+  "line": "Income by source, free and restricted money, grants and their rules, reserves and what each pound achieved.",
+  "pages": [
+   "Charity finance report, cover",
+   "We helped 4,782 young people. 85 pence of each £1 went to them, and we hold 2.6 months of reserves",
+   "54% of our income has one fixed purpose. We cannot use it for rent or salaries in the office",
+   "A place in job training costs £1,675, and 7 of 10 young people find work",
+   "We must spend 89 of the jobs grant by May, or give it back",
+   "We reach three months of reserves in 2030, if free income grows as planned"
+  ]
+ },
+ {
+  "slug": "risk-report",
+  "name": "Risk report for the board",
+  "group": "Industries and control",
+  "company": "Orrin Shipping Agents",
+  "sector": "Freight forwarding in six ports",
+  "period": "Third quarter of 2027",
+  "unit": "US$ thousands",
+  "question": "What could hurt us most in the next 12 months, and are we ready for it?",
+  "line": "Ten risks with chance, cost and owner, a map before and after our controls, early warnings and a test of two bad cases.",
+  "pages": [
+   "Risk report for the board, cover",
+   "Two risks need the board today: one customer with 24% of sales, and a cyber attack",
+   "Our controls lower most risks. A fire stays rare but very expensive",
+   "Each risk has one owner, one number and one next step",
+   "Three of five warning signs have passed our limit",
+   "We survive a strike with 3,850 of cash. An attack and a lost customer together would bring us below our limit"
+  ]
+ },
+ {
+  "slug": "internal-controls",
+  "name": "Internal controls review",
+  "group": "Industries and control",
+  "company": "Pemberley Homeware",
+  "sector": "Homeware shops and online",
+  "period": "Year to June 2027",
+  "unit": "£ thousands",
+  "question": "Could money leave the company without anyone noticing?",
+  "line": "Tests of 24 controls in six areas, the gaps we found, what they could cost and a repair plan with dates.",
+  "pages": [
+   "Internal controls review, cover",
+   "17 of 24 controls work. 2,930 a year passes without a working check, and we found 131 of losses",
+   "Two findings are serious. We can repair both within 30 days",
+   "The Luton shop refunds 6.0% of its sales. The other shops refund 2.3%",
+   "Bank and payroll are safe. Suppliers, refunds and stock need the most work",
+   "We repair everything by December for 35. The losses this year were 4 times as high"
+  ]
+ }
+]
