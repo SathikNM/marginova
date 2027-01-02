@@ -1,12 +1,12 @@
 /* Marginova admin. This script lives inside the "Marginova admin data" sheet.
    Two web addresses run the same code:
-   - the inbox (access: Anyone): the website posts to it. It can add rows, and it can show the university totals of the public leaderboard the names of the listed ambassadors and the learner stories that are on the website. An ambassador who signed in with an emailed code also gets their own dashboard from it (Ambassadors.gs). It shows nothing else.
+   - the inbox (access: Anyone): the website posts to it. It can add rows, and it can show the university totals of the public leaderboard the names of the listed ambassadors and the learner stories that are on the website. An ambassador who signed in with an emailed code also gets their own dashboard from it (Ambassadors.gs). A learner who sends their own key gets the number of friends who joined with their link (Friends.gs). It shows nothing else.
    - the admin page (access: Only myself): Google asks for the owner's sign-in before it opens.
    Every function that reads data also checks the signed-in person, so the inbox address cannot show it. */
 
 var TABS = {
   Enquiries: ['When', 'Id', 'Name', 'Email', 'Company', 'Needs', 'Message', 'Status'],
-  Learners: ['When', 'Key', 'Name', 'Email', 'First course', 'Wants news', 'Country', 'University', 'Faculty', 'Year or job', 'Heard from', 'Ambassador'],
+  Learners: ['When', 'Key', 'Name', 'Email', 'First course', 'Wants news', 'Country', 'University', 'Faculty', 'Year or job', 'Heard from', 'Ambassador', 'Friend code'], // the last one: see Friends.gs
   Downloads: ['When', 'Name', 'Email', 'Report', 'File', 'Wants news'],
   Activity: ['When', 'What', 'Page', 'Course', 'Course name', 'Detail', 'Came from', 'Device', 'Time zone', 'Learner key'],
   Emails: ['When', 'Id', 'Email', 'What', 'Course', 'Course name', 'Result'], // every email sent to a learner, and who asked us to stop
@@ -21,7 +21,7 @@ var KEEP_DAYS = 425; // activity older than about 14 months is deleted
 /* ---------- the public inbox: adds rows and returns only yes or no, except to a signed-in ambassador ---------- */
 function doPost(e) {
   var out = { ok: false };
-  try { var d = JSON.parse(String(e.postData.contents).slice(0, 20000)); out = d && /^amb-/.test(d.form) ? ambassador_(d) : { ok: receive_(d) }; } catch (err) { console.error(err); }
+  try { var d = JSON.parse(String(e.postData.contents).slice(0, 20000)); out = d && /^amb-/.test(d.form) ? ambassador_(d) : d && d.form === 'friends' ? friends_(d) : { ok: receive_(d) }; } catch (err) { console.error(err); }
   return ContentService.createTextOutput(JSON.stringify(out)).setMimeType(ContentService.MimeType.JSON);
 }
 
@@ -51,8 +51,8 @@ function receive_(d) {
     if (!name || !key_(d.key)) return false;
     var amb = referred_(d.ambassador);
     forget_(key_(d.key));
-    add_('Learners', [[now, key_(d.key), name, text_(email, 150), text_(d.first || (d.country ? '' : d.course), 120), d.updates === 'yes' ? 'Yes' : 'No', text_(d.country, 60), text_(d.university, 120), text_(d.faculty, 90), text_(d.stage, 60), text_(d.heard, 60), amb]]);
-    tell_('New learner: ' + plain_(d.name, 60), [plain_(d.name, 100) + ' (' + email + ') signed up for the courses.', 'Country: ' + plain_(d.country, 60), 'University: ' + plain_(d.university, 120), 'Faculty: ' + plain_(d.faculty, 90), 'Year or job: ' + (plain_(d.stage, 60) || 'Not given'), 'Heard from: ' + (plain_(d.heard, 60) || 'Not given'), 'Course: ' + plain_(d.first, 120), 'Ambassador: ' + (amb || 'None')], email);
+    add_('Learners', [[now, key_(d.key), name, text_(email, 150), text_(d.first || (d.country ? '' : d.course), 120), d.updates === 'yes' ? 'Yes' : 'No', text_(d.country, 60), text_(d.university, 120), text_(d.faculty, 90), text_(d.stage, 60), text_(d.heard, 60), amb, friendSent_(d.friend)]]);
+    tell_('New learner: ' + plain_(d.name, 60), [plain_(d.name, 100) + ' (' + email + ') signed up for the courses.', 'Country: ' + plain_(d.country, 60), 'University: ' + plain_(d.university, 120), 'Faculty: ' + plain_(d.faculty, 90), 'Year or job: ' + (plain_(d.stage, 60) || 'Not given'), 'Heard from: ' + (plain_(d.heard, 60) || 'Not given'), 'Course: ' + plain_(d.first, 120), 'Ambassador: ' + (amb || 'None'), 'Invited by a friend: ' + (friendSent_(d.friend) ? 'Yes' : 'No')], email);
     return true;
   }
   if (d.form === 'download') return add_('Downloads', [[now, name, text_(email, 150), text_(d.report, 120), text_(d.file, 120), d.updates === 'yes' ? 'Yes' : 'No']]);
@@ -395,7 +395,7 @@ function getData(days) {
   tidy_();
   var learners = read('Learners'), activity = read('Activity');
   var out = summarise_({ enquiries: read('Enquiries'), learners: learners, downloads: read('Downloads'), activity: activity }, Number(days) || 0, Date.now(), Session.getScriptTimeZone());
-  out.ambassadors = ambassadors_(learners, activity); named_(out.learners);
+  out.ambassadors = ambassadors_(learners, activity); friendNames_(named_(out.learners), learners);
   out.stories = stories_(learners, activity);
   out.sheet = SpreadsheetApp.getActiveSpreadsheet().getUrl();
   return JSON.stringify(out);
@@ -404,7 +404,8 @@ function getData(days) {
 function getLearners() { // every learner, for the Excel file. The page itself shows the newest 500
   owner_();
   var read = function (n) { return tab_(n).getDataRange().getValues().slice(1); };
-  return JSON.stringify(named_(summarise_({ enquiries: [], learners: read('Learners'), downloads: [], activity: read('Activity') }, 0, Date.now(), Session.getScriptTimeZone(), 1e6).learners));
+  var all = read('Learners');
+  return JSON.stringify(friendNames_(named_(summarise_({ enquiries: [], learners: all, downloads: [], activity: read('Activity') }, 0, Date.now(), Session.getScriptTimeZone(), 1e6).learners), all));
 }
 function named_(list) { var n = {}; people_().forEach(function (p) { n[p.id] = p.name; }); list.forEach(function (x) { x.ambassador = n[x.ambassador] || x.ambassador; }); return list; } // the sheet keeps the ambassador's id
 
@@ -436,7 +437,7 @@ function summarise_(d, days, now, zone, most) {
   ['visits', 'views', 'starts', 'finishes', 'certificates', 'enquiries', 'learners', 'downloads'].forEach(function (k) { tiles[k] = { now: 0, was: 0 }; });
   var courses = {}, pages = {}, sources = {}, devices = {}, zones = {}, series = {}, people = {}, certs = [];
   var up = function (o, k) { k = k || 'Not known'; o[k] = (o[k] || 0) + 1; };
-  d.learners.forEach(function (r) { if (!r[1]) return; people[r[1]] = { when: ms(r[0]), name: String(r[2]), email: String(r[3]), course: String(r[4]), news: r[5] === 'Yes', country: String(r[6] || ''), university: String(r[7] || ''), faculty: String(r[8] || ''), stage: String(r[9] || ''), heard: String(r[10] || ''), ambassador: String(r[11] || ''), lessons: 0, courses: {}, last: ms(r[0]) }; count('learners', part(ms(r[0]))); });
+  d.learners.forEach(function (r) { if (!r[1]) return; people[r[1]] = { when: ms(r[0]), name: String(r[2]), email: String(r[3]), course: String(r[4]), news: r[5] === 'Yes', country: String(r[6] || ''), university: String(r[7] || ''), faculty: String(r[8] || ''), stage: String(r[9] || ''), heard: String(r[10] || ''), ambassador: String(r[11] || ''), friend: String(r[12] || ''), lessons: 0, courses: {}, last: ms(r[0]) }; count('learners', part(ms(r[0]))); });
   d.activity.forEach(function (r) {
     if (!r[0]) return;
     var t = ms(r[0]), p = part(t), what = r[1], id = String(r[3]), who = people[r[9]], name = String(r[4] || r[3]);
