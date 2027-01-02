@@ -45,7 +45,7 @@
       var text = all("[data-label]", form).map(function (x) { return x.getAttribute("data-label") + ": " + (x.type === "checkbox" ? (x.checked ? "Yes" : "No") : x.value.trim()); }).join("\n");
       go.disabled = true; say.textContent = "Sending.";
       fetch(cfg.inbox, { method: "POST", body: JSON.stringify({ form: "enquiry", name: v("name"), email: v("email"), company: v("company"), need: form.getAttribute("data-send"), message: text, _gotcha: f.get("_gotcha") }) })
-        .then(function (r) { return r.json(); }).then(function (r) { if (!r.ok) throw 0; form.reset(); say.textContent = "Sent. Thank you, we have received it."; })
+        .then(function (r) { return r.json(); }).then(function (r) { if (!r.ok) throw 0; form.reset(); say.textContent = form.getAttribute("data-ok") || "Sent. Thank you, we have received it."; })
         .catch(function () { say.textContent = "That was not sent. Check your connection and try again. Your text is still here."; })
         .then(function () { go.disabled = false; });
     });

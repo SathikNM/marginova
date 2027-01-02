@@ -28,6 +28,13 @@ The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pag
 - **Leaderboard:** the inbox script sends university totals only (`board_` in `_build/admin/Code.gs`), for universities with three or more learners. To join two spellings, add a row to the Universities tab of the sheet: the name as typed, then the name to show. An empty second cell hides the name.
 - **CV template:** `_build/cv-template.py` makes it.
 
+## Monthly live class
+The words, the date and the page are in `_build/live-class.mjs`.
+- **Set a date:** fill in `date`, `time` (Riyadh time) and `join`, the meeting link, then run the build. The page shows the time where the visitor is, and the Join button appears 15 minutes before. The link is public, so use the meeting's waiting room.
+- **After a class:** paste the video link into `recording`, and add the next class to the end of the list.
+- **Who is coming:** registrations arrive in the admin inbox as enquiries that start with "Live class". Nothing is emailed to them automatically.
+- The teacher's answer file stays out of this public repository until the class is over.
+
 ## Publish with GitHub Pages
 1. Create a repository on GitHub and push this folder to the `main` branch.
 2. In the repository, open Settings, then Pages.

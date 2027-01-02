@@ -114,6 +114,7 @@
 
 ## For students
 - [Find your finance path](https://marginovaai.com/quiz.html): Five questions that give the right courses in the right order.
+- [Monthly live class](https://marginovaai.com/live-class.html): A free hour on one finance case, solved together in Excel.
 - [Weekly challenge](https://marginovaai.com/weekly.html): One short finance problem each week.
 - [University leaderboard](https://marginovaai.com/leaderboard.html): Universities by courses finished and learners, as totals only.
 - [Job-ready kit](https://marginovaai.com/job-kit.html): CV template, interview questions with answers and certificates on LinkedIn.

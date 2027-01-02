@@ -39,6 +39,7 @@ const head = {
   'labs.html': ['Hands-On Excel and AI Finance Labs, Free | Marginova'],
   'paths.html': ['FP&A Learning Paths: Student to CFO | Marginova', 'Free finance learning paths in order: student or graduate, FP&A analyst, finance manager or CFO, and founder or business owner.'],
   'cohorts.html': ['Live Finance and FP&A Cohorts, 4 Weeks | Marginova'],
+  'live-class.html': ['Free Monthly Live Finance Class | Marginova', 'Join a free one-hour live finance class each month. We solve one FP&A case together in Excel, with time for your questions.'],
   'competitions.html': ['Finance Case Competitions for Students | Marginova'],
   'challenge.html': ['Business Simulation Game for Students, Free | Marginova', 'A free business simulation for finance students: set price, stock, sales team and credit terms for four quarters, and watch profit and cash.'],
   'training.html': ['Finance and AI Training for Teams | Marginova', 'Finance and AI training for company teams, built around the reports your team already uses. Variance analysis, forecasting, modelling and safe AI.'],
@@ -164,7 +165,7 @@ ${[li('Part-time analyst', 'part-time-analyst.html', 'A finance analyst for part
 ${[li('All courses', 'courses.html', `${nCourses} courses by topic.`), li(course.name, `${course.id}.html`, course.line), ...recorded.map(c => li(c.name, `${c.id}.html`, `${c.level}, ${c.lessons.length} lessons. ${plain(c.line)}`)), ...starters.map(c => li(c.name, sfile(c), `${c.level} starter course. ${plain(c.line)}`))].join('\n')}
 
 ## For students
-${[li('Find your finance path', 'quiz.html', 'Five questions that give the right courses in the right order.'), li('Weekly challenge', 'weekly.html', 'One short finance problem each week.'), li('University leaderboard', 'leaderboard.html', 'Universities by courses finished and learners, as totals only.'), li('Job-ready kit', 'job-kit.html', 'CV template, interview questions with answers and certificates on LinkedIn.'), li('Student ambassadors', 'ambassadors.html', 'A volunteer role for one student at each university.')].join('\n')}
+${[li('Find your finance path', 'quiz.html', 'Five questions that give the right courses in the right order.'), li('Monthly live class', 'live-class.html', 'A free hour on one finance case, solved together in Excel.'), li('Weekly challenge', 'weekly.html', 'One short finance problem each week.'), li('University leaderboard', 'leaderboard.html', 'Universities by courses finished and learners, as totals only.'), li('Job-ready kit', 'job-kit.html', 'CV template, interview questions with answers and certificates on LinkedIn.'), li('Student ambassadors', 'ambassadors.html', 'A volunteer role for one student at each university.')].join('\n')}
 
 ## Practice projects
 ${projects.map(k => li(k.name, `project-${k.id}.html`, `${k.cat}, ${k.level.toLowerCase()}. ${plain(k.brief)}`)).join('\n')}
