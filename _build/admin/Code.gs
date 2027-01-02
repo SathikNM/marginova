@@ -1,6 +1,6 @@
 /* Marginova admin. This script lives inside the "Marginova admin data" sheet.
    Two web addresses run the same code:
-   - the inbox (access: Anyone): the website posts to it. It can add rows, and it can show the university totals of the public leaderboard and the names of the listed ambassadors. An ambassador who signed in with an emailed code also gets their own dashboard from it (Ambassadors.gs). It shows nothing else.
+   - the inbox (access: Anyone): the website posts to it. It can add rows, and it can show the university totals of the public leaderboard the names of the listed ambassadors and the learner stories that are on the website. An ambassador who signed in with an emailed code also gets their own dashboard from it (Ambassadors.gs). It shows nothing else.
    - the admin page (access: Only myself): Google asks for the owner's sign-in before it opens.
    Every function that reads data also checks the signed-in person, so the inbox address cannot show it. */
 
@@ -12,6 +12,7 @@ var TABS = {
   Emails: ['When', 'Id', 'Email', 'What', 'Course', 'Course name', 'Result'], // every email sent to a learner, and who asked us to stop
   Ambassadors: ['When', 'Id', 'Name', 'Email', 'University', 'Country', 'Status', 'In the sign-up form', 'On the ambassadors page'], // see Ambassadors.gs
   Agreements: ['When', 'Number', 'Ambassador id', 'Signed name', 'Email', 'Version', 'Fingerprint of the text', 'Signature', 'Parent or guardian'],
+  Stories: ['When', 'Id', 'Name', 'Email', 'University or company', 'Course', 'Story', 'What came of it', 'Name to show', 'May be used on', 'Status', 'On the website since', 'Learner key'], // see Stories.gs
   Universities: ['Name as typed', 'Show it as (empty hides it)'] // optional: join two spellings on the public leaderboard
 };
 var KINDS = ['visit', 'view', 'start', 'lesson', 'finish', 'certificate'];
@@ -34,10 +35,11 @@ function receive_(d) {
     var key = key_(d.key);
     return add_('Activity', list.map(function (x) { return [now, x.t, text_(x.p, 80), text_(x.c, 60), text_(x.n, 120), text_(x.d, 40), text_(d.from, 80), d.device === 'Phone' ? 'Phone' : 'Computer', text_(d.zone, 50), key]; }));
   }
-  if (d.form === 'leave') return key_(d.key) ? leave_(key_(d.key)) : false;
+  if (d.form === 'leave') { if (!key_(d.key)) return false; dropStories_(key_(d.key)); return leave_(key_(d.key)); }
   if (d.form === 'stop') return room_('s', 60, 1) && stop_(d.id);
   var email = String(d.email || '').trim().slice(0, 150), name = text_(d.name, 100);
   if (!/^[^\s@<>"',;]+@[^\s@<>"',;]+\.[^\s@<>"',;]+$/.test(email) || !(d.form === 'learner' ? room_('l', 200, 1) : room_('m', 20, 1))) return false; // a whole class may sign up at once
+  if (d.form === 'story') return story_(d); // Stories.gs
   if (d.form === 'enquiry') {
     if (!name || !text_(d.message, 10)) return false;
     var row = [now, Utilities.getUuid(), name, text_(email, 150), text_(d.company, 120), text_(d.need, 80), text_(d.message, 5000), 'New'];
@@ -382,6 +384,7 @@ function owner_() { if (!isOwner_()) throw new Error('This page is private.'); }
 function doGet(e) {
   if (e && e.parameter && e.parameter.show === 'universities') return ContentService.createTextOutput(JSON.stringify({ universities: board_() })).setMimeType(ContentService.MimeType.JSON);
   if (e && e.parameter && e.parameter.show === 'ambassadors') return ContentService.createTextOutput(JSON.stringify({ ambassadors: ambassadorList_() })).setMimeType(ContentService.MimeType.JSON);
+  if (e && e.parameter && e.parameter.show === 'stories') return ContentService.createTextOutput(JSON.stringify({ stories: storyList_() })).setMimeType(ContentService.MimeType.JSON);
   if (!isOwner_()) return ContentService.createTextOutput('This page is private.');
   return HtmlService.createHtmlOutputFromFile('Admin').setTitle('Marginova admin').addMetaTag('viewport', 'width=device-width,initial-scale=1');
 }
@@ -393,6 +396,7 @@ function getData(days) {
   var learners = read('Learners'), activity = read('Activity');
   var out = summarise_({ enquiries: read('Enquiries'), learners: learners, downloads: read('Downloads'), activity: activity }, Number(days) || 0, Date.now(), Session.getScriptTimeZone());
   out.ambassadors = ambassadors_(learners, activity); named_(out.learners);
+  out.stories = stories_(learners, activity);
   out.sheet = SpreadsheetApp.getActiveSpreadsheet().getUrl();
   return JSON.stringify(out);
 }

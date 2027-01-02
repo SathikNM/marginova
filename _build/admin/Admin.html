@@ -44,7 +44,7 @@ button.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}.no
 <script>
 (function () {
   "use strict";
-  var $ = function (i) { return document.getElementById(i); }, D = null, note = "", tab = "Overview", TABS = ["Overview", "Enquiries", "Learners", "Ambassadors", "Courses", "Visitors", "Downloads"];
+  var $ = function (i) { return document.getElementById(i); }, D = null, note = "", tab = "Overview", TABS = ["Overview", "Enquiries", "Learners", "Ambassadors", "Stories", "Courses", "Visitors", "Downloads"];
   // every value is placed as text, never as HTML, because visitors wrote it
   var el = function (tag, cls, kids) { var e = document.createElement(tag); if (cls) e.className = cls; [].concat(kids === undefined ? [] : kids).forEach(function (k) { e.append(k); }); return e; };
   var num = function (n) { return n.toLocaleString("en-US"); };
@@ -103,6 +103,17 @@ button.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}.no
     [["name", "Full name", "text"], ["email", "Email", "email"], ["university", "University", "text"], ["country", "Country", "text"]].forEach(function (x) { var i = el("input"); i.name = x[0]; i.type = x[2]; i.required = x[0] !== "country"; i.maxLength = 120; f.append(el("label", "", [x[1], i])); });
     f.append(go); f.onsubmit = function (e) { e.preventDefault(); go.disabled = true; var v = {}; ["name", "email", "university", "country"].forEach(function (k) { v[k] = f.elements[k].value; }); ask("addAmbassador", [v], saved, function () { go.disabled = false; }); };
     return f;
+  };
+  /* ---- learner stories (Stories.gs) ---- */
+  var story = function (s) {
+    var on = s.status === "On the website", set = function (what, then) { return function (free) { ask("setStory", [s.id, what], function () { then(); draw(); }, free); }; };
+    var gone = el("button", "", "Delete"), sure = false, reply = mail(s.email, "Your Marginova story"); reply.textContent = "Reply by email"; reply.className = "btn"; gone.type = "button";
+    gone.onclick = function () { if (!sure) { sure = true; gone.textContent = "Press again to delete it for good"; return; } gone.disabled = true; set("Delete", function () { D.stories = D.stories.filter(function (x) { return x !== s; }); })(function () { gone.disabled = false; }); };
+    var acts = on ? [button("Take it off the website", set("Hidden", function () { s.status = "Hidden"; }))] : [button("Put it on the website", set("On the website", function () { s.status = "On the website"; }))]; if (!on) acts[0].className = "gold";
+    if (s.status === "New") acts.push(button("Do not use it", set("Hidden", function () { s.status = "Hidden"; })));
+    return el("article", "card msg" + (s.status === "New" ? " new" : ""), [el("header", "", [el("h3", "", s.name + (s.place ? ", " + s.place : "")), el("span", "empty", (on ? "On the website" : s.status === "New" ? "Waiting for you" : "Not on the website") + ". " + when(s.when))]),
+      el("p", "meta", s.email + ". " + (s.learner ? "Signed-up learner, " + num(s.finished) + (s.finished === 1 ? " course" : " courses") + " finished" : "This email has not signed up for the courses") + (s.course ? ". Writes about " + s.course + (s.didIt ? ", which they finished" : ", which we have not seen them finish") : "") + "."),
+      el("p", "", s.story), s.result ? el("p", "", "What came of it: " + s.result) : "", el("p", "meta", "Name on the website: " + s.shown + " | They agreed to: " + s.may.toLowerCase()), el("div", "act", acts.concat([reply, gone]))]);
   };
   var place = function (z) { return z.indexOf("/") < 0 ? z : z.split("/").slice(1).join(", ").replace(/_/g, " ") + " (" + z.split("/")[0] + ")"; };
   var page = function (p) { return p === "index.html" ? "Home page" : p.replace(".html", ""); };
@@ -186,12 +197,13 @@ button.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}.no
       out.push(el("h2", "", "Your ambassadors")); out = out.concat(D.ambassadors.length ? D.ambassadors.map(ambassador) : [card("Nobody yet", none("Approve an application, or add someone below."))]);
       return out.concat(card("Add someone you already approved", [el("p", "empty", "They get an email with their dashboard link. Their name joins the sign-up form when they sign the agreement."), addForm()]));
     },
+    Stories: function () { return D.stories.length ? [el("p", "note", "The words appear as the learner wrote them. A change can take a minute to show on the website.")].concat(D.stories.map(story)) : [card("Learner stories", none("No stories yet. When a learner sends one, you get an email and it waits here. Nothing appears on the website until you approve it."))]; },
     Courses: function () { return [card("Courses", courses()), card("Certificates made", table(["When", "Course", "Number", "Learner"], D.certificates.map(function (c) { return [when(c.when), c.course, c.no, c.who || "Did not share a name"]; }), "No certificates yet."))]; },
     Visitors: function () { return [chart(), el("div", "two", [card("Most viewed pages", rows(D.pages, "No views yet.", page)), card("Where visits come from", rows(D.sources, "No visits yet.")), card("Time zone of the visitor", rows(D.zones, "No visits yet.", place)), card("Phone or computer", rows(D.devices, "No visits yet."))])]; },
     Downloads: function () { return [card("Report downloads", table(["When", "Report", "Name", "Email", "News"], D.downloads.map(function (d) { return [when(d.when), d.report, d.name, mail(d.email), d.news ? "Yes" : "No"]; }), "No downloads yet."))]; }
   };
   var draw = function () {
-    $("tabs").replaceChildren.apply($("tabs"), TABS.map(function (t) { var b = el("button", "", t); if (t === "Enquiries" && D && D.unanswered) b.append(el("b", "", num(D.unanswered))); b.type = "button"; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", t === tab); b.onclick = function () { tab = t; draw(); }; return b; }));
+    $("tabs").replaceChildren.apply($("tabs"), TABS.map(function (t) { var b = el("button", "", t); if (t === "Enquiries" && D && D.unanswered) b.append(el("b", "", num(D.unanswered))); if (t === "Stories" && D) { var fresh = D.stories.filter(function (s) { return s.status === "New"; }).length; if (fresh) b.append(el("b", "", num(fresh))); } b.type = "button"; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", t === tab); b.onclick = function () { tab = t; draw(); }; return b; }));
     if (!D) return;
     $("view").replaceChildren.apply($("view"), views[tab]());
     if (D.sheet) { var a = el("a", "", "Open the full data in Google Sheets"); a.href = D.sheet; $("view").append(el("p", "", a)); }
