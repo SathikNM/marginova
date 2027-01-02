@@ -1,6 +1,7 @@
 """Draws the Marginova course medal. Usage: python3 badge.py OUTFIT.woff2 LOGO-WHITE.svg "Course name" out.svg
 Leave the course name empty for the blank medal the website uses (assets/img/medal.svg). award.js writes the name on it.
 Add the word ambassador at the end for the student ambassador badge: gold in the middle, blue edge (assets/img/ambassador.svg).
+Add the word friends at the end for the invite badge: blue middle, sky blue edge (assets/img/friends.svg).
 Needs: pip install fonttools brotli"""
 import sys,re,math
 from fontTools.ttLib import TTFont
@@ -8,7 +9,7 @@ from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 fontp,logo,course,out=sys.argv[1:5]
-AMB=len(sys.argv)>5 and sys.argv[5]=="ambassador"
+KIND=sys.argv[5] if len(sys.argv)>5 else "";AMB=KIND=="ambassador"
 def load(w): return instantiateVariableFont(TTFont(fontp),{"wght":w})
 F={w:load(w) for w in (600,700)}
 UPM=F[600]["head"].unitsPerEm
@@ -52,7 +53,7 @@ o.append('<circle cx="600" cy="600" r="450" fill="url(#b)"/>')
 for k in range(12):
     o.append(f'<path fill="none" stroke="#7FA2F0" stroke-opacity=".17" stroke-width="1.6" d="{wave(150,52,12,k*math.pi/6,720,458)}"/>')
 o.append('<circle cx="600" cy="600" r="450" fill="none" stroke="url(#g)" stroke-width="5"/>')
-o.append(arc("STUDENT LEADER" if AMB else "COURSE COMPLETED",600,58,368,"#fff",9))
+o.append(arc("STUDENT LEADER" if AMB else "3 FRIENDS JOINED" if KIND=="friends" else "COURSE COMPLETED",600,58,368,"#fff",9))
 S=1.86
 o.append(f'<g transform="translate({600-100*S},{458-93*S}) scale({S})"><path fill="#fff" d="M10 36L48 36L48 180L10 180ZM152 6L190 6L190 180L152 180Z"/><path fill="#8FB0FA" d="M54 36L97 88L97 146L54 94Z"/><path fill="{GOLD}" d="M103 88L146 6L146 82L103 146Z"/></g>')
 # name band, folded round the medal
@@ -79,4 +80,7 @@ if AMB: # swap the two colours, and keep the name band as it is
   svg=svg.replace('fill="url(#g)"','fill="url(#e)"',1).replace('stroke="#8A5A00" stroke-opacity=".55"','stroke="#9DB8F5" stroke-opacity=".5"').replace('r="450" fill="url(#b)"','r="450" fill="url(#c)"').replace("#7FA2F0","#8A5A00")
   top,band=svg.split('<path fill="#8A5A00" d="M30',1);top=top.replace('<path fill="#fff" d=','<path fill="#0B2768" d=').replace("#8FB0FA","#2158D9").replace(f'<path fill="{GOLD}" d="M103','<path fill="#fff" d="M103')
   a,b=band.rsplit('<path fill="#fff" transform',1);svg=top+'<path fill="#8A5A00" d="M30'+a+'<path fill="#0B2768" transform'+b
+if KIND=="friends": # a sky blue edge, so it does not look like a course badge
+  svg=svg.replace("badge: course completed, ","badge: three friends joined, ").replace("</defs>",'<linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9D9FD"/><stop offset=".5" stop-color="#7FA2F0"/><stop offset="1" stop-color="#2158D9"/></linearGradient></defs>',1)
+  svg=svg.replace('fill="url(#g)"','fill="url(#e)"',1).replace('stroke="#8A5A00" stroke-opacity=".55"','stroke="#0B2768" stroke-opacity=".45"')
 open(out,"w").write(svg)

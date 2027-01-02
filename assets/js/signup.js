@@ -34,6 +34,7 @@
   };
 
   /* ---- the form ---- */
+  var friend = function () { try { var f = localStorage.getItem("mnv-friend") || ""; return /^[0-9a-f]{12}$/.test(f) ? f : ""; } catch (e) { return ""; } }; // whose ?friend= link brought this person (community.js saves it)
   var box, again;
   var build = function () {
     box = document.createElement("dialog"); box.className = "signup"; box.setAttribute("aria-labelledby", "su-title");
@@ -54,6 +55,7 @@
     document.body.appendChild(box);
     var form = box.querySelector("form"), fac = box.querySelector("#su-fac"), other = box.querySelector("#su-other"), say = box.querySelector(".status"), go = form.querySelector("[type=submit]");
     var who = get(); if (who) { box.querySelector("#su-name").value = who.name || ""; box.querySelector(".su-lead").textContent = "You joined our learner list before. Please add the rest once, and every course opens."; }
+    else if (friend()) box.querySelector(".su-lead").textContent = "A friend invited you. It is free, you do this once, and every course opens in this browser. Your friend sees how many people joined, not who.";
     ambassadors(box.querySelector("#su-amb"), box.querySelector("#su-amb-say"));
     fac.addEventListener("change", function () { var on = fac.value === "Other"; other.parentNode.hidden = !on; other.required = on; if (on) other.focus(); });
     box.querySelector(".shut").addEventListener("click", function () { box.close(); });
@@ -68,11 +70,11 @@
       if (!key) { crypto.getRandomValues(a); [].forEach.call(a, function (x) { key += ("0" + x.toString(16)).slice(-2); }); }
       var id = place && (place.getAttribute("data-course") || place.getAttribute("data-lab")), c = (window.MNV_COURSES || {})[id], first = c ? c.name : "", faculty = fac.value === "Other" ? "Other: " + v("other") : fac.value;
       // "course" repeats the new details for an inbox script from before they had their own columns
-      put({ key: key, name: v("name"), full: 1, wait: { form: "learner", key: key, name: v("name"), email: v("email"), country: v("country"), university: v("university"), faculty: faculty, stage: v("stage"), heard: v("heard"), ambassador: v("ambassador") === "none" ? "" : v("ambassador"), updates: f.get("updates") || "", _gotcha: f.get("_gotcha"), first: first, course: [v("country"), v("university"), faculty, first, v("stage"), v("heard")].filter(Boolean).join(" | ") } });
+      put({ key: key, name: v("name"), full: 1, wait: { form: "learner", key: key, name: v("name"), email: v("email"), country: v("country"), university: v("university"), faculty: faculty, stage: v("stage"), heard: v("heard"), ambassador: v("ambassador") === "none" ? "" : v("ambassador"), friend: old ? "" : friend(), updates: f.get("updates") || "", _gotcha: f.get("_gotcha"), first: first, course: [v("country"), v("university"), faculty, first, v("stage"), v("heard")].filter(Boolean).join(" | ") } });
       try { if (!localStorage.getItem("mnv-name")) localStorage.setItem("mnv-name", v("name").slice(0, 60)); } catch (x) {}
       go.disabled = true; say.textContent = "One moment.";
       Promise.race([deliver().catch(function () {}), new Promise(function (r) { setTimeout(r, 7000); })]).then(function () {
-        go.disabled = false; say.textContent = ""; form.reset(); box.close(); open();
+        go.disabled = false; say.textContent = ""; form.reset(); box.close(); open(); document.dispatchEvent(new Event("mnv-signed"));
         var t = again; again = null; if (t) t();
       });
     });

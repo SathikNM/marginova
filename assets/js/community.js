@@ -8,8 +8,10 @@
   var save = function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
   var make = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
 
-  /* ---- student ambassadors: remember whose link brought the visitor (signup.js), and list those who agreed to be shown ---- */
-  var amb = new URLSearchParams(location.search).get("amb"); if (/^[a-z0-9-]{3,40}$/.test(amb || "")) { try { localStorage.setItem("mnv-amb", amb); } catch (e) {} }
+  /* ---- student ambassadors: remember whose link brought the visitor (signup.js), and list those who agreed to be shown.
+     A learner's own link (?friend=, invite.js) is remembered too. The newest link wins, so one sign-up never counts for both ---- */
+  var amb = new URLSearchParams(location.search).get("amb"); if (/^[a-z0-9-]{3,40}$/.test(amb || "")) { try { localStorage.setItem("mnv-amb", amb); localStorage.removeItem("mnv-friend"); } catch (e) {} }
+  var pal = new URLSearchParams(location.search).get("friend"); if (/^[0-9a-f]{12}$/.test(pal || "") && !amb) { try { localStorage.setItem("mnv-friend", pal); localStorage.removeItem("mnv-amb"); } catch (e) {} }
   var team = $("#our-ambassadors");
   if (team && cfg.inbox) fetch(cfg.inbox + "?show=ambassadors").then(function (r) { return r.json(); }).then(function (r) {
     (r.ambassadors || []).filter(function (a) { return a.page; }).forEach(function (a) { var li = make("li"); li.append(make("h3", "", a.name), make("p", "", a.university)); $("ul", team).append(li); team.hidden = false; });
