@@ -120,6 +120,7 @@
 - [Job-ready kit](https://marginovaai.com/job-kit.html): CV template, interview questions with answers and certificates on LinkedIn.
 - [Interview preparation](https://marginovaai.com/interview-prep.html): FP&A interview questions with model answers and a practice interview.
 - [Practice Excel test](https://marginovaai.com/excel-test.html): A 45-minute Excel test for finance interviews, with a score and an answer file.
+- [Finance jobs and internships](https://marginovaai.com/jobs.html): Open remote finance jobs in many countries, updated every day, from the Himalayas job board.
 - [Student ambassadors](https://marginovaai.com/ambassadors.html): A volunteer role for one student at each university.
 - [Invite a friend](https://marginovaai.com/invite.html): A personal link for each learner, and a badge when three friends join.
 

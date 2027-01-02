@@ -19,6 +19,9 @@ The words and data are in `_build/student.mjs`, and the pages are built by `_bui
 - **Set a live cohort date:** fill in `start`, `time` and `join` for that cohort. The menu then shows how many are open.
 - **Build labs are off the site.** Set `showLabs` to `true` in `_build/student.mjs` to bring the pages back, then add links to them in `_build/build.mjs`. To add a lab, copy an entry in `labs`. `_build/practice.py` makes the Excel files for labs and newer projects, and prints the numbers that the pages must show.
 
+## Finance jobs
+`jobs.html` shows open remote finance jobs from the [Himalayas API](https://himalayas.app/api). The page is in `_build/jobs/page.mjs` and the browser part in `assets/js/jobs.js`. GitHub runs `_build/jobs/fetch.mjs` every day at 03:17 UTC (`.github/workflows/jobs.yml`) and saves `assets/data/jobs.json`, so no build is needed. If fewer than 40 jobs come back, the run fails and the old list stays. To run it at once, open Actions on GitHub, choose "Update finance jobs" and press Run workflow. [Their terms](https://himalayas.app/terms#api) need the apply links unchanged and a visible link to Himalayas, and do not allow JobPosting data or passing the jobs to other job boards.
+
 ## Path quiz, weekly challenge, leaderboard, job kit and ambassadors
 The words and data are in `_build/learner.mjs`, the pages in `_build/learner-pages.mjs` and the browser part in `assets/js/community.js`.
 - **WhatsApp group:** paste the invite link into `community` in `assets/js/config.js`. Every group button appears then. Without a link they stay hidden.

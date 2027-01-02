@@ -23,6 +23,7 @@ import { learnerPages } from './learner-pages.mjs';
 import { interviewPages, interviewCount } from './interview/pages.mjs';
 import { liveClassPage, nextClass } from './live-class.mjs';
 import { invitePage } from './invite.mjs';
+import { jobsPage } from './jobs/page.mjs';
 import { seo, toolName } from './seo.mjs';
 
 const posts = [...firstPosts, ...articles];
@@ -45,7 +46,7 @@ const library = [['insights.html', 'Articles'], ['videos.html', 'Videos'], ['che
 const inLibrary = ['resources.html', 'insights.html', 'tools.html', 'ai.html', 'agents.html'];
 // menus: [title, [[page, name, what it is]]]
 const menu = groups => `<div class="mega m${groups.length}">${groups.map(([t, l]) => `<section><h3>${t}</h3>${l.map(([u, n, d]) => `<a href="${u}">${n}${d ? `<small>${d}</small>` : ''}</a>`).join('')}</section>`).join('')}</div>`;
-const freeMenu = menu([['Read and watch', [['insights.html', 'Articles'], ['videos.html', 'Videos'], ['checklists.html', 'Checklists'], ['glossary.html', 'Glossary'], ['resources.html', 'See everything free']]], ['Use on your own numbers', [['agents.html', 'AI agents'], ['ai-prompts.html', 'AI prompts'], ['checkup.html', 'Profit check-up'], ['tools.html', 'Calculators'], ['ai-check.html', 'AI readiness check']]], ['Practise', [['projects.html', 'Practice projects'], ['challenge.html', 'Company challenge'], ['reports.html', 'Sample reports'], ['interview-prep.html', 'Interview preparation'], ['job-kit.html', 'Job-ready kit'], ['certificate.html', 'Badges and certificates']]]]);
+const freeMenu = menu([['Read and watch', [['insights.html', 'Articles'], ['videos.html', 'Videos'], ['checklists.html', 'Checklists'], ['glossary.html', 'Glossary'], ['resources.html', 'See everything free']]], ['Use on your own numbers', [['agents.html', 'AI agents'], ['ai-prompts.html', 'AI prompts'], ['checkup.html', 'Profit check-up'], ['tools.html', 'Calculators'], ['ai-check.html', 'AI readiness check']]], ['Practise', [['projects.html', 'Practice projects'], ['challenge.html', 'Company challenge'], ['reports.html', 'Sample reports'], ['interview-prep.html', 'Interview preparation'], ['job-kit.html', 'Job-ready kit'], ['jobs.html', 'Finance jobs'], ['certificate.html', 'Badges and certificates']]]]);
 const studentMenu = [['weekly.html', 'Weekly challenge', 'One short problem, Monday to Sunday'], ['leaderboard.html', 'University leaderboard', 'Learners and finished courses'], ['competitions.html', 'All competitions', 'How they work, and the rules'], [`${current.id}.html`, current.name, 'The first case'], ['winners.html', 'Winners', 'Names and their work'], ['sample-entry.html', 'Sample entry', 'Marked with the judges’ five points'], ['projects.html', 'Sample projects', 'Warm up with a file and an answer']];
 const storyMenu = [['stories.html', 'Student stories', 'Real people, with their agreement'], ['winners.html', 'Competition winners', 'The top three of each case'], ['stories.html#write', 'Write your story', 'A short post about your work'], ['ambassadors.html', 'Student ambassadors', 'One student at each university'], ['invite.html', 'Invite a friend', 'A badge when three friends join'], ['certificate.html', 'Badges and certificates', 'Show what you finished']];
 const companyMenu = menu([['Work with us', [['part-time-analyst.html', 'Part-time analyst', 'Every month, for one agreed fee'], ['short-projects.html', 'Short-term projects', 'One problem, one fee'], ['training.html', 'Team training', 'Built on your own reports'], ['how-we-work.html', 'How we work', 'The first 90 days'], ['reports.html', 'Sample reports', 'See what you would get']]], ['What we can take on', [...services.map(s => [`service-${s.id}.html`, s.name]), ['services.html', 'See all services']]]]);
@@ -99,7 +100,7 @@ ${body}
 <nav aria-label="Services"><h3>Services</h3><a href="part-time-analyst.html">Part-time analyst</a><a href="short-projects.html">Short-term projects</a>${services.map(s => `<a href="service-${s.id}.html">${s.name}</a>`).join('')}</nav>
 <nav aria-label="Courses"><h3>Courses</h3>${learning.map(([u, n]) => `<a href="${u}">${n}</a>`).join('')}</nav>
 <nav aria-label="Resources"><h3>Resources</h3>${library.map(([u, n]) => `<a href="${u}">${n}</a>`).join('')}</nav>
-<nav aria-label="Students"><h3>Students</h3><a href="quiz.html">Find your path</a><a href="interview-prep.html">Interview preparation</a><a href="job-kit.html">Job-ready kit</a><a href="weekly.html">Weekly challenge</a><a href="leaderboard.html">University leaderboard</a><a href="ambassadors.html">Ambassadors</a><a href="invite.html">Invite a friend</a><a href="competitions.html">Competitions</a><a href="winners.html">Winners</a><a href="sample-entry.html">Sample entry</a><a href="projects.html">Practice projects</a><a href="stories.html">Success stories</a><a href="certificate.html">Certificates</a></nav>
+<nav aria-label="Students"><h3>Students</h3><a href="quiz.html">Find your path</a><a href="interview-prep.html">Interview preparation</a><a href="job-kit.html">Job-ready kit</a><a href="jobs.html">Finance jobs</a><a href="weekly.html">Weekly challenge</a><a href="leaderboard.html">University leaderboard</a><a href="ambassadors.html">Ambassadors</a><a href="invite.html">Invite a friend</a><a href="competitions.html">Competitions</a><a href="winners.html">Winners</a><a href="sample-entry.html">Sample entry</a><a href="projects.html">Practice projects</a><a href="stories.html">Success stories</a><a href="certificate.html">Certificates</a></nav>
 <nav aria-label="Company"><h3>Marginova</h3><a href="services.html">Services</a><a href="reports.html">Sample reports</a><a href="training.html">Team training</a><a href="how-we-work.html">How we work</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
 <div><h3>Contact</h3><a href="contact.html">Send a message</a><a data-c="email" hidden></a><a data-c="phone" hidden></a><a data-c="whatsapp" hidden></a><a data-wa hidden>WhatsApp group</a><a data-c="linkedin" hidden></a><span data-c="location" hidden style="display:block;padding:7px 0"></span></div>
 <div class="base"><span>© 2026 Marginova</span><span>Sample figures on this site are illustrative.</span></div>
@@ -494,6 +495,7 @@ const courseOf = id => { // what the quiz needs to know about a course
   throw new Error('The quiz names a course that does not exist: ' + id);
 };
 learnerPages({ page, view, chips, ticks, faq, need, courseOf });
+jobsPage({ page, view, ticks, faq });
 invitePage({ page, faq, ticks, joinBox });
 interviewPages({ page, view, chips, ticks, faq, need, link });
 liveClassPage({ page, view, chips, ticks, faq, need });
@@ -699,6 +701,7 @@ const ask = [
   ['Students', 'Weekly finance challenge', 'One short Excel or FP&A problem, from Monday to Sunday. Check your number, then send your explanation.', 'weekly.html'],
   ['Students', 'University leaderboard and ranking', 'Universities ranked by courses finished and learners. It shows totals only, never names.', 'leaderboard.html'],
   ['Students', 'CV template and interview questions for a finance job', 'The job-ready kit has a one-page CV template, interview questions with answers, and help to put certificates on LinkedIn.', 'job-kit.html'],
+  ['Students', 'Finance jobs and internships', 'Open remote finance jobs and internships in many countries, updated every day. Filter by country, type and level.', 'jobs.html'],
   ['Students', 'How do I become a student ambassador?', 'Apply on the ambassadors page. We choose one student at each university. It is a volunteer role.', 'ambassadors.html'],
   ['Students', 'Invite a friend and earn a badge', 'Every learner has a personal link. When three friends join with it, you can download the Community Builder badge.', 'invite.html'],
   ['Competitions', 'How do student competitions work?', 'You get a case file and a question on the opening day. Send a workbook and one page before the closing date. Judges mark five points, 100 marks in all. Entry is free.', 'competitions.html'],
