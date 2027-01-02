@@ -175,7 +175,7 @@ const shelf = [
   ['agents.html', 'AI agents', `${live.list.length} free agents that work on your own figures.`, 'agent', 'i'],
   ['ai-check.html', 'AI readiness check', 'Ten questions that show what to fix before you automate.', 'plan', ''],
   ['reports.html', 'Sample reports', `${reports.length} reports and working files to download once you leave your email.`, 'board', 'g'],
-  ['report-packs.html', `${packs.length} report packs`, 'One for each question: cash, budgets, margins, investors and single industries. Read them online.', 'report', 'b'],
+  ['report-packs.html', `${packs.length} report packs`, 'One for each question: cash, budgets, margins, investors and single industries. Type your own numbers and the report follows.', 'report', 'b'],
   ['glossary.html', 'Glossary', `${terms} finance terms in plain words, with the sums.`, 'report', '']
 ];
 
@@ -377,7 +377,7 @@ ${cta('Need more than a calculator?', 'We build the full model behind these answ
 /* ---------- report library ---------- */
 page('reports.html', 'Sample financial reports to download | Marginova', 'Sample financial reports: management report, budget and forecast, 13-week cash forecast, three-statement model, price volume mix analysis and board pack.', `
 <section class="on-blue fanwrap"><div class="band"><div class="in split even"><div><h1>Sample reports you can open, change and learn from</h1><p class="lead" style="margin-top:20px">The Excel files have working formulas and clear input cells. Leave your email, download the file, and replace our made-up numbers with your own.</p><nav class="jump" aria-label="Reports">${reports.map(r => `<a href="#${r.id}">${r.name}</a>`).join('')}</nav></div><div class="fan" aria-hidden="true">${['model', 'forecast', 'cash', 'report'].map(v => `<div>${visuals[v]()}</div>`).join('')}</div></div></div></section>
-<section class="band goldband" style="padding-block:clamp(40px,5vw,64px)"><div class="in split"><div><h2>Looking for one topic? Read ${packs.length} more packs</h2><p class="lead" style="margin-top:14px">Each one answers a different question, from a weekly flash report to a company valuation, with its own Excel file.</p></div><div class="btns" style="margin:0"><a class="btn" href="report-packs.html">See the ${packs.length} packs</a></div></div></section>
+<section class="band goldband" style="padding-block:clamp(40px,5vw,64px)"><div class="in split"><div><h2>Looking for one topic? Read ${packs.length} more packs</h2><p class="lead" style="margin-top:14px">Each one answers a different question, from a weekly flash report to a company valuation, and you can put your own numbers in. Free, with no email.</p></div><div class="btns" style="margin:0"><a class="btn" href="report-packs.html">See the ${packs.length} packs</a></div></div></section>
 <section class="band"><div class="in library">${reports.map(r => `<article id="${r.id}"><figure class="shot">${view(wordless['r-' + r.id])}</figure><div><h2>${r.name}</h2><p class="lead">${r.line}</p>${ticks(r.inside)}<div class="btns">${getBtns(r)}${r.view ? `<a class="btn line" href="${r.view}">Read online</a>` : ''}</div><a class="more" href="service-${r.svc}.html">Have us build this for you</a></div></article>`).join('')}</div></section>
 ${gate}
 ${cta('Need a report that is not here?', 'Tell us what it should answer, and we will tell you whether we can prepare it.', false)}`, 'reports.html');

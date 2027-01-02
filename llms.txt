@@ -290,7 +290,7 @@
 - [Glossary](https://marginovaai.com/glossary.html): 51 finance terms in plain words.
 - [Checklists](https://marginovaai.com/checklists.html): Month-end close, tight cash, budgets, board packs and funding.
 - [Sample reports](https://marginovaai.com/reports.html): Sample financial reports and Excel files.
-- [50 report packs](https://marginovaai.com/report-packs.html): Sample report packs on cash, budgets, margins, investors, deals and single industries, each with a PDF and an Excel file.
+- [50 report packs](https://marginovaai.com/report-packs.html): Sample report packs on cash, budgets, margins, investors, deals and single industries, which you can change online or in Excel, with a free PDF.
 - [13-week cash forecast](https://marginovaai.com/pack-13-week-cash.html): Can we pay everyone for the next 13 weeks, and which week is the tightest?
 - [12-month cash flow plan](https://marginovaai.com/pack-12-month-cash-flow.html): We sell most of our goods in summer. How much must we borrow in spring, and when can we pay it back?
 - [Group cash and bank report](https://marginovaai.com/pack-bank-position.html): Where is our cash, how safe is it, and how much of it could work harder?

@@ -179,7 +179,7 @@ ${[li('Find your finance path', 'quiz.html', 'Five questions that give the right
 ${projects.map(k => li(k.name, `project-${k.id}.html`, `${k.cat}, ${k.level.toLowerCase()}. ${plain(k.brief)}`)).join('\n')}
 
 ## Articles and references
-${[...posts.map(p => li(p.title, `article-${p.id}.html`, p.line)), li('Glossary', 'glossary.html', `${terms} finance terms in plain words.`), li('Checklists', 'checklists.html', 'Month-end close, tight cash, budgets, board packs and funding.'), li('Sample reports', 'reports.html', 'Sample financial reports and Excel files.'), li('50 report packs', 'report-packs.html', 'Sample report packs on cash, budgets, margins, investors, deals and single industries, each with a PDF and an Excel file.'), ...packs.map(p => li(p.name, packFile(p), p.question))].join('\n')}
+${[...posts.map(p => li(p.title, `article-${p.id}.html`, p.line)), li('Glossary', 'glossary.html', `${terms} finance terms in plain words.`), li('Checklists', 'checklists.html', 'Month-end close, tight cash, budgets, board packs and funding.'), li('Sample reports', 'reports.html', 'Sample financial reports and Excel files.'), li('50 report packs', 'report-packs.html', 'Sample report packs on cash, budgets, margins, investors, deals and single industries, which you can change online or in Excel, with a free PDF.'), ...packs.map(p => li(p.name, packFile(p), p.question))].join('\n')}
 
 ## Free finance tools
 ${live.list.map(a => li(a.name, `agent-${a.id}.html`, a.line)).join('\n')}

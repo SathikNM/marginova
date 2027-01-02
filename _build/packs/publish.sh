@@ -29,3 +29,4 @@ for m in todo:
 Path('packs.json').write_text(json.dumps([old[m['slug']] for m in PACKS], ensure_ascii=False, indent=1) + '\n')
 print(len(todo), 'packs on the site,', sum(made.values()), 'pages')
 P
+python3 web.py
