@@ -23,8 +23,6 @@ export const competitions = [
 // Add a winner only after they agree to show their name. One line for each:
 // { comp: 'margin-cup', year: 2027, place: 1, name: 'Full name', college: 'College', country: 'Country', line: 'What the judges liked, in one sentence.', work: 'https://... or downloads/winners/file.pdf' }
 export const winners = [];
-// Real stories from students who agreed to be named: { name, role, line, link }
-export const stories = [];
 
 // weeks: [title, [course or lab ids, or [link, name]], what you finish]. Add start: 'YYYY-MM-DD', time and join (a link) when a date is fixed.
 export const cohorts = [
