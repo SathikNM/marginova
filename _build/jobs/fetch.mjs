@@ -2,7 +2,7 @@
 // .github/workflows/jobs.yml runs it every day. Run it by hand: node _build/jobs/fetch.mjs
 // Their terms (https://himalayas.app/terms#api): keep applicationLink unchanged, name Himalayas with a link, show the jobs only on
 // our own site, no JobPosting structured data, and remove closed jobs. The whole list is made again on each run, so closed jobs leave.
-import { writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 const out = new URL('../../assets/data/jobs.json', import.meta.url);
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const words = ['finance', 'financial analyst', 'fp&a', 'accountant', 'accounting', 'finance manager', 'internal audit', 'accounts payable', 'accounts receivable', 'bookkeeper', 'payroll', 'treasury', 'tax', 'credit analyst', 'investment analyst', 'financial controller'];
@@ -53,4 +53,5 @@ for (const j of [...found.values()].sort((a, b) => rank(a) - rank(b) || b.update
 console.log(`${found.size} found, ${jobs.length} kept, ${jobs.filter(j => !rank(j)).length} internships, ${new Set(jobs.flatMap(j => j.places)).size} countries`);
 if (jobs.length < LEAST) throw new Error(`Only ${jobs.length} jobs came back, so the old list stays. Check the API at https://himalayas.app/api`);
 jobs.sort((a, b) => b.updated - a.updated);
+mkdirSync(new URL('./', out), { recursive: true });
 writeFileSync(out, JSON.stringify({ source: 'https://himalayas.app/', made: new Date().toISOString(), jobs }).replace(/\},\{/g, '},\n{') + '\n');
