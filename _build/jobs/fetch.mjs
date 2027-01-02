@@ -11,7 +11,7 @@ const passes = [['employment_type=Intern', 4], ['seniority=Entry-level', 4], ['s
 const MOST = 400, PER_COUNTRY = 40, LEAST = 40, MAX_AGE = 60 * 86400;
 // the title must say finance, because the source also files sales and insurance jobs under finance
 const isFinance = /financ|fp&a|account(ant|ing|s (payable|receivable))|\baudit|bookkeep|payroll|treasur|\btax\b|\bcredit (analyst|risk|control)|investment|controller|controlling|budget|billing analyst|\bcfo\b|actuar|\bequity (research|analyst)|contador|contab|finanz|buchhalt|comptab/i;
-const notFinance = /account (executive|manager|director)|software|engineer|developer|designer|sales|recruit|attorney|lawyer|nurse|insurance agent|financial advis|marketing|quality control|document control/i;
+const notFinance = /account (executive|manager|director)|software|engineer|developer|designer|sales|recruit|attorney|lawyer|nurse|insurance agent|financial advis|marketing|quality control|document control|security audit|asesor financiero|tarjeta de cr/i;
 
 async function get(url) {
   for (let n = 0; n < 6; n++) {
@@ -23,6 +23,7 @@ async function get(url) {
   throw new Error('No answer from ' + url);
 }
 
+const old = t => [...t.matchAll(/\b(?:spring|summer|fall|autumn|winter) (20\d\d)/gi)].some(m => +m[1] < new Date().getFullYear()); // last year's internship, still listed
 const now = Date.now() / 1000, found = new Map();
 const level = s => ['Entry-level', 'Mid-level', 'Senior', 'Manager', 'Director', 'Executive'].find(x => (s || []).includes(x)) || '';
 const text = s => String(s || '').replace(/\s+/g, ' ').trim();
@@ -32,13 +33,13 @@ for (const [filter, pages] of passes) for (const q of words) for (let page = 1; 
   if (!jobs.length) break;
   for (const j of jobs) {
     const title = text(j.title);
-    if (found.has(j.guid) || !(j.parentCategories || []).includes('Finance') || !isFinance.test(title) || notFinance.test(title)) continue;
+    if (found.has(j.guid) || !(j.parentCategories || []).includes('Finance') || !isFinance.test(title) || notFinance.test(title) || old(title)) continue;
     if (!/^https:\/\/himalayas\.app\//.test(j.applicationLink || '') || !(j.expiryDate > now + 86400) || j.pubDate < now - MAX_AGE) continue;
     const intern = j.employmentType === 'Intern' || /\bintern(ship)?\b/i.test(title);
     found.set(j.guid, {
       title, company: text(j.companyName), link: j.applicationLink, type: intern ? 'Internship' : text(j.employmentType), level: intern ? '' : level(j.seniority),
       places: (j.locationRestrictions || []).map(x => text(x.name || x)).filter(Boolean).sort(), updated: j.pubDate, closes: j.expiryDate,
-      ...(j.minSalary > 0 && j.currency ? { pay: [j.minSalary, j.maxSalary || j.minSalary, j.currency, j.salaryPeriod || 'annual'] } : {})
+      ...(j.minSalary > 0 && j.currency && ((j.salaryPeriod || 'annual') !== 'annual' || j.minSalary > 3000) ? { pay: [j.minSalary, j.maxSalary || j.minSalary, j.currency, j.salaryPeriod || 'annual'] } : {})
     });
   }
 }
